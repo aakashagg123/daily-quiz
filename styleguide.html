@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Leaves · Design system</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<style>.sw{width:5.5rem;height:3.5rem;border-radius:var(--radius-sm);border:1px solid var(--border)}</style>
+</head>
+<body>
+<main class="page stack">
+  <p class="brand">Little Leaves</p>
+  <h1>Design system</h1>
+  <p class="soft">Calm, green, readable. System fonts and no outside requests.</p>
+
+  <section class="card stack"><h2>Colour</h2>
+    <div class="row">
+      <div class="sw" style="background:var(--green-50)"></div><div class="sw" style="background:var(--green-100)"></div>
+      <div class="sw" style="background:var(--green-300)"></div><div class="sw" style="background:var(--green-500)"></div>
+      <div class="sw" style="background:var(--green-600)"></div><div class="sw" style="background:var(--green-700)"></div>
+      <div class="sw" style="background:var(--sun-100)"></div><div class="sw" style="background:var(--clay-100)"></div>
+    </div>
+    <p class="small soft">Green: action and growth. Sun: “not yet”. Clay: gentle notes. No red.</p>
+  </section>
+
+  <section class="card stack"><h2>Type</h2>
+    <h1>Heading one</h1><h2>Heading two</h2><h3>Heading three</h3>
+    <p>Body text for questions and explanations.</p><p class="small soft">Small, soft text for hints.</p>
+  </section>
+
+  <section class="card stack"><h2>Buttons and badges</h2>
+    <div class="row"><button class="btn">Start today’s quiz</button><button class="btn btn--quiet">Skip</button></div>
+    <div class="row"><span class="badge">Maths</span><span class="badge">Level 2 · Sprout</span></div>
+  </section>
+
+  <section class="card stack"><h2>Answer options</h2>
+    <button class="option"><span class="option__key">A</span>Resting choice</button>
+    <button class="option option--right" disabled><span class="option__key">B</span>The answer<span class="option__tag">✓ Answer</span></button>
+    <button class="option option--yet" disabled><span class="option__key">C</span>Her pick, not yet<span class="option__tag">Your pick</span></button>
+  </section>
+
+  <section class="card stack"><h2>Progress and garden</h2>
+    <div class="progress"><span class="is-done"></span><span class="is-done"></span><span class="is-now"></span><span></span><span></span><span></span></div>
+    <div class="meter"><span style="width:60%"></span></div>
+    <div class="garden">
+      <svg class="leaf" viewBox="0 0 24 24"><path d="M4 20C4 9 11 4 21 3c0 11-6 18-16 17l-2 2-1-1 2-1z"/></svg>
+      <svg class="leaf leaf--soft" viewBox="0 0 24 24"><path d="M4 20C4 9 11 4 21 3c0 11-6 18-16 17l-2 2-1-1 2-1z"/></svg>
+    </div>
+  </section>
+
+  <section class="card card--soft"><h3>Soft card</h3><p>Thought of the day.</p></section>
+  <section class="card card--note"><h3>Note card</h3><p>Low stock or a warning.</p></section>
+</main>
+</body>
+</html>

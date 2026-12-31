@@ -1,0 +1,73 @@
+/* Little Leaves design tokens. The only file that holds raw colours. */
+:root {
+  color-scheme: light;
+
+  /* Palette */
+  --green-50: #f1f7ee;  --green-100: #dfeeda; --green-200: #c0ddb8;
+  --green-300: #94c58b; --green-500: #4a8f4f; --green-600: #35763d;
+  --green-700: #275c30; --green-900: #142f1b;
+  --sun-100: #fdf0cd;   --sun-500: #d99a1e;
+  --clay-100: #f8e6da;  --clay-600: #9a5232;
+  --paper: #faf8f1;     --white: #ffffff;
+  --ink: #1d2a1f;       --ink-soft: #52635a;
+
+  /* Meaning */
+  --bg: var(--paper);
+  --surface: var(--white);
+  --surface-soft: var(--green-50);
+  --border: #dbe5d5;
+  --text: var(--ink);
+  --text-soft: var(--ink-soft);
+  --brand: var(--green-600);
+  --brand-hover: var(--green-700);
+  --on-brand: var(--white);
+  --right-bg: var(--green-100);
+  --right-border: var(--green-500);
+  --yet-bg: var(--sun-100);
+  --yet-border: var(--sun-500);
+  --note-bg: var(--clay-100);
+  --note-text: var(--clay-600);
+  --leaf: var(--green-500);
+  --leaf-soft: var(--green-300);
+  --focus: var(--sun-500);
+
+  /* Type: system fonts, so nothing is downloaded */
+  --font-display: ui-serif, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem;
+  --text-xl: 1.625rem; --text-2xl: 2.125rem;
+  --leading: 1.55;
+
+  /* Space, shape, motion */
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem;
+  --space-4: 1rem;    --space-5: 1.5rem; --space-6: 2.5rem;
+  --radius-sm: 10px;  --radius-md: 16px; --radius-pill: 999px;
+  --shadow: 0 1px 2px rgb(20 47 27 / 6%), 0 8px 24px rgb(20 47 27 / 7%);
+  --tap: 48px;
+  --measure: 36rem;
+  --ease: 180ms ease-out;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #101a13;
+    --surface: #17241b;
+    --surface-soft: #1d2e22;
+    --border: #2f4535;
+    --text: #e8f0e4;
+    --text-soft: #a9bcab;
+    --brand: #8fd08a;
+    --brand-hover: #abdfa6;
+    --on-brand: #0d1a10;
+    --right-bg: #1f3d26;
+    --right-border: #7cc178;
+    --yet-bg: #3a3014;
+    --yet-border: #e0b04a;
+    --note-bg: #3a2a22;
+    --note-text: #f0bfa2;
+    --leaf: #7cc178;
+    --leaf-soft: #4a8f4f;
+    --shadow: none;
+  }
+}

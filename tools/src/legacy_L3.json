@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "L3-001-q1",
+  "section": "English",
+  "stem": "What does “obviate” mean here? “A clear label would obviate the need to ask.”",
+  "options": [
+   "remove",
+   "delay",
+   "create",
+   "disguise"
+  ],
+  "answer": 0,
+  "why": "To obviate a need is to make it unnecessary."
+ },
+ {
+  "id": "L3-001-q2",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. Such a promise is easy to make and hard to test.\nB. Many apps claim to sharpen the whole mind.\nC. Practice tends to improve the task practised.\nD. Whether it carries over to daily life is far less clear.",
+  "options": [
+   "CBDA",
+   "BACD",
+   "ABCD",
+   "BCDA"
+  ],
+  "answer": 1,
+  "why": "Claim, comment on it, what is known, what is not."
+ },
+ {
+  "id": "L3-001-q3",
+  "section": "DILR",
+  "stem": "Which shop sold the most books over the three months?",
+  "options": [
+   "Bharat",
+   "Chandni",
+   "Anand",
+   "Deepak"
+  ],
+  "answer": 0,
+  "why": "Totals: Anand 310, Deepak 320, Bharat 417, Chandni 258.",
+  "context": "Books sold by each shop\nAnand: Jan 77, Feb 139, Mar 94\nDeepak: Jan 140, Feb 119, Mar 61\nBharat: Jan 172, Feb 84, Mar 161\nChandni: Jan 65, Feb 138, Mar 55"
+ },
+ {
+  "id": "L3-001-q4",
+  "section": "DILR",
+  "stem": "Which shop had the highest percentage growth from Jan to Mar?",
+  "options": [
+   "Bharat",
+   "Deepak",
+   "Chandni",
+   "Anand"
+  ],
+  "answer": 3,
+  "why": "Growth: Anand 22.08%, Deepak -56.43%, Bharat -6.40%, Chandni -15.38%.",
+  "context": "Books sold by each shop\nAnand: Jan 77, Feb 139, Mar 94\nDeepak: Jan 140, Feb 119, Mar 61\nBharat: Jan 172, Feb 84, Mar 161\nChandni: Jan 65, Feb 138, Mar 55"
+ },
+ {
+  "id": "L3-001-q5",
+  "section": "Maths",
+  "stem": "A can finish a job in 16 days and B in 48 days. They work together for 4 days, then A leaves. How many more days does B need?",
+  "options": [
+   "26 days",
+   "32 days",
+   "28 days",
+   "30 days"
+  ],
+  "answer": 1,
+  "why": "Together they finish 1/3 of the job. B does the rest in 32 days."
+ },
+ {
+  "id": "L3-001-q6",
+  "section": "Maths",
+  "stem": "A trip is driven at 48 km/h and the return at 80 km/h. What is the average speed for the whole journey?",
+  "options": [
+   "64 km/h",
+   "62 km/h",
+   "57 km/h",
+   "60 km/h"
+  ],
+  "answer": 3,
+  "why": "Average speed = 2ab/(a+b) = 60 km/h, not the simple mean."
+ },
+ {
+  "id": "L3-002-q1",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. Its users soon learnt to work around it.\nB. The office brought in a strict rule on email.\nC. The lesson is that rules alone rarely change habits.\nD. Messages simply moved to personal phones.",
+  "options": [
+   "BDAC",
+   "BACD",
+   "ABDC",
+   "BADC"
+  ],
+  "answer": 3,
+  "why": "Rule, workaround, example of it, lesson."
+ },
+ {
+  "id": "L3-002-q2",
+  "section": "English",
+  "stem": "Fill the blank: “Far from being ___, the reform touched only a few offices.”",
+  "options": [
+   "marginal",
+   "sweeping",
+   "limited",
+   "modest"
+  ],
+  "answer": 1,
+  "why": "“Far from” needs the opposite of what happened."
+ },
+ {
+  "id": "L3-002-q3",
+  "section": "DILR",
+  "stem": "Who sits 5th from the left?",
+  "options": [
+   "Asha",
+   "Kiran",
+   "Farhan",
+   "Hari"
+  ],
+  "answer": 1,
+  "why": "Left to right: Farhan, Asha, Diya, Isha, Kiran, Hari.",
+  "context": "Asha, Diya, Hari, Farhan, Kiran and Isha sit in a row of 6 chairs, all facing you. Left means your left.\n• Asha is not 4th from the left.\n• Kiran and Diya do not sit next to each other.\n• Hari sits at one of the two ends.\n• Farhan sits at one of the two ends.\n• Farhan sits somewhere to the left of Kiran.\n• Farhan and Diya do not sit next to each other.\n• Diya sits somewhere to the left of Kiran."
+ },
+ {
+  "id": "L3-002-q4",
+  "section": "DILR",
+  "stem": "Where does Asha sit, counting from the left?",
+  "options": [
+   "2nd",
+   "5th",
+   "6th",
+   "3rd"
+  ],
+  "answer": 0,
+  "why": "Left to right: Farhan, Asha, Diya, Isha, Kiran, Hari.",
+  "context": "Asha, Diya, Hari, Farhan, Kiran and Isha sit in a row of 6 chairs, all facing you. Left means your left.\n• Asha is not 4th from the left.\n• Kiran and Diya do not sit next to each other.\n• Hari sits at one of the two ends.\n• Farhan sits at one of the two ends.\n• Farhan sits somewhere to the left of Kiran.\n• Farhan and Diya do not sit next to each other.\n• Diya sits somewhere to the left of Kiran."
+ },
+ {
+  "id": "L3-002-q5",
+  "section": "Maths",
+  "stem": "A can holds 90 litres of pure milk. 30 litres are removed and replaced with water. This is done twice. How much milk remains?",
+  "options": [
+   "60 litres",
+   "42 litres",
+   "40 litres",
+   "30 litres"
+  ],
+  "answer": 2,
+  "why": "Milk left = 90 × (1 − 30/90)² = 40 litres."
+ },
+ {
+  "id": "L3-002-q6",
+  "section": "Maths",
+  "stem": "How many zeros are at the end of 200! ?",
+  "options": [
+   "45",
+   "50",
+   "49",
+   "54"
+  ],
+  "answer": 2,
+  "why": "Count the factors of 5: 40 + 8 + 1 = 49."
+ },
+ {
+  "id": "L3-003-q1",
+  "section": "English",
+  "stem": "What does “tacit” mean here? “There was a tacit agreement to avoid the topic.”",
+  "options": [
+   "secretly broken",
+   "understood without being said",
+   "written and signed",
+   "reluctant and loud"
+  ],
+  "answer": 1,
+  "why": "Tacit means unspoken."
+ },
+ {
+  "id": "L3-003-q2",
+  "section": "English",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A scientific theory must risk being proved wrong.\nB. Many scientists enjoy music.\nC. If no observation could count against it, it explains nothing.\nD. Good theories forbid as much as they predict.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence D",
+   "Sentence B"
+  ],
+  "answer": 3,
+  "why": "Three concern testability."
+ },
+ {
+  "id": "L3-003-q3",
+  "section": "DILR",
+  "stem": "Which drink does Asha like?",
+  "options": [
+   "juice",
+   "lassi",
+   "coffee",
+   "buttermilk"
+  ],
+  "answer": 1,
+  "why": "Answer: Diya – coffee – Thursday; Lata – buttermilk – Tuesday; Asha – lassi – Friday; Bina – juice – Wednesday.",
+  "context": "Diya, Lata, Asha and Bina each like a different drink: lassi, buttermilk, coffee, juice. Each visits a café on a different day: Tuesday, Friday, Thursday, Wednesday.\n• Asha does not visit on Tuesday.\n• Asha does not visit on Wednesday.\n• Bina does not drink coffee.\n• Asha does not drink coffee.\n• Lata does not drink coffee.\n• Diya does not visit on Wednesday.\n• Asha does not visit on Thursday.\n• Diya does not visit on Tuesday.\n• Bina does not drink buttermilk.\n• Bina does not drink lassi.\n• Asha does not drink buttermilk.\n• Bina does not visit on Tuesday."
+ },
+ {
+  "id": "L3-003-q4",
+  "section": "DILR",
+  "stem": "On which day does Diya visit?",
+  "options": [
+   "Wednesday",
+   "Tuesday",
+   "Friday",
+   "Thursday"
+  ],
+  "answer": 3,
+  "why": "Answer: Diya – coffee – Thursday; Lata – buttermilk – Tuesday; Asha – lassi – Friday; Bina – juice – Wednesday.",
+  "context": "Diya, Lata, Asha and Bina each like a different drink: lassi, buttermilk, coffee, juice. Each visits a café on a different day: Tuesday, Friday, Thursday, Wednesday.\n• Asha does not visit on Tuesday.\n• Asha does not visit on Wednesday.\n• Bina does not drink coffee.\n• Asha does not drink coffee.\n• Lata does not drink coffee.\n• Diya does not visit on Wednesday.\n• Asha does not visit on Thursday.\n• Diya does not visit on Tuesday.\n• Bina does not drink buttermilk.\n• Bina does not drink lassi.\n• Asha does not drink buttermilk.\n• Bina does not visit on Tuesday."
+ },
+ {
+  "id": "L3-003-q5",
+  "section": "Maths",
+  "stem": "How many positive factors does 120 have?",
+  "options": [
+   "15",
+   "14",
+   "19",
+   "16"
+  ],
+  "answer": 3,
+  "why": "120 = 2^3 × 3^1 × 5^1. Factors: (3+1) × (1+1) × (1+1) = 16."
+ },
+ {
+  "id": "L3-003-q6",
+  "section": "Maths",
+  "stem": "The roots of x² − 19x + 90 = 0 are p and q. What is p² + q²?",
+  "options": [
+   "181",
+   "91",
+   "361",
+   "271"
+  ],
+  "answer": 0,
+  "why": "p² + q² = (p+q)² − 2pq = 361 − 180 = 181."
+ },
+ {
+  "id": "L3-004-q1",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. What looks like talent is often this invisible stock of patterns.\nB. A chess master glances at a board and sees a plan.\nC. Years of play have stored thousands of positions.\nD. A beginner sees only separate pieces.",
+  "options": [
+   "BDCA",
+   "BADC",
+   "CBDA",
+   "BCDA"
+  ],
+  "answer": 0,
+  "why": "Contrast master and beginner, explain it, then generalise."
+ },
+ {
+  "id": "L3-004-q2",
+  "section": "English",
+  "stem": "Fill the blank: “Her argument is ___: each step follows from the one before.”",
+  "options": [
+   "cogent",
+   "tentative",
+   "rambling",
+   "specious"
+  ],
+  "answer": 0,
+  "why": "A cogent argument is clear and convincing."
+ },
+ {
+  "id": "L3-004-q3",
+  "section": "DILR",
+  "stem": "How many like exactly two of the three drinks?",
+  "options": [
+   "22",
+   "20",
+   "29",
+   "24"
+  ],
+  "answer": 0,
+  "why": "Sum of the pairs minus 3 × all three: 31 − 9 = 22.",
+  "context": "78 people were asked about tea, milk and buttermilk. Tea: 40. Milk: 20. Buttermilk: 39. Tea and milk: 5. Milk and buttermilk: 12. Tea and buttermilk: 14. All three: 3."
+ },
+ {
+  "id": "L3-004-q4",
+  "section": "DILR",
+  "stem": "How many like none of the three?",
+  "options": [
+   "10",
+   "7",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "why": "At least one is 71. 78 − 71 = 7.",
+  "context": "78 people were asked about tea, milk and buttermilk. Tea: 40. Milk: 20. Buttermilk: 39. Tea and milk: 5. Milk and buttermilk: 12. Tea and buttermilk: 14. All three: 3."
+ },
+ {
+  "id": "L3-004-q5",
+  "section": "Maths",
+  "stem": "What is the sum of the first 15 terms of 3, 7, 11, …?",
+  "options": [
+   "469",
+   "406",
+   "465",
+   "524"
+  ],
+  "answer": 2,
+  "why": "Sum = n/2 × (2a + (n−1)d) = 15/2 × 62 = 465."
+ },
+ {
+  "id": "L3-004-q6",
+  "section": "Maths",
+  "stem": "In how many different ways can the letters of TEETH be arranged?",
+  "options": [
+   "15",
+   "30",
+   "40",
+   "60"
+  ],
+  "answer": 1,
+  "why": "Take 5! and divide by the factorial of each repeated letter's count. Result: 30."
+ },
+ {
+  "id": "L3-005-q1",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The course teaches students reading, to reason and writing.",
+   "The course teaches students to read, to reason and writing.",
+   "The course teaches students to read, reasoning and to write.",
+   "The course teaches students to read, to reason and to write."
+  ],
+  "answer": 3,
+  "why": "Items in a list need the same form."
+ },
+ {
+  "id": "L3-005-q2",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. In the second case, one stays free to change one’s mind.\nB. One may hold a belief as a possession or as a tool.\nC. In the first, any doubt feels like theft.\nD. Good thinkers try to practise the latter.",
+  "options": [
+   "CBAD",
+   "BCAD",
+   "BCDA",
+   "BACD"
+  ],
+  "answer": 1,
+  "why": "“First” comes before “second”; “the latter” closes."
+ },
+ {
+  "id": "L3-005-q3",
+  "section": "DILR",
+  "stem": "Which shop sold the most books over the three months?",
+  "options": [
+   "Ekta",
+   "Bharat",
+   "Deepak",
+   "Chandni"
+  ],
+  "answer": 1,
+  "why": "Totals: Deepak 364, Chandni 159, Bharat 536, Ekta 422.",
+  "context": "Books sold by each shop\nDeepak: Jan 90, Feb 158, Mar 116\nChandni: Jan 43, Feb 46, Mar 70\nBharat: Jan 165, Feb 172, Mar 199\nEkta: Jan 192, Feb 73, Mar 157"
+ },
+ {
+  "id": "L3-005-q4",
+  "section": "DILR",
+  "stem": "Which shop had the highest percentage growth from Jan to Mar?",
+  "options": [
+   "Deepak",
+   "Bharat",
+   "Ekta",
+   "Chandni"
+  ],
+  "answer": 3,
+  "why": "Growth: Deepak 28.89%, Chandni 62.79%, Bharat 20.61%, Ekta -18.23%.",
+  "context": "Books sold by each shop\nDeepak: Jan 90, Feb 158, Mar 116\nChandni: Jan 43, Feb 46, Mar 70\nBharat: Jan 165, Feb 172, Mar 199\nEkta: Jan 192, Feb 73, Mar 157"
+ },
+ {
+  "id": "L3-005-q5",
+  "section": "Maths",
+  "stem": "A bag has 7 red and 7 blue balls. Two are drawn together. What is the chance both are red?",
+  "options": [
+   "10/13",
+   "0.5",
+   "0.25",
+   "3/13"
+  ],
+  "answer": 3,
+  "why": "C(7,2) / C(14,2) = 21/91 = 3/13."
+ },
+ {
+  "id": "L3-005-q6",
+  "section": "Maths",
+  "stem": "A boat moves at 10 km/h in still water. The stream flows at 2 km/h. How long is a round trip to a point 192 km downstream?",
+  "options": [
+   "35 hours",
+   "36 hours",
+   "40 hours",
+   "45 hours"
+  ],
+  "answer": 2,
+  "why": "192/12 + 192/8 = 40 hours."
+ },
+ {
+  "id": "L3-006-q1",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Its effect on morale was greater then its effect on sales.",
+   "It's effect on morale was greater than its affect on sales.",
+   "Its affect on morale was greater than its effect on sales.",
+   "Its effect on morale was greater than its effect on sales."
+  ],
+  "answer": 3,
+  "why": "“Effect” is the noun and “than” compares."
+ },
+ {
+  "id": "L3-006-q2",
+  "section": "English",
+  "stem": "Fill the blank: “Interest in the scheme ___ once the free offer ended.”",
+  "options": [
+   "swelled",
+   "waxed",
+   "persisted",
+   "waned"
+  ],
+  "answer": 3,
+  "why": "Interest that falls has waned."
+ },
+ {
+  "id": "L3-006-q3",
+  "section": "DILR",
+  "stem": "Who sits 6th from the left?",
+  "options": [
+   "Diya",
+   "Kiran",
+   "Bina",
+   "Isha"
+  ],
+  "answer": 2,
+  "why": "Left to right: Diya, Asha, Farhan, Kiran, Isha, Bina.",
+  "context": "Farhan, Isha, Bina, Diya, Asha and Kiran sit in a row of 6 chairs, all facing you. Left means your left.\n• Asha is not 5th from the left.\n• Diya sits somewhere to the left of Asha.\n• Asha sits somewhere to the left of Farhan.\n• Kiran sits immediately to the left of Isha.\n• Asha and Kiran do not sit next to each other.\n• Isha sits immediately to the left of Bina."
+ },
+ {
+  "id": "L3-006-q4",
+  "section": "DILR",
+  "stem": "Where does Asha sit, counting from the left?",
+  "options": [
+   "3rd",
+   "6th",
+   "2nd",
+   "1st"
+  ],
+  "answer": 2,
+  "why": "Left to right: Diya, Asha, Farhan, Kiran, Isha, Bina.",
+  "context": "Farhan, Isha, Bina, Diya, Asha and Kiran sit in a row of 6 chairs, all facing you. Left means your left.\n• Asha is not 5th from the left.\n• Diya sits somewhere to the left of Asha.\n• Asha sits somewhere to the left of Farhan.\n• Kiran sits immediately to the left of Isha.\n• Asha and Kiran do not sit next to each other.\n• Isha sits immediately to the left of Bina."
+ },
+ {
+  "id": "L3-006-q5",
+  "section": "Maths",
+  "stem": "In what ratio must rice at ₹50/kg and ₹80/kg be mixed to get rice worth ₹70/kg?",
+  "options": [
+   "2:3",
+   "1:3",
+   "1:2",
+   "2:1"
+  ],
+  "answer": 2,
+  "why": "Ratio = (80 − 70) : (70 − 50) = 1:2."
+ },
+ {
+  "id": "L3-006-q6",
+  "section": "Maths",
+  "stem": "The radius of a circle grows by 20%. By what percent does its area grow?",
+  "options": [
+   "40%",
+   "44%",
+   "20%",
+   "54%"
+  ],
+  "answer": 1,
+  "why": "Area scales with radius²: (1.2)² = 1.44."
+ },
+ {
+  "id": "L3-007-q1",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. That confidence, in turn, can be badly misplaced.\nB. Familiar text is easy to read.\nC. A test without the page in front of you reveals the difference.\nD. Ease is often mistaken for mastery, which breeds confidence.",
+  "options": [
+   "BDAC",
+   "BDCA",
+   "DBAC",
+   "BADC"
+  ],
+  "answer": 0,
+  "why": "Ease, mistake, “that confidence”, then the remedy."
+ },
+ {
+  "id": "L3-007-q2",
+  "section": "English",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Cities are warmer than the fields around them.\nB. Concrete stores heat by day and releases it at night.\nC. Trees lower temperatures through shade and moisture.\nD. Several cities have changed their names.",
+  "options": [
+   "Sentence D",
+   "Sentence B",
+   "Sentence A",
+   "Sentence C"
+  ],
+  "answer": 0,
+  "why": "Three concern urban heat."
+ },
+ {
+  "id": "L3-007-q3",
+  "section": "DILR",
+  "stem": "Which drink does Farhan like?",
+  "options": [
+   "lassi",
+   "buttermilk",
+   "juice",
+   "coffee"
+  ],
+  "answer": 3,
+  "why": "Answer: Isha – juice – Monday; Farhan – coffee – Wednesday; Chetan – buttermilk – Thursday; Lata – lassi – Tuesday.",
+  "context": "Isha, Farhan, Chetan and Lata each like a different drink: buttermilk, coffee, juice, lassi. Each visits a café on a different day: Thursday, Tuesday, Monday, Wednesday.\n• Lata does not visit on Monday.\n• Farhan does not drink lassi.\n• Lata does not visit on Wednesday.\n• Isha does not drink coffee.\n• Lata does not visit on Thursday.\n• Chetan does not visit on Wednesday.\n• Isha does not drink lassi.\n• Isha does not drink buttermilk.\n• Isha does not visit on Wednesday.\n• Chetan does not visit on Monday.\n• Farhan does not drink buttermilk.\n• Chetan does not drink lassi."
+ },
+ {
+  "id": "L3-007-q4",
+  "section": "DILR",
+  "stem": "On which day does Chetan visit?",
+  "options": [
+   "Thursday",
+   "Tuesday",
+   "Wednesday",
+   "Monday"
+  ],
+  "answer": 0,
+  "why": "Answer: Isha – juice – Monday; Farhan – coffee – Wednesday; Chetan – buttermilk – Thursday; Lata – lassi – Tuesday.",
+  "context": "Isha, Farhan, Chetan and Lata each like a different drink: buttermilk, coffee, juice, lassi. Each visits a café on a different day: Thursday, Tuesday, Monday, Wednesday.\n• Lata does not visit on Monday.\n• Farhan does not drink lassi.\n• Lata does not visit on Wednesday.\n• Isha does not drink coffee.\n• Lata does not visit on Thursday.\n• Chetan does not visit on Wednesday.\n• Isha does not drink lassi.\n• Isha does not drink buttermilk.\n• Isha does not visit on Wednesday.\n• Chetan does not visit on Monday.\n• Farhan does not drink buttermilk.\n• Chetan does not drink lassi."
+ },
+ {
+  "id": "L3-007-q5",
+  "section": "Maths",
+  "stem": "Of 62 people, 40 like tea, 31 like coffee and 11 like neither. How many like both?",
+  "options": [
+   "31",
+   "20",
+   "23",
+   "22"
+  ],
+  "answer": 1,
+  "why": "At least one: 62 − 11 = 51. Both = 40 + 31 − 51 = 20."
+ },
+ {
+  "id": "L3-007-q6",
+  "section": "Maths",
+  "stem": "What is the remainder when 4 to the power 41 is divided by 9?",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": 3,
+  "why": "The remainders repeat every 3 powers. 41 mod 3 = 2, which gives 7."
+ },
+ {
+  "id": "L3-008-q1",
+  "section": "English",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Translation is never a simple swap of words.\nB. Each language divides experience in its own way.\nC. A translator must often choose which shade of meaning to lose.\nD. Dictionaries are usually printed on thin paper.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence C",
+   "Sentence B"
+  ],
+  "answer": 0,
+  "why": "Three argue that translation involves choices."
+ },
+ {
+  "id": "L3-008-q2",
+  "section": "English",
+  "stem": "Fill the blank: “The two accounts are so ___ that both cannot be true.”",
+  "options": [
+   "discrete",
+   "diffident",
+   "discreet",
+   "discrepant"
+  ],
+  "answer": 3,
+  "why": "Discrepant accounts conflict."
+ },
+ {
+  "id": "L3-008-q3",
+  "section": "DILR",
+  "stem": "How many like exactly two of the three drinks?",
+  "options": [
+   "26",
+   "24",
+   "21",
+   "18"
+  ],
+  "answer": 2,
+  "why": "Sum of the pairs minus 3 × all three: 36 − 15 = 21.",
+  "context": "87 people were asked about tea, milk and buttermilk. Tea: 36. Milk: 41. Buttermilk: 31. Tea and milk: 13. Milk and buttermilk: 12. Tea and buttermilk: 11. All three: 5."
+ },
+ {
+  "id": "L3-008-q4",
+  "section": "DILR",
+  "stem": "How many like none of the three?",
+  "options": [
+   "17",
+   "10",
+   "12",
+   "13"
+  ],
+  "answer": 1,
+  "why": "At least one is 77. 87 − 77 = 10.",
+  "context": "87 people were asked about tea, milk and buttermilk. Tea: 36. Milk: 41. Buttermilk: 31. Tea and milk: 13. Milk and buttermilk: 12. Tea and buttermilk: 11. All three: 5."
+ },
+ {
+  "id": "L3-008-q5",
+  "section": "Maths",
+  "stem": "A can finish a job in 10 days and B in 40 days. They work together for 4 days, then A leaves. How many more days does B need?",
+  "options": [
+   "26 days",
+   "17 days",
+   "20 days",
+   "23 days"
+  ],
+  "answer": 2,
+  "why": "Together they finish 0.5 of the job. B does the rest in 20 days."
+ },
+ {
+  "id": "L3-008-q6",
+  "section": "Maths",
+  "stem": "A trip is driven at 45 km/h and the return at 90 km/h. What is the average speed for the whole journey?",
+  "options": [
+   "67.5 km/h",
+   "62 km/h",
+   "57 km/h",
+   "60 km/h"
+  ],
+  "answer": 3,
+  "why": "Average speed = 2ab/(a+b) = 60 km/h, not the simple mean."
+ },
+ {
+  "id": "L3-009-q1",
+  "section": "English",
+  "stem": "Choice is usually counted as a good. Yet with thirty kinds of jam on a shelf, a shopper may spend longer deciding, and wonder afterwards about the twenty-nine left behind.\n\nWhich best states the implication?",
+  "options": [
+   "Shops should sell one product.",
+   "Choice always saves time.",
+   "Shoppers dislike jam.",
+   "More options can reduce satisfaction."
+  ],
+  "answer": 3,
+  "why": "The passage qualifies the value of choice without rejecting it."
+ },
+ {
+  "id": "L3-009-q2",
+  "section": "English",
+  "stem": "What does “specious” mean here? “The claim sounds sensible but is specious.”",
+  "options": [
+   "obviously silly",
+   "plausible but false",
+   "very detailed",
+   "well proven"
+  ],
+  "answer": 1,
+  "why": "Specious reasoning looks right and is not."
+ },
+ {
+  "id": "L3-009-q3",
+  "section": "DILR",
+  "stem": "Which shop sold the most books over the three months?",
+  "options": [
+   "Anand",
+   "Chandni",
+   "Ekta",
+   "Bharat"
+  ],
+  "answer": 1,
+  "why": "Totals: Ekta 408, Bharat 369, Chandni 517, Anand 302.",
+  "context": "Books sold by each shop\nEkta: Jan 70, Feb 173, Mar 165\nBharat: Jan 52, Feb 188, Mar 129\nChandni: Jan 168, Feb 193, Mar 156\nAnand: Jan 115, Feb 116, Mar 71"
+ },
+ {
+  "id": "L3-009-q4",
+  "section": "DILR",
+  "stem": "Which shop had the highest percentage growth from Jan to Mar?",
+  "options": [
+   "Ekta",
+   "Chandni",
+   "Bharat",
+   "Anand"
+  ],
+  "answer": 2,
+  "why": "Growth: Ekta 135.71%, Bharat 148.08%, Chandni -7.14%, Anand -38.26%.",
+  "context": "Books sold by each shop\nEkta: Jan 70, Feb 173, Mar 165\nBharat: Jan 52, Feb 188, Mar 129\nChandni: Jan 168, Feb 193, Mar 156\nAnand: Jan 115, Feb 116, Mar 71"
+ },
+ {
+  "id": "L3-009-q5",
+  "section": "Maths",
+  "stem": "A can holds 60 litres of pure milk. 12 litres are removed and replaced with water. This is done twice. How much milk remains?",
+  "options": [
+   "38.4 litres",
+   "36 litres",
+   "40.4 litres",
+   "48 litres"
+  ],
+  "answer": 0,
+  "why": "Milk left = 60 × (1 − 12/60)² = 38.4 litres."
+ },
+ {
+  "id": "L3-009-q6",
+  "section": "Maths",
+  "stem": "How many zeros are at the end of 60! ?",
+  "options": [
+   "14",
+   "15",
+   "18",
+   "13"
+  ],
+  "answer": 0,
+  "why": "Count the factors of 5: 12 + 2 = 14."
+ },
+ {
+  "id": "L3-010-q1",
+  "section": "English",
+  "stem": "What does “sanguine” mean here? “She is sanguine about the results.”",
+  "options": [
+   "anxious",
+   "indifferent",
+   "angry",
+   "optimistic"
+  ],
+  "answer": 3,
+  "why": "Sanguine means hopeful."
+ },
+ {
+  "id": "L3-010-q2",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. The cost, however, falls on those who live downstream.\nB. A dam can store water for a whole region.\nC. Any honest account must therefore weigh both.\nD. It can also generate power.",
+  "options": [
+   "BDAC",
+   "DBAC",
+   "BADC",
+   "BACD"
+  ],
+  "answer": 0,
+  "why": "Two benefits, then the cost, then the judgement."
+ },
+ {
+  "id": "L3-010-q3",
+  "section": "DILR",
+  "stem": "Who sits 6th from the left?",
+  "options": [
+   "Bina",
+   "Asha",
+   "Kiran",
+   "Esha"
+  ],
+  "answer": 0,
+  "why": "Left to right: Diya, Asha, Kiran, Lata, Esha, Bina.",
+  "context": "Bina, Diya, Lata, Kiran, Asha and Esha sit in a row of 6 chairs, all facing you. Left means your left.\n• Lata sits somewhere to the left of Bina.\n• Kiran is not 4th from the left.\n• Exactly one person sits between Kiran and Diya.\n• Diya sits somewhere to the left of Esha.\n• Esha is not 6th from the left.\n• Bina and Asha do not sit next to each other.\n• Diya sits somewhere to the left of Kiran.\n• Asha is not 4th from the left.\n• Exactly one person sits between Lata and Asha."
+ },
+ {
+  "id": "L3-010-q4",
+  "section": "DILR",
+  "stem": "Where does Kiran sit, counting from the left?",
+  "options": [
+   "1st",
+   "5th",
+   "3rd",
+   "4th"
+  ],
+  "answer": 2,
+  "why": "Left to right: Diya, Asha, Kiran, Lata, Esha, Bina.",
+  "context": "Bina, Diya, Lata, Kiran, Asha and Esha sit in a row of 6 chairs, all facing you. Left means your left.\n• Lata sits somewhere to the left of Bina.\n• Kiran is not 4th from the left.\n• Exactly one person sits between Kiran and Diya.\n• Diya sits somewhere to the left of Esha.\n• Esha is not 6th from the left.\n• Bina and Asha do not sit next to each other.\n• Diya sits somewhere to the left of Kiran.\n• Asha is not 4th from the left.\n• Exactly one person sits between Lata and Asha."
+ },
+ {
+  "id": "L3-010-q5",
+  "section": "Maths",
+  "stem": "How many positive factors does 144 have?",
+  "options": [
+   "15",
+   "17",
+   "13",
+   "12"
+  ],
+  "answer": 0,
+  "why": "144 = 2^4 × 3^2. Factors: (4+1) × (2+1) = 15."
+ },
+ {
+  "id": "L3-010-q6",
+  "section": "Maths",
+  "stem": "The roots of x² − 16x + 63 = 0 are p and q. What is p² + q²?",
+  "options": [
+   "67",
+   "130",
+   "256",
+   "193"
+  ],
+  "answer": 1,
+  "why": "p² + q² = (p+q)² − 2pq = 256 − 126 = 130."
+ },
+ {
+  "id": "L3-011-q1",
+  "section": "English",
+  "stem": "Expertise narrows as it deepens. The specialist sees what others miss, and may miss what any passer-by would see.\n\nWhich statement is best supported?",
+  "options": [
+   "Specialists see less than others in every way.",
+   "Passers-by know more than experts.",
+   "Experts should not specialise.",
+   "Depth of knowledge can bring blind spots."
+  ],
+  "answer": 3,
+  "why": "The claim is balanced: more insight in one place, possible blindness in another."
+ },
+ {
+  "id": "L3-011-q2",
+  "section": "English",
+  "stem": "Fill the blank: “He accepted the praise with a ___ that seemed entirely unforced.”",
+  "options": [
+   "humility",
+   "hostility",
+   "humidity",
+   "haste"
+  ],
+  "answer": 0,
+  "why": "Unforced humility fits receiving praise."
+ },
+ {
+  "id": "L3-011-q3",
+  "section": "DILR",
+  "stem": "Which drink does Bina like?",
+  "options": [
+   "juice",
+   "buttermilk",
+   "coffee",
+   "lassi"
+  ],
+  "answer": 1,
+  "why": "Answer: Farhan – coffee – Friday; Hari – lassi – Wednesday; Bina – buttermilk – Tuesday; Jay – juice – Monday.",
+  "context": "Farhan, Hari, Bina and Jay each like a different drink: lassi, coffee, juice, buttermilk. Each visits a café on a different day: Monday, Friday, Tuesday, Wednesday.\n• Bina does not visit on Wednesday.\n• Bina does not visit on Friday.\n• Bina does not drink coffee.\n• Bina does not drink juice.\n• Farhan does not visit on Wednesday.\n• Jay does not visit on Tuesday.\n• Farhan does not drink juice.\n• Hari does not drink juice.\n• Jay does not visit on Wednesday.\n• Jay does not visit on Friday.\n• Bina does not drink lassi.\n• Hari does not drink coffee."
+ },
+ {
+  "id": "L3-011-q4",
+  "section": "DILR",
+  "stem": "On which day does Jay visit?",
+  "options": [
+   "Friday",
+   "Tuesday",
+   "Monday",
+   "Wednesday"
+  ],
+  "answer": 2,
+  "why": "Answer: Farhan – coffee – Friday; Hari – lassi – Wednesday; Bina – buttermilk – Tuesday; Jay – juice – Monday.",
+  "context": "Farhan, Hari, Bina and Jay each like a different drink: lassi, coffee, juice, buttermilk. Each visits a café on a different day: Monday, Friday, Tuesday, Wednesday.\n• Bina does not visit on Wednesday.\n• Bina does not visit on Friday.\n• Bina does not drink coffee.\n• Bina does not drink juice.\n• Farhan does not visit on Wednesday.\n• Jay does not visit on Tuesday.\n• Farhan does not drink juice.\n• Hari does not drink juice.\n• Jay does not visit on Wednesday.\n• Jay does not visit on Friday.\n• Bina does not drink lassi.\n• Hari does not drink coffee."
+ },
+ {
+  "id": "L3-011-q5",
+  "section": "Maths",
+  "stem": "What is the sum of the first 25 terms of 4, 10, 16, …?",
+  "options": [
+   "1906",
+   "1900",
+   "1875",
+   "1752"
+  ],
+  "answer": 1,
+  "why": "Sum = n/2 × (2a + (n−1)d) = 25/2 × 152 = 1900."
+ },
+ {
+  "id": "L3-011-q6",
+  "section": "Maths",
+  "stem": "In how many different ways can the letters of LEVEL be arranged?",
+  "options": [
+   "15",
+   "60",
+   "40",
+   "30"
+  ],
+  "answer": 3,
+  "why": "Take 5! and divide by the factorial of each repeated letter's count. Result: 30."
+ },
+ {
+  "id": "L3-012-q1",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The data suggest that neither the manager nor the clerks was informed.",
+   "The data suggest that neither the manager nor the clerks was being inform.",
+   "The data suggest that neither the manager nor the clerks were informed.",
+   "The data suggests that neither the manager or the clerks were informed."
+  ],
+  "answer": 2,
+  "why": "With “neither … nor”, the verb agrees with the nearer subject, “clerks”."
+ },
+ {
+  "id": "L3-012-q2",
+  "section": "English",
+  "stem": "What does “exacerbate” mean here? “Delay will only exacerbate the problem.”",
+  "options": [
+   "worsen",
+   "solve",
+   "conceal",
+   "explain"
+  ],
+  "answer": 0,
+  "why": "To exacerbate is to make worse."
+ },
+ {
+  "id": "L3-012-q3",
+  "section": "DILR",
+  "stem": "How many like exactly two of the three drinks?",
+  "options": [
+   "26",
+   "29",
+   "21",
+   "24"
+  ],
+  "answer": 3,
+  "why": "Sum of the pairs minus 3 × all three: 42 − 18 = 24.",
+  "context": "82 people were asked about tea, milk and buttermilk. Tea: 41. Milk: 44. Buttermilk: 29. Tea and milk: 13. Milk and buttermilk: 17. Tea and buttermilk: 12. All three: 6."
+ },
+ {
+  "id": "L3-012-q4",
+  "section": "DILR",
+  "stem": "How many like none of the three?",
+  "options": [
+   "6",
+   "11",
+   "9",
+   "4"
+  ],
+  "answer": 3,
+  "why": "At least one is 78. 82 − 78 = 4.",
+  "context": "82 people were asked about tea, milk and buttermilk. Tea: 41. Milk: 44. Buttermilk: 29. Tea and milk: 13. Milk and buttermilk: 17. Tea and buttermilk: 12. All three: 6."
+ },
+ {
+  "id": "L3-012-q5",
+  "section": "Maths",
+  "stem": "A bag has 6 red and 4 blue balls. Two are drawn together. What is the chance both are red?",
+  "options": [
+   "2/3",
+   "0.36",
+   "0.6",
+   "1/3"
+  ],
+  "answer": 3,
+  "why": "C(6,2) / C(10,2) = 15/45 = 1/3."
+ },
+ {
+  "id": "L3-012-q6",
+  "section": "Maths",
+  "stem": "A boat moves at 14 km/h in still water. The stream flows at 2 km/h. How long is a round trip to a point 192 km downstream?",
+  "options": [
+   "24 hours",
+   "28 hours",
+   "34 hours",
+   "26 hours"
+  ],
+  "answer": 1,
+  "why": "192/16 + 192/12 = 28 hours."
+ },
+ {
+  "id": "L3-013-q1",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Only after the test did she realised her strength.",
+   "Only after the test did she realise her strength.",
+   "Only after the test she realised her strength.",
+   "Only after the test she did realise her strength."
+  ],
+  "answer": 1,
+  "why": "A fronted “only after” phrase inverts the verb."
+ },
+ {
+  "id": "L3-013-q2",
+  "section": "English",
+  "stem": "What does “laconic” mean here? “His laconic reply was “Fine.””",
+  "options": [
+   "very rude",
+   "using very few words",
+   "confused",
+   "full of joy"
+  ],
+  "answer": 1,
+  "why": "Laconic means brief."
+ },
+ {
+  "id": "L3-013-q3",
+  "section": "DILR",
+  "stem": "Which shop sold the most books over the three months?",
+  "options": [
+   "Ekta",
+   "Deepak",
+   "Chandni",
+   "Bharat"
+  ],
+  "answer": 3,
+  "why": "Totals: Deepak 357, Chandni 362, Ekta 423, Bharat 483.",
+  "context": "Books sold by each shop\nDeepak: Jan 60, Feb 159, Mar 138\nChandni: Jan 122, Feb 167, Mar 73\nEkta: Jan 77, Feb 154, Mar 192\nBharat: Jan 106, Feb 195, Mar 182"
+ },
+ {
+  "id": "L3-013-q4",
+  "section": "DILR",
+  "stem": "Which shop had the highest percentage growth from Jan to Mar?",
+  "options": [
+   "Bharat",
+   "Deepak",
+   "Chandni",
+   "Ekta"
+  ],
+  "answer": 3,
+  "why": "Growth: Deepak 130.00%, Chandni -40.16%, Ekta 149.35%, Bharat 71.70%.",
+  "context": "Books sold by each shop\nDeepak: Jan 60, Feb 159, Mar 138\nChandni: Jan 122, Feb 167, Mar 73\nEkta: Jan 77, Feb 154, Mar 192\nBharat: Jan 106, Feb 195, Mar 182"
+ },
+ {
+  "id": "L3-013-q5",
+  "section": "Maths",
+  "stem": "In what ratio must rice at ₹20/kg and ₹45/kg be mixed to get rice worth ₹30/kg?",
+  "options": [
+   "3:2",
+   "2:3",
+   "3:5",
+   "2:5"
+  ],
+  "answer": 0,
+  "why": "Ratio = (45 − 30) : (30 − 20) = 3:2."
+ },
+ {
+  "id": "L3-013-q6",
+  "section": "Maths",
+  "stem": "The radius of a circle grows by 60%. By what percent does its area grow?",
+  "options": [
+   "156%",
+   "120%",
+   "60%",
+   "166%"
+  ],
+  "answer": 0,
+  "why": "Area scales with radius²: (1.6)² = 2.56."
+ },
+ {
+  "id": "L3-014-q1",
+  "section": "English",
+  "stem": "Fill the blank: “A good editor will ___ a paragraph without losing its sense.”",
+  "options": [
+   "inflate",
+   "obscure",
+   "duplicate",
+   "prune"
+  ],
+  "answer": 3,
+  "why": "To prune is to cut what is not needed."
+ },
+ {
+  "id": "L3-014-q2",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. Removing them often brought the problem back.\nB. Speed breakers were blamed for slowing ambulances.\nC. The town removed a few on a trial basis.\nD. The debate then turned from whether to have them to where.",
+  "options": [
+   "BACD",
+   "CBAD",
+   "BCDA",
+   "BCAD"
+  ],
+  "answer": 3,
+  "why": "Complaint, trial, outcome, new question."
+ },
+ {
+  "id": "L3-014-q3",
+  "section": "DILR",
+  "stem": "Who sits 6th from the left?",
+  "options": [
+   "Bina",
+   "Esha",
+   "Lata",
+   "Kiran"
+  ],
+  "answer": 3,
+  "why": "Left to right: Lata, Esha, Chetan, Bina, Jay, Kiran.",
+  "context": "Chetan, Lata, Kiran, Bina, Jay and Esha sit in a row of 6 chairs, all facing you. Left means your left.\n• Chetan is not 1st from the left.\n• Exactly one person sits between Esha and Bina.\n• Chetan sits somewhere to the left of Jay.\n• Jay sits somewhere to the left of Kiran.\n• Exactly one person sits between Kiran and Bina.\n• Lata is not 6th from the left."
+ },
+ {
+  "id": "L3-014-q4",
+  "section": "DILR",
+  "stem": "Where does Bina sit, counting from the left?",
+  "options": [
+   "4th",
+   "2nd",
+   "1st",
+   "6th"
+  ],
+  "answer": 0,
+  "why": "Left to right: Lata, Esha, Chetan, Bina, Jay, Kiran.",
+  "context": "Chetan, Lata, Kiran, Bina, Jay and Esha sit in a row of 6 chairs, all facing you. Left means your left.\n• Chetan is not 1st from the left.\n• Exactly one person sits between Esha and Bina.\n• Chetan sits somewhere to the left of Jay.\n• Jay sits somewhere to the left of Kiran.\n• Exactly one person sits between Kiran and Bina.\n• Lata is not 6th from the left."
+ },
+ {
+  "id": "L3-014-q5",
+  "section": "Maths",
+  "stem": "Of 85 people, 49 like tea, 48 like coffee and 8 like neither. How many like both?",
+  "options": [
+   "20",
+   "22",
+   "16",
+   "28"
+  ],
+  "answer": 0,
+  "why": "At least one: 85 − 8 = 77. Both = 49 + 48 − 77 = 20."
+ },
+ {
+  "id": "L3-014-q6",
+  "section": "Maths",
+  "stem": "What is the remainder when 2 to the power 26 is divided by 9?",
+  "options": [
+   "4",
+   "6",
+   "2",
+   "0"
+  ],
+  "answer": 0,
+  "why": "The remainders repeat every 6 powers. 26 mod 6 = 2, which gives 4."
+ },
+ {
+  "id": "L3-015-q1",
+  "section": "English",
+  "stem": "What does “parochial” mean here? “The debate stayed parochial.”",
+  "options": [
+   "heated",
+   "religious",
+   "international",
+   "narrow in outlook"
+  ],
+  "answer": 3,
+  "why": "Parochial means limited to local concerns."
+ },
+ {
+  "id": "L3-015-q2",
+  "section": "English",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Markets reward what can be measured.\nB. Care work is hard to measure.\nC. Stock exchanges open at fixed hours.\nD. As a result, care is often undervalued.",
+  "options": [
+   "Sentence C",
+   "Sentence B",
+   "Sentence D",
+   "Sentence A"
+  ],
+  "answer": 0,
+  "why": "The argument runs from measurement to undervaluing care."
+ },
+ {
+  "id": "L3-015-q3",
+  "section": "DILR",
+  "stem": "Which drink does Isha like?",
+  "options": [
+   "chai",
+   "buttermilk",
+   "juice",
+   "coffee"
+  ],
+  "answer": 1,
+  "why": "Answer: Chetan – chai – Monday; Hari – juice – Wednesday; Esha – coffee – Tuesday; Isha – buttermilk – Friday.",
+  "context": "Chetan, Hari, Esha and Isha each like a different drink: buttermilk, coffee, chai, juice. Each visits a café on a different day: Tuesday, Friday, Monday, Wednesday.\n• Esha does not drink buttermilk.\n• Chetan does not drink buttermilk.\n• Hari does not drink coffee.\n• Hari does not drink chai.\n• Hari does not visit on Tuesday.\n• Chetan does not drink coffee.\n• Hari does not drink buttermilk.\n• Hari does not visit on Friday.\n• Hari does not visit on Monday.\n• Isha does not visit on Monday.\n• Isha does not visit on Tuesday.\n• Esha does not visit on Monday."
+ },
+ {
+  "id": "L3-015-q4",
+  "section": "DILR",
+  "stem": "On which day does Chetan visit?",
+  "options": [
+   "Monday",
+   "Tuesday",
+   "Friday",
+   "Wednesday"
+  ],
+  "answer": 0,
+  "why": "Answer: Chetan – chai – Monday; Hari – juice – Wednesday; Esha – coffee – Tuesday; Isha – buttermilk – Friday.",
+  "context": "Chetan, Hari, Esha and Isha each like a different drink: buttermilk, coffee, chai, juice. Each visits a café on a different day: Tuesday, Friday, Monday, Wednesday.\n• Esha does not drink buttermilk.\n• Chetan does not drink buttermilk.\n• Hari does not drink coffee.\n• Hari does not drink chai.\n• Hari does not visit on Tuesday.\n• Chetan does not drink coffee.\n• Hari does not drink buttermilk.\n• Hari does not visit on Friday.\n• Hari does not visit on Monday.\n• Isha does not visit on Monday.\n• Isha does not visit on Tuesday.\n• Esha does not visit on Monday."
+ },
+ {
+  "id": "L3-015-q5",
+  "section": "Maths",
+  "stem": "A can finish a job in 15 days and B in 30 days. They work together for 6 days, then A leaves. How many more days does B need?",
+  "options": [
+   "12 days",
+   "9 days",
+   "16 days",
+   "6 days"
+  ],
+  "answer": 0,
+  "why": "Together they finish 0.6 of the job. B does the rest in 12 days."
+ },
+ {
+  "id": "L3-015-q6",
+  "section": "Maths",
+  "stem": "A trip is driven at 36 km/h and the return at 45 km/h. What is the average speed for the whole journey?",
+  "options": [
+   "40 km/h",
+   "40.5 km/h",
+   "37 km/h",
+   "42 km/h"
+  ],
+  "answer": 0,
+  "why": "Average speed = 2ab/(a+b) = 40 km/h, not the simple mean."
+ },
+ {
+  "id": "L3-016-q1",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The report was as thorough, if not more thorough than, the last one.",
+   "The report was as thorough as, if not more thorough than, the last one.",
+   "The report was as thorough as, if not more thorough, the last one.",
+   "The report was thorough as, if not more than, the last one."
+  ],
+  "answer": 1,
+  "why": "Both comparisons must be complete: “as … as” and “more … than”."
+ },
+ {
+  "id": "L3-016-q2",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "I would rather you to come tomorrow.",
+   "I would rather you coming tomorrow.",
+   "I would rather you came tomorrow.",
+   "I would rather you will come tomorrow."
+  ],
+  "answer": 2,
+  "why": "“Would rather” plus another subject takes the past form."
+ },
+ {
+  "id": "L3-016-q3",
+  "section": "DILR",
+  "stem": "How many like exactly two of the three drinks?",
+  "options": [
+   "29",
+   "24",
+   "26",
+   "23"
+  ],
+  "answer": 2,
+  "why": "Sum of the pairs minus 3 × all three: 44 − 18 = 26.",
+  "context": "63 people were asked about tea, milk and buttermilk. Tea: 28. Milk: 32. Buttermilk: 30. Tea and milk: 15. Milk and buttermilk: 17. Tea and buttermilk: 12. All three: 6."
+ },
+ {
+  "id": "L3-016-q4",
+  "section": "DILR",
+  "stem": "How many like none of the three?",
+  "options": [
+   "11",
+   "8",
+   "14",
+   "13"
+  ],
+  "answer": 0,
+  "why": "At least one is 52. 63 − 52 = 11.",
+  "context": "63 people were asked about tea, milk and buttermilk. Tea: 28. Milk: 32. Buttermilk: 30. Tea and milk: 15. Milk and buttermilk: 17. Tea and buttermilk: 12. All three: 6."
+ },
+ {
+  "id": "L3-016-q5",
+  "section": "Maths",
+  "stem": "A can holds 40 litres of pure milk. 8 litres are removed and replaced with water. This is done twice. How much milk remains?",
+  "options": [
+   "25.6 litres",
+   "27.6 litres",
+   "32 litres",
+   "24 litres"
+  ],
+  "answer": 0,
+  "why": "Milk left = 40 × (1 − 8/40)² = 25.6 litres."
+ },
+ {
+  "id": "L3-016-q6",
+  "section": "Maths",
+  "stem": "How many zeros are at the end of 80! ?",
+  "options": [
+   "19",
+   "14",
+   "15",
+   "23"
+  ],
+  "answer": 0,
+  "why": "Count the factors of 5: 16 + 3 = 19."
+ },
+ {
+  "id": "L3-017-q1",
+  "section": "English",
+  "stem": "Fill the blank: “The evidence does not ___ such a bold conclusion.”",
+  "options": [
+   "waver",
+   "waive",
+   "warrant",
+   "wander"
+  ],
+  "answer": 2,
+  "why": "To warrant is to justify."
+ },
+ {
+  "id": "L3-017-q2",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Whom do you think we should invite?",
+   "Who do you think we should invite him?",
+   "Who do you think should we invite them?",
+   "Whom do you think should be inviting we?"
+  ],
+  "answer": 0,
+  "why": "“Whom” is the object of “invite”."
+ },
+ {
+  "id": "L3-017-q3",
+  "section": "DILR",
+  "stem": "Which shop sold the most books over the three months?",
+  "options": [
+   "Chandni",
+   "Deepak",
+   "Anand",
+   "Bharat"
+  ],
+  "answer": 1,
+  "why": "Totals: Anand 237, Chandni 334, Deepak 508, Bharat 323.",
+  "context": "Books sold by each shop\nAnand: Jan 103, Feb 49, Mar 85\nChandni: Jan 155, Feb 92, Mar 87\nDeepak: Jan 167, Feb 167, Mar 174\nBharat: Jan 71, Feb 93, Mar 159"
+ },
+ {
+  "id": "L3-017-q4",
+  "section": "DILR",
+  "stem": "Which shop had the highest percentage growth from Jan to Mar?",
+  "options": [
+   "Chandni",
+   "Deepak",
+   "Bharat",
+   "Anand"
+  ],
+  "answer": 2,
+  "why": "Growth: Anand -17.48%, Chandni -43.87%, Deepak 4.19%, Bharat 123.94%.",
+  "context": "Books sold by each shop\nAnand: Jan 103, Feb 49, Mar 85\nChandni: Jan 155, Feb 92, Mar 87\nDeepak: Jan 167, Feb 167, Mar 174\nBharat: Jan 71, Feb 93, Mar 159"
+ },
+ {
+  "id": "L3-017-q5",
+  "section": "Maths",
+  "stem": "How many positive factors does 72 have?",
+  "options": [
+   "12",
+   "8",
+   "15",
+   "13"
+  ],
+  "answer": 0,
+  "why": "72 = 2^3 × 3^2. Factors: (3+1) × (2+1) = 12."
+ },
+ {
+  "id": "L3-017-q6",
+  "section": "Maths",
+  "stem": "The roots of x² − 17x + 70 = 0 are p and q. What is p² + q²?",
+  "options": [
+   "219",
+   "289",
+   "79",
+   "149"
+  ],
+  "answer": 3,
+  "why": "p² + q² = (p+q)² − 2pq = 289 − 140 = 149."
+ },
+ {
+  "id": "L3-018-q1",
+  "section": "English",
+  "stem": "The village that keeps records of its wells can argue with an engineer. The village that relies on memory can only disagree.\n\nWhat distinction is drawn?",
+  "options": [
+   "Wells need engineers.",
+   "Evidence gives disagreement force.",
+   "Memory is always wrong.",
+   "Engineers distrust villages."
+  ],
+  "answer": 1,
+  "why": "Records turn disagreement into argument."
+ },
+ {
+  "id": "L3-018-q2",
+  "section": "English",
+  "stem": "Put the sentences in order.\nA. Yet forgetting has its uses.\nB. We usually treat forgetting as a fault.\nC. A mind that kept every detail would struggle to see patterns.\nD. By letting trivia fade, memory keeps what recurs.",
+  "options": [
+   "ABCD",
+   "BACD",
+   "BCAD",
+   "BADC"
+  ],
+  "answer": 1,
+  "why": "Common view, turn, support, mechanism."
+ },
+ {
+  "id": "L3-018-q3",
+  "section": "DILR",
+  "stem": "Who sits 6th from the left?",
+  "options": [
+   "Lata",
+   "Esha",
+   "Asha",
+   "Kiran"
+  ],
+  "answer": 2,
+  "why": "Left to right: Lata, Kiran, Diya, Hari, Esha, Asha.",
+  "context": "Hari, Asha, Kiran, Diya, Esha and Lata sit in a row of 6 chairs, all facing you. Left means your left.\n• Exactly one person sits between Hari and Asha.\n• Lata sits at one of the two ends.\n• Lata sits somewhere to the left of Esha.\n• Esha is not 3rd from the left.\n• Hari sits somewhere to the left of Asha.\n• Exactly one person sits between Hari and Kiran."
+ },
+ {
+  "id": "L3-018-q4",
+  "section": "DILR",
+  "stem": "Where does Lata sit, counting from the left?",
+  "options": [
+   "5th",
+   "1st",
+   "4th",
+   "2nd"
+  ],
+  "answer": 1,
+  "why": "Left to right: Lata, Kiran, Diya, Hari, Esha, Asha.",
+  "context": "Hari, Asha, Kiran, Diya, Esha and Lata sit in a row of 6 chairs, all facing you. Left means your left.\n• Exactly one person sits between Hari and Asha.\n• Lata sits at one of the two ends.\n• Lata sits somewhere to the left of Esha.\n• Esha is not 3rd from the left.\n• Hari sits somewhere to the left of Asha.\n• Exactly one person sits between Hari and Kiran."
+ },
+ {
+  "id": "L3-018-q5",
+  "section": "Maths",
+  "stem": "What is the sum of the first 10 terms of 7, 9, 11, …?",
+  "options": [
+   "170",
+   "150",
+   "160",
+   "162"
+  ],
+  "answer": 2,
+  "why": "Sum = n/2 × (2a + (n−1)d) = 10/2 × 32 = 160."
+ },
+ {
+  "id": "L3-018-q6",
+  "section": "Maths",
+  "stem": "In how many different ways can the letters of LOTUS be arranged?",
+  "options": [
+   "60",
+   "240",
+   "130",
+   "120"
+  ],
+  "answer": 3,
+  "why": "Take 5! and divide by the factorial of each repeated letter's count. Result: 120."
+ },
+ {
+  "id": "L3-019-q1",
+  "section": "English",
+  "stem": "Fill the blank: “The minister's reply was deliberately ___, leaving both sides to hear what they wished.”",
+  "options": [
+   "terse",
+   "equivocal",
+   "emphatic",
+   "candid"
+  ],
+  "answer": 1,
+  "why": "A reply open to two readings is equivocal."
+ },
+ {
+  "id": "L3-019-q2",
+  "section": "English",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She is one of those writer who revise endlessly.",
+   "She is one of those writers who revises endlessly.",
+   "She is one of those writers whom revise endlessly.",
+   "She is one of those writers who revise endlessly."
+  ],
+  "answer": 3,
+  "why": "“Who” refers to “writers”, so the verb is plural."
+ },
+ {
+  "id": "L3-019-q3",
+  "section": "DILR",
+  "stem": "Which drink does Chetan like?",
+  "options": [
+   "buttermilk",
+   "coffee",
+   "lassi",
+   "juice"
+  ],
+  "answer": 2,
+  "why": "Answer: Farhan – juice – Thursday; Chetan – lassi – Tuesday; Diya – coffee – Monday; Asha – buttermilk – Wednesday.",
+  "context": "Farhan, Chetan, Diya and Asha each like a different drink: buttermilk, juice, coffee, lassi. Each visits a café on a different day: Thursday, Monday, Tuesday, Wednesday.\n• Diya does not visit on Thursday.\n• Diya does not drink juice.\n• Asha does not drink coffee.\n• Farhan does not drink lassi.\n• Diya does not drink lassi.\n• Asha does not visit on Thursday.\n• Asha does not drink lassi.\n• Asha does not visit on Tuesday.\n• Chetan does not visit on Monday.\n• Asha does not drink juice.\n• Chetan does not visit on Thursday.\n• Asha does not visit on Monday."
+ },
+ {
+  "id": "L3-019-q4",
+  "section": "DILR",
+  "stem": "On which day does Farhan visit?",
+  "options": [
+   "Wednesday",
+   "Thursday",
+   "Tuesday",
+   "Monday"
+  ],
+  "answer": 1,
+  "why": "Answer: Farhan – juice – Thursday; Chetan – lassi – Tuesday; Diya – coffee – Monday; Asha – buttermilk – Wednesday.",
+  "context": "Farhan, Chetan, Diya and Asha each like a different drink: buttermilk, juice, coffee, lassi. Each visits a café on a different day: Thursday, Monday, Tuesday, Wednesday.\n• Diya does not visit on Thursday.\n• Diya does not drink juice.\n• Asha does not drink coffee.\n• Farhan does not drink lassi.\n• Diya does not drink lassi.\n• Asha does not visit on Thursday.\n• Asha does not drink lassi.\n• Asha does not visit on Tuesday.\n• Chetan does not visit on Monday.\n• Asha does not drink juice.\n• Chetan does not visit on Thursday.\n• Asha does not visit on Monday."
+ },
+ {
+  "id": "L3-019-q5",
+  "section": "Maths",
+  "stem": "A bag has 4 red and 4 blue balls. Two are drawn together. What is the chance both are red?",
+  "options": [
+   "3/14",
+   "0.5",
+   "0.25",
+   "11/14"
+  ],
+  "answer": 0,
+  "why": "C(4,2) / C(8,2) = 6/28 = 3/14."
+ },
+ {
+  "id": "L3-019-q6",
+  "section": "Maths",
+  "stem": "A boat moves at 11 km/h in still water. The stream flows at 1 km/h. How long is a round trip to a point 120 km downstream?",
+  "options": [
+   "27 hours",
+   "22 hours",
+   "16 hours",
+   "24 hours"
+  ],
+  "answer": 1,
+  "why": "120/12 + 120/10 = 22 hours."
+ },
+ {
+  "id": "L3-020-q1",
+  "section": "English",
+  "stem": "We admire the person who never changes course and call it conviction. But a navigator who ignores new readings is not steadfast; he is lost with confidence.\n\nWhat is the author's point?",
+  "options": [
+   "Holding firm is no virtue if it ignores evidence.",
+   "Navigators are usually stubborn.",
+   "Conviction is always harmful.",
+   "One should change course often."
+  ],
+  "answer": 0,
+  "why": "The author objects to firmness that ignores new readings, not to all conviction."
+ },
+ {
+  "id": "L3-020-q2",
+  "section": "English",
+  "stem": "What does “ephemeral” mean here? “Online fame is often ephemeral.”",
+  "options": [
+   "short-lived",
+   "profitable",
+   "deserved",
+   "widespread"
+  ],
+  "answer": 0,
+  "why": "Ephemeral means passing quickly."
+ },
+ {
+  "id": "L3-020-q3",
+  "section": "DILR",
+  "stem": "How many like exactly two of the three drinks?",
+  "options": [
+   "15",
+   "18",
+   "20",
+   "23"
+  ],
+  "answer": 1,
+  "why": "Sum of the pairs minus 3 × all three: 36 − 18 = 18.",
+  "context": "72 people were asked about tea, milk and buttermilk. Tea: 36. Milk: 38. Buttermilk: 24. Tea and milk: 15. Milk and buttermilk: 12. Tea and buttermilk: 9. All three: 6."
+ },
+ {
+  "id": "L3-020-q4",
+  "section": "DILR",
+  "stem": "How many like none of the three?",
+  "options": [
+   "4",
+   "11",
+   "6",
+   "1"
+  ],
+  "answer": 0,
+  "why": "At least one is 68. 72 − 68 = 4.",
+  "context": "72 people were asked about tea, milk and buttermilk. Tea: 36. Milk: 38. Buttermilk: 24. Tea and milk: 15. Milk and buttermilk: 12. Tea and buttermilk: 9. All three: 6."
+ },
+ {
+  "id": "L3-020-q5",
+  "section": "Maths",
+  "stem": "In what ratio must rice at ₹60/kg and ₹90/kg be mixed to get rice worth ₹72/kg?",
+  "options": [
+   "2:3",
+   "2:5",
+   "3:2",
+   "3:5"
+  ],
+  "answer": 2,
+  "why": "Ratio = (90 − 72) : (72 − 60) = 3:2."
+ },
+ {
+  "id": "L3-020-q6",
+  "section": "Maths",
+  "stem": "The radius of a circle grows by 10%. By what percent does its area grow?",
+  "options": [
+   "21%",
+   "31%",
+   "10%",
+   "20%"
+  ],
+  "answer": 0,
+  "why": "Area scales with radius²: (1.1)² = 1.21."
+ }
+]

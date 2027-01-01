@@ -1,0 +1,5007 @@
+[
+ {
+  "t": "split_invest",
+  "stem": "₹35000 is lent in two parts at simple interest, one at 5% and the other at 12% a year. The total interest after 2 years is ₹4900. How much was lent at 5%?",
+  "options": [
+   "₹25000",
+   "₹24000",
+   "₹27000",
+   "₹10000"
+  ],
+  "why": "Yearly interest is ₹2450. All at 12% would give ₹4200. The gap divided by 7% is ₹25000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does 5x² + kx + 11 = 0 have no real roots?",
+  "options": [
+   "29",
+   "31",
+   "14",
+   "15"
+  ],
+  "why": "Need k² < 220, so k runs from −14 to 14: 29 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹3360 at 10% a year, compounded yearly, is repaid in 2 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹1936",
+   "₹2016",
+   "₹1848",
+   "₹1980"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.1 + 1/1.1^2) = 3360, so x = ₹1936."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Ravi, Dev and Nisha take turns in that order. The first player who gets a head on a fair coin wins. What is the probability that Nisha wins?",
+  "options": [
+   "1/7",
+   "2/7",
+   "0.5",
+   "1/3"
+  ],
+  "why": "Nisha's turns succeed with chance 1/8 in the first round, and each full round without a winner has chance 1/8. Sum = 1/7."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 6^112 + 7^143 is divided by 19?",
+  "options": [
+   "15",
+   "8",
+   "18",
+   "4"
+  ],
+  "why": "By Fermat, powers repeat every 18: use exponents 4 and 17. Remainders 4 + 11 give 15."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 2. What is the product of the values of x that satisfy L² − 10L + 24 = 0?",
+  "options": [
+   "1024",
+   "10",
+   "2048",
+   "16777216"
+  ],
+  "why": "The two values of L add to 10, so the values of x multiply to 2^10 = 1024."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 27 cm³ is cut by planes parallel to its base into 3 pieces of equal height. What is the volume of the bottom piece?",
+  "options": [
+   "19 cm³",
+   "27 cm³",
+   "7 cm³",
+   "9 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 3 is (3³ − 2³)/3³ of the whole = 19 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (−3, 0) in the line 4x + 3y − 13 = 0?",
+  "options": [
+   "(5, 6)",
+   "(1, 3)",
+   "(0, −3)",
+   "(−11, −6)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (5, 6)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 250 members, 224 enjoy yoga, 149 enjoy music and 148 enjoy cooking. What is the smallest possible number who enjoy all 3 activities?",
+  "options": [
+   "21",
+   "26",
+   "271",
+   "148"
+  ],
+  "why": "At most 26 + 101 + 102 = 229 people miss something, so at least 250 − 229 = 21 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 5 red and 7 white balls. Bag II has 5 red and 2 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag II?",
+  "options": [
+   "12/19",
+   "5/7",
+   "7/19",
+   "95/168"
+  ],
+  "why": "Red has chance 5/12 from Bag I and 5/7 from Bag II. The share of Bag II is 12/19."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 9. What is the largest possible value of x²y?",
+  "options": [
+   "108",
+   "98",
+   "27",
+   "729/8"
+  ],
+  "why": "The product peaks when x : y = 2 : 1, that is x = 6, y = 3. Value = 108."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 3|x − 1| + 7|y + 2| = 105?",
+  "options": [
+   "1050 square units",
+   "525 square units",
+   "262.5 square units",
+   "2100 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 35 and 15. Area = 2 × 35 × 15 = 1050."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 170 residents reads at least one of three magazines. 93 read the first, 84 the second, 80 the third, and 19 read all three. How many read exactly two?",
+  "options": [
+   "49",
+   "87",
+   "68",
+   "30"
+  ],
+  "why": "93 + 84 + 80 = 257 counts two-magazine readers twice and three-magazine readers thrice: 170 + x + 2×19 = 257, so x = 49."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 45^k divides 290!?",
+  "options": [
+   "71",
+   "70",
+   "72",
+   "6"
+  ],
+  "why": "45 = 3^2 × 5^1. Count each prime in 290! with Legendre's formula; the scarcest allows k = 71."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 6 ≈ 0.77815, how many digits does 6^46 have?",
+  "options": [
+   "36",
+   "37",
+   "17",
+   "38"
+  ],
+  "why": "46 × 0.77815 = 35.795. The number of digits is the whole part plus 1, which is 36."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of LIGHT are listed in dictionary order. At what position does LIGHT itself appear?",
+  "options": [
+   "85",
+   "84",
+   "91",
+   "36"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 84 come before it, so its position is 85."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² + 13x + 40 = 0 and x² + 6x + 5 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "−9",
+   "−19",
+   "−14",
+   "8"
+  ],
+  "why": "Subtracting the equations gives the common root −5. The other roots are −8 and −1, with sum −9."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 19)(x + 2) / (x + 5) ≤ 0?",
+  "options": [
+   "27",
+   "28",
+   "29",
+   "26"
+  ],
+  "why": "The sign changes at −5, −2 and 19; x = −5 is excluded. Testing each interval gives 27 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 240 passes at ₹200 each. Every ₹10 rise in price loses 2 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹700",
+   "₹710",
+   "₹200",
+   "₹450"
+  ],
+  "why": "Revenue = (200 + 10k)(240 − 2k), which peaks at k = 50. The price is ₹700."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many pairs of positive integers x ≤ y satisfy 1/x + 1/y = 1/12?",
+  "options": [
+   "8",
+   "15",
+   "14",
+   "6"
+  ],
+  "why": "It rearranges to (x − 12)(y − 12) = 144. 144 has 15 divisors, giving 8 pairs with x ≤ y."
+ },
+ {
+  "t": "race",
+  "stem": "In an 800 m race, Asha beats Meera by 65 m. In another 800 m race, Meera beats Tara by 160 m. By how many metres will Asha beat Tara over 800 m, if everyone keeps the same speed?",
+  "options": [
+   "212 m",
+   "207 m",
+   "217 m",
+   "238 m"
+  ],
+  "why": "When Asha runs 800, Meera runs 735 and Tara runs 735 × 640/800 = 588. The gap is 212 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Arjun is 100% more efficient than Nisha. Working together they finish a project in 16 days. How many days would Arjun take alone?",
+  "options": [
+   "24 days",
+   "32 days",
+   "48 days",
+   "40 days"
+  ],
+  "why": "Rates are 2 : 1. Total work = 3 × 16 units. Arjun needs that ÷ 2 = 24 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 40, 33, 26, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "13",
+   "14",
+   "6",
+   "7"
+  ],
+  "why": "Sum = n(2×40 − (n−1)×7)/2 < 0 needs n > 87/7, so n = 13."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 120% above cost, offers a 15% discount and also gives 1 item free with every 3 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "40.25%",
+   "87%",
+   "105%",
+   "80%"
+  ],
+  "why": "4 items cost 400 and fetch 3 × 187. Profit = 40.25%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 7 cm and height 24 cm?",
+  "options": [
+   "5.25 cm",
+   "8 cm",
+   "168/31 cm",
+   "3.5 cm"
+  ],
+  "why": "The slant height is 25. In the cross-section, inradius = r×h/(r + slant) = 7×24/32 = 5.25 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Imran walks up at 2 steps per second and gets to the top after taking 39 steps. Dev walks up at 4 steps per second and takes 52 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "78 steps",
+   "68 steps",
+   "88 steps",
+   "91 steps"
+  ],
+  "why": "Times are 19.5 s and 13 s. N = 39 + 19.5e = 52 + 13e gives e = 2 and N = 78."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 42 litre cask is full of syrup. 7 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "125:91",
+   "25:11",
+   "91:125",
+   "1:1"
+  ],
+  "why": "Syrup left = (5/6)³ = 125/216 of the cask, so syrup : water = 125:91."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 40% profit. B sells it to C at 25% profit. C pays ₹2450. What did it cost A?",
+  "options": [
+   "₹1400",
+   "₹1500",
+   "₹1600",
+   "₹1300"
+  ],
+  "why": "Cost × 1.4 × 1.25 = 2450, so cost = ₹1400."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 342 have the value 281 in base ten?",
+  "options": [
+   "9",
+   "11",
+   "7",
+   "8"
+  ],
+  "why": "Solve 3b² + 4b + 2 = 281; b = 9 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (5, 6), taking unit steps only right or up. How many of its possible paths avoid the point (1, 5)?",
+  "options": [
+   "432",
+   "11",
+   "30",
+   "462"
+  ],
+  "why": "Paths through the point = C(6,1) × C(5,4) = 30. Subtract from all 462 paths: 432."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 18, 15 and 45 days. All three start together. A leaves after 6 days, and B leaves 2 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "9 days",
+   "168/13 days",
+   "15 days",
+   "7 days"
+  ],
+  "why": "If it takes T days: 6/18 + (T − 2)/15 + T/45 = 1, so T = 9."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 16 identical toffees be shared among 3 children so that each child gets at least 2?",
+  "options": [
+   "66",
+   "286",
+   "105",
+   "153"
+  ],
+  "why": "Give each child 2 first, then share the remaining 10 freely: C(12, 2) = 66."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 5 km/h in the same direction in 36 seconds, and a person walking at 6 km/h in the opposite direction in 25 seconds. How long is the train?",
+  "options": [
+   "250 m",
+   "230 m",
+   "300 m",
+   "270 m"
+  ],
+  "why": "(V − 5) × 36 = (V + 6) × 25 gives V = 30 km/h. Length = 25 × 5/18 × 36 = 250 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 3 + 4×2 + 5×2² + … to 5 terms, where the multipliers rise by 1 and the powers of 2 rise by one each term.",
+  "options": [
+   "191",
+   "221",
+   "400",
+   "223"
+  ],
+  "why": "Multiply the sum by 2, subtract, and add the geometric series that remains: S = 191."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 65 cm, two parallel chords of lengths 120 cm and 50 cm lie on the same side of the centre. What is the distance between them?",
+  "options": [
+   "35 cm",
+   "25 cm",
+   "65 cm",
+   "85 cm"
+  ],
+  "why": "Distances from the centre are √(65² − 60²) = 25 and √(65² − 25²) = 60. Subtract them: 35 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 760 are divisible by none of 2, 5 and 7?",
+  "options": [
+   "261",
+   "263",
+   "120",
+   "271"
+  ],
+  "why": "By inclusion–exclusion, 499 numbers are divisible by at least one of them, leaving 261."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(3×4) + 1/(4×5) + … + 1/(10×11)?",
+  "options": [
+   "8/33",
+   "7/30",
+   "8/11",
+   "1/3"
+  ],
+  "why": "Each term is simply a difference of reciprocals, so the sum is (1/3 − 1/11) = 8/33."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 7:3, and vessel Q in the ratio 1:2. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 26:19?",
+  "options": [
+   "2:1",
+   "1:2",
+   "2:3",
+   "1:3"
+  ],
+  "why": "Milk fractions are 0.7, 1/3 and 26/45. Alligation: |1/3 − 26/45| : |26/45 − 0.7| = 2:1."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum doubles in 7 years. At the same rate, in how many years will it become 8 times the original sum?",
+  "options": [
+   "21 years",
+   "42 years",
+   "28 years",
+   "15 years"
+  ],
+  "why": "8 = 2^3, so it needs 3 periods of 7 years: 21 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 3 hours to reach Q and the car from Q takes 12 hours to reach P. If the car from Q drives at 21 km/h, what is the speed of the car from P?",
+  "options": [
+   "42 km/h",
+   "30 km/h",
+   "84 km/h",
+   "10.5 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(12/3) = 2/1. So the speed is 21 × 2/1 = 42 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 2. What is f(1) + f(2) + … + f(8)?",
+  "options": [
+   "510",
+   "512",
+   "256",
+   "508"
+  ],
+  "why": "f(k) = 2^k, a geometric series: 2(2^8 − 1) = 510."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^4 × 3^2 × 5^2 are odd?",
+  "options": [
+   "9",
+   "16",
+   "36",
+   "12"
+  ],
+  "why": "A factor picks a power of each prime; use no 2. This gives 9."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 6 and 9 hours. Pipe R can empty a full tank in 36 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "10.75 hours",
+   "12 hours",
+   "4 hours",
+   "11.75 hours"
+  ],
+  "why": "Each 3-hour cycle adds 0.25 of the tank. Count whole cycles, then add hour by hour until full: 10.75 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 4 teachers and 4 parents sit around a round table so that teachers and parents alternate? Rotations count as the same.",
+  "options": [
+   "144",
+   "6",
+   "288",
+   "24"
+  ],
+  "why": "Seat the teachers in (4−1)! ways, then the parents in the 4 gaps in 4! ways: 144."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 12 cm and 5 cm have centres 25 cm apart. What is the length of a direct common tangent?",
+  "options": [
+   "24 cm",
+   "25 cm",
+   "7 cm",
+   "8 cm"
+  ],
+  "why": "Length = √(25² − (12 − 5)²) = 24 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the greatest distance from (−2, 10) to a point on the circle x² + y² + 4x + 4y − 1 = 0?",
+  "options": [
+   "15 units",
+   "12 units",
+   "3 units",
+   "9 units"
+  ],
+  "why": "The centre is (−2, −2) and radius 3. The centre is 12 away, so the answer is 12 + 3 = 15."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 36x + 36/x?",
+  "options": [
+   "72",
+   "36",
+   "1296",
+   "144"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(36 × 36) = 72, reached when x = 1."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 3f(1/x) = 8x. What is f(6)?",
+  "options": [
+   "−5.5",
+   "48",
+   "12",
+   "5.5"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 8(3/x − x)/8. At x = 6 this is −5.5."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that the largest number shown is exactly 5?",
+  "options": [
+   "61/216",
+   "67/216",
+   "155/216",
+   "29/108"
+  ],
+  "why": "5³ − 4³ = 61 of the 216 outcomes. That is 61/216."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹40000 is lent in two parts at simple interest, one at 10% and the other at 11% a year. The total interest after 2 years is ₹8540. How much was lent at 10%?",
+  "options": [
+   "₹13000",
+   "₹12000",
+   "₹20000",
+   "₹15000"
+  ],
+  "why": "Yearly interest is ₹4270. All at 11% would give ₹4400. The gap divided by 1% is ₹13000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does x² + kx + 23 = 0 have no real roots?",
+  "options": [
+   "19",
+   "9",
+   "10",
+   "21"
+  ],
+  "why": "Need k² < 92, so k runs from −9 to 9: 19 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹3280 at 5% a year, compounded yearly, is repaid in 2 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹1764",
+   "₹1722",
+   "₹1804",
+   "₹1808"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.05 + 1/1.05^2) = 3280, so x = ₹1764."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Tara, Dev and Nisha take turns in that order. The first player who draws a heart from a full pack (the card goes back and the pack is reshuffled each time) wins. What is the probability that Nisha wins?",
+  "options": [
+   "9/37",
+   "0.25",
+   "12/37",
+   "28/37"
+  ],
+  "why": "Nisha's turns succeed with chance 9/64 in the first round, and each full round without a winner has chance 27/64. Sum = 9/37."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 7^179 + 5^164 is divided by 11?",
+  "options": [
+   "6",
+   "7",
+   "9",
+   "5"
+  ],
+  "why": "By Fermat, powers repeat every 10: use exponents 9 and 4. Remainders 8 + 9 give 6."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 2. What is the product of the values of x that satisfy L² − L − 2 = 0?",
+  "options": [
+   "2",
+   "4",
+   "0.25",
+   "1"
+  ],
+  "why": "The two values of L add to 1, so the values of x multiply to 2^1 = 2."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 750 cm³ is cut by planes parallel to its base into 5 pieces of equal height. What is the volume of the 2nd piece from the top?",
+  "options": [
+   "42 cm³",
+   "150 cm³",
+   "24 cm³",
+   "6 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 2 is (2³ − 1³)/5³ of the whole = 42 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (5, −5) in the line 4x + 3y − 30 = 0?",
+  "options": [
+   "(13, 1)",
+   "(9, −2)",
+   "(−5, 5)",
+   "(−3, −11)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (13, 1)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 100 members, 87 enjoy yoga, 60 enjoy music and 83 enjoy cooking. What is the smallest possible number who enjoy all 3 activities?",
+  "options": [
+   "30",
+   "130",
+   "40",
+   "76"
+  ],
+  "why": "At most 13 + 40 + 17 = 70 people miss something, so at least 100 − 70 = 30 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 5 red and 2 white balls. Bag II has 5 red and 7 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag I?",
+  "options": [
+   "12/19",
+   "0.5",
+   "95/168",
+   "5/7"
+  ],
+  "why": "Red has chance 5/7 from Bag I and 5/12 from Bag II. The share of Bag I is 12/19."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 6. What is the largest possible value of x²y?",
+  "options": [
+   "32",
+   "8",
+   "25",
+   "27"
+  ],
+  "why": "The product peaks when x : y = 2 : 1, that is x = 4, y = 2. Value = 32."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 2|x + 3| + 5|y + 3| = 40?",
+  "options": [
+   "320 square units",
+   "80 square units",
+   "640 square units",
+   "160 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 20 and 8. Area = 2 × 20 × 8 = 320."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 240 residents reads at least one of three magazines. 75 read the first, 98 the second, 107 the third, and 5 read all three. How many read exactly two?",
+  "options": [
+   "30",
+   "40",
+   "25",
+   "35"
+  ],
+  "why": "75 + 98 + 107 = 280 counts two-magazine readers twice and three-magazine readers thrice: 240 + x + 2×5 = 280, so x = 30."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 10^k divides 296!?",
+  "options": [
+   "72",
+   "71",
+   "293",
+   "73"
+  ],
+  "why": "10 = 2^1 × 5^1. Count each prime in 296! with Legendre's formula; the scarcest allows k = 72."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 3 ≈ 0.47712, how many digits does 3^71 have?",
+  "options": [
+   "34",
+   "36",
+   "33",
+   "16"
+  ],
+  "why": "71 × 0.47712 = 33.876. The number of digits is the whole part plus 1, which is 34."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of BRAIN are listed in dictionary order. At what position does BRAIN itself appear?",
+  "options": [
+   "43",
+   "49",
+   "42",
+   "78"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 42 come before it, so its position is 43."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² + 6x + 8 = 0 and x² + 8x + 12 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "−10",
+   "−2",
+   "−14",
+   "24"
+  ],
+  "why": "Subtracting the equations gives the common root −2. The other roots are −4 and −6, with sum −10."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 8)(x − 4) / (x − 18) ≤ 0?",
+  "options": [
+   "25",
+   "27",
+   "24",
+   "5"
+  ],
+  "why": "The sign changes at 4, 8 and 18; x = 18 is excluded. Testing each interval gives 25 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 200 passes at ₹240 each. Every ₹10 rise in price loses 4 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹370",
+   "₹380",
+   "₹240",
+   "₹305"
+  ],
+  "why": "Revenue = (240 + 10k)(200 − 4k), which peaks at k = 13. The price is ₹370."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many ordered pairs (x, y) of positive integers satisfy 1/x + 1/y = 1/15?",
+  "options": [
+   "9",
+   "8",
+   "5",
+   "4"
+  ],
+  "why": "It rearranges to (x − 15)(y − 15) = 225. 225 has 9 divisors, giving 9 ordered pairs."
+ },
+ {
+  "t": "race",
+  "stem": "In a 500 m race, Asha beats Meera by 100 m. In another 500 m race, Meera beats Tara by 60 m. By how many metres will Asha beat Tara over 500 m, if everyone keeps the same speed?",
+  "options": [
+   "148 m",
+   "143 m",
+   "160 m",
+   "172 m"
+  ],
+  "why": "When Asha runs 500, Meera runs 400 and Tara runs 400 × 440/500 = 352. The gap is 148 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Tara is 50% more efficient than Farah. Working together they finish a project in 9 days. How many days would Tara take alone?",
+  "options": [
+   "15 days",
+   "22.5 days",
+   "24 days",
+   "13.5 days"
+  ],
+  "why": "Rates are 1.5 : 1. Total work = 2.5 × 9 units. Tara needs that ÷ 1.5 = 15 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 195, 192, 189, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "132",
+   "67",
+   "66",
+   "131"
+  ],
+  "why": "Sum = n(2×195 − (n−1)×3)/2 < 0 needs n > 131, so n = 132."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 100% above cost, offers a 25% discount and also gives 1 item free with every 3 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "12.5%",
+   "50%",
+   "17.5%",
+   "75%"
+  ],
+  "why": "4 items cost 400 and fetch 3 × 150. Profit = 12.5%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 16 cm and height 12 cm?",
+  "options": [
+   "16/3 cm",
+   "48/7 cm",
+   "8 cm",
+   "9.6 cm"
+  ],
+  "why": "The slant height is 20. In the cross-section, inradius = r×h/(r + slant) = 16×12/36 = 16/3 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Dev walks up at 1 step per second and gets to the top after taking 18 steps. Farah walks up at 2 steps per second and takes 24 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "36 steps",
+   "26 steps",
+   "42 steps",
+   "46 steps"
+  ],
+  "why": "Times are 18 s and 12 s. N = 18 + 18e = 24 + 12e gives e = 1 and N = 36."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 72 litre cask is full of syrup. 24 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "8:19",
+   "1:3",
+   "4:5",
+   "19:8"
+  ],
+  "why": "Syrup left = (2/3)³ = 8/27 of the cask, so syrup : water = 8:19."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 20% profit. B sells it to C at 20% profit. C pays ₹3312. What did it cost A?",
+  "options": [
+   "₹2300",
+   "₹2500",
+   "₹2400",
+   "₹2200"
+  ],
+  "why": "Cost × 1.2 × 1.2 = 3312, so cost = ₹2300."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 412 have the value 497 in base ten?",
+  "options": [
+   "11",
+   "12",
+   "10",
+   "9"
+  ],
+  "why": "Solve 4b² + b + 2 = 497; b = 11 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (4, 6), taking unit steps only right or up. How many of its possible paths avoid the point (2, 2)?",
+  "options": [
+   "120",
+   "105",
+   "90",
+   "210"
+  ],
+  "why": "Paths through the point = C(4,2) × C(6,2) = 90. Subtract from all 210 paths: 120."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 24, 36 and 45 days. All three start together. A leaves after 5 days, and B leaves 3 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "17.5 days",
+   "14.5 days",
+   "255/8 days",
+   "175/11 days"
+  ],
+  "why": "If it takes T days: 5/24 + (T − 3)/36 + T/45 = 1, so T = 17.5."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 25 identical toffees be shared among 3 children so that each child gets at least 2?",
+  "options": [
+   "210",
+   "351",
+   "276",
+   "153"
+  ],
+  "why": "Give each child 2 first, then share the remaining 19 freely: C(21, 2) = 210."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 6 km/h in the same direction in 16 seconds, and a person walking at 3 km/h in the opposite direction in 12 seconds. How long is the train?",
+  "options": [
+   "120 m",
+   "440/3 m",
+   "140 m",
+   "100 m"
+  ],
+  "why": "(V − 6) × 16 = (V + 3) × 12 gives V = 33 km/h. Length = 27 × 5/18 × 16 = 120 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 2 + 4×2 + 6×2² + … to 8 terms, where the multipliers rise by 2 and the powers of 2 rise by one each term.",
+  "options": [
+   "3586",
+   "9216",
+   "1538",
+   "4094"
+  ],
+  "why": "Multiply the sum by 2, subtract, and add the geometric series that remains: S = 3586."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 5 cm, two parallel chords of lengths 8 cm and 6 cm lie on the same side of the centre. What is the distance between them?",
+  "options": [
+   "1 cm",
+   "4 cm",
+   "5 cm",
+   "7 cm"
+  ],
+  "why": "Distances from the centre are √(5² − 4²) = 3 and √(5² − 3²) = 4. Subtract them: 1 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 630 are divisible by none of 2, 7 and 11?",
+  "options": [
+   "245",
+   "247",
+   "249",
+   "168"
+  ],
+  "why": "By inclusion–exclusion, 385 numbers are divisible by at least one of them, leaving 245."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(3×6) + 1/(6×9) + … + 1/(54×57)?",
+  "options": [
+   "2/19",
+   "1/9",
+   "6/19",
+   "17/162"
+  ],
+  "why": "Each term is (1/3) times a difference of reciprocals, so the sum is (1/3)(1/3 − 1/57) = 2/19."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 4:5, and vessel Q in the ratio 1:2. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 17:28?",
+  "options": [
+   "2:3",
+   "3:2",
+   "2:5",
+   "3:5"
+  ],
+  "why": "Milk fractions are 4/9, 1/3 and 17/45. Alligation: |1/3 − 17/45| : |17/45 − 4/9| = 2:3."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum triples in 12 years. At the same rate, in how many years will it become 243 times the original sum?",
+  "options": [
+   "60 years",
+   "48 years",
+   "72 years",
+   "255 years"
+  ],
+  "why": "243 = 3^5, so it needs 5 periods of 12 years: 60 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 16 hours to reach Q and the car from Q takes 36 hours to reach P. If the car from Q drives at 58 km/h, what is the speed of the car from P?",
+  "options": [
+   "87 km/h",
+   "97 km/h",
+   "116/3 km/h",
+   "130.5 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(36/16) = 3/2. So the speed is 58 × 3/2 = 87 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 4. What is f(1) + f(2) + … + f(6)?",
+  "options": [
+   "5460",
+   "4096",
+   "84",
+   "5456"
+  ],
+  "why": "f(k) = 4^k, a geometric series: 4(4^6 − 1)/3 = 5460."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^6 × 3^3 × 5^3 are multiples of 6?",
+  "options": [
+   "72",
+   "76",
+   "40",
+   "54"
+  ],
+  "why": "A factor picks a power of each prime; use at least one 2 and one 3. This gives 72."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 15 and 12 hours. Pipe R can empty a full tank in 36 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "344/15 hours",
+   "329/15 hours",
+   "90/11 hours",
+   "270/11 hours"
+  ],
+  "why": "Each 3-hour cycle adds 11/90 of the tank. Count whole cycles, then add hour by hour until full: 344/15 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 7 teachers and 7 parents sit around a round table so that teachers and parents alternate? Rotations count as the same.",
+  "options": [
+   "3628800",
+   "120",
+   "7257600",
+   "5040"
+  ],
+  "why": "Seat the teachers in (7−1)! ways, then the parents in the 7 gaps in 7! ways: 3628800."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 16 cm and 6 cm have centres 26 cm apart. What is the length of a direct common tangent?",
+  "options": [
+   "24 cm",
+   "26 cm",
+   "4 cm",
+   "10 cm"
+  ],
+  "why": "Length = √(26² − (16 − 6)²) = 24 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the least distance from (3, 12) to a point on the circle x² + y² − 6x + 12y − 19 = 0?",
+  "options": [
+   "10 units",
+   "26 units",
+   "8 units",
+   "18 units"
+  ],
+  "why": "The centre is (3, −6) and radius 8. The centre is 18 away, so the answer is 18 − 8 = 10."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 96x + 54/x?",
+  "options": [
+   "144",
+   "72",
+   "5184",
+   "288"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(96 × 54) = 144, reached when x = 0.75."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 5f(1/x) = 48x. What is f(3)?",
+  "options": [
+   "−8/3",
+   "88/3",
+   "24",
+   "144"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 48(5/x − x)/24. At x = 3 this is −8/3."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that the three numbers add to 11?",
+  "options": [
+   "1/8",
+   "1/6",
+   "7/8",
+   "11/72"
+  ],
+  "why": "27 of the 216 outcomes add to 11. That is 1/8."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹75000 is lent in two parts at simple interest, one at 7% and the other at 10% a year. The total interest after 3 years is ₹18900. How much was lent at 7%?",
+  "options": [
+   "₹40000",
+   "₹35000",
+   "₹39000",
+   "₹37500"
+  ],
+  "why": "Yearly interest is ₹6300. All at 10% would give ₹7500. The gap divided by 3% is ₹40000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does 4x² + kx + 10 = 0 have no real roots?",
+  "options": [
+   "25",
+   "24",
+   "13",
+   "12"
+  ],
+  "why": "Need k² < 160, so k runs from −12 to 12: 25 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹89370 at 10% a year, compounded yearly, is repaid in 3 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹35937",
+   "₹38727",
+   "₹32769",
+   "₹34141"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.1 + 1/1.1^2 + 1/1.1^3) = 89370, so x = ₹35937."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Meera, Asha and Dev take turns in that order. The first player who rolls a six on a fair die wins. What is the probability that Dev wins?",
+  "options": [
+   "25/91",
+   "36/91",
+   "6/11",
+   "30/91"
+  ],
+  "why": "Dev's turns succeed with chance 25/216 in the first round, and each full round without a winner has chance 125/216. Sum = 25/91."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 2^178 + 4^192 is divided by 17?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "16"
+  ],
+  "why": "By Fermat, powers repeat every 16: use exponents 2 and 0. Remainders 4 + 1 give 5."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 3. What is the product of the values of x that satisfy L² − 8L + 15 = 0?",
+  "options": [
+   "6561",
+   "2187",
+   "270",
+   "8"
+  ],
+  "why": "The two values of L add to 8, so the values of x multiply to 3^8 = 6561."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 512 cm³ is cut by planes parallel to its base into 4 pieces of equal height. What is the volume of the 3rd piece from the top?",
+  "options": [
+   "152 cm³",
+   "216 cm³",
+   "72 cm³",
+   "56 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 3 is (3³ − 2³)/4³ of the whole = 152 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (5, 5) in the line x − y − 2 = 0?",
+  "options": [
+   "(7, 3)",
+   "(6, 4)",
+   "(5, 5)",
+   "(3, 7)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (7, 3)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 120 members, 108 enjoy yoga, 99 enjoy music, 100 enjoy cooking and 79 enjoy painting. What is the smallest possible number who enjoy all 4 activities?",
+  "options": [
+   "26",
+   "41",
+   "31",
+   "79"
+  ],
+  "why": "At most 12 + 21 + 20 + 41 = 94 people miss something, so at least 120 − 94 = 26 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 6 red and 3 white balls. Bag II has 3 red and 5 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag I?",
+  "options": [
+   "0.64",
+   "0.5",
+   "0.36",
+   "25/48"
+  ],
+  "why": "Red has chance 2/3 from Bag I and 3/8 from Bag II. The share of Bag I is 0.64."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 30. What is the largest possible value of x⁴y?",
+  "options": [
+   "1990656",
+   "1958887",
+   "1953125",
+   "759375"
+  ],
+  "why": "The product peaks when x : y = 4 : 1, that is x = 24, y = 6. Value = 1990656."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 2|x − 5| + 3|y − 5| = 6?",
+  "options": [
+   "12 square units",
+   "3 square units",
+   "24 square units",
+   "36 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 3 and 2. Area = 2 × 3 × 2 = 12."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 290 residents reads at least one of three magazines. 138 read the first, 134 the second, 107 the third, and 8 read all three. How many read exactly two?",
+  "options": [
+   "73",
+   "81",
+   "89",
+   "65"
+  ],
+  "why": "138 + 134 + 107 = 379 counts two-magazine readers twice and three-magazine readers thrice: 290 + x + 2×8 = 379, so x = 73."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 6^k divides 169!?",
+  "options": [
+   "82",
+   "83",
+   "165",
+   "28"
+  ],
+  "why": "6 = 2^1 × 3^1. Count each prime in 169! with Legendre's formula; the scarcest allows k = 82."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 3 ≈ 0.47712, how many digits does 3^42 have?",
+  "options": [
+   "21",
+   "10",
+   "23",
+   "22"
+  ],
+  "why": "42 × 0.47712 = 20.039. The number of digits is the whole part plus 1, which is 21."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of TIGER are listed in dictionary order. At what position does TIGER itself appear?",
+  "options": [
+   "111",
+   "110",
+   "117",
+   "10"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 110 come before it, so its position is 111."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² + 8x + 7 = 0 and x² + 16x + 63 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "−10",
+   "−24",
+   "−17",
+   "9"
+  ],
+  "why": "Subtracting the equations gives the common root −7. The other roots are −1 and −9, with sum −10."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x + 9)(x − 12) / (x − 1) ≤ 0?",
+  "options": [
+   "13",
+   "14",
+   "11",
+   "12"
+  ],
+  "why": "The sign changes at −9, 1 and 12; x = 1 is excluded. Testing each interval gives 13 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 240 passes at ₹240 each. Every ₹5 rise in price loses 4 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹270",
+   "₹240",
+   "₹255",
+   "₹300"
+  ],
+  "why": "Revenue = (240 + 5k)(240 − 4k), which peaks at k = 6. The price is ₹270."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many ordered pairs (x, y) of positive integers satisfy 1/x + 1/y = 1/8?",
+  "options": [
+   "7",
+   "4",
+   "6",
+   "8"
+  ],
+  "why": "It rearranges to (x − 8)(y − 8) = 64. 64 has 7 divisors, giving 7 ordered pairs."
+ },
+ {
+  "t": "race",
+  "stem": "In a 500 m race, Asha beats Meera by 30 m. In another 500 m race, Meera beats Tara by 25 m. By how many metres will Asha beat Tara over 500 m, if everyone keeps the same speed?",
+  "options": [
+   "53.5 m",
+   "58.5 m",
+   "48.5 m",
+   "56.5 m"
+  ],
+  "why": "When Asha runs 500, Meera runs 470 and Tara runs 470 × 475/500 = 446.5. The gap is 53.5 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Imran is 25% more efficient than Dev. Working together they finish a project in 30 days. How many days would Imran take alone?",
+  "options": [
+   "54 days",
+   "84 days",
+   "37.5 days",
+   "67.5 days"
+  ],
+  "why": "Rates are 1.25 : 1. Total work = 2.25 × 30 units. Imran needs that ÷ 1.25 = 54 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 46, 41, 36, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "20",
+   "11",
+   "21",
+   "19"
+  ],
+  "why": "Sum = n(2×46 − (n−1)×5)/2 < 0 needs n > 19.4, so n = 20."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 100% above cost, offers a 5% discount and also gives 1 item free with every 7 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "66.25%",
+   "71.25%",
+   "90%",
+   "82.5%"
+  ],
+  "why": "8 items cost 800 and fetch 7 × 190. Profit = 66.25%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 16 cm and height 30 cm?",
+  "options": [
+   "9.6 cm",
+   "10 cm",
+   "240/17 cm",
+   "240/23 cm"
+  ],
+  "why": "The slant height is 34. In the cross-section, inradius = r×h/(r + slant) = 16×30/50 = 9.6 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Kabir walks up at 1 step per second and gets to the top after taking 42 steps. Tara walks up at 2 steps per second and takes 56 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "84 steps",
+   "70 steps",
+   "74 steps",
+   "94 steps"
+  ],
+  "why": "Times are 42 s and 28 s. N = 42 + 42e = 56 + 28e gives e = 1 and N = 84."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 30 litre cask is full of syrup. 10 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "8:19",
+   "19:8",
+   "4:5",
+   "8:27"
+  ],
+  "why": "Syrup left = (2/3)³ = 8/27 of the cask, so syrup : water = 8:19."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 40% profit. B sells it to C at 15% loss. C pays ₹952. What did it cost A?",
+  "options": [
+   "₹800",
+   "₹700",
+   "₹900",
+   "₹1000"
+  ],
+  "why": "Cost × 1.4 × 0.85 = 952, so cost = ₹800."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 134 have the value 134 in base ten?",
+  "options": [
+   "10",
+   "8",
+   "12",
+   "9"
+  ],
+  "why": "Solve 1b² + 3b + 4 = 134; b = 10 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (7, 5), taking unit steps only right or up. How many of its possible paths pass through the point (1, 2)?",
+  "options": [
+   "252",
+   "540",
+   "792",
+   "87"
+  ],
+  "why": "Paths through the point = C(3,1) × C(9,6) = 252."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 60, 30 and 15 days. All three start together. A leaves after 3 days, and B leaves 6 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "11.5 days",
+   "11.25 days",
+   "81/7 days",
+   "14.5 days"
+  ],
+  "why": "If it takes T days: 3/60 + (T − 6)/30 + T/15 = 1, so T = 11.5."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 22 identical toffees be shared among 4 children so that each child gets at least 1?",
+  "options": [
+   "1330",
+   "2300",
+   "680",
+   "7315"
+  ],
+  "why": "Give each child 1 first, then share the remaining 18 freely: C(21, 3) = 1330."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 6 km/h in the same direction in 10 seconds, and a person walking at 3 km/h in the opposite direction in 8 seconds. How long is the train?",
+  "options": [
+   "100 m",
+   "80 m",
+   "350/3 m",
+   "120 m"
+  ],
+  "why": "(V − 6) × 10 = (V + 3) × 8 gives V = 42 km/h. Length = 36 × 5/18 × 10 = 100 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 1 + 2×2 + 3×2² + … to 9 terms, where the multipliers rise by 1 and the powers of 2 rise by one each term.",
+  "options": [
+   "4097",
+   "11520",
+   "4607",
+   "1793"
+  ],
+  "why": "Multiply the sum by 2, subtract, and add the geometric series that remains: S = 4097."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 25 cm, two parallel chords of lengths 40 cm and 30 cm lie on opposite sides of the centre. What is the distance between them?",
+  "options": [
+   "35 cm",
+   "15 cm",
+   "25 cm",
+   "5 cm"
+  ],
+  "why": "Distances from the centre are √(25² − 20²) = 15 and √(25² − 15²) = 20. Add them: 35 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 660 are divisible by none of 2, 3 and 7?",
+  "options": [
+   "189",
+   "471",
+   "191",
+   "204"
+  ],
+  "why": "By inclusion–exclusion, 471 numbers are divisible by at least one of them, leaving 189."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(3×7) + 1/(7×11) + … + 1/(99×103)?",
+  "options": [
+   "25/309",
+   "1/12",
+   "8/99",
+   "25/103"
+  ],
+  "why": "Each term is (1/4) times a difference of reciprocals, so the sum is (1/4)(1/3 − 1/103) = 25/309."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 5:4, and vessel Q in the ratio 1:3. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 8:13?",
+  "options": [
+   "3:4",
+   "4:3",
+   "3:7",
+   "4:7"
+  ],
+  "why": "Milk fractions are 5/9, 0.25 and 8/21. Alligation: |0.25 − 8/21| : |8/21 − 5/9| = 3:4."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum doubles in 12 years. At the same rate, in how many years will it become 4 times the original sum?",
+  "options": [
+   "24 years",
+   "12 years",
+   "16 years",
+   "36 years"
+  ],
+  "why": "4 = 2^2, so it needs 2 periods of 12 years: 24 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 8 hours to reach Q and the car from Q takes 18 hours to reach P. If the car from Q drives at 50 km/h, what is the speed of the car from P?",
+  "options": [
+   "75 km/h",
+   "85 km/h",
+   "112.5 km/h",
+   "100/3 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(18/8) = 3/2. So the speed is 50 × 3/2 = 75 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 5. What is f(1) + f(2) + … + f(6)?",
+  "options": [
+   "19530",
+   "105",
+   "15625",
+   "19531"
+  ],
+  "why": "f(k) = 5^k, a geometric series: 5(5^6 − 1)/4 = 19530."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^2 × 3^4 × 5^3 are multiples of 6?",
+  "options": [
+   "32",
+   "28",
+   "24",
+   "60"
+  ],
+  "why": "A factor picks a power of each prime; use at least one 2 and one 3. This gives 32."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 10 and 12 hours. Pipe R can empty a full tank in 20 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "65/3 hours",
+   "68/3 hours",
+   "62/3 hours",
+   "7.5 hours"
+  ],
+  "why": "Each 3-hour cycle adds 2/15 of the tank. Count whole cycles, then add hour by hour until full: 65/3 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 7 people sit around a round table if 3 particular people sit together? Rotations count as the same.",
+  "options": [
+   "144",
+   "720",
+   "288",
+   "120"
+  ],
+  "why": "Treat the 3 as one block: 4! circular orders times 3! inside = 144."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 3 cm and 6 cm have centres 15 cm apart. What is the length of a transverse common tangent?",
+  "options": [
+   "12 cm",
+   "6 cm",
+   "15 cm",
+   "9 cm"
+  ],
+  "why": "Length = √(15² − (3 + 6)²) = 12 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the greatest distance from (7, 9) to a point on the circle x² + y² + 10x − 8y + 5 = 0?",
+  "options": [
+   "19 units",
+   "7 units",
+   "6 units",
+   "13 units"
+  ],
+  "why": "The centre is (−5, 4) and radius 6. The centre is 13 away, so the answer is 13 + 6 = 19."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 175x + 175/x?",
+  "options": [
+   "350",
+   "700",
+   "30625",
+   "175"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(175 × 175) = 350, reached when x = 1."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 4f(1/x) = 15x. What is f(4)?",
+  "options": [
+   "−3",
+   "15.75",
+   "3",
+   "60"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 15(4/x − x)/15. At x = 4 this is −3."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that the largest number shown is exactly 2?",
+  "options": [
+   "7/216",
+   "209/216",
+   "1/6",
+   "5/108"
+  ],
+  "why": "2³ − 1³ = 7 of the 216 outcomes. That is 7/216."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹60000 is lent in two parts at simple interest, one at 5% and the other at 10% a year. The total interest after 2 years is ₹8000. How much was lent at 5%?",
+  "options": [
+   "₹40000",
+   "₹20000",
+   "₹42000",
+   "₹30000"
+  ],
+  "why": "Yearly interest is ₹4000. All at 10% would give ₹6000. The gap divided by 5% is ₹40000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does 4x² + kx + 33 = 0 have no real roots?",
+  "options": [
+   "45",
+   "47",
+   "44",
+   "23"
+  ],
+  "why": "Need k² < 528, so k runs from −22 to 22: 45 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹2940 at 10% a year, compounded yearly, is repaid in 2 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹1694",
+   "₹1617",
+   "₹1738",
+   "₹1764"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.1 + 1/1.1^2) = 2940, so x = ₹1694."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Kabir and Ravi take turns in that order. The first player who rolls a number above 4 on a fair die wins. What is the probability that Kabir wins?",
+  "options": [
+   "0.6",
+   "0.4",
+   "1/3",
+   "0.5"
+  ],
+  "why": "Kabir's turns succeed with chance 1/3 in the first round, and each full round without a winner has chance 4/9. Sum = 0.6."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 6^143 + 3^150 is divided by 17?",
+  "options": [
+   "1",
+   "16",
+   "14",
+   "7"
+  ],
+  "why": "By Fermat, powers repeat every 16: use exponents 15 and 6. Remainders 3 + 15 give 1."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 5. What is the product of the values of x that satisfy L² − 4L + 3 = 0?",
+  "options": [
+   "625",
+   "130",
+   "4",
+   "125"
+  ],
+  "why": "The two values of L add to 4, so the values of x multiply to 5^4 = 625."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 1000 cm³ is cut by planes parallel to its base into 5 pieces of equal height. What is the volume of the 3rd piece from the top?",
+  "options": [
+   "152 cm³",
+   "200 cm³",
+   "216 cm³",
+   "56 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 3 is (3³ − 2³)/5³ of the whole = 152 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (−5, 3) in the line 4x + 3y + 86 = 0?",
+  "options": [
+   "(−29, −15)",
+   "(−17, −6)",
+   "(3, −5)",
+   "(19, 21)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (−29, −15)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 100 members, 64 enjoy yoga, 91 enjoy music and 77 enjoy cooking. What is the smallest possible number who enjoy all 3 activities?",
+  "options": [
+   "32",
+   "132",
+   "64",
+   "77"
+  ],
+  "why": "At most 36 + 9 + 23 = 68 people miss something, so at least 100 − 68 = 32 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 5 red and 1 white balls. Bag II has 2 red and 6 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag II?",
+  "options": [
+   "3/13",
+   "0.25",
+   "13/24",
+   "2/7"
+  ],
+  "why": "Red has chance 5/6 from Bag I and 0.25 from Bag II. The share of Bag II is 3/13."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 8. What is the largest possible value of xy³?",
+  "options": [
+   "432",
+   "343",
+   "375",
+   "256"
+  ],
+  "why": "The product peaks when x : y = 1 : 3, that is x = 2, y = 6. Value = 432."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 2|x + 2| + 2|y − 5| = 2?",
+  "options": [
+   "2 square units",
+   "4 square units",
+   "0.5 square units",
+   "1 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 1 and 1. Area = 2 × 1 × 1 = 2."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 200 residents reads at least one of three magazines. 116 read the first, 68 the second, 101 the third, and 26 read all three. How many read exactly two?",
+  "options": [
+   "33",
+   "7",
+   "59",
+   "85"
+  ],
+  "why": "116 + 68 + 101 = 285 counts two-magazine readers twice and three-magazine readers thrice: 200 + x + 2×26 = 285, so x = 33."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 10^k divides 55!?",
+  "options": [
+   "13",
+   "14",
+   "12",
+   "5"
+  ],
+  "why": "10 = 2^1 × 5^1. Count each prime in 55! with Legendre's formula; the scarcest allows k = 13."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 15 ≈ 1.17609, how many digits does 15^75 have?",
+  "options": [
+   "89",
+   "90",
+   "88",
+   "91"
+  ],
+  "why": "75 × 1.17609 = 88.207. The number of digits is the whole part plus 1, which is 89."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of APPLE are listed in dictionary order. At what position does APPLE itself appear?",
+  "options": [
+   "12",
+   "49",
+   "18",
+   "13"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 11 come before it, so its position is 12."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² + 16x + 63 = 0 and x² + 7x − 18 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "−5",
+   "−9",
+   "−23",
+   "−14"
+  ],
+  "why": "Subtracting the equations gives the common root −9. The other roots are −7 and 2, with sum −5."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 17)(x + 2) / (x − 23) ≤ 0?",
+  "options": [
+   "15",
+   "14",
+   "16",
+   "17"
+  ],
+  "why": "The sign changes at −2, 17 and 23; x = 23 is excluded. Testing each interval gives 15 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 300 passes at ₹240 each. Every ₹10 rise in price loses 10 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹270",
+   "₹280",
+   "₹300",
+   "₹255"
+  ],
+  "why": "Revenue = (240 + 10k)(300 − 10k), which peaks at k = 3. The price is ₹270."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many pairs of positive integers x ≤ y satisfy 1/x + 1/y = 1/18?",
+  "options": [
+   "8",
+   "14",
+   "15",
+   "6"
+  ],
+  "why": "It rearranges to (x − 18)(y − 18) = 324. 324 has 15 divisors, giving 8 pairs with x ≤ y."
+ },
+ {
+  "t": "race",
+  "stem": "In an 800 m race, Asha beats Meera by 195 m. In another 800 m race, Meera beats Tara by 80 m. By how many metres will Asha beat Tara over 800 m, if everyone keeps the same speed?",
+  "options": [
+   "255.5 m",
+   "294.5 m",
+   "250.5 m",
+   "275 m"
+  ],
+  "why": "When Asha runs 800, Meera runs 605 and Tara runs 605 × 720/800 = 544.5. The gap is 255.5 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Ravi is 100% more efficient than Kabir. Working together they finish a project in 40 days. How many days would Ravi take alone?",
+  "options": [
+   "60 days",
+   "120 days",
+   "100 days",
+   "80 days"
+  ],
+  "why": "Rates are 2 : 1. Total work = 3 × 40 units. Ravi needs that ÷ 2 = 60 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 165, 157, 149, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "43",
+   "22",
+   "42",
+   "21"
+  ],
+  "why": "Sum = n(2×165 − (n−1)×8)/2 < 0 needs n > 42.25, so n = 43."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 60% above cost, offers a 25% discount and also gives 1 item free with every 7 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "5%",
+   "20%",
+   "35%",
+   "22.5%"
+  ],
+  "why": "8 items cost 800 and fetch 7 × 120. Profit = 5%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 15 cm and height 36 cm?",
+  "options": [
+   "10 cm",
+   "180/17 cm",
+   "7.5 cm",
+   "12 cm"
+  ],
+  "why": "The slant height is 39. In the cross-section, inradius = r×h/(r + slant) = 15×36/54 = 10 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Arjun walks up at 2 steps per second and gets to the top after taking 48 steps. Asha walks up at 3 steps per second and takes 54 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "72 steps",
+   "82 steps",
+   "62 steps",
+   "102 steps"
+  ],
+  "why": "Times are 24 s and 18 s. N = 48 + 24e = 54 + 18e gives e = 1 and N = 72."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 38 litre cask is full of syrup. 19 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "1:7",
+   "1:8",
+   "9:14",
+   "1:3"
+  ],
+  "why": "Syrup left = (0.5)³ = 1/8 of the cask, so syrup : water = 1:7."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 10% profit. B sells it to C at 30% loss. C pays ₹308. What did it cost A?",
+  "options": [
+   "₹400",
+   "₹385",
+   "₹300",
+   "₹500"
+  ],
+  "why": "Cost × 1.1 × 0.7 = 308, so cost = ₹400."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 412 have the value 152 in base ten?",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "7"
+  ],
+  "why": "Solve 4b² + b + 2 = 152; b = 6 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (7, 6), taking unit steps only right or up. How many of its possible paths avoid the point (5, 5)?",
+  "options": [
+   "960",
+   "1716",
+   "858",
+   "255"
+  ],
+  "why": "Paths through the point = C(10,5) × C(3,2) = 756. Subtract from all 1716 paths: 960."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 45, 18 and 30 days. All three start together. A leaves after 5 days, and B leaves 4 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "12.5 days",
+   "14 days",
+   "20 days",
+   "17.5 days"
+  ],
+  "why": "If it takes T days: 5/45 + (T − 4)/18 + T/30 = 1, so T = 12.5."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 20 identical toffees be shared among 4 children with no restriction on how many each gets?",
+  "options": [
+   "1771",
+   "10626",
+   "969",
+   "1859"
+  ],
+  "why": "Share the remaining 20 freely: C(23, 3) = 1771."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 4 km/h in the same direction in 45 seconds, and a person walking at 4 km/h in the opposite direction in 36 seconds. How long is the train?",
+  "options": [
+   "400 m",
+   "360 m",
+   "450 m",
+   "420 m"
+  ],
+  "why": "(V − 4) × 45 = (V + 4) × 36 gives V = 36 km/h. Length = 32 × 5/18 × 45 = 400 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 4 + 6×3 + 8×3² + … to 9 terms, where the multipliers rise by 2 and the powers of 3 rise by one each term.",
+  "options": [
+   "186988",
+   "708588",
+   "206671",
+   "393656"
+  ],
+  "why": "Multiply the sum by 3, subtract, and add the geometric series that remains: S = 186988."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 50 cm, two parallel chords of lengths 80 cm and 28 cm lie on the same side of the centre. What is the distance between them?",
+  "options": [
+   "18 cm",
+   "78 cm",
+   "30 cm",
+   "48 cm"
+  ],
+  "why": "Distances from the centre are √(50² − 40²) = 30 and √(50² − 14²) = 48. Subtract them: 18 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 190 are divisible by none of 2, 7 and 11?",
+  "options": [
+   "73",
+   "51",
+   "117",
+   "74"
+  ],
+  "why": "By inclusion–exclusion, 117 numbers are divisible by at least one of them, leaving 73."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(5×10) + 1/(10×15) + … + 1/(145×150)?",
+  "options": [
+   "29/750",
+   "0.04",
+   "29/150",
+   "28/725"
+  ],
+  "why": "Each term is (1/5) times a difference of reciprocals, so the sum is (1/5)(1/5 − 1/150) = 29/750."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 1:1, and vessel Q in the ratio 1:3. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 5:7?",
+  "options": [
+   "2:1",
+   "1:2",
+   "2:3",
+   "1:3"
+  ],
+  "why": "Milk fractions are 0.5, 0.25 and 5/12. Alligation: |0.25 − 5/12| : |5/12 − 0.5| = 2:1."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum doubles in 3 years. At the same rate, in how many years will it become 32 times the original sum?",
+  "options": [
+   "15 years",
+   "18 years",
+   "12 years",
+   "30 years"
+  ],
+  "why": "32 = 2^5, so it needs 5 periods of 3 years: 15 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 48 hours to reach Q and the car from Q takes 75 hours to reach P. If the car from Q drives at 80 km/h, what is the speed of the car from P?",
+  "options": [
+   "100 km/h",
+   "125 km/h",
+   "107 km/h",
+   "110 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(75/48) = 5/4. So the speed is 80 × 5/4 = 100 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 2. What is f(1) + f(2) + … + f(7)?",
+  "options": [
+   "254",
+   "128",
+   "252",
+   "256"
+  ],
+  "why": "f(k) = 2^k, a geometric series: 2(2^7 − 1) = 254."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^3 × 3^1 × 5^3 are multiples of 6?",
+  "options": [
+   "12",
+   "16",
+   "20",
+   "32"
+  ],
+  "why": "A factor picks a power of each prime; use at least one 2 and one 3. This gives 12."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 10 and 20 hours. Pipe R can empty a full tank in 40 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "22.5 hours",
+   "8 hours",
+   "24 hours",
+   "21.5 hours"
+  ],
+  "why": "Each 3-hour cycle adds 1/8 of the tank. Count whole cycles, then add hour by hour until full: 22.5 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 8 people sit around a round table if 4 particular people sit together? Rotations count as the same.",
+  "options": [
+   "576",
+   "40320",
+   "288",
+   "5040"
+  ],
+  "why": "Treat the 4 as one block: 4! circular orders times 4! inside = 576."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 7 cm and 5 cm have centres 13 cm apart. What is the length of a transverse common tangent?",
+  "options": [
+   "5 cm",
+   "1 cm",
+   "13 cm",
+   "12 cm"
+  ],
+  "why": "Length = √(13² − (7 + 5)²) = 5 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the least distance from (−8, −6) to a point on the circle x² + y² − 6x + 12y − 19 = 0?",
+  "options": [
+   "3 units",
+   "11 units",
+   "8 units",
+   "19 units"
+  ],
+  "why": "The centre is (3, −6) and radius 8. The centre is 11 away, so the answer is 11 − 8 = 3."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of x + 9/x?",
+  "options": [
+   "6",
+   "3",
+   "10",
+   "12"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(1 × 9) = 6, reached when x = 3."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 2f(1/x) = 3x. What is f(5)?",
+  "options": [
+   "−4.6",
+   "5",
+   "15",
+   "9.8"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 3(2/x − x)/3. At x = 5 this is −4.6."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that the three numbers add to 12?",
+  "options": [
+   "25/216",
+   "7/54",
+   "1/6",
+   "31/216"
+  ],
+  "why": "25 of the 216 outcomes add to 12. That is 25/216."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹80000 is lent in two parts at simple interest, one at 6% and the other at 12% a year. The total interest after 3 years is ₹16020. How much was lent at 6%?",
+  "options": [
+   "₹71000",
+   "₹40000",
+   "₹70000",
+   "₹9000"
+  ],
+  "why": "Yearly interest is ₹5340. All at 12% would give ₹9600. The gap divided by 6% is ₹71000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does 2x² + kx + 15 = 0 have no real roots?",
+  "options": [
+   "21",
+   "10",
+   "23",
+   "20"
+  ],
+  "why": "Need k² < 120, so k runs from −10 to 10: 21 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹26240 at 5% a year, compounded yearly, is repaid in 2 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹14112",
+   "₹14432",
+   "₹13776",
+   "₹14156"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.05 + 1/1.05^2) = 26240, so x = ₹14112."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Nisha, Arjun and Tara take turns in that order. The first player who draws an ace from a full pack (the card goes back and the pack is reshuffled each time) wins. What is the probability that Nisha wins?",
+  "options": [
+   "169/469",
+   "144/469",
+   "0.52",
+   "1/3"
+  ],
+  "why": "Nisha's turns succeed with chance 1/13 in the first round, and each full round without a winner has chance 1728/2197. Sum = 169/469."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 8^85 + 7^84 is divided by 13?",
+  "options": [
+   "9",
+   "8",
+   "4",
+   "3"
+  ],
+  "why": "By Fermat, powers repeat every 12: use exponents 1 and 0. Remainders 8 + 1 give 9."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 5. What is the product of the values of x that satisfy L² − 4L − 5 = 0?",
+  "options": [
+   "625",
+   "4",
+   "125",
+   "3125.2"
+  ],
+  "why": "The two values of L add to 4, so the values of x multiply to 5^4 = 625."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 80 cm³ is cut by planes parallel to its base into 2 pieces of equal height. What is the volume of the bottom piece?",
+  "options": [
+   "70 cm³",
+   "10 cm³",
+   "40 cm³",
+   "80 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 2 is (2³ − 1³)/2³ of the whole = 70 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (−1, −1) in the line x + y + 3 = 0?",
+  "options": [
+   "(−2, −2)",
+   "(−1.5, −1.5)",
+   "(−1, −1)",
+   "(0, 0)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (−2, −2)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 250 members, 211 enjoy yoga, 147 enjoy music, 224 enjoy cooking and 205 enjoy painting. What is the smallest possible number who enjoy all 4 activities?",
+  "options": [
+   "37",
+   "147",
+   "42",
+   "287"
+  ],
+  "why": "At most 39 + 103 + 26 + 45 = 213 people miss something, so at least 250 − 213 = 37 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 4 red and 5 white balls. Bag II has 7 red and 4 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag II?",
+  "options": [
+   "63/107",
+   "107/198",
+   "44/107",
+   "0.5"
+  ],
+  "why": "Red has chance 4/9 from Bag I and 7/11 from Bag II. The share of Bag II is 63/107."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 10. What is the largest possible value of x²y³?",
+  "options": [
+   "3456",
+   "3087",
+   "32",
+   "3125"
+  ],
+  "why": "The product peaks when x : y = 2 : 3, that is x = 4, y = 6. Value = 3456."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 3|x + 4| + 5|y − 5| = 30?",
+  "options": [
+   "120 square units",
+   "30 square units",
+   "900 square units",
+   "60 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 10 and 6. Area = 2 × 10 × 6 = 120."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 210 residents reads at least one of three magazines. 92 read the first, 87 the second, 106 the third, and 22 read all three. How many read exactly two?",
+  "options": [
+   "31",
+   "75",
+   "53",
+   "9"
+  ],
+  "why": "92 + 87 + 106 = 285 counts two-magazine readers twice and three-magazine readers thrice: 210 + x + 2×22 = 285, so x = 31."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 24^k divides 211!?",
+  "options": [
+   "68",
+   "8",
+   "67",
+   "69"
+  ],
+  "why": "24 = 2^3 × 3^1. Count each prime in 211! with Legendre's formula; the scarcest allows k = 68."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 12 ≈ 1.07918, how many digits does 12^57 have?",
+  "options": [
+   "62",
+   "61",
+   "63",
+   "30"
+  ],
+  "why": "57 × 1.07918 = 61.513. The number of digits is the whole part plus 1, which is 62."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of MANGO are listed in dictionary order. At what position does MANGO itself appear?",
+  "options": [
+   "51",
+   "57",
+   "52",
+   "50"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 50 come before it, so its position is 51."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² + 14x + 48 = 0 and x² − x − 72 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "3",
+   "−13",
+   "−54",
+   "−8"
+  ],
+  "why": "Subtracting the equations gives the common root −8. The other roots are −6 and 9, with sum 3."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 20)(x − 12) / (x + 3) ≤ 0?",
+  "options": [
+   "16",
+   "15",
+   "18",
+   "17"
+  ],
+  "why": "The sign changes at −3, 12 and 20; x = −3 is excluded. Testing each interval gives 16 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 100 passes at ₹240 each. Every ₹10 rise in price loses 2 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹370",
+   "₹240",
+   "₹500",
+   "₹380"
+  ],
+  "why": "Revenue = (240 + 10k)(100 − 2k), which peaks at k = 13. The price is ₹370."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many pairs of positive integers x ≤ y satisfy 1/x + 1/y = 1/15?",
+  "options": [
+   "5",
+   "9",
+   "4",
+   "8"
+  ],
+  "why": "It rearranges to (x − 15)(y − 15) = 225. 225 has 9 divisors, giving 5 pairs with x ≤ y."
+ },
+ {
+  "t": "race",
+  "stem": "In a 1000 m race, Asha beats Meera by 100 m. In another 1000 m race, Meera beats Tara by 230 m. By how many metres will Asha beat Tara over 1000 m, if everyone keeps the same speed?",
+  "options": [
+   "307 m",
+   "353 m",
+   "312 m",
+   "302 m"
+  ],
+  "why": "When Asha runs 1000, Meera runs 900 and Tara runs 900 × 770/1000 = 693. The gap is 307 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Dev is 200% more efficient than Asha. Working together they finish a project in 27 days. How many days would Dev take alone?",
+  "options": [
+   "36 days",
+   "81 days",
+   "63 days",
+   "108 days"
+  ],
+  "why": "Rates are 3 : 1. Total work = 4 × 27 units. Dev needs that ÷ 3 = 36 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 31, 23, 15, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "9",
+   "4",
+   "5",
+   "10"
+  ],
+  "why": "Sum = n(2×31 − (n−1)×8)/2 < 0 needs n > 8.75, so n = 9."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 50% above cost, offers a 5% discount and also gives 2 items free with every 8 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "14%",
+   "25%",
+   "19%",
+   "45%"
+  ],
+  "why": "10 items cost 1000 and fetch 8 × 142.5. Profit = 14%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 6 cm and height 8 cm?",
+  "options": [
+   "3 cm",
+   "8/3 cm",
+   "4.8 cm",
+   "24/7 cm"
+  ],
+  "why": "The slant height is 10. In the cross-section, inradius = r×h/(r + slant) = 6×8/16 = 3 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Dev walks up at 2 steps per second and gets to the top after taking 24 steps. Arjun walks up at 3 steps per second and takes 27 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "36 steps",
+   "30 steps",
+   "46 steps",
+   "26 steps"
+  ],
+  "why": "Times are 12 s and 9 s. N = 24 + 12e = 27 + 9e gives e = 1 and N = 36."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 70 litre cask is full of syrup. 7 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "729:271",
+   "81:19",
+   "729:1000",
+   "7:3"
+  ],
+  "why": "Syrup left = (0.9)³ = 729/1000 of the cask, so syrup : water = 729:271."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 50% profit. B sells it to C at 20% profit. C pays ₹2160. What did it cost A?",
+  "options": [
+   "₹1200",
+   "₹1300",
+   "₹1400",
+   "₹1100"
+  ],
+  "why": "Cost × 1.5 × 1.2 = 2160, so cost = ₹1200."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 200 have the value 72 in base ten?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "why": "Solve 2b² + 0b = 72; b = 6 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (6, 6), taking unit steps only right or up. How many of its possible paths pass through the point (3, 4)?",
+  "options": [
+   "350",
+   "574",
+   "924",
+   "462"
+  ],
+  "why": "Paths through the point = C(7,3) × C(5,3) = 350."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 40, 15 and 20 days. All three start together. A leaves after 2 days, and B leaves 5 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "11 days",
+   "13 days",
+   "37/3 days",
+   "154/17 days"
+  ],
+  "why": "If it takes T days: 2/40 + (T − 5)/15 + T/20 = 1, so T = 11."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 23 identical toffees be shared among 3 children so that each child gets at least 2?",
+  "options": [
+   "171",
+   "120",
+   "300",
+   "1140"
+  ],
+  "why": "Give each child 2 first, then share the remaining 17 freely: C(19, 2) = 171."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 6 km/h in the same direction in 12 seconds, and a person walking at 5 km/h in the opposite direction in 9 seconds. How long is the train?",
+  "options": [
+   "110 m",
+   "90 m",
+   "97.5 m",
+   "130 m"
+  ],
+  "why": "(V − 6) × 12 = (V + 5) × 9 gives V = 39 km/h. Length = 33 × 5/18 × 12 = 110 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 1 + 3×2 + 5×2² + … to 8 terms, where the multipliers rise by 2 and the powers of 2 rise by one each term.",
+  "options": [
+   "3331",
+   "3587",
+   "1411",
+   "3839"
+  ],
+  "why": "Multiply the sum by 2, subtract, and add the geometric series that remains: S = 3331."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 65 cm, two parallel chords of lengths 126 cm and 32 cm lie on the same side of the centre. What is the distance between them?",
+  "options": [
+   "47 cm",
+   "16 cm",
+   "79 cm",
+   "63 cm"
+  ],
+  "why": "Distances from the centre are √(65² − 63²) = 16 and √(65² − 16²) = 63. Subtract them: 47 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 240 are divisible by none of 3, 5 and 11?",
+  "options": [
+   "117",
+   "118",
+   "123",
+   "119"
+  ],
+  "why": "By inclusion–exclusion, 123 numbers are divisible by at least one of them, leaving 117."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(2×4) + 1/(4×6) + … + 1/(22×24)?",
+  "options": [
+   "11/48",
+   "0.25",
+   "11/24",
+   "5/22"
+  ],
+  "why": "Each term is (1/2) times a difference of reciprocals, so the sum is (1/2)(1/2 − 1/24) = 11/48."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 2:3, and vessel Q in the ratio 4:1. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 8:7?",
+  "options": [
+   "2:1",
+   "1:2",
+   "2:3",
+   "1:3"
+  ],
+  "why": "Milk fractions are 0.4, 0.8 and 8/15. Alligation: |0.8 − 8/15| : |8/15 − 0.4| = 2:1."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum triples in 6 years. At the same rate, in how many years will it become 81 times the original sum?",
+  "options": [
+   "24 years",
+   "30 years",
+   "18 years",
+   "87 years"
+  ],
+  "why": "81 = 3^4, so it needs 4 periods of 6 years: 24 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 150 hours to reach Q and the car from Q takes 216 hours to reach P. If the car from Q drives at 35 km/h, what is the speed of the car from P?",
+  "options": [
+   "42 km/h",
+   "101 km/h",
+   "175/6 km/h",
+   "50.4 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(216/150) = 6/5. So the speed is 35 × 6/5 = 42 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 5. What is f(1) + f(2) + … + f(4)?",
+  "options": [
+   "780",
+   "775",
+   "50",
+   "3125"
+  ],
+  "why": "f(k) = 5^k, a geometric series: 5(5^4 − 1)/4 = 780."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^2 × 3^2 × 5^1 are even?",
+  "options": [
+   "12",
+   "14",
+   "6",
+   "4"
+  ],
+  "why": "A factor picks a power of each prime; use at least one 2. This gives 12."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 12 and 18 hours. Pipe R can empty a full tank in 36 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "25.5 hours",
+   "26.5 hours",
+   "9 hours",
+   "27 hours"
+  ],
+  "why": "Each 3-hour cycle adds 1/9 of the tank. Count whole cycles, then add hour by hour until full: 25.5 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 8 people sit around a round table if two particular people must not sit together? Rotations count as the same.",
+  "options": [
+   "3600",
+   "40320",
+   "7200",
+   "5040"
+  ],
+  "why": "All seatings 7! minus those with the pair together 2×6! = 3600."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 14 cm and 5 cm have centres 41 cm apart. What is the length of a direct common tangent?",
+  "options": [
+   "40 cm",
+   "22 cm",
+   "41 cm",
+   "9 cm"
+  ],
+  "why": "Length = √(41² − (14 − 5)²) = 40 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the greatest distance from (10, 7) to a point on the circle x² + y² + 4x − 14y − 28 = 0?",
+  "options": [
+   "21 units",
+   "9 units",
+   "3 units",
+   "12 units"
+  ],
+  "why": "The centre is (−2, 7) and radius 9. The centre is 12 away, so the answer is 12 + 9 = 21."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 48x + 27/x?",
+  "options": [
+   "72",
+   "36",
+   "1296",
+   "144"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(48 × 27) = 72, reached when x = 0.75."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 4f(1/x) = 15x. What is f(3)?",
+  "options": [
+   "−5/3",
+   "45",
+   "35/3",
+   "5/3"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 15(4/x − x)/15. At x = 3 this is −5/3."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that the three numbers add to 10?",
+  "options": [
+   "1/8",
+   "5/36",
+   "1/9",
+   "1/6"
+  ],
+  "why": "27 of the 216 outcomes add to 10. That is 1/8."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹65000 is lent in two parts at simple interest, one at 5% and the other at 9% a year. The total interest after 2 years is ₹9380. How much was lent at 5%?",
+  "options": [
+   "₹29000",
+   "₹32500",
+   "₹28000",
+   "₹31000"
+  ],
+  "why": "Yearly interest is ₹4690. All at 9% would give ₹5850. The gap divided by 4% is ₹29000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does x² + kx + 19 = 0 have no real roots?",
+  "options": [
+   "17",
+   "8",
+   "19",
+   "16"
+  ],
+  "why": "Need k² < 76, so k runs from −8 to 8: 17 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹13240 at 10% a year, compounded yearly, is repaid in 3 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹5324",
+   "₹5368",
+   "₹5280",
+   "₹5590"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.1 + 1/1.1^2 + 1/1.1^3) = 13240, so x = ₹5324."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Nisha and Ravi take turns in that order. The first player who draws an ace from a full pack (the card goes back and the pack is reshuffled each time) wins. What is the probability that Ravi wins?",
+  "options": [
+   "0.48",
+   "0.52",
+   "0.5",
+   "1/13"
+  ],
+  "why": "Ravi's turns succeed with chance 12/169 in the first round, and each full round without a winner has chance 144/169. Sum = 0.48."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 9^168 + 3^53 is divided by 11?",
+  "options": [
+   "8",
+   "1",
+   "5",
+   "0"
+  ],
+  "why": "By Fermat, powers repeat every 10: use exponents 8 and 3. Remainders 3 + 5 give 8."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 10. What is the product of the values of x that satisfy L² − 3L + 2 = 0?",
+  "options": [
+   "1000",
+   "10000",
+   "110",
+   "3"
+  ],
+  "why": "The two values of L add to 3, so the values of x multiply to 10^3 = 1000."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 1250 cm³ is cut by planes parallel to its base into 5 pieces of equal height. What is the volume of the 4th piece from the top?",
+  "options": [
+   "370 cm³",
+   "190 cm³",
+   "250 cm³",
+   "640 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 4 is (4³ − 3³)/5³ of the whole = 370 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (0, 5) in the line x + 3y − 25 = 0?",
+  "options": [
+   "(2, 11)",
+   "(1, 8)",
+   "(5, 0)",
+   "(−2, −1)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (2, 11)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 150 members, 82 enjoy yoga, 141 enjoy music and 124 enjoy cooking. What is the smallest possible number who enjoy all 3 activities?",
+  "options": [
+   "47",
+   "82",
+   "115",
+   "68"
+  ],
+  "why": "At most 68 + 9 + 26 = 103 people miss something, so at least 150 − 103 = 47 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 6 red and 5 white balls. Bag II has 6 red and 1 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag I?",
+  "options": [
+   "7/18",
+   "11/18",
+   "54/77",
+   "6/11"
+  ],
+  "why": "Red has chance 6/11 from Bag I and 6/7 from Bag II. The share of Bag I is 7/18."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 21. What is the largest possible value of x²y?",
+  "options": [
+   "1372",
+   "1352",
+   "1350",
+   "9261/8"
+  ],
+  "why": "The product peaks when x : y = 2 : 1, that is x = 14, y = 7. Value = 1372."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 3|x − 5| + 2|y| = 6?",
+  "options": [
+   "12 square units",
+   "36 square units",
+   "6 square units",
+   "24 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 2 and 3. Area = 2 × 2 × 3 = 12."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 230 residents reads at least one of three magazines. 106 read the first, 135 the second, 80 the third, and 11 read all three. How many read exactly two?",
+  "options": [
+   "69",
+   "58",
+   "91",
+   "80"
+  ],
+  "why": "106 + 135 + 80 = 321 counts two-magazine readers twice and three-magazine readers thrice: 230 + x + 2×11 = 321, so x = 69."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 12^k divides 61!?",
+  "options": [
+   "28",
+   "29",
+   "27",
+   "5"
+  ],
+  "why": "12 = 2^2 × 3^1. Count each prime in 61! with Legendre's formula; the scarcest allows k = 28."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 12 ≈ 1.07918, how many digits does 12^53 have?",
+  "options": [
+   "58",
+   "57",
+   "59",
+   "60"
+  ],
+  "why": "53 × 1.07918 = 57.197. The number of digits is the whole part plus 1, which is 58."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of LEMON are listed in dictionary order. At what position does LEMON itself appear?",
+  "options": [
+   "26",
+   "32",
+   "25",
+   "27"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 25 come before it, so its position is 26."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² + 8x + 12 = 0 and x² + 4x − 12 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "0",
+   "−6",
+   "−12",
+   "−4"
+  ],
+  "why": "Subtracting the equations gives the common root −6. The other roots are −2 and 2, with sum 0."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 7)(x − 21) / x ≤ 0?",
+  "options": [
+   "25",
+   "26",
+   "24",
+   "8"
+  ],
+  "why": "The sign changes at 0, 7 and 21; x = 0 is excluded. Testing each interval gives 25 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 300 passes at ₹150 each. Every ₹10 rise in price loses 4 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹450",
+   "₹300",
+   "₹460",
+   "₹750"
+  ],
+  "why": "Revenue = (150 + 10k)(300 − 4k), which peaks at k = 30. The price is ₹450."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many ordered pairs (x, y) of positive integers satisfy 1/x + 1/y = 1/10?",
+  "options": [
+   "9",
+   "4",
+   "5",
+   "8"
+  ],
+  "why": "It rearranges to (x − 10)(y − 10) = 100. 100 has 9 divisors, giving 9 ordered pairs."
+ },
+ {
+  "t": "race",
+  "stem": "In a 500 m race, Asha beats Meera by 25 m. In another 500 m race, Meera beats Tara by 90 m. By how many metres will Asha beat Tara over 500 m, if everyone keeps the same speed?",
+  "options": [
+   "110.5 m",
+   "115 m",
+   "105.5 m",
+   "115.5 m"
+  ],
+  "why": "When Asha runs 500, Meera runs 475 and Tara runs 475 × 410/500 = 389.5. The gap is 110.5 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Arjun is 75% more efficient than Farah. Working together they finish a project in 14 days. How many days would Arjun take alone?",
+  "options": [
+   "22 days",
+   "24.5 days",
+   "38.5 days",
+   "36 days"
+  ],
+  "why": "Rates are 1.75 : 1. Total work = 2.75 × 14 units. Arjun needs that ÷ 1.75 = 22 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 155, 152, 149, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "105",
+   "106",
+   "53",
+   "52"
+  ],
+  "why": "Sum = n(2×155 − (n−1)×3)/2 < 0 needs n > 313/3, so n = 105."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 75% above cost, offers a 10% discount and also gives 2 items free with every 5 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "12.5%",
+   "65%",
+   "255/7%",
+   "57.5%"
+  ],
+  "why": "7 items cost 700 and fetch 5 × 157.5. Profit = 12.5%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 60 cm and height 63 cm?",
+  "options": [
+   "180/7 cm",
+   "21 cm",
+   "1260/29 cm",
+   "30 cm"
+  ],
+  "why": "The slant height is 87. In the cross-section, inradius = r×h/(r + slant) = 60×63/147 = 180/7 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Dev walks up at 1 step per second and gets to the top after taking 28 steps. Tara walks up at 3 steps per second and takes 42 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "56 steps",
+   "66 steps",
+   "46 steps",
+   "70 steps"
+  ],
+  "why": "Times are 28 s and 14 s. N = 28 + 28e = 42 + 14e gives e = 1 and N = 56."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 26 litre cask is full of syrup. 13 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "1:7",
+   "9:14",
+   "7:1",
+   "1:8"
+  ],
+  "why": "Syrup left = (0.5)³ = 1/8 of the cask, so syrup : water = 1:7."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 20% profit. B sells it to C at 20% profit. C pays ₹4320. What did it cost A?",
+  "options": [
+   "₹3000",
+   "₹3100",
+   "₹2900",
+   "₹3200"
+  ],
+  "why": "Cost × 1.2 × 1.2 = 4320, so cost = ₹3000."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 410 have the value 495 in base ten?",
+  "options": [
+   "11",
+   "12",
+   "10",
+   "9"
+  ],
+  "why": "Solve 4b² + b = 495; b = 11 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (5, 6), taking unit steps only right or up. How many of its possible paths avoid the point (4, 4)?",
+  "options": [
+   "252",
+   "462",
+   "231",
+   "73"
+  ],
+  "why": "Paths through the point = C(8,4) × C(3,1) = 210. Subtract from all 462 paths: 252."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 30, 20 and 12 days. All three start together. A leaves after 2 days, and B leaves 4 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "8.5 days",
+   "4.5 days",
+   "10.5 days",
+   "8.8 days"
+  ],
+  "why": "If it takes T days: 2/30 + (T − 4)/20 + T/12 = 1, so T = 8.5."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 24 identical toffees be shared among 5 children with no restriction on how many each gets?",
+  "options": [
+   "20475",
+   "8855",
+   "118755",
+   "21498"
+  ],
+  "why": "Share the remaining 24 freely: C(28, 4) = 20475."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 4 km/h in the same direction in 27 seconds, and a person walking at 6 km/h in the opposite direction in 22 seconds. How long is the train?",
+  "options": [
+   "330 m",
+   "310 m",
+   "360 m",
+   "350 m"
+  ],
+  "why": "(V − 4) × 27 = (V + 6) × 22 gives V = 48 km/h. Length = 44 × 5/18 × 27 = 330 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 4 + 5×2 + 6×2² + … to 6 terms, where the multipliers rise by 1 and the powers of 2 rise by one each term.",
+  "options": [
+   "510",
+   "574",
+   "222",
+   "572"
+  ],
+  "why": "Multiply the sum by 2, subtract, and add the geometric series that remains: S = 510."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 15 cm, two parallel chords of lengths 24 cm and 18 cm lie on opposite sides of the centre. What is the distance between them?",
+  "options": [
+   "21 cm",
+   "3 cm",
+   "12 cm",
+   "9 cm"
+  ],
+  "why": "Distances from the centre are √(15² − 12²) = 9 and √(15² − 9²) = 12. Add them: 21 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 690 are divisible by none of 2, 3 and 5?",
+  "options": [
+   "184",
+   "186",
+   "506",
+   "207"
+  ],
+  "why": "By inclusion–exclusion, 506 numbers are divisible by at least one of them, leaving 184."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(1×5) + 1/(5×9) + … + 1/(37×41)?",
+  "options": [
+   "10/41",
+   "0.25",
+   "40/41",
+   "9/37"
+  ],
+  "why": "Each term is (1/4) times a difference of reciprocals, so the sum is (1/4)(1/1 − 1/41) = 10/41."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 1:3, and vessel Q in the ratio 5:1. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 7:5?",
+  "options": [
+   "3:4",
+   "4:3",
+   "3:7",
+   "4:7"
+  ],
+  "why": "Milk fractions are 0.25, 5/6 and 7/12. Alligation: |5/6 − 7/12| : |7/12 − 0.25| = 3:4."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum triples in 3 years. At the same rate, in how many years will it become 243 times the original sum?",
+  "options": [
+   "15 years",
+   "12 years",
+   "246 years",
+   "30 years"
+  ],
+  "why": "243 = 3^5, so it needs 5 periods of 3 years: 15 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 16 hours to reach Q and the car from Q takes 25 hours to reach P. If the car from Q drives at 88 km/h, what is the speed of the car from P?",
+  "options": [
+   "110 km/h",
+   "137.5 km/h",
+   "70.4 km/h",
+   "97 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(25/16) = 5/4. So the speed is 88 × 5/4 = 110 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 3. What is f(1) + f(2) + … + f(5)?",
+  "options": [
+   "363",
+   "729",
+   "364",
+   "45"
+  ],
+  "why": "f(k) = 3^k, a geometric series: 3(3^5 − 1)/2 = 363."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^3 × 3^2 × 5^2 are multiples of 6?",
+  "options": [
+   "18",
+   "21",
+   "12",
+   "36"
+  ],
+  "why": "A factor picks a power of each prime; use at least one 2 and one 3. This gives 18."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 10 and 18 hours. Pipe R can empty a full tank in 24 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "224/9 hours",
+   "233/9 hours",
+   "1080/41 hours",
+   "215/9 hours"
+  ],
+  "why": "Each 3-hour cycle adds 41/360 of the tank. Count whole cycles, then add hour by hour until full: 224/9 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 7 people sit around a round table if two particular people must not sit together? Rotations count as the same.",
+  "options": [
+   "480",
+   "240",
+   "960",
+   "120"
+  ],
+  "why": "All seatings 6! minus those with the pair together 2×5! = 480."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 7 cm and 2 cm have centres 13 cm apart. What is the length of a direct common tangent?",
+  "options": [
+   "12 cm",
+   "13 cm",
+   "4 cm",
+   "5 cm"
+  ],
+  "why": "Length = √(13² − (7 − 2)²) = 12 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the length of a tangent drawn from (−1, −2) to the circle x² + y² + 8x − 4y + 4 = 0?",
+  "options": [
+   "3 units",
+   "1 unit",
+   "4 units",
+   "9 units"
+  ],
+  "why": "The centre is (−4, 2) and radius 4; the point is 5 from the centre. Tangent = √(5² − 4²) = 3."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 16x + 100/x?",
+  "options": [
+   "80",
+   "40",
+   "160",
+   "116"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(16 × 100) = 80, reached when x = 2.5."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 5f(1/x) = 72x. What is f(5)?",
+  "options": [
+   "−12",
+   "12",
+   "360",
+   "60"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 72(5/x − x)/24. At x = 5 this is −12."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that the largest number shown is exactly 6?",
+  "options": [
+   "91/216",
+   "47/108",
+   "97/216",
+   "11/27"
+  ],
+  "why": "6³ − 5³ = 91 of the 216 outcomes. That is 91/216."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹25000 is lent in two parts at simple interest, one at 6% and the other at 11% a year. The total interest after 4 years is ₹9400. How much was lent at 6%?",
+  "options": [
+   "₹8000",
+   "₹10000",
+   "₹7000",
+   "₹12500"
+  ],
+  "why": "Yearly interest is ₹2350. All at 11% would give ₹2750. The gap divided by 5% is ₹8000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does 5x² + kx + 43 = 0 have no real roots?",
+  "options": [
+   "59",
+   "61",
+   "30",
+   "58"
+  ],
+  "why": "Need k² < 860, so k runs from −29 to 29: 59 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹4880 at 25% a year, compounded yearly, is repaid in 3 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹2500",
+   "₹2600",
+   "₹2400",
+   "₹2700"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.25 + 1/1.25^2 + 1/1.25^3) = 4880, so x = ₹2500."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Farah, Nisha and Kabir take turns in that order. The first player who draws an ace from a full pack (the card goes back and the pack is reshuffled each time) wins. What is the probability that Kabir wins?",
+  "options": [
+   "144/469",
+   "1/13",
+   "169/469",
+   "156/469"
+  ],
+  "why": "Kabir's turns succeed with chance 144/2197 in the first round, and each full round without a winner has chance 1728/2197. Sum = 144/469."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 4^185 + 3^49 is divided by 11?",
+  "options": [
+   "5",
+   "6",
+   "1",
+   "10"
+  ],
+  "why": "By Fermat, powers repeat every 10: use exponents 5 and 9. Remainders 1 + 4 give 5."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 2. What is the product of the values of x that satisfy L² − 7L + 6 = 0?",
+  "options": [
+   "128",
+   "7",
+   "66",
+   "256"
+  ],
+  "why": "The two values of L add to 7, so the values of x multiply to 2^7 = 128."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 64 cm³ is cut by planes parallel to its base into 2 pieces of equal height. What is the volume of the bottom piece?",
+  "options": [
+   "56 cm³",
+   "8 cm³",
+   "32 cm³",
+   "64 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 2 is (2³ − 1³)/2³ of the whole = 56 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (4, −2) in the line 4x + 3y + 40 = 0?",
+  "options": [
+   "(−12, −14)",
+   "(−4, −8)",
+   "(−2, 4)",
+   "(20, 10)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (−12, −14)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 150 members, 101 enjoy yoga, 126 enjoy music and 96 enjoy cooking. What is the smallest possible number who enjoy all 3 activities?",
+  "options": [
+   "23",
+   "173",
+   "28",
+   "96"
+  ],
+  "why": "At most 49 + 24 + 54 = 127 people miss something, so at least 150 − 127 = 23 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 6 red and 6 white balls. Bag II has 3 red and 5 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag II?",
+  "options": [
+   "3/7",
+   "3/8",
+   "1/3",
+   "0.5"
+  ],
+  "why": "Red has chance 0.5 from Bag I and 3/8 from Bag II. The share of Bag II is 3/7."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 25. What is the largest possible value of x²y³?",
+  "options": [
+   "337500",
+   "331776",
+   "3125",
+   "332024"
+  ],
+  "why": "The product peaks when x : y = 2 : 3, that is x = 10, y = 15. Value = 337500."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 4|x + 4| + 4|y − 3| = 12?",
+  "options": [
+   "18 square units",
+   "36 square units",
+   "9 square units",
+   "4.5 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 3 and 3. Area = 2 × 3 × 3 = 18."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 150 residents reads at least one of three magazines. 75 read the first, 73 the second, 85 the third, and 19 read all three. How many read exactly two?",
+  "options": [
+   "45",
+   "83",
+   "64",
+   "26"
+  ],
+  "why": "75 + 73 + 85 = 233 counts two-magazine readers twice and three-magazine readers thrice: 150 + x + 2×19 = 233, so x = 45."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 45^k divides 118!?",
+  "options": [
+   "27",
+   "2",
+   "28",
+   "26"
+  ],
+  "why": "45 = 3^2 × 5^1. Count each prime in 118! with Legendre's formula; the scarcest allows k = 27."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 2 ≈ 0.30103, how many digits does 2^69 have?",
+  "options": [
+   "21",
+   "20",
+   "23",
+   "10"
+  ],
+  "why": "69 × 0.30103 = 20.771. The number of digits is the whole part plus 1, which is 21."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of BLOOM are listed in dictionary order. At what position does BLOOM itself appear?",
+  "options": [
+   "3",
+   "9",
+   "2",
+   "58"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 2 come before it, so its position is 3."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² + 4x − 45 = 0 and x² + 10x + 9 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "4",
+   "−9",
+   "−14",
+   "−5"
+  ],
+  "why": "Subtracting the equations gives the common root −9. The other roots are 5 and −1, with sum 4."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 4)(x − 16) / (x + 8) ≤ 0?",
+  "options": [
+   "15",
+   "13",
+   "17",
+   "16"
+  ],
+  "why": "The sign changes at −8, 4 and 16; x = −8 is excluded. Testing each interval gives 15 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 120 passes at ₹200 each. Every ₹10 rise in price loses 4 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹250",
+   "₹200",
+   "₹260",
+   "₹225"
+  ],
+  "why": "Revenue = (200 + 10k)(120 − 4k), which peaks at k = 5. The price is ₹250."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many pairs of positive integers x ≤ y satisfy 1/x + 1/y = 1/36?",
+  "options": [
+   "13",
+   "24",
+   "9",
+   "25"
+  ],
+  "why": "It rearranges to (x − 36)(y − 36) = 1296. 1296 has 25 divisors, giving 13 pairs with x ≤ y."
+ },
+ {
+  "t": "race",
+  "stem": "In a 1200 m race, Asha beats Meera by 240 m. In another 1200 m race, Meera beats Tara by 285 m. By how many metres will Asha beat Tara over 1200 m, if everyone keeps the same speed?",
+  "options": [
+   "468 m",
+   "463 m",
+   "582 m",
+   "473 m"
+  ],
+  "why": "When Asha runs 1200, Meera runs 960 and Tara runs 960 × 915/1200 = 732. The gap is 468 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Imran is 20% more efficient than Arjun. Working together they finish a project in 36 days. How many days would Imran take alone?",
+  "options": [
+   "66 days",
+   "79.2 days",
+   "102 days",
+   "43.2 days"
+  ],
+  "why": "Rates are 1.2 : 1. Total work = 2.2 × 36 units. Imran needs that ÷ 1.2 = 66 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 118, 115, 112, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "80",
+   "41",
+   "40",
+   "81"
+  ],
+  "why": "Sum = n(2×118 − (n−1)×3)/2 < 0 needs n > 239/3, so n = 80."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 80% above cost, offers a 5% discount and also gives 1 item free with every 5 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "42.5%",
+   "47.5%",
+   "175/3%",
+   "71%"
+  ],
+  "why": "6 items cost 600 and fetch 5 × 171. Profit = 42.5%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 28 cm and height 96 cm?",
+  "options": [
+   "21 cm",
+   "32 cm",
+   "14 cm",
+   "22 cm"
+  ],
+  "why": "The slant height is 100. In the cross-section, inradius = r×h/(r + slant) = 28×96/128 = 21 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Meera walks up at 1 step per second and gets to the top after taking 20 steps. Dev walks up at 3 steps per second and takes 30 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "40 steps",
+   "50 steps",
+   "30 steps",
+   "39 steps"
+  ],
+  "why": "Times are 20 s and 10 s. N = 20 + 20e = 30 + 10e gives e = 1 and N = 40."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 20 litre cask is full of syrup. 10 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "1:7",
+   "9:14",
+   "1:8",
+   "1:3"
+  ],
+  "why": "Syrup left = (0.5)³ = 1/8 of the cask, so syrup : water = 1:7."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 50% profit. B sells it to C at 20% loss. C pays ₹2400. What did it cost A?",
+  "options": [
+   "₹2000",
+   "₹2100",
+   "₹1900",
+   "₹1440"
+  ],
+  "why": "Cost × 1.5 × 0.8 = 2400, so cost = ₹2000."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 120 have the value 168 in base ten?",
+  "options": [
+   "12",
+   "10",
+   "13",
+   "11"
+  ],
+  "why": "Solve 1b² + 2b = 168; b = 12 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (5, 4), taking unit steps only right or up. How many of its possible paths avoid the point (1, 1)?",
+  "options": [
+   "56",
+   "70",
+   "63",
+   "126"
+  ],
+  "why": "Paths through the point = C(2,1) × C(7,4) = 70. Subtract from all 126 paths: 56."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 45, 12 and 60 days. All three start together. A leaves after 3 days, and B leaves 2 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "11 days",
+   "46 days",
+   "14 days",
+   "123/11 days"
+  ],
+  "why": "If it takes T days: 3/45 + (T − 2)/12 + T/60 = 1, so T = 11."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 20 identical toffees be shared among 5 children so that each child gets at least 2?",
+  "options": [
+   "1001",
+   "126",
+   "3876",
+   "3003"
+  ],
+  "why": "Give each child 2 first, then share the remaining 10 freely: C(14, 4) = 1001."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 6 km/h in the same direction in 20 seconds, and a person walking at 6 km/h in the opposite direction in 15 seconds. How long is the train?",
+  "options": [
+   "200 m",
+   "180 m",
+   "175 m",
+   "220 m"
+  ],
+  "why": "(V − 6) × 20 = (V + 6) × 15 gives V = 42 km/h. Length = 36 × 5/18 × 20 = 200 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 3 + 4×2 + 5×2² + … to 7 terms, where the multipliers rise by 1 and the powers of 2 rise by one each term.",
+  "options": [
+   "1023",
+   "1151",
+   "2688",
+   "447"
+  ],
+  "why": "Multiply the sum by 2, subtract, and add the geometric series that remains: S = 1023."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 34 cm, two parallel chords of lengths 60 cm and 32 cm lie on the same side of the centre. What is the distance between them?",
+  "options": [
+   "14 cm",
+   "16 cm",
+   "30 cm",
+   "34 cm"
+  ],
+  "why": "Distances from the centre are √(34² − 30²) = 16 and √(34² − 16²) = 30. Subtract them: 14 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 120 are divisible by none of 2, 7 and 11?",
+  "options": [
+   "47",
+   "33",
+   "49",
+   "73"
+  ],
+  "why": "By inclusion–exclusion, 73 numbers are divisible by at least one of them, leaving 47."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(1×2) + 1/(2×3) + … + 1/(18×19)?",
+  "options": [
+   "18/19",
+   "17/18",
+   "1",
+   "17/19"
+  ],
+  "why": "Each term is simply a difference of reciprocals, so the sum is (1/1 − 1/19) = 18/19."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 1:1, and vessel Q in the ratio 2:1. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 7:5?",
+  "options": [
+   "1:1",
+   "1:2",
+   "4:3",
+   "2:5"
+  ],
+  "why": "Milk fractions are 0.5, 2/3 and 7/12. Alligation: |2/3 − 7/12| : |7/12 − 0.5| = 1:1."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum triples in 5 years. At the same rate, in how many years will it become 27 times the original sum?",
+  "options": [
+   "15 years",
+   "32 years",
+   "30 years",
+   "10 years"
+  ],
+  "why": "27 = 3^3, so it needs 3 periods of 5 years: 15 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 75 hours to reach Q and the car from Q takes 147 hours to reach P. If the car from Q drives at 45 km/h, what is the speed of the car from P?",
+  "options": [
+   "63 km/h",
+   "225/7 km/h",
+   "117 km/h",
+   "88.2 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(147/75) = 7/5. So the speed is 45 × 7/5 = 63 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 4. What is f(1) + f(2) + … + f(4)?",
+  "options": [
+   "340",
+   "341",
+   "40",
+   "336"
+  ],
+  "why": "f(k) = 4^k, a geometric series: 4(4^4 − 1)/3 = 340."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^5 × 3^1 × 5^1 are even?",
+  "options": [
+   "20",
+   "5",
+   "24",
+   "4"
+  ],
+  "why": "A factor picks a power of each prime; use at least one 2. This gives 20."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 10 and 24 hours. Pipe R can empty a full tank in 30 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "25.8 hours",
+   "26.8 hours",
+   "120/13 hours",
+   "360/13 hours"
+  ],
+  "why": "Each 3-hour cycle adds 13/120 of the tank. Count whole cycles, then add hour by hour until full: 25.8 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 6 people sit around a round table if 4 particular people sit together? Rotations count as the same.",
+  "options": [
+   "48",
+   "720",
+   "24",
+   "120"
+  ],
+  "why": "Treat the 4 as one block: 2! circular orders times 4! inside = 48."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 1 cm and 14 cm have centres 17 cm apart. What is the length of a transverse common tangent?",
+  "options": [
+   "8 cm",
+   "15 cm",
+   "2 cm",
+   "17 cm"
+  ],
+  "why": "Length = √(17² − (1 + 14)²) = 8 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the least distance from (8, −10) to a point on the circle x² + y² + 8x + 2y − 32 = 0?",
+  "options": [
+   "8 units",
+   "7 units",
+   "15 units",
+   "22 units"
+  ],
+  "why": "The centre is (−4, −1) and radius 7. The centre is 15 away, so the answer is 15 − 7 = 8."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 32x + 72/x?",
+  "options": [
+   "96",
+   "192",
+   "48",
+   "104"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(32 × 72) = 96, reached when x = 1.5."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 3f(1/x) = 24x. What is f(3)?",
+  "options": [
+   "−6",
+   "18",
+   "72",
+   "26"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 24(3/x − x)/8. At x = 3 this is −6."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that each number is strictly greater than the one before?",
+  "options": [
+   "5/54",
+   "1/6",
+   "23/216",
+   "17/216"
+  ],
+  "why": "Each valid choice of three values can be ordered one way: 20 of 216. That is 5/54."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹95000 is lent in two parts at simple interest, one at 8% and the other at 10% a year. The total interest after 2 years is ₹17720. How much was lent at 8%?",
+  "options": [
+   "₹32000",
+   "₹34000",
+   "₹47500",
+   "₹63000"
+  ],
+  "why": "Yearly interest is ₹8860. All at 10% would give ₹9500. The gap divided by 2% is ₹32000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does x² + kx + 38 = 0 have no real roots?",
+  "options": [
+   "25",
+   "12",
+   "24",
+   "13"
+  ],
+  "why": "Need k² < 152, so k runs from −12 to 12: 25 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹28700 at 5% a year, compounded yearly, is repaid in 2 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹15435",
+   "₹15479",
+   "₹15391",
+   "₹15785"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.05 + 1/1.05^2) = 28700, so x = ₹15435."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Meera, Kabir and Imran take turns in that order. The first player who rolls a number above 4 on a fair die wins. What is the probability that Imran wins?",
+  "options": [
+   "4/19",
+   "0.6",
+   "1/3",
+   "15/19"
+  ],
+  "why": "Imran's turns succeed with chance 4/27 in the first round, and each full round without a winner has chance 8/27. Sum = 4/19."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 6^72 + 5^125 is divided by 7?",
+  "options": [
+   "4",
+   "0",
+   "6",
+   "5"
+  ],
+  "why": "By Fermat, powers repeat every 6: use exponents 0 and 5. Remainders 1 + 3 give 4."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 2. What is the product of the values of x that satisfy L² − 2L − 3 = 0?",
+  "options": [
+   "4",
+   "1/8",
+   "2",
+   "8.5"
+  ],
+  "why": "The two values of L add to 2, so the values of x multiply to 2^2 = 4."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 500 cm³ is cut by planes parallel to its base into 5 pieces of equal height. What is the volume of the 3rd piece from the top?",
+  "options": [
+   "76 cm³",
+   "28 cm³",
+   "108 cm³",
+   "100 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 3 is (3³ − 2³)/5³ of the whole = 76 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (1, 7) in the line 3x + 4y + 44 = 0?",
+  "options": [
+   "(−17, −17)",
+   "(−8, −5)",
+   "(7, 1)",
+   "(19, 31)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (−17, −17)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 120 members, 68 enjoy yoga, 81 enjoy music and 96 enjoy cooking. What is the smallest possible number who enjoy all 3 activities?",
+  "options": [
+   "5",
+   "125",
+   "68",
+   "52"
+  ],
+  "why": "At most 52 + 39 + 24 = 115 people miss something, so at least 120 − 115 = 5 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 6 red and 1 white balls. Bag II has 1 red and 3 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag I?",
+  "options": [
+   "24/31",
+   "7/31",
+   "31/56",
+   "6/7"
+  ],
+  "why": "Red has chance 6/7 from Bag I and 0.25 from Bag II. The share of Bag I is 24/31."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 12. What is the largest possible value of x³y?",
+  "options": [
+   "2187",
+   "2048",
+   "1296",
+   "2000"
+  ],
+  "why": "The product peaks when x : y = 3 : 1, that is x = 9, y = 3. Value = 2187."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 5|x + 3| + 7|y + 5| = 70?",
+  "options": [
+   "280 square units",
+   "140 square units",
+   "70 square units",
+   "560 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 14 and 10. Area = 2 × 14 × 10 = 280."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 240 residents reads at least one of three magazines. 78 read the first, 111 the second, 131 the third, and 10 read all three. How many read exactly two?",
+  "options": [
+   "60",
+   "80",
+   "50",
+   "70"
+  ],
+  "why": "78 + 111 + 131 = 320 counts two-magazine readers twice and three-magazine readers thrice: 240 + x + 2×10 = 320, so x = 60."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 14^k divides 121!?",
+  "options": [
+   "19",
+   "18",
+   "20",
+   "116"
+  ],
+  "why": "14 = 2^1 × 7^1. Count each prime in 121! with Legendre's formula; the scarcest allows k = 19."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 15 ≈ 1.17609, how many digits does 15^95 have?",
+  "options": [
+   "112",
+   "114",
+   "111",
+   "113"
+  ],
+  "why": "95 × 1.17609 = 111.729. The number of digits is the whole part plus 1, which is 112."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of DREAM are listed in dictionary order. At what position does DREAM itself appear?",
+  "options": [
+   "45",
+   "44",
+   "76",
+   "51"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 44 come before it, so its position is 45."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² − 9x + 18 = 0 and x² − x − 6 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "4",
+   "7",
+   "3",
+   "10"
+  ],
+  "why": "Subtracting the equations gives the common root 3. The other roots are 6 and −2, with sum 4."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 17)(x − 10) / (x − 11) ≤ 0?",
+  "options": [
+   "27",
+   "28",
+   "29",
+   "2"
+  ],
+  "why": "The sign changes at 10, 11 and 17; x = 11 is excluded. Testing each interval gives 27 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 400 passes at ₹240 each. Every ₹5 rise in price loses 2 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹620",
+   "₹625",
+   "₹1000",
+   "₹430"
+  ],
+  "why": "Revenue = (240 + 5k)(400 − 2k), which peaks at k = 76. The price is ₹620."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many pairs of positive integers x ≤ y satisfy 1/x + 1/y = 1/48?",
+  "options": [
+   "14",
+   "10",
+   "27",
+   "26"
+  ],
+  "why": "It rearranges to (x − 48)(y − 48) = 2304. 2304 has 27 divisors, giving 14 pairs with x ≤ y."
+ },
+ {
+  "t": "race",
+  "stem": "In a 200 m race, Asha beats Meera by 40 m. In another 200 m race, Meera beats Tara by 35 m. By how many metres will Asha beat Tara over 200 m, if everyone keeps the same speed?",
+  "options": [
+   "68 m",
+   "73 m",
+   "75 m",
+   "82 m"
+  ],
+  "why": "When Asha runs 200, Meera runs 160 and Tara runs 160 × 165/200 = 132. The gap is 68 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Dev is 50% more efficient than Farah. Working together they finish a project in 24 days. How many days would Dev take alone?",
+  "options": [
+   "40 days",
+   "60 days",
+   "64 days",
+   "36 days"
+  ],
+  "why": "Rates are 1.5 : 1. Total work = 2.5 × 24 units. Dev needs that ÷ 1.5 = 40 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 88, 81, 74, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "27",
+   "13",
+   "26",
+   "28"
+  ],
+  "why": "Sum = n(2×88 − (n−1)×7)/2 < 0 needs n > 183/7, so n = 27."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 120% above cost, offers a 15% discount and also gives 1 item free with every 4 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "49.6%",
+   "87%",
+   "85%",
+   "54.6%"
+  ],
+  "why": "5 items cost 500 and fetch 4 × 187. Profit = 49.6%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 45 cm and height 24 cm?",
+  "options": [
+   "11.25 cm",
+   "8 cm",
+   "360/23 cm",
+   "360/17 cm"
+  ],
+  "why": "The slant height is 51. In the cross-section, inradius = r×h/(r + slant) = 45×24/96 = 11.25 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Asha walks up at 2 steps per second and gets to the top after taking 48 steps. Imran walks up at 3 steps per second and takes 54 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "72 steps",
+   "102 steps",
+   "62 steps",
+   "60 steps"
+  ],
+  "why": "Times are 24 s and 18 s. N = 48 + 24e = 54 + 18e gives e = 1 and N = 72."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 60 litre cask is full of syrup. 6 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "729:271",
+   "7:3",
+   "729:1000",
+   "81:19"
+  ],
+  "why": "Syrup left = (0.9)³ = 729/1000 of the cask, so syrup : water = 729:271."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 20% profit. B sells it to C at 10% profit. C pays ₹4488. What did it cost A?",
+  "options": [
+   "₹3400",
+   "₹3300",
+   "₹3600",
+   "₹3500"
+  ],
+  "why": "Cost × 1.2 × 1.1 = 4488, so cost = ₹3400."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 132 have the value 182 in base ten?",
+  "options": [
+   "12",
+   "10",
+   "13",
+   "14"
+  ],
+  "why": "Solve 1b² + 3b + 2 = 182; b = 12 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (6, 6), taking unit steps only right or up. How many of its possible paths pass through the point (3, 2)?",
+  "options": [
+   "350",
+   "924",
+   "462",
+   "45"
+  ],
+  "why": "Paths through the point = C(5,3) × C(7,3) = 350."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 45, 20 and 60 days. All three start together. A leaves after 3 days, and B leaves 6 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "18.5 days",
+   "38 days",
+   "14.25 days",
+   "21.5 days"
+  ],
+  "why": "If it takes T days: 3/45 + (T − 6)/20 + T/60 = 1, so T = 18.5."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 25 identical toffees be shared among 4 children with no restriction on how many each gets?",
+  "options": [
+   "3276",
+   "2024",
+   "23751",
+   "3439"
+  ],
+  "why": "Share the remaining 25 freely: C(28, 3) = 3276."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 3 km/h in the same direction in 15 seconds, and a person walking at 6 km/h in the opposite direction in 12 seconds. How long is the train?",
+  "options": [
+   "150 m",
+   "170 m",
+   "162.5 m",
+   "130 m"
+  ],
+  "why": "(V − 3) × 15 = (V + 6) × 12 gives V = 39 km/h. Length = 36 × 5/18 × 15 = 150 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 4 + 7×3 + 10×3² + … to 5 terms, where the multipliers rise by 3 and the powers of 3 rise by one each term.",
+  "options": [
+   "1762",
+   "466",
+   "3884",
+   "2005"
+  ],
+  "why": "Multiply the sum by 3, subtract, and add the geometric series that remains: S = 1762."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 25 cm, two parallel chords of lengths 48 cm and 30 cm lie on the same side of the centre. What is the distance between them?",
+  "options": [
+   "13 cm",
+   "27 cm",
+   "20 cm",
+   "7 cm"
+  ],
+  "why": "Distances from the centre are √(25² − 24²) = 7 and √(25² − 15²) = 20. Subtract them: 13 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 1000 are divisible by none of 2, 3 and 5?",
+  "options": [
+   "266",
+   "734",
+   "299",
+   "268"
+  ],
+  "why": "By inclusion–exclusion, 734 numbers are divisible by at least one of them, leaving 266."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(1×6) + 1/(6×11) + … + 1/(131×136)?",
+  "options": [
+   "27/136",
+   "135/136",
+   "0.2",
+   "26/131"
+  ],
+  "why": "Each term is (1/5) times a difference of reciprocals, so the sum is (1/5)(1/1 − 1/136) = 27/136."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 1:11, and vessel Q in the ratio 5:1. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 11:13?",
+  "options": [
+   "1:1",
+   "1:2",
+   "4:3",
+   "2:5"
+  ],
+  "why": "Milk fractions are 1/12, 5/6 and 11/24. Alligation: |5/6 − 11/24| : |11/24 − 1/12| = 1:1."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum doubles in 6 years. At the same rate, in how many years will it become 4 times the original sum?",
+  "options": [
+   "12 years",
+   "24 years",
+   "10 years",
+   "6 years"
+  ],
+  "why": "4 = 2^2, so it needs 2 periods of 6 years: 12 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 25 hours to reach Q and the car from Q takes 49 hours to reach P. If the car from Q drives at 25 km/h, what is the speed of the car from P?",
+  "options": [
+   "35 km/h",
+   "45 km/h",
+   "125/7 km/h",
+   "49 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(49/25) = 7/5. So the speed is 25 × 7/5 = 35 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 4. What is f(1) + f(2) + … + f(5)?",
+  "options": [
+   "1364",
+   "1365",
+   "60",
+   "4096"
+  ],
+  "why": "f(k) = 4^k, a geometric series: 4(4^5 − 1)/3 = 1364."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^3 × 3^3 × 5^3 are odd?",
+  "options": [
+   "16",
+   "48",
+   "27",
+   "64"
+  ],
+  "why": "A factor picks a power of each prime; use no 2. This gives 16."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 10 and 9 hours. Pipe R can empty a full tank in 36 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "95/6 hours",
+   "60/11 hours",
+   "180/11 hours",
+   "89/6 hours"
+  ],
+  "why": "Each 3-hour cycle adds 11/60 of the tank. Count whole cycles, then add hour by hour until full: 95/6 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 5 teachers and 5 parents sit around a round table so that teachers and parents alternate? Rotations count as the same.",
+  "options": [
+   "2880",
+   "6",
+   "120",
+   "24"
+  ],
+  "why": "Seat the teachers in (5−1)! ways, then the parents in the 5 gaps in 5! ways: 2880."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 2 cm and 10 cm have centres 37 cm apart. What is the length of a transverse common tangent?",
+  "options": [
+   "35 cm",
+   "12 cm",
+   "37 cm",
+   "25 cm"
+  ],
+  "why": "Length = √(37² − (2 + 10)²) = 35 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the greatest distance from (3, −1) to a point on the circle x² + y² − 6x + 14y + 33 = 0?",
+  "options": [
+   "11 units",
+   "1 unit",
+   "5 units",
+   "6 units"
+  ],
+  "why": "The centre is (3, −7) and radius 5. The centre is 6 away, so the answer is 6 + 5 = 11."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 50x + 32/x?",
+  "options": [
+   "80",
+   "1600",
+   "160",
+   "40"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(50 × 32) = 80, reached when x = 0.8."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 5f(1/x) = 72x. What is f(6)?",
+  "options": [
+   "−15.5",
+   "89.5",
+   "72",
+   "432"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 72(5/x − x)/24. At x = 6 this is −15.5."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that the largest number shown is exactly 3?",
+  "options": [
+   "19/216",
+   "197/216",
+   "1/6",
+   "11/108"
+  ],
+  "why": "3³ − 2³ = 19 of the 216 outcomes. That is 19/216."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹30000 is lent in two parts at simple interest, one at 5% and the other at 7% a year. The total interest after 3 years is ₹5700. How much was lent at 5%?",
+  "options": [
+   "₹10000",
+   "₹20000",
+   "₹15000",
+   "₹9000"
+  ],
+  "why": "Yearly interest is ₹1900. All at 7% would give ₹2100. The gap divided by 2% is ₹10000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does 5x² + kx + 45 = 0 have no real roots?",
+  "options": [
+   "59",
+   "30",
+   "61",
+   "58"
+  ],
+  "why": "Need k² < 900, so k runs from −29 to 29: 59 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹75660 at 5% a year, compounded yearly, is repaid in 3 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹27783",
+   "₹26481",
+   "₹29003",
+   "₹26394"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.05 + 1/1.05^2 + 1/1.05^3) = 75660, so x = ₹27783."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Tara and Imran take turns in that order. The first player who draws a heart from a full pack (the card goes back and the pack is reshuffled each time) wins. What is the probability that Imran wins?",
+  "options": [
+   "3/7",
+   "0.25",
+   "0.5",
+   "4/7"
+  ],
+  "why": "Imran's turns succeed with chance 3/16 in the first round, and each full round without a winner has chance 9/16. Sum = 3/7."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 5^125 + 8^66 is divided by 17?",
+  "options": [
+   "16",
+   "7",
+   "9",
+   "1"
+  ],
+  "why": "By Fermat, powers repeat every 16: use exponents 13 and 2. Remainders 3 + 13 give 16."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 5. What is the product of the values of x that satisfy L² − 8L + 12 = 0?",
+  "options": [
+   "390625",
+   "15650",
+   "8",
+   "1953125"
+  ],
+  "why": "The two values of L add to 8, so the values of x multiply to 5^8 = 390625."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 1250 cm³ is cut by planes parallel to its base into 5 pieces of equal height. What is the volume of the 3rd piece from the top?",
+  "options": [
+   "190 cm³",
+   "250 cm³",
+   "270 cm³",
+   "90 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 3 is (3³ − 2³)/5³ of the whole = 190 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (−6, 6) in the line 2x − y + 23 = 0?",
+  "options": [
+   "(−10, 8)",
+   "(−8, 7)",
+   "(6, −6)",
+   "(−2, 4)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (−10, 8)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 150 members, 136 enjoy yoga, 91 enjoy music, 112 enjoy cooking and 136 enjoy painting. What is the smallest possible number who enjoy all 4 activities?",
+  "options": [
+   "25",
+   "59",
+   "118",
+   "175"
+  ],
+  "why": "At most 14 + 59 + 38 + 14 = 125 people miss something, so at least 150 − 125 = 25 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 2 red and 5 white balls. Bag II has 6 red and 7 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag II?",
+  "options": [
+   "21/34",
+   "6/13",
+   "34/91",
+   "13/34"
+  ],
+  "why": "Red has chance 2/7 from Bag I and 6/13 from Bag II. The share of Bag II is 21/34."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 35. What is the largest possible value of x²y³?",
+  "options": [
+   "1815156",
+   "16807",
+   "1799512",
+   "1800000"
+  ],
+  "why": "The product peaks when x : y = 2 : 3, that is x = 14, y = 21. Value = 1815156."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 5|x − 2| + 5|y + 5| = 10?",
+  "options": [
+   "8 square units",
+   "4 square units",
+   "2 square units",
+   "100 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 2 and 2. Area = 2 × 2 × 2 = 8."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 250 residents reads at least one of three magazines. 101 read the first, 111 the second, 94 the third, and 23 read all three. How many read exactly two?",
+  "options": [
+   "10",
+   "56",
+   "33",
+   "9"
+  ],
+  "why": "101 + 111 + 94 = 306 counts two-magazine readers twice and three-magazine readers thrice: 250 + x + 2×23 = 306, so x = 10."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 14^k divides 157!?",
+  "options": [
+   "25",
+   "152",
+   "24",
+   "11"
+  ],
+  "why": "14 = 2^1 × 7^1. Count each prime in 157! with Legendre's formula; the scarcest allows k = 25."
+ },
+ {
+  "t": "digit_count",
+  "stem": "Given log₁₀ 15 ≈ 1.17609, how many digits does 15^60 have?",
+  "options": [
+   "71",
+   "70",
+   "35",
+   "72"
+  ],
+  "why": "60 × 1.17609 = 70.565. The number of digits is the whole part plus 1, which is 71."
+ },
+ {
+  "t": "word_rank",
+  "stem": "All distinct arrangements of the letters of GARDEN are listed in dictionary order. At what position does GARDEN itself appear?",
+  "options": [
+   "379",
+   "403",
+   "342",
+   "380"
+  ],
+  "why": "Count the arrangements starting with an earlier letter at each position: 378 come before it, so its position is 379."
+ },
+ {
+  "t": "common_root",
+  "stem": "The equations x² − 10x + 16 = 0 and x² − 12x + 32 = 0 have exactly one root in common. What is the sum of the two roots that are not common?",
+  "options": [
+   "6",
+   "8",
+   "14",
+   "22"
+  ],
+  "why": "Subtracting the equations gives the common root 8. The other roots are 2 and 4, with sum 6."
+ },
+ {
+  "t": "rational_ineq",
+  "stem": "How many integers x with −10 ≤ x ≤ 30 satisfy (x − 13)(x + 7) / (x − 4) ≤ 0?",
+  "options": [
+   "13",
+   "12",
+   "15",
+   "14"
+  ],
+  "why": "The sign changes at −7, 4 and 13; x = 4 is excluded. Testing each interval gives 13 integers."
+ },
+ {
+  "t": "revenue_max",
+  "stem": "A class sells 120 passes at ₹240 each. Every ₹10 rise in price loses 4 buyers. What price per pass gives the highest revenue?",
+  "options": [
+   "₹270",
+   "₹300",
+   "₹240",
+   "₹280"
+  ],
+  "why": "Revenue = (240 + 10k)(120 − 4k), which peaks at k = 3. The price is ₹270."
+ },
+ {
+  "t": "reciprocal_pairs",
+  "stem": "How many ordered pairs (x, y) of positive integers satisfy 1/x + 1/y = 1/36?",
+  "options": [
+   "25",
+   "24",
+   "13",
+   "9"
+  ],
+  "why": "It rearranges to (x − 36)(y − 36) = 1296. 1296 has 25 divisors, giving 25 ordered pairs."
+ },
+ {
+  "t": "race",
+  "stem": "In a 1200 m race, Asha beats Meera by 60 m. In another 1200 m race, Meera beats Tara by 140 m. By how many metres will Asha beat Tara over 1200 m, if everyone keeps the same speed?",
+  "options": [
+   "193 m",
+   "200 m",
+   "198 m",
+   "188 m"
+  ],
+  "why": "When Asha runs 1200, Meera runs 1140 and Tara runs 1140 × 1060/1200 = 1007. The gap is 193 m."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Farah is 100% more efficient than Imran. Working together they finish a project in 10 days. How many days would Farah take alone?",
+  "options": [
+   "15 days",
+   "30 days",
+   "20 days",
+   "25 days"
+  ],
+  "why": "Rates are 2 : 1. Total work = 3 × 10 units. Farah needs that ÷ 2 = 15 days."
+ },
+ {
+  "t": "negative_sum",
+  "stem": "An arithmetic progression is 43, 40, 37, … . What is the smallest number of terms whose sum is negative?",
+  "options": [
+   "30",
+   "16",
+   "29",
+   "15"
+  ],
+  "why": "Sum = n(2×43 − (n−1)×3)/2 < 0 needs n > 89/3, so n = 30."
+ },
+ {
+  "t": "free_items",
+  "stem": "A seller marks goods 50% above cost, offers a 10% discount and also gives 1 item free with every 11 bought. What is the profit percentage on such a sale?",
+  "options": [
+   "23.75%",
+   "35%",
+   "95/3%",
+   "28.75%"
+  ],
+  "why": "12 items cost 1200 and fetch 11 × 135. Profit = 23.75%."
+ },
+ {
+  "t": "sphere_in_cone",
+  "stem": "What is the radius of the largest sphere that fits inside a right circular cone of base radius 36 cm and height 15 cm?",
+  "options": [
+   "7.2 cm",
+   "18 cm",
+   "5 cm",
+   "180/13 cm"
+  ],
+  "why": "The slant height is 39. In the cross-section, inradius = r×h/(r + slant) = 36×15/75 = 7.2 cm."
+ },
+ {
+  "t": "escalator",
+  "stem": "On an upward moving escalator, Dev walks up at 1 step per second and gets to the top after taking 44 steps. Tara walks up at 3 steps per second and takes 66 steps. How many steps does the escalator show when it is still?",
+  "options": [
+   "88 steps",
+   "98 steps",
+   "110 steps",
+   "78 steps"
+  ],
+  "why": "Times are 44 s and 22 s. N = 44 + 44e = 66 + 22e gives e = 1 and N = 88."
+ },
+ {
+  "t": "triple_replace",
+  "stem": "A 190 litre cask is full of syrup. 19 litres are drawn out and replaced with water. This is done three times in all. What is the final ratio of syrup to water?",
+  "options": [
+   "729:271",
+   "81:19",
+   "729:1000",
+   "271:729"
+  ],
+  "why": "Syrup left = (0.9)³ = 729/1000 of the cask, so syrup : water = 729:271."
+ },
+ {
+  "t": "chain_sale",
+  "stem": "A sells a bicycle to B at 10% profit. B sells it to C at 15% loss. C pays ₹2057. What did it cost A?",
+  "options": [
+   "₹2200",
+   "₹2100",
+   "₹2300",
+   "₹2400"
+  ],
+  "why": "Cost × 1.1 × 0.85 = 2057, so cost = ₹2200."
+ },
+ {
+  "t": "find_base",
+  "stem": "In which number base does the numeral 440 have the value 168 in base ten?",
+  "options": [
+   "6",
+   "5",
+   "8",
+   "7"
+  ],
+  "why": "Solve 4b² + 4b = 168; b = 6 works."
+ },
+ {
+  "t": "grid_paths",
+  "stem": "A robot moves from (0, 0) to (4, 3), taking unit steps only right or up. How many of its possible paths pass through the point (2, 2)?",
+  "options": [
+   "18",
+   "35",
+   "17",
+   "9"
+  ],
+  "why": "Paths through the point = C(4,2) × C(3,2) = 18."
+ },
+ {
+  "t": "staggered_exit",
+  "stem": "A, B and C can each finish a job alone in 45, 18 and 36 days. All three start together. A leaves after 5 days, and B leaves 5 days before the job is finished. C works throughout. How many days does the job take?",
+  "options": [
+   "14 days",
+   "9 days",
+   "22 days",
+   "19 days"
+  ],
+  "why": "If it takes T days: 5/45 + (T − 5)/18 + T/36 = 1, so T = 14."
+ },
+ {
+  "t": "sweets",
+  "stem": "In how many ways can 24 identical toffees be shared among 5 children so that each child gets at least 1?",
+  "options": [
+   "8855",
+   "42504",
+   "3060",
+   "20475"
+  ],
+  "why": "Give each child 1 first, then share the remaining 19 freely: C(23, 4) = 8855."
+ },
+ {
+  "t": "passing_walkers",
+  "stem": "A train passes a person walking at 6 km/h in the same direction in 35 seconds, and a person walking at 3 km/h in the opposite direction in 28 seconds. How long is the train?",
+  "options": [
+   "350 m",
+   "980/3 m",
+   "330 m",
+   "370 m"
+  ],
+  "why": "(V − 6) × 35 = (V + 3) × 28 gives V = 42 km/h. Length = 36 × 5/18 × 35 = 350 m."
+ },
+ {
+  "t": "agp",
+  "stem": "Find the sum 1 + 2×2 + 3×2² + … to 8 terms, where the multipliers rise by 1 and the powers of 2 rise by one each term.",
+  "options": [
+   "1793",
+   "2047",
+   "769",
+   "2049"
+  ],
+  "why": "Multiply the sum by 2, subtract, and add the geometric series that remains: S = 1793."
+ },
+ {
+  "t": "parallel_chords",
+  "stem": "In a circle of radius 75 cm, two parallel chords of lengths 144 cm and 90 cm lie on the same side of the centre. What is the distance between them?",
+  "options": [
+   "39 cm",
+   "81 cm",
+   "21 cm",
+   "60 cm"
+  ],
+  "why": "Distances from the centre are √(75² − 72²) = 21 and √(75² − 45²) = 60. Subtract them: 39 cm."
+ },
+ {
+  "t": "coprime_count",
+  "stem": "How many integers from 1 to 780 are divisible by none of 3, 5 and 7?",
+  "options": [
+   "357",
+   "364",
+   "359",
+   "423"
+  ],
+  "why": "By inclusion–exclusion, 423 numbers are divisible by at least one of them, leaving 357."
+ },
+ {
+  "t": "telescoping",
+  "stem": "What is the value of 1/(3×8) + 1/(8×13) + … + 1/(128×133)?",
+  "options": [
+   "26/399",
+   "25/384",
+   "1/15",
+   "26/133"
+  ],
+  "why": "Each term is (1/5) times a difference of reciprocals, so the sum is (1/5)(1/3 − 1/133) = 26/399."
+ },
+ {
+  "t": "two_vessels",
+  "stem": "Vessel P has milk and water in the ratio 1:2, and vessel Q in the ratio 2:3. In what ratio must liquid from P and Q be mixed to get milk and water in the ratio 11:19?",
+  "options": [
+   "1:1",
+   "1:2",
+   "4:3",
+   "2:5"
+  ],
+  "why": "Milk fractions are 1/3, 0.4 and 11/30. Alligation: |0.4 − 11/30| : |11/30 − 1/3| = 1:1."
+ },
+ {
+  "t": "multiply_years",
+  "stem": "At compound interest, a sum doubles in 5 years. At the same rate, in how many years will it become 4 times the original sum?",
+  "options": [
+   "10 years",
+   "20 years",
+   "9 years",
+   "5 years"
+  ],
+  "why": "4 = 2^2, so it needs 2 periods of 5 years: 10 years."
+ },
+ {
+  "t": "after_meeting",
+  "stem": "Two cars start at the same time from towns P and Q and drive towards each other. After they cross, the car from P takes 25 hours to reach Q and the car from Q takes 36 hours to reach P. If the car from Q drives at 90 km/h, what is the speed of the car from P?",
+  "options": [
+   "108 km/h",
+   "118 km/h",
+   "129.6 km/h",
+   "75 km/h"
+  ],
+  "why": "Speed ratio = √(time of other ÷ own time) = √(36/25) = 6/5. So the speed is 90 × 6/5 = 108 km/h."
+ },
+ {
+  "t": "exp_function",
+  "stem": "A function satisfies f(x + y) = f(x) × f(y) for all x and y, and f(1) = 3. What is f(1) + f(2) + … + f(8)?",
+  "options": [
+   "9840",
+   "9837",
+   "108",
+   "9841"
+  ],
+  "why": "f(k) = 3^k, a geometric series: 3(3^8 − 1)/2 = 9840."
+ },
+ {
+  "t": "factor_kinds",
+  "stem": "How many positive factors of 2^4 × 3^4 × 5^3 are even?",
+  "options": [
+   "80",
+   "48",
+   "100",
+   "84"
+  ],
+  "why": "A factor picks a power of each prime; use at least one 2. This gives 80."
+ },
+ {
+  "t": "pipes_cycle",
+  "stem": "Pipes P and Q can fill an empty tank in 10 and 24 hours. Pipe R can empty a full tank in 40 hours. Starting with an empty tank, they are opened one at a time for one hour each, in the order P, Q, R, repeating. After how many hours is the tank first full?",
+  "options": [
+   "74/3 hours",
+   "71/3 hours",
+   "77/3 hours",
+   "180/7 hours"
+  ],
+  "why": "Each 3-hour cycle adds 7/60 of the tank. Count whole cycles, then add hour by hour until full: 74/3 hours."
+ },
+ {
+  "t": "round_table",
+  "stem": "In how many ways can 6 teachers and 6 parents sit around a round table so that teachers and parents alternate? Rotations count as the same.",
+  "options": [
+   "86400",
+   "24",
+   "172800",
+   "43200"
+  ],
+  "why": "Seat the teachers in (6−1)! ways, then the parents in the 6 gaps in 6! ways: 86400."
+ },
+ {
+  "t": "common_tangent",
+  "stem": "Two circles of radii 3 cm and 7 cm have centres 26 cm apart. What is the length of a transverse common tangent?",
+  "options": [
+   "24 cm",
+   "16 cm",
+   "10 cm",
+   "26 cm"
+  ],
+  "why": "Length = √(26² − (3 + 7)²) = 24 cm."
+ },
+ {
+  "t": "circle_equation",
+  "stem": "What is the greatest distance from (−6, 12) to a point on the circle x² + y² + 12x − 6y − 19 = 0?",
+  "options": [
+   "17 units",
+   "1 unit",
+   "8 units",
+   "9 units"
+  ],
+  "why": "The centre is (−6, 3) and radius 8. The centre is 9 away, so the answer is 9 + 8 = 17."
+ },
+ {
+  "t": "min_sum",
+  "stem": "For x > 0, what is the minimum value of 8x + 18/x?",
+  "options": [
+   "24",
+   "26",
+   "12",
+   "48"
+  ],
+  "why": "By AM–GM, the sum is at least 2√(8 × 18) = 24, reached when x = 1.5."
+ },
+ {
+  "t": "reciprocal_function",
+  "stem": "For every non-zero x, f(x) + 3f(1/x) = 16x. What is f(3)?",
+  "options": [
+   "−4",
+   "48",
+   "12",
+   "52/3"
+  ],
+  "why": "Replace x by 1/x to get a second equation, then eliminate f(1/x): f(x) = 16(3/x − x)/8. At x = 3 this is −4."
+ },
+ {
+  "t": "three_dice",
+  "stem": "Three fair dice are rolled one after another. What is the probability that each number is at least as large as the one before?",
+  "options": [
+   "7/27",
+   "1/6",
+   "31/108",
+   "20/27"
+  ],
+  "why": "Each valid choice of three values can be ordered one way: 56 of 216. That is 7/27."
+ },
+ {
+  "t": "split_invest",
+  "stem": "₹75000 is lent in two parts at simple interest, one at 6% and the other at 10% a year. The total interest after 2 years is ₹10680. How much was lent at 6%?",
+  "options": [
+   "₹54000",
+   "₹56000",
+   "₹53000",
+   "₹37500"
+  ],
+  "why": "Yearly interest is ₹5340. All at 10% would give ₹7500. The gap divided by 4% is ₹54000."
+ },
+ {
+  "t": "no_real_roots",
+  "stem": "For how many integer values of k does x² + kx + 44 = 0 have no real roots?",
+  "options": [
+   "27",
+   "26",
+   "29",
+   "14"
+  ],
+  "why": "Need k² < 176, so k runs from −13 to 13: 27 values."
+ },
+ {
+  "t": "installment",
+  "stem": "A loan of ₹129090 at 10% a year, compounded yearly, is repaid in 3 equal yearly instalments, the first one a year after borrowing. What is each instalment?",
+  "options": [
+   "₹51909",
+   "₹55939",
+   "₹47333",
+   "₹54504"
+  ],
+  "why": "The present values of the instalments add to the loan: x(1/1.1 + 1/1.1^2 + 1/1.1^3) = 129090, so x = ₹51909."
+ },
+ {
+  "t": "first_to_win",
+  "stem": "Ravi and Imran take turns in that order. The first player who rolls an even number on a fair die wins. What is the probability that Imran wins?",
+  "options": [
+   "1/3",
+   "2/3",
+   "0.5",
+   "1/6"
+  ],
+  "why": "Imran's turns succeed with chance 0.25 in the first round, and each full round without a winner has chance 0.25. Sum = 1/3."
+ },
+ {
+  "t": "sum_powers_rem",
+  "stem": "What is the remainder when 4^156 + 2^71 is divided by 11?",
+  "options": [
+   "6",
+   "2",
+   "9",
+   "4"
+  ],
+  "why": "By Fermat, powers repeat every 10: use exponents 6 and 1. Remainders 4 + 2 give 6."
+ },
+ {
+  "t": "log_product",
+  "stem": "Let L be the logarithm of x to base 3. What is the product of the values of x that satisfy L² − 5L + 4 = 0?",
+  "options": [
+   "243",
+   "84",
+   "81",
+   "729"
+  ],
+  "why": "The two values of L add to 5, so the values of x multiply to 3^5 = 243."
+ },
+ {
+  "t": "cone_slices",
+  "stem": "A cone of volume 54 cm³ is cut by planes parallel to its base into 3 pieces of equal height. What is the volume of the bottom piece?",
+  "options": [
+   "38 cm³",
+   "18 cm³",
+   "14 cm³",
+   "54 cm³"
+  ],
+  "why": "Volumes of the cones from the apex go as 1 : 8 : 27…. Piece 3 is (3³ − 2³)/3³ of the whole = 38 cm³."
+ },
+ {
+  "t": "reflect",
+  "stem": "What is the reflection of the point (0, 6) in the line 3x + 4y − 74 = 0?",
+  "options": [
+   "(12, 22)",
+   "(6, 14)",
+   "(6, 0)",
+   "(−12, −10)"
+  ],
+  "why": "Move from the point towards the line along its normal, then the same distance beyond it. The image is (12, 22)."
+ },
+ {
+  "t": "min_overlap",
+  "stem": "In a club of 250 members, 228 enjoy yoga, 209 enjoy music and 208 enjoy cooking. What is the smallest possible number who enjoy all 3 activities?",
+  "options": [
+   "145",
+   "395",
+   "150",
+   "208"
+  ],
+  "why": "At most 22 + 41 + 42 = 105 people miss something, so at least 250 − 105 = 145 enjoy all."
+ },
+ {
+  "t": "bayes",
+  "stem": "Bag I has 1 red and 1 white balls. Bag II has 2 red and 7 white balls. A bag is chosen at random and one ball drawn from it is red. What is the probability it came from Bag I?",
+  "options": [
+   "9/13",
+   "1/3",
+   "0.5",
+   "13/36"
+  ],
+  "why": "Red has chance 0.5 from Bag I and 2/9 from Bag II. The share of Bag I is 9/13."
+ },
+ {
+  "t": "weighted_max",
+  "stem": "x and y are positive real numbers with x + y = 25. What is the largest possible value of xy⁴?",
+  "options": [
+   "800000",
+   "777924",
+   "3125",
+   "781926"
+  ],
+  "why": "The product peaks when x : y = 1 : 4, that is x = 5, y = 20. Value = 800000."
+ },
+ {
+  "t": "diamond_area",
+  "stem": "What is the area of the region enclosed by 4|x − 3| + 3|y| = 48?",
+  "options": [
+   "384 square units",
+   "192 square units",
+   "768 square units",
+   "2304 square units"
+  ],
+  "why": "It is a rhombus with half-diagonals 12 and 16. Area = 2 × 12 × 16 = 384."
+ },
+ {
+  "t": "max_exact_two",
+  "stem": "Each of 150 residents reads at least one of three magazines. 55 read the first, 67 the second, 89 the third, and 9 read all three. How many read exactly two?",
+  "options": [
+   "43",
+   "34",
+   "52",
+   "61"
+  ],
+  "why": "55 + 67 + 89 = 211 counts two-magazine readers twice and three-magazine readers thrice: 150 + x + 2×9 = 211, so x = 43."
+ },
+ {
+  "t": "factorial_power",
+  "stem": "What is the largest integer k such that 24^k divides 190!?",
+  "options": [
+   "61",
+   "60",
+   "62",
+   "93"
+  ],
+  "why": "24 = 2^3 × 3^1. Count each prime in 190! with Legendre's formula; the scarcest allows k = 61."
+ }
+]

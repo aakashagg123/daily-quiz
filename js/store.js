@@ -1,4 +1,4 @@
-import { initialState, isValidState } from "./engine.js";
+import { initialState, isValidState, migrate } from "./engine.js";
 
 const KEY = "little-leaves";
 
@@ -7,7 +7,7 @@ export function load() {
   try {
     raw = localStorage.getItem(KEY);
     if (raw === null) return { state: initialState(), problem: null };
-    const state = JSON.parse(raw);
+    const state = migrate(JSON.parse(raw));
     if (isValidState(state)) return { state, problem: null };
   } catch { /* storage blocked or text damaged */ }
   try { if (raw !== null) localStorage.setItem(`${KEY}-damaged`, raw); } catch { /* ignore */ }

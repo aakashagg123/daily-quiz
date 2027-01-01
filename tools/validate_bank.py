@@ -1,39 +1,47 @@
 #!/usr/bin/env python3
-"""Check the structure of every data/level-N.json. Exit 1 on any fault."""
+"""Check the structure of the built question bank and facts. Exit 1 on any fault."""
 import json, sys
-from collections import Counter
 from pathlib import Path
 
-errors, ids, stems = [], set(), set()
-files = sorted((Path(__file__).resolve().parent.parent / "data").glob("level-*.json"))
-for f in files:
-    level = int(f.stem.split("-")[1])
-    for s in json.loads(f.read_text(encoding="utf-8")):
-        def bad(msg, sid=s["id"]):
-            errors.append(f"{sid}: {msg}")
-        if s["level"] != level:
-            bad("wrong level")
-        if s["id"] in ids:
-            bad("duplicate set id")
-        ids.add(s["id"])
-        if Counter(q["section"] for q in s["questions"]) != {"English": 2, "DILR": 2, "Maths": 2}:
-            bad("needs 2 questions per section")
-        for q in s["questions"]:
-            if q["id"] in ids:
-                bad("duplicate question id " + q["id"])
-            ids.add(q["id"])
-            if len(q["options"]) != 4 or len(set(q["options"])) != 4:
-                bad("needs 4 different options " + q["id"])
-            if q["answer"] not in range(4):
-                bad("bad answer index " + q["id"])
-            if not (q["stem"].strip() and q["why"].strip()):
-                bad("empty text " + q["id"])
-            key = (q.get("context", ""), q["stem"], tuple(sorted(q["options"])))
-            if key in stems:
-                bad("repeated question " + q["id"])
-            stems.add(key)
+DATA = Path(__file__).resolve().parent.parent / "data"
+errors, ids, total = [], set(), 0
 
-if not files:
-    errors.append("no level files")
-print("\n".join(errors) or f"OK: {len(files)} levels, {len(stems)} questions")
+for level in range(1, 6):
+    bank = json.loads((DATA / f"bank-L{level}.json").read_text(encoding="utf-8"))
+    for section in ("English", "DILR", "Maths"):
+        groups = {}
+        for q in bank[section]:
+            total += 1
+            def bad(msg, q=q):
+                errors.append(f"{q['id']}: {msg}")
+            if q["id"] in ids:
+                bad("duplicate id")
+            ids.add(q["id"])
+            if not q["id"].startswith(f"L{level}-"):
+                bad("wrong level")
+            if len(q["options"]) != 4 or len({o.strip().lower() for o in q["options"]}) != 4:
+                bad("needs 4 different options")
+            if q["answer"] not in range(4):
+                bad("bad answer index")
+            if not (q["stem"].strip() and q["why"].strip() and all(o.strip() for o in q["options"])):
+                bad("empty text")
+            if section == "DILR":
+                groups.setdefault(q["g"], []).append(q)
+        if any(len(v) != 2 or v[0]["context"] != v[1]["context"] for v in groups.values()):
+            errors.append(f"level {level}: every DILR group needs 2 questions with one context")
+        if len(bank[section]) < 200:
+            errors.append(f"level {level} {section}: only {len(bank[section])} questions")
+
+facts = json.loads((DATA / "facts.json").read_text(encoding="utf-8"))
+for f in facts:
+    if not all(str(f.get(k, "")).strip() for k in ("id", "category", "title", "fact", "more")):
+        errors.append(f"fact {f.get('id')}: empty field")
+    if not f["source"]["url"].startswith("https://"):
+        errors.append(f"fact {f['id']}: source needs https")
+if len({f["id"] for f in facts}) != len(facts):
+    errors.append("duplicate fact id")
+if total < 5000:
+    errors.append(f"only {total} questions")
+
+print("\n".join(errors[:40]) or f"OK: {total} questions, {len(facts)} facts")
 sys.exit(1 if errors else 0)

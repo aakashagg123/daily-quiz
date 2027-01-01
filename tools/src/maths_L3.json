@@ -1,0 +1,4567 @@
+[
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 7x + 12 = 0, what is p³ + q³?",
+  "options": [
+   "91",
+   "103",
+   "343",
+   "259"
+  ],
+  "why": "p³ + q³ = (p + q)³ − 3pq(p + q) = 343 − 252 = 91."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive even factors does 822 have?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "why": "822 = 2 × 3 × 137. Of its 8 factors, 4 are odd, leaving 4 even ones."
+ },
+ {
+  "t": "factors",
+  "stem": "In how many ways can 780 tiles be set out as a rectangle, counting length × width and width × length separately?",
+  "options": [
+   "24",
+   "26",
+   "23",
+   "22"
+  ],
+  "why": "780 = 2² × 3 × 5 × 13. Add one to each exponent and multiply: 3 × 2 × 2 × 2 = 24."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should lentils costing ₹35/kg and ₹55/kg be mixed, in that order, so that the mixture is worth ₹43/kg?",
+  "options": [
+   "3:2",
+   "2:3",
+   "3:5",
+   "3:4"
+  ],
+  "why": "The ratio is (55 − 43) : (43 − 35) = 12 : 8, which is 3:2."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 10^77 is divided by 7?",
+  "options": [
+   "5",
+   "1",
+   "6",
+   "3"
+  ],
+  "why": "The remainders repeat every 6 powers. 77 leaves 5 on division by 6, so the remainder is 5."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of CANDLE are there in which all the vowels stay next to each other?",
+  "options": [
+   "240",
+   "120",
+   "480",
+   "720"
+  ],
+  "why": "Treat the vowels as one block: that gives 240 arrangements with them together."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 7 that divides 79!? Give the exponent.",
+  "options": [
+   "12",
+   "14",
+   "11",
+   "13"
+  ],
+  "why": "Add the quotients of 79 by successive powers of 7: 11 + 1 = 12."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 7 green and 4 red beads. Two are drawn together at random. What is the probability that at least one is green?",
+  "options": [
+   "49/55",
+   "48/55",
+   "10/11",
+   "6/55"
+  ],
+  "why": "There are 55 equally likely pairs and 49 of them fit. The probability is 49/55."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 33 people read Hindi, 43 read English and 47 read Tamil. 18 read both Hindi and English, 22 both English and Tamil, 16 both Tamil and Hindi, and 11 all three. How many have exactly one of the three?",
+  "options": [
+   "44",
+   "67",
+   "33",
+   "78"
+  ],
+  "why": "At least one is 78. Exactly two are 7 + 11 + 5, and all three are 11. So exactly one is 44."
+ },
+ {
+  "t": "two_sets",
+  "stem": "Of 106 people surveyed, 49 enjoy chess, 56 enjoy carrom and 12 enjoy both. How many enjoy exactly one of the two?",
+  "options": [
+   "81",
+   "93",
+   "37",
+   "94"
+  ],
+  "why": "Only chess: 49 − 12 = 37. Only carrom: 56 − 12 = 44. Together that is 81."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 21 km/h in still water and the river flows at 3 km/h. How long does it take to go 144 km downstream and come back?",
+  "options": [
+   "14 hours",
+   "15 hours",
+   "16 hours",
+   "12 hours"
+  ],
+  "why": "Downstream takes 6 hours and upstream takes 8 hours, a total of 14 hours."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The radius of a circle increases by 20%. By what percent does its area increase?",
+  "options": [
+   "44%",
+   "34%",
+   "54%",
+   "20%"
+  ],
+  "why": "Area depends on the square of the length: (1.2)² = 1.44, a change of 44%."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A fruit seller marks the price 12% above cost but gives only 640 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "75%",
+   "36%",
+   "70%",
+   "48%"
+  ],
+  "why": "The buyer pays for 1000 g with a 12% markup but gets 640 g. The profit is (1120 − 640) ÷ 640 × 100 = 75%."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 23^130 + 24^65?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "9"
+  ],
+  "why": "From the repeating cycles, 23^130 ends in 9 and 24^65 ends in 4. So the result ends in 3."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word MOTHER be arranged?",
+  "options": [
+   "720",
+   "360",
+   "732",
+   "1440"
+  ],
+  "why": "There are 6! = 720 orders as all letters differ."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "A store offers successive discounts of 50% and 20%. What single discount is equal to this?",
+  "options": [
+   "60%",
+   "65%",
+   "62%",
+   "58%"
+  ],
+  "why": "The price left is 0.5 × 0.8 = 0.4 of the original. So the discount is 60%."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 49 km/h passes a cyclist riding at 5 km/h in the opposite direction in 11 seconds. What is the length of the train?",
+  "options": [
+   "165 m",
+   "195 m",
+   "135 m",
+   "185 m"
+  ],
+  "why": "The relative speed is 49 + 5 = 54 km/h = 15 m/s. Length = 15 × 11 = 165 m."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Dev starts a business with ₹6000. After 8 months Nisha joins with ₹20000. At the end of a year the profit is ₹28500, shared by money × time. What is Nisha's share?",
+  "options": [
+   "₹15000",
+   "₹13500",
+   "₹16500",
+   "₹10500"
+  ],
+  "why": "The ratio is 6000 × 12 : 20000 × 4 = 9:10. Nisha gets 10/19 of ₹28500 = ₹15000."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 2x + 7y = 74?",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "4"
+  ],
+  "why": "x goes up in steps of 7, starting at 2 and ending at 30. That gives 5 pairs."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹10000 at 15% a year for 2 years?",
+  "options": [
+   "₹225",
+   "₹345",
+   "₹450",
+   "₹192"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 10000 × (15/100)² = ₹225."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 51 m, 75 m and 78 m. What is its area?",
+  "options": [
+   "1836 m²",
+   "1854 m²",
+   "3672 m²",
+   "1818 m²"
+  ],
+  "why": "By Heron's formula with s = 102, area = √(102 × 51 × 27 × 24) = 1836 m²."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "12 litres of a sugar syrup with 40% sugar are mixed with 8 litres of one with 70% sugar. What is the percentage of sugar in the mixture?",
+  "options": [
+   "52%",
+   "50%",
+   "55%",
+   "54%"
+  ],
+  "why": "The sugar is 4.8 + 5.6 = 10.4 litres in 20 litres, which is 52%."
+ },
+ {
+  "t": "chord",
+  "stem": "A chord of length 48 cm is drawn in a circle of radius 26 cm. How far is the chord from the centre?",
+  "options": [
+   "10 cm",
+   "2 cm",
+   "12 cm",
+   "11 cm"
+  ],
+  "why": "The perpendicular from the centre halves the chord. Distance = √(26² − 24²) = 10 cm."
+ },
+ {
+  "t": "round_trip",
+  "stem": "A cab covers a distance of 210 km at 30 km/h and the same distance back at 70 km/h. What is its average speed overall?",
+  "options": [
+   "42 km/h",
+   "47 km/h",
+   "50 km/h",
+   "39 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 30 × 70 ÷ (30 + 70) = 42 km/h."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 2, 3, 4, 5, 7, 9 without repetition, how many 3-digit numbers that are odd can be formed?",
+  "options": [
+   "80",
+   "20",
+   "160",
+   "120"
+  ],
+  "why": "The last digit has 4 odd choices. The other places can be filled in 20 ways."
+ },
+ {
+  "t": "zeros",
+  "stem": "The product 1 × 2 × 3 × … × 197 ends in how many zeros?",
+  "options": [
+   "47",
+   "49",
+   "46",
+   "19"
+  ],
+  "why": "Count the factors of 5: 39 + 7 + 1 = 47."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 10 km/h, 12 km/h and 15 km/h. What is the average speed for the journey?",
+  "options": [
+   "12 km/h",
+   "17 km/h",
+   "14 km/h",
+   "10 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/10 + 1/12 + 1/15) = 12 km/h."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "A message chain starts with 8 notes on day 1, and each day's count is 3 times the previous day's. How many notes are sent in the first 7 days?",
+  "options": [
+   "8744",
+   "8752",
+   "5832",
+   "8736"
+  ],
+  "why": "Sum = 8 × (3^7 − 1) ÷ (3 − 1) = 8744."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₃(9) + log₃(81)?",
+  "options": [
+   "6",
+   "2",
+   "5",
+   "8"
+  ],
+  "why": "log₃(9) = 2 and log₃(81) = 4, so the value is 6."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "5 cushions and 6 towels cost ₹337, while 3 cushions and 6 towels cost ₹303. What is the price of one towel?",
+  "options": [
+   "₹42",
+   "₹47",
+   "₹40",
+   "₹59"
+  ],
+  "why": "Solving the two equations together gives ₹17 for one cushion and ₹42 for one towel."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid metal sphere of radius 6 cm is melted and recast into small solid spheres of radius 2 cm. How many are made, with no waste?",
+  "options": [
+   "27",
+   "33",
+   "9",
+   "81"
+  ],
+  "why": "Volume grows with the cube of the radius: (6/2)³ = 27."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 5 is 42 and term number 27 is 196. What is term number 46?",
+  "options": [
+   "329",
+   "336",
+   "322",
+   "483"
+  ],
+  "why": "The common difference is (196 − 42) ÷ 22 = 7. Term 46 = 196 + 19 × 7 = 329."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 2.5 m stick casts a 2 m shadow and a nearby tree casts a 12 m shadow. How tall is the tree?",
+  "options": [
+   "15 m",
+   "12 m",
+   "17 m",
+   "13 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 2.5/2 = H/12, so H = 15 m."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Ira can finish a job alone in 21 days and Zoya in 42 days. They work together for 10 days, then Ira leaves. How many more days does Zoya need to finish?",
+  "options": [
+   "12 days",
+   "22 days",
+   "32 days",
+   "10 days"
+  ],
+  "why": "Together they complete 5/7 of the job. Zoya does the remaining 2/7 in 12 days."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Manoj works twice as fast as Ananya. Working together they finish a job in 12 days. How many days would Ananya take alone?",
+  "options": [
+   "36 days",
+   "24 days",
+   "34 days",
+   "48 days"
+  ],
+  "why": "Their daily work is in the ratio 2:1. So Ananya alone needs 12 × (2 + 1) = 36 days."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Priya can do a job in 18 days and Ira in 54 days. Priya works alone for 12 days, after which Ira joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "16.5 days",
+   "25.5 days",
+   "13.5 days",
+   "18.5 days"
+  ],
+  "why": "After 12 days, 1/3 of the job remains. Together they need 4.5 days, so the total is 16.5 days."
+ },
+ {
+  "t": "replace",
+  "stem": "A cask holds 100 litres of pure syrup. 10 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "81 litres",
+   "83 litres",
+   "80 litres",
+   "90 litres"
+  ],
+  "why": "Each round keeps 0.9 of the original. 100 × (0.9)² = 81 litres."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Aligarh for Nashik, 580 km away, at 80 km/h. 1 hour later a car leaves Nashik for Aligarh at 45 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "5 hours",
+   "7 hours",
+   "4 hours",
+   "6 hours"
+  ],
+  "why": "The bus covers 80 km first. The remaining 500 km closes at 125 km/h in 4 hours, so they meet 5 hours after the bus starts."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Tara solves a puzzle with probability 4/5 and Ananya with probability 1/3, independently. What is the probability that neither of them solves it?",
+  "options": [
+   "2/15",
+   "7/15",
+   "17/30",
+   "4/15"
+  ],
+  "why": "1/5 × 2/3 = 2/15."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "What is the sum of the first 25 terms of the series 3 + 9 + 15 + …?",
+  "options": [
+   "1875",
+   "2025",
+   "1728",
+   "1900"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 25/2 × 150 = 1875."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Harish alone takes 15 days for a job and Ira alone takes 30 days. They work on alternate days, one at a time, with Harish starting. In how many days is the job finished?",
+  "options": [
+   "20 days",
+   "19 days",
+   "21 days",
+   "23 days"
+  ],
+  "why": "Every two days they finish 0.1 of the job. Continuing with Harish then Ira, it ends after 20 days."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two carpets are sold for ₹1500 each, one at a 25% profit and the other at a 25% loss. What is the overall loss percent?",
+  "options": [
+   "6.25%",
+   "5%",
+   "7.25%",
+   "12.5%"
+  ],
+  "why": "The costs are ₹1200 and ₹2000, a total of ₹3200, against sales of ₹3000. The loss is 6.25%."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 76 km downstream in 4 hours and 75 km upstream in 5 hours. What is the speed of the current?",
+  "options": [
+   "2 km/h",
+   "4 km/h",
+   "17 km/h",
+   "1 km/h"
+  ],
+  "why": "The downstream speed is 19 km/h and the upstream speed is 15 km/h. Half their difference is 2 km/h."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 2x + 3y = 43?",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "10"
+  ],
+  "why": "x goes up in steps of 3, starting at 2 and ending at 20. That gives 7 pairs."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 66 km downstream in 3 hours and 54 km upstream in 3 hours. What is the boat's speed in still water?",
+  "options": [
+   "20 km/h",
+   "21 km/h",
+   "19 km/h",
+   "22 km/h"
+  ],
+  "why": "The downstream speed is 22 km/h and the upstream speed is 18 km/h. Half their sum is 20 km/h."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 9 red and 5 green tokens. Two are drawn together at random. What is the probability that the two are of the same colour?",
+  "options": [
+   "46/91",
+   "9/14",
+   "47/91",
+   "45/91"
+  ],
+  "why": "There are 91 equally likely pairs and 46 of them fit. The probability is 46/91."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₃(729) + log₃(3)?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "9"
+  ],
+  "why": "log₃(729) = 6 and log₃(3) = 1, so the value is 7."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two paintings are sold for ₹5250 each, one at a 50% profit and the other at a 50% loss. What is the overall loss percent?",
+  "options": [
+   "25%",
+   "50%",
+   "26%",
+   "10%"
+  ],
+  "why": "The costs are ₹3500 and ₹10500, a total of ₹14000, against sales of ₹10500. The loss is 25%."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Meera solves a puzzle with probability 3/5 and Asha with probability 3/4, independently. What is the probability that neither of them solves it?",
+  "options": [
+   "1/10",
+   "1/20",
+   "9/20",
+   "3/20"
+  ],
+  "why": "2/5 × 1/4 = 1/10."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Ravi works four times as fast as Nisha. Working together they finish a job in 8 days. How many days would Nisha take alone?",
+  "options": [
+   "40 days",
+   "16 days",
+   "10 days",
+   "32 days"
+  ],
+  "why": "Their daily work is in the ratio 4:1. So Nisha alone needs 8 × (4 + 1) = 40 days."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 27^58 + 82^26?",
+  "options": [
+   "3",
+   "9",
+   "4",
+   "1"
+  ],
+  "why": "From the repeating cycles, 27^58 ends in 9 and 82^26 ends in 4. So the result ends in 3."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of SANDAL are there in which all the vowels stay next to each other?",
+  "options": [
+   "120",
+   "240",
+   "360",
+   "60"
+  ],
+  "why": "Treat the vowels as one block: that gives 120 arrangements with them together."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "4 litres of a lemon concentrate with 15% lemon juice are mixed with 6 litres of one with 25% lemon juice. What is the percentage of lemon juice in the mixture?",
+  "options": [
+   "21%",
+   "20%",
+   "19%",
+   "23%"
+  ],
+  "why": "The lemon juice is 0.6 + 1.5 = 2.1 litres in 10 litres, which is 21%."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word KITTEN be arranged?",
+  "options": [
+   "360",
+   "180",
+   "372",
+   "120"
+  ],
+  "why": "There are 6! = 720 orders, divided by 2! for repeated letters, giving 360."
+ },
+ {
+  "t": "replace",
+  "stem": "A cask holds 100 litres of pure juice. 20 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "64 litres",
+   "80 litres",
+   "48 litres",
+   "62 litres"
+  ],
+  "why": "Each round keeps 0.8 of the original. 100 × (0.8)² = 64 litres."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 30 m, 30 m and 36 m. What is its area?",
+  "options": [
+   "432 m²",
+   "864 m²",
+   "450 m²",
+   "414 m²"
+  ],
+  "why": "By Heron's formula with s = 48, area = √(48 × 18 × 18 × 12) = 432 m²."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Arjun starts a business with ₹10000. After 8 months Dev joins with ₹11000. At the end of a year the profit is ₹57400, shared by money × time. What is Dev's share?",
+  "options": [
+   "₹15400",
+   "₹14000",
+   "₹16800",
+   "₹42000"
+  ],
+  "why": "The ratio is 10000 × 12 : 11000 × 4 = 30:11. Dev gets 11/41 of ₹57400 = ₹15400."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 2, 4, 5, 6, 7, 8, 9 without repetition, how many 3-digit numbers that are divisible by 5 can be formed?",
+  "options": [
+   "30",
+   "49",
+   "60",
+   "36"
+  ],
+  "why": "The last digit must be 5. The other places can be filled in 30 ways."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 18 people read Hindi, 35 read English and 26 read Tamil. 6 read both Hindi and English, 13 both English and Tamil, 7 both Tamil and Hindi, and 3 all three. How many have exactly one of the three?",
+  "options": [
+   "36",
+   "39",
+   "53",
+   "56"
+  ],
+  "why": "At least one is 56. Exactly two are 3 + 10 + 4, and all three are 3. So exactly one is 36."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A grocer marks the price 8% above cost but gives only 500 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "116%",
+   "58%",
+   "121%",
+   "50%"
+  ],
+  "why": "The buyer pays for 1000 g with an 8% markup but gets 500 g. The profit is (1080 − 500) ÷ 500 × 100 = 116%."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "Priya saves ₹7 in the first week and ₹8 more each week than the week before. What is the total saved in 20 weeks?",
+  "options": [
+   "₹1660",
+   "₹3180",
+   "₹1820",
+   "₹1501"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 20/2 × 166 = 1660."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "A message chain starts with 2 notes on day 1, and each day's count is 3 times the previous day's. How many notes are sent in the first 6 days?",
+  "options": [
+   "728",
+   "1458",
+   "730",
+   "486"
+  ],
+  "why": "Sum = 2 × (3^6 − 1) ÷ (3 − 1) = 728."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 60 km/h passes a cyclist riding at 12 km/h in the opposite direction in 24 seconds. What is the length of the train?",
+  "options": [
+   "480 m",
+   "440 m",
+   "320 m",
+   "520 m"
+  ],
+  "why": "The relative speed is 60 + 12 = 72 km/h = 20 m/s. Length = 20 × 24 = 480 m."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The side of a square increases by 60%. By what percent does its area increase?",
+  "options": [
+   "156%",
+   "166%",
+   "146%",
+   "120%"
+  ],
+  "why": "Area depends on the square of the length: (1.6)² = 2.56, a change of 156%."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid wooden cube of side 20 cm is cut into small cubes of side 2 cm. How many small cubes are there?",
+  "options": [
+   "1000",
+   "2000",
+   "1020",
+   "600"
+  ],
+  "why": "Along each edge there are 10 cubes, so there are 10³ = 1000."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹53000 at 10% a year for 2 years?",
+  "options": [
+   "₹530",
+   "₹1060",
+   "₹800",
+   "₹504"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 53000 × (10/100)² = ₹530."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Salem for Nashik, 460 km away, at 40 km/h. 1 hour later a car leaves Nashik for Salem at 65 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "5 hours",
+   "4 hours",
+   "6 hours",
+   "7 hours"
+  ],
+  "why": "The bus covers 40 km first. The remaining 420 km closes at 105 km/h in 4 hours, so they meet 5 hours after the bus starts."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 3 m stick casts a 2 m shadow and a nearby flagpole casts a 22 m shadow. How tall is the flagpole?",
+  "options": [
+   "33 m",
+   "30 m",
+   "36 m",
+   "23 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 3/2 = H/22, so H = 33 m."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Ira alone takes 12 days for a job and Vikram alone takes 18 days. They work on alternate days, one at a time, with Vikram starting. In how many days is the job finished?",
+  "options": [
+   "14.5 days",
+   "15 days",
+   "13.5 days",
+   "14.4 days"
+  ],
+  "why": "Every two days they finish 5/36 of the job. Continuing with Vikram then Ira, it ends after 14.5 days."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "6 bus tickets and 6 metro tickets cost ₹468, while 3 bus tickets and 4 metro tickets cost ₹256. What is the price of one bus ticket?",
+  "options": [
+   "₹56",
+   "₹78",
+   "₹58",
+   "₹61"
+  ],
+  "why": "Solving the two equations together gives ₹56 for one bus ticket and ₹22 for one metro ticket."
+ },
+ {
+  "t": "zeros",
+  "stem": "How many zeros are there at the end of 207!?",
+  "options": [
+   "50",
+   "52",
+   "41",
+   "20"
+  ],
+  "why": "Count the factors of 5: 41 + 8 + 1 = 50."
+ },
+ {
+  "t": "round_trip",
+  "stem": "A cab covers a distance of 90 km at 90 km/h and the same distance back at 45 km/h. What is its average speed overall?",
+  "options": [
+   "60 km/h",
+   "65 km/h",
+   "62 km/h",
+   "57 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 90 × 45 ÷ (90 + 45) = 60 km/h."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "A store offers successive discounts of 30% and 30%. What single discount is equal to this?",
+  "options": [
+   "51%",
+   "56%",
+   "53%",
+   "30%"
+  ],
+  "why": "The price left is 0.7 × 0.7 = 0.49 of the original. So the discount is 51%."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 10 km/h in still water and the river flows at 2 km/h. How long does it take to go 48 km downstream and come back?",
+  "options": [
+   "10 hours",
+   "9 hours",
+   "8 hours",
+   "12 hours"
+  ],
+  "why": "Downstream takes 4 hours and upstream takes 6 hours, a total of 10 hours."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 7x + 12 = 0, what is p² + q²?",
+  "options": [
+   "25",
+   "37",
+   "13",
+   "49"
+  ],
+  "why": "p² + q² = (p + q)² − 2pq = 49 − 24 = 25."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Manoj can finish a job alone in 18 days and Harish in 36 days. They work together for 7 days, then Manoj leaves. How many more days does Harish need to finish?",
+  "options": [
+   "15 days",
+   "13 days",
+   "29 days",
+   "22 days"
+  ],
+  "why": "Together they complete 7/12 of the job. Harish does the remaining 5/12 in 15 days."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 10^81 is divided by 13?",
+  "options": [
+   "12",
+   "11",
+   "8",
+   "2"
+  ],
+  "why": "The remainders repeat every 6 powers. 81 leaves 3 on division by 6, so the remainder is 12."
+ },
+ {
+  "t": "two_sets",
+  "stem": "In a club of 112 members, 51 take part in chess, 71 in carrom and 25 in both. How many take part in neither?",
+  "options": [
+   "15",
+   "41",
+   "17",
+   "40"
+  ],
+  "why": "At least one: 51 + 71 − 25 = 97. Neither = 112 − 97 = 15."
+ },
+ {
+  "t": "chord",
+  "stem": "A chord of length 30 cm is drawn in a circle of radius 25 cm. How far is the chord from the centre?",
+  "options": [
+   "20 cm",
+   "21 cm",
+   "10 cm",
+   "22 cm"
+  ],
+  "why": "The perpendicular from the centre halves the chord. Distance = √(25² − 15²) = 20 cm."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should wheat costing ₹35/kg and ₹65/kg be mixed, in that order, so that the mixture is worth ₹57.5/kg?",
+  "options": [
+   "1:3",
+   "1:1",
+   "2:5",
+   "3:1"
+  ],
+  "why": "The ratio is (65 − 57.5) : (57.5 − 35) = 7.5 : 22.5, which is 1:3."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 2 that divides 60!? Give the exponent.",
+  "options": [
+   "56",
+   "30",
+   "55",
+   "58"
+  ],
+  "why": "Add the quotients of 60 by successive powers of 2: 30 + 15 + 7 + 3 + 1 = 56."
+ },
+ {
+  "t": "factors",
+  "stem": "In how many ways can 658 tiles be set out as a rectangle, counting length × width and width × length separately?",
+  "options": [
+   "8",
+   "12",
+   "7",
+   "6"
+  ],
+  "why": "658 = 2 × 7 × 47. Add one to each exponent and multiply: 2 × 2 × 2 = 8."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive even factors does 1270 have?",
+  "options": [
+   "4",
+   "8",
+   "6",
+   "5"
+  ],
+  "why": "1270 = 2 × 5 × 127. Of its 8 factors, 4 are odd, leaving 4 even ones."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 16 is 76 and term number 29 is 128. What is term number 44?",
+  "options": [
+   "188",
+   "240",
+   "192",
+   "196"
+  ],
+  "why": "The common difference is (128 − 76) ÷ 13 = 4. Term 44 = 128 + 15 × 4 = 188."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 20 km/h, 30 km/h and 60 km/h. What is the average speed for the journey?",
+  "options": [
+   "30 km/h",
+   "35 km/h",
+   "28 km/h",
+   "32 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/20 + 1/30 + 1/60) = 30 km/h."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Meera can do a job in 12 days and Tara in 36 days. Meera works alone for 4 days, after which Tara joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "10 days",
+   "12 days",
+   "9 days",
+   "13 days"
+  ],
+  "why": "After 4 days, 2/3 of the job remains. Together they need 6 days, so the total is 10 days."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 9^46 is divided by 7?",
+  "options": [
+   "2",
+   "6",
+   "5",
+   "1"
+  ],
+  "why": "The remainders repeat every 3 powers. 46 leaves 1 on division by 3, so the remainder is 2."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two carpets are sold for ₹8910 each, one at a 10% profit and the other at a 10% loss. What is the overall loss in rupees?",
+  "options": [
+   "₹180",
+   "₹230",
+   "₹360",
+   "₹200"
+  ],
+  "why": "The costs are ₹8100 and ₹9900, a total of ₹18000. The sales are ₹17820, so the loss is ₹180."
+ },
+ {
+  "t": "chord",
+  "stem": "A circle has radius 25 cm. How long is a chord that lies 20 cm from the centre?",
+  "options": [
+   "30 cm",
+   "15 cm",
+   "40 cm",
+   "32 cm"
+  ],
+  "why": "Half the chord is √(25² − 20²) = 15 cm, so the chord is 30 cm."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 1.5 m stick casts a 4 m shadow and a nearby water tank casts a 28 m shadow. How tall is the water tank?",
+  "options": [
+   "10.5 m",
+   "25.5 m",
+   "12 m",
+   "28 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 1.5/4 = H/28, so H = 10.5 m."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 12x + 32 = 0, what is p² + q²?",
+  "options": [
+   "80",
+   "48",
+   "144",
+   "112"
+  ],
+  "why": "p² + q² = (p + q)² − 2pq = 144 − 64 = 80."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "12 litres of a fruit squash with 40% fruit pulp are mixed with 6 litres of one with 10% fruit pulp. What is the percentage of fruit pulp in the mixture?",
+  "options": [
+   "30%",
+   "28%",
+   "32%",
+   "20%"
+  ],
+  "why": "The fruit pulp is 4.8.6 = 5.4 litres in 18 litres, which is 30%."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 15 km/h, 24 km/h and 40 km/h. What is the average speed for the journey?",
+  "options": [
+   "22.5 km/h",
+   "27.5 km/h",
+   "79/3 km/h",
+   "20.5 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/15 + 1/24 + 1/40) = 22.5 km/h."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The length of a rectangle is increased by 50% and its breadth is decreased by 30%. By what percent does the area increase?",
+  "options": [
+   "5%",
+   "20%",
+   "15%",
+   "3%"
+  ],
+  "why": "The area factor is 1.5 × 0.7 = 1.05, an increase of 5%."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "4 pens and 5 notebooks cost ₹313, while 6 pens and 5 notebooks cost ₹377. What is the price of one notebook?",
+  "options": [
+   "₹37",
+   "₹42",
+   "₹32",
+   "₹39"
+  ],
+  "why": "Solving the two equations together gives ₹32 for one pen and ₹37 for one notebook."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 110 km downstream in 5 hours and 120 km upstream in 6 hours. What is the boat's speed in still water?",
+  "options": [
+   "21 km/h",
+   "20 km/h",
+   "22 km/h",
+   "23 km/h"
+  ],
+  "why": "The downstream speed is 22 km/h and the upstream speed is 20 km/h. Half their sum is 21 km/h."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 13 is 96 and term number 19 is 132. What is term number 35?",
+  "options": [
+   "228",
+   "264",
+   "222",
+   "234"
+  ],
+  "why": "The common difference is (132 − 96) ÷ 6 = 6. Term 35 = 132 + 16 × 6 = 228."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 27 km/h passes a cyclist riding at 9 km/h in the opposite direction in 11 seconds. What is the length of the train?",
+  "options": [
+   "110 m",
+   "90 m",
+   "55 m",
+   "130 m"
+  ],
+  "why": "The relative speed is 27 + 9 = 36 km/h = 10 m/s. Length = 10 × 11 = 110 m."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Ira can do a job in 16 days and Meera in 48 days. Ira works alone for 14 days, after which Meera joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "15.5 days",
+   "12 days",
+   "13.5 days",
+   "26 days"
+  ],
+  "why": "After 14 days, 0.125 of the job remains. Together they need 1.5 days, so the total is 15.5 days."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Ira solves a puzzle with probability 2/5 and Leela with probability 2/3, independently. What is the probability that exactly one of them solves it?",
+  "options": [
+   "8/15",
+   "7/15",
+   "4/5",
+   "2/15"
+  ],
+  "why": "2/5 × 1/3 + 2/3 × 3/5 = 8/15."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A spice trader marks the price 5% above cost but gives only 500 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "110%",
+   "50%",
+   "55%",
+   "105%"
+  ],
+  "why": "The buyer pays for 1000 g with a 5% markup but gets 500 g. The profit is (1050 − 500) ÷ 500 × 100 = 110%."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 7 that divides 43!? Give the exponent.",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "8"
+  ],
+  "why": "43 ÷ 7 gives 6 whole multiples of 7, and 43 is below 49. So the exponent is 6."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 4x + 5y = 213?",
+  "options": [
+   "11",
+   "13",
+   "12",
+   "10"
+  ],
+  "why": "x goes up in steps of 5, starting at 2 and ending at 52. That gives 11 pairs."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should wheat costing ₹30/kg and ₹50/kg be mixed, in that order, so that the mixture is worth ₹38/kg?",
+  "options": [
+   "3:2",
+   "2:5",
+   "3:5",
+   "3:4"
+  ],
+  "why": "The ratio is (50 − 38) : (38 − 30) = 12 : 8, which is 3:2."
+ },
+ {
+  "t": "round_trip",
+  "stem": "A cab covers a distance of 630 km at 35 km/h and the same distance back at 45 km/h. What is its average speed overall?",
+  "options": [
+   "39.375 km/h",
+   "40 km/h",
+   "44.375 km/h",
+   "36.375 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 35 × 45 ÷ (35 + 45) = 39.375 km/h."
+ },
+ {
+  "t": "two_sets",
+  "stem": "In a group of 77 people, 29 like puzzles, 56 like novels and 8 like neither. How many like both?",
+  "options": [
+   "16",
+   "24",
+   "13",
+   "8"
+  ],
+  "why": "77 − 8 = 69 like at least one. Both = 29 + 56 − 69 = 16."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "A store offers successive discounts of 10% and 5%. What single discount is equal to this?",
+  "options": [
+   "14.5%",
+   "16.5%",
+   "19.5%",
+   "7.5%"
+  ],
+  "why": "The price left is 0.9 × 0.95 = 0.855 of the original. So the discount is 14.5%."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Vikram starts a business with ₹5000. After 3 months Ananya joins with ₹14000. At the end of a year the profit is ₹24800, shared by money × time. What is Ananya's share?",
+  "options": [
+   "₹16800",
+   "₹16000",
+   "₹8000",
+   "₹17600"
+  ],
+  "why": "The ratio is 5000 × 12 : 14000 × 9 = 10:21. Ananya gets 21/31 of ₹24800 = ₹16800."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 10 km/h in still water and the river flows at 2 km/h. How long does it take to go 24 km downstream and come back?",
+  "options": [
+   "5 hours",
+   "6 hours",
+   "7 hours",
+   "4 hours"
+  ],
+  "why": "Downstream takes 2 hours and upstream takes 3 hours, a total of 5 hours."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word APPLE be arranged?",
+  "options": [
+   "60",
+   "70",
+   "24",
+   "120"
+  ],
+  "why": "There are 5! = 120 orders, divided by 2! for repeated letters, giving 60."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 1, 3, 4, 5, 7 without repetition, how many 3-digit numbers that are odd can be formed?",
+  "options": [
+   "48",
+   "96",
+   "12",
+   "52"
+  ],
+  "why": "The last digit has 4 odd choices. The other places can be filled in 12 ways."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "What is the sum of the first 5 terms of the geometric series 6 + 12 + 24 + …?",
+  "options": [
+   "186",
+   "192",
+   "96",
+   "180"
+  ],
+  "why": "Sum = 6 × (2^5 − 1) ÷ (2 − 1) = 186."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 7 blue and 9 green balls. Two are drawn together at random. What is the probability that at least one is blue?",
+  "options": [
+   "7/10",
+   "17/24",
+   "7/16",
+   "3/10"
+  ],
+  "why": "There are 120 equally likely pairs and 84 of them fit. The probability is 84/120 = 7/10."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Leela alone takes 10 days for a job and Dev alone takes 40 days. They work on alternate days, one at a time, with Leela starting. In how many days is the job finished?",
+  "options": [
+   "16 days",
+   "15 days",
+   "17 days",
+   "14 days"
+  ],
+  "why": "Every two days they finish 0.125 of the job. Continuing with Leela then Dev, it ends after 16 days."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 34 people practise yoga, 24 practise walking and 35 practise swimming. 10 practise both yoga and walking, 15 both walking and swimming, 15 both swimming and yoga, and 7 all three. How many have exactly one of the three?",
+  "options": [
+   "34",
+   "27",
+   "53",
+   "60"
+  ],
+  "why": "At least one is 60. Exactly two are 3 + 8 + 8, and all three are 7. So exactly one is 34."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 12^51 + 22^140?",
+  "options": [
+   "4",
+   "2",
+   "6",
+   "7"
+  ],
+  "why": "From the repeating cycles, 12^51 ends in 8 and 22^140 ends in 6. So the result ends in 4."
+ },
+ {
+  "t": "replace",
+  "stem": "A vessel holds 60 litres of pure milk. 12 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "38.4 litres",
+   "28.8 litres",
+   "36.4 litres",
+   "36 litres"
+  ],
+  "why": "Each round keeps 0.8 of the original. 60 × (0.8)² = 38.4 litres."
+ },
+ {
+  "t": "factors",
+  "stem": "How many positive factors does 136 have?",
+  "options": [
+   "8",
+   "10",
+   "7",
+   "12"
+  ],
+  "why": "136 = 2³ × 17. Add one to each exponent and multiply: 4 × 2 = 8."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of BUTTER are there in which all the vowels stay next to each other?",
+  "options": [
+   "120",
+   "360",
+   "240",
+   "60"
+  ],
+  "why": "Treat the vowels as one block: that gives 120 arrangements with them together."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid metal sphere of radius 12 cm is melted and recast into small solid spheres of radius 1 cm. How many are made, with no waste?",
+  "options": [
+   "1728",
+   "864",
+   "5184",
+   "1740"
+  ],
+  "why": "Volume grows with the cube of the radius: (12/1)³ = 1728."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "What is the sum of the first 16 terms of the series 8 + 13 + 18 + …?",
+  "options": [
+   "728",
+   "645",
+   "744",
+   "808"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 16/2 × 91 = 728."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "At 20% a year, compound interest (compounded yearly) on a sum exceeds simple interest by ₹600 over 2 years. What is the sum?",
+  "options": [
+   "₹15000",
+   "₹16000",
+   "₹14000",
+   "₹7500"
+  ],
+  "why": "The difference is P × (20/100)² = ₹600, so P = ₹15000."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Imran can finish a job alone in 18 days and Ananya in 54 days. They work together for 8 days, then Imran leaves. How many more days does Ananya need to finish?",
+  "options": [
+   "22 days",
+   "24 days",
+   "38 days",
+   "20 days"
+  ],
+  "why": "Together they complete 16/27 of the job. Ananya does the remaining 11/27 in 22 days."
+ },
+ {
+  "t": "zeros",
+  "stem": "How many zeros are there at the end of 72!?",
+  "options": [
+   "16",
+   "17",
+   "14",
+   "7"
+  ],
+  "why": "Count the factors of 5: 14 + 2 = 16."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₅(25) + log₅(125)?",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "4"
+  ],
+  "why": "log₅(25) = 2 and log₅(125) = 3, so the value is 5."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Hubli for Udaipur, 560 km away, at 40 km/h. 2 hours later a car leaves Udaipur for Hubli at 80 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "6 hours",
+   "8 hours",
+   "7 hours",
+   "4 hours"
+  ],
+  "why": "The bus covers 80 km first. The remaining 480 km closes at 120 km/h in 4 hours, so they meet 6 hours after the bus starts."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 33 m, 39 m and 60 m. What is its area?",
+  "options": [
+   "594 m²",
+   "1188 m²",
+   "576 m²",
+   "612 m²"
+  ],
+  "why": "By Heron's formula with s = 66, area = √(66 × 33 × 27 × 6) = 594 m²."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive even factors does 826 have?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "3"
+  ],
+  "why": "826 = 2 × 7 × 59. Of its 8 factors, 4 are odd, leaving 4 even ones."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Ira works four times as fast as Vikram. Working together they finish a job in 12 days. How many days would Ira take alone?",
+  "options": [
+   "15 days",
+   "27 days",
+   "24 days",
+   "13 days"
+  ],
+  "why": "Their daily work is in the ratio 4:1. So Vikram alone needs 12 × (4 + 1) = 60 days, and Ira needs 60 ÷ 4 = 15 days."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 1, 5, 6, 8, 9 without repetition, how many 4-digit numbers that are odd can be formed?",
+  "options": [
+   "72",
+   "24",
+   "120",
+   "84"
+  ],
+  "why": "The last digit has 3 odd choices. The other places can be filled in 24 ways."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 7 that divides 148!? Give the exponent.",
+  "options": [
+   "24",
+   "25",
+   "23",
+   "26"
+  ],
+  "why": "Add the quotients of 148 by successive powers of 7: 21 + 3 = 24."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid wooden cube of side 12 cm is cut into small cubes of side 4 cm. How many small cubes are there?",
+  "options": [
+   "27",
+   "9",
+   "39",
+   "54"
+  ],
+  "why": "Along each edge there are 3 cubes, so there are 3³ = 27."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Harish alone takes 10 days for a job and Priya alone takes 15 days. They work on alternate days, one at a time, with Priya starting. In how many days is the job finished?",
+  "options": [
+   "12 days",
+   "11 days",
+   "13 days",
+   "10 days"
+  ],
+  "why": "Every two days they finish 1/6 of the job. Continuing with Priya then Harish, it ends after 12 days."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹40000 at 15% a year for 2 years?",
+  "options": [
+   "₹900",
+   "₹1800",
+   "₹1360",
+   "₹990"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 40000 × (15/100)² = ₹900."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word TEETH be arranged?",
+  "options": [
+   "30",
+   "60",
+   "24",
+   "120"
+  ],
+  "why": "There are 5! = 120 orders, divided by 2! × 2! for repeated letters, giving 30."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 34 people practise yoga, 19 practise walking and 24 practise swimming. 7 practise both yoga and walking, 10 both walking and swimming, 7 both swimming and yoga, and 5 all three. How many of these people have at least one of the three?",
+  "options": [
+   "58",
+   "77",
+   "53",
+   "63"
+  ],
+  "why": "34 + 19 + 24 − 7 − 10 − 7 + 5 = 58."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Farah can finish a job alone in 40 days and Ira in 60 days. They work together for 7 days, then Farah leaves. How many more days does Ira need to finish?",
+  "options": [
+   "42.5 days",
+   "85/3 days",
+   "46 days",
+   "44.5 days"
+  ],
+  "why": "Together they complete 7/24 of the job. Ira does the remaining 17/24 in 42.5 days."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "12 litres of a sugar syrup with 60% sugar are mixed with 6 litres of one with 15% sugar. What is the percentage of sugar in the mixture?",
+  "options": [
+   "45%",
+   "30%",
+   "43%",
+   "47%"
+  ],
+  "why": "The sugar is 7.2.9 = 8.1 litres in 18 litres, which is 45%."
+ },
+ {
+  "t": "round_trip",
+  "stem": "Asha drives to a town at 42 km/h and returns by the same road at 56 km/h. What is the average speed for the round trip?",
+  "options": [
+   "48 km/h",
+   "50 km/h",
+   "49 km/h",
+   "53 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 42 × 56 ÷ (42 + 56) = 48 km/h."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 52^136 × 23^88?",
+  "options": [
+   "6",
+   "5",
+   "9",
+   "2"
+  ],
+  "why": "From the repeating cycles, 52^136 ends in 6 and 23^88 ends in 1. So the result ends in 6."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 44 km/h passes a cyclist riding at 10 km/h in the opposite direction in 21 seconds. What is the length of the train?",
+  "options": [
+   "315 m",
+   "285 m",
+   "345 m",
+   "325 m"
+  ],
+  "why": "The relative speed is 44 + 10 = 54 km/h = 15 m/s. Length = 15 × 21 = 315 m."
+ },
+ {
+  "t": "chord",
+  "stem": "A chord of length 6 cm is drawn in a circle of radius 5 cm. How far is the chord from the centre?",
+  "options": [
+   "4 cm",
+   "5 cm",
+   "3 cm",
+   "2 cm"
+  ],
+  "why": "The perpendicular from the centre halves the chord. Distance = √(5² − 3²) = 4 cm."
+ },
+ {
+  "t": "two_sets",
+  "stem": "In a group of 76 people, 42 like chess, 41 like carrom and 9 like neither. How many like both?",
+  "options": [
+   "16",
+   "25",
+   "9",
+   "7"
+  ],
+  "why": "76 − 9 = 67 like at least one. Both = 42 + 41 − 67 = 16."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "Priya saves ₹16 in the first week and ₹7 more each week than the week before. What is the total saved in 10 weeks?",
+  "options": [
+   "₹475",
+   "₹790",
+   "₹396",
+   "₹545"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 10/2 × 95 = 475."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 2x + 3y = 51?",
+  "options": [
+   "8",
+   "9",
+   "7",
+   "10"
+  ],
+  "why": "x goes up in steps of 3, starting at 3 and ending at 24. That gives 8 pairs."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A spice trader marks the price 10% above cost but gives only 625 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "76%",
+   "81%",
+   "71%",
+   "77%"
+  ],
+  "why": "The buyer pays for 1000 g with a 10% markup but gets 625 g. The profit is (1100 − 625) ÷ 625 × 100 = 76%."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 16x + 28 = 0, what is p³ + q³?",
+  "options": [
+   "2752",
+   "2780",
+   "3648",
+   "5440"
+  ],
+  "why": "p³ + q³ = (p + q)³ − 3pq(p + q) = 4096 − 1344 = 2752."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "An item is discounted by 30%, and then a further 5% is taken off the reduced price. What is the overall discount?",
+  "options": [
+   "33.5%",
+   "35.5%",
+   "31.5%",
+   "38.5%"
+  ],
+  "why": "The price left is 0.7 × 0.95 = 0.665 of the original. So the discount is 33.5%."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Salem for Mysuru, 275 km away, at 65 km/h. 1 hour later a car leaves Mysuru for Salem at 40 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "3 hours",
+   "5 hours",
+   "4 hours",
+   "2 hours"
+  ],
+  "why": "The bus covers 65 km first. The remaining 210 km closes at 105 km/h in 2 hours, so they meet 3 hours after the bus starts."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "3 samosas and 5 cups of tea cost ₹213, while 5 samosas and 3 cups of tea cost ₹259. What is the price of one samosa?",
+  "options": [
+   "₹41",
+   "₹39",
+   "₹46",
+   "₹18"
+  ],
+  "why": "Solving the two equations together gives ₹41 for one samosa and ₹18 for one cup of tea."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The side of a square decreases by 80%. By what percent does its area decrease?",
+  "options": [
+   "96%",
+   "86%",
+   "80%",
+   "160%"
+  ],
+  "why": "Area depends on the square of the length: (0.2)² = 0.04, a change of 96%."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "What is the sum of the first 7 terms of the geometric series 5 + 15 + 45 + …?",
+  "options": [
+   "5465",
+   "10935",
+   "3645",
+   "5460"
+  ],
+  "why": "Sum = 5 × (3^7 − 1) ÷ (3 − 1) = 5465."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 156 km downstream in 6 hours and 64 km upstream in 4 hours. What is the speed of the current?",
+  "options": [
+   "5 km/h",
+   "6 km/h",
+   "4 km/h",
+   "21 km/h"
+  ],
+  "why": "The downstream speed is 26 km/h and the upstream speed is 16 km/h. Half their difference is 5 km/h."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 20 km/h in still water and the river flows at 4 km/h. How long does it take to go 48 km downstream and come back?",
+  "options": [
+   "5 hours",
+   "4 hours",
+   "7 hours",
+   "6 hours"
+  ],
+  "why": "Downstream takes 2 hours and upstream takes 3 hours, a total of 5 hours."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 3 m stick casts a 1.5 m shadow and a nearby water tank casts a 9 m shadow. How tall is the water tank?",
+  "options": [
+   "18 m",
+   "15 m",
+   "21 m",
+   "9 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 3/1.5 = H/9, so H = 18 m."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Manoj starts a business with ₹10000. After 8 months Ravi joins with ₹10000. At the end of a year the profit is ₹6400, shared by money × time. What is Ravi's share?",
+  "options": [
+   "₹1600",
+   "₹3200",
+   "₹4800",
+   "₹6400"
+  ],
+  "why": "The ratio is 10000 × 12 : 10000 × 4 = 3:1. Ravi gets 1/4 of ₹6400 = ₹1600."
+ },
+ {
+  "t": "replace",
+  "stem": "A cask holds 60 litres of pure syrup. 15 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "33.75 litres",
+   "35.75 litres",
+   "22.5 litres",
+   "31.75 litres"
+  ],
+  "why": "Each round keeps 0.75 of the original. 60 × (0.75)² = 33.75 litres."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 16 is 149 and term number 21 is 194. What is term number 29?",
+  "options": [
+   "266",
+   "275",
+   "257",
+   "311"
+  ],
+  "why": "The common difference is (194 − 149) ÷ 5 = 9. Term 29 = 194 + 8 × 9 = 266."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 2^43 is divided by 13?",
+  "options": [
+   "11",
+   "12",
+   "7",
+   "8"
+  ],
+  "why": "The remainders repeat every 12 powers. 43 leaves 7 on division by 12, so the remainder is 11."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of PLANET are there in which all the vowels stay next to each other?",
+  "options": [
+   "240",
+   "480",
+   "120",
+   "720"
+  ],
+  "why": "Treat the vowels as one block: that gives 240 arrangements with them together."
+ },
+ {
+  "t": "factors",
+  "stem": "In how many ways can 592 tiles be set out as a rectangle, counting length × width and width × length separately?",
+  "options": [
+   "10",
+   "14",
+   "9",
+   "5"
+  ],
+  "why": "592 = 2⁴ × 37. Add one to each exponent and multiply: 5 × 2 = 10."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Rohan solves a puzzle with probability 3/4 and Tara with probability 4/5, independently. What is the probability that at least one of them solves it?",
+  "options": [
+   "19/20",
+   "19/40",
+   "31/40",
+   "3/20"
+  ],
+  "why": "1 − (chance both miss) = 1 − 1/4 × 1/5 = 19/20."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive even factors does 1060 have?",
+  "options": [
+   "8",
+   "9",
+   "7",
+   "12"
+  ],
+  "why": "1060 = 2² × 5 × 53. Of its 12 factors, 4 are odd, leaving 8 even ones."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 14 m, 30 m and 40 m. What is its area?",
+  "options": [
+   "168 m²",
+   "156 m²",
+   "210 m²",
+   "180 m²"
+  ],
+  "why": "By Heron's formula with s = 42, area = √(42 × 28 × 12 × 2) = 168 m²."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two radios are sold for ₹5760 each, one at a 20% profit and the other at a 20% loss. What is the overall loss in rupees?",
+  "options": [
+   "₹480",
+   "₹1440",
+   "₹960",
+   "₹530"
+  ],
+  "why": "The costs are ₹4800 and ₹7200, a total of ₹12000. The sales are ₹11520, so the loss is ₹480."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should almonds costing ₹30/kg and ₹70/kg be mixed, in that order, so that the mixture is worth ₹62/kg?",
+  "options": [
+   "1:4",
+   "1:1",
+   "2:5",
+   "3:4"
+  ],
+  "why": "The ratio is (70 − 62) : (62 − 30) = 8 : 32, which is 1:4."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₂(16) + log₂(4)?",
+  "options": [
+   "6",
+   "2",
+   "5",
+   "7"
+  ],
+  "why": "log₂(16) = 4 and log₂(4) = 2, so the value is 6."
+ },
+ {
+  "t": "zeros",
+  "stem": "The product 1 × 2 × 3 × … × 257 ends in how many zeros?",
+  "options": [
+   "63",
+   "25",
+   "65",
+   "64"
+  ],
+  "why": "Count the factors of 5: 51 + 10 + 2 = 63."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 12 km/h, 15 km/h and 20 km/h. What is the average speed for the journey?",
+  "options": [
+   "15 km/h",
+   "20 km/h",
+   "17 km/h",
+   "13 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/12 + 1/15 + 1/20) = 15 km/h."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 8 blue and 7 yellow marbles. Two are drawn together at random. What is the probability that the two are of different colours?",
+  "options": [
+   "8/15",
+   "11/21",
+   "4/15",
+   "7/15"
+  ],
+  "why": "There are 105 equally likely pairs and 56 of them fit. The probability is 56/105 = 8/15."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Zoya can do a job in 15 days and Ananya in 30 days. Zoya works alone for 9 days, after which Ananya joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "13 days",
+   "10 days",
+   "15 days",
+   "4 days"
+  ],
+  "why": "After 9 days, 0.4 of the job remains. Together they need 4 days, so the total is 13 days."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Manoj works one and a half times as fast as Imran. Working together they finish a job in 6 days. How many days would Manoj take alone?",
+  "options": [
+   "10 days",
+   "8 days",
+   "15 days",
+   "9 days"
+  ],
+  "why": "Their daily work is in the ratio 1.5:1. So Imran alone needs 6 × (1.5 + 1) = 15 days, and Manoj needs 15 ÷ 1.5 = 10 days."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 15 km/h in still water and the river flows at 5 km/h. How long does it take to go 20 km downstream and come back?",
+  "options": [
+   "3 hours",
+   "4 hours",
+   "5 hours",
+   "2 hours"
+  ],
+  "why": "Downstream takes 1 hour and upstream takes 2 hours, a total of 3 hours."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 10 km/h, 30 km/h and 60 km/h. What is the average speed for the journey?",
+  "options": [
+   "20 km/h",
+   "22 km/h",
+   "25 km/h",
+   "18 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/10 + 1/30 + 1/60) = 20 km/h."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of CAMEL are there in which all the vowels stay next to each other?",
+  "options": [
+   "48",
+   "24",
+   "120",
+   "96"
+  ],
+  "why": "Treat the vowels as one block: that gives 48 arrangements with them together."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Harish alone takes 6 days for a job and Ravi alone takes 12 days. They work on alternate days, one at a time, with Harish starting. In how many days is the job finished?",
+  "options": [
+   "8 days",
+   "7 days",
+   "9 days",
+   "5 days"
+  ],
+  "why": "Every two days they finish 0.25 of the job. Continuing with Harish then Ravi, it ends after 8 days."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "6 litres of a fruit squash with 45% fruit pulp are mixed with 4 litres of one with 15% fruit pulp. What is the percentage of fruit pulp in the mixture?",
+  "options": [
+   "33%",
+   "30%",
+   "27%",
+   "31%"
+  ],
+  "why": "The fruit pulp is 2.7.6 = 3.3 litres in 10 litres, which is 33%."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "5 bus tickets and 4 metro tickets cost ₹390, while 4 bus tickets and 5 metro tickets cost ₹357. What is the price of one metro ticket?",
+  "options": [
+   "₹25",
+   "₹58",
+   "₹83",
+   "₹30"
+  ],
+  "why": "Solving the two equations together gives ₹58 for one bus ticket and ₹25 for one metro ticket."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "A message chain starts with 8 notes on day 1, and each day's count is 3 times the previous day's. How many notes are sent in the first 5 days?",
+  "options": [
+   "968",
+   "1944",
+   "976",
+   "960"
+  ],
+  "why": "Sum = 8 × (3^5 − 1) ÷ (3 − 1) = 968."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 33^64 × 54^149?",
+  "options": [
+   "4",
+   "6",
+   "2",
+   "3"
+  ],
+  "why": "From the repeating cycles, 33^64 ends in 1 and 54^149 ends in 4. So the result ends in 4."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "Manoj saves ₹5 in the first week and ₹4 more each week than the week before. What is the total saved in 15 weeks?",
+  "options": [
+   "₹495",
+   "₹555",
+   "₹510",
+   "₹434"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 15/2 × 66 = 495."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 6 blue and 7 white beads. Two are drawn together at random. What is the probability that the two are of the same colour?",
+  "options": [
+   "6/13",
+   "5/26",
+   "37/78",
+   "3/13"
+  ],
+  "why": "There are 78 equally likely pairs and 36 of them fit. The probability is 36/78 = 6/13."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two paintings are sold for ₹5460 each, one at a 30% profit and the other at a 30% loss. What is the overall loss percent?",
+  "options": [
+   "9%",
+   "15%",
+   "18%",
+   "10%"
+  ],
+  "why": "The costs are ₹4200 and ₹7800, a total of ₹12000, against sales of ₹10920. The loss is 9%."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Sameer works five times as fast as Meera. Working together they finish a job in 15 days. How many days would Meera take alone?",
+  "options": [
+   "90 days",
+   "75 days",
+   "30 days",
+   "88 days"
+  ],
+  "why": "Their daily work is in the ratio 5:1. So Meera alone needs 15 × (5 + 1) = 90 days."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid metal sphere of radius 9 cm is melted and recast into small solid spheres of radius 3 cm. How many are made, with no waste?",
+  "options": [
+   "27",
+   "36",
+   "81",
+   "9"
+  ],
+  "why": "Volume grows with the cube of the radius: (9/3)³ = 27."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 80 km downstream in 5 hours and 40 km upstream in 5 hours. What is the boat's speed in still water?",
+  "options": [
+   "12 km/h",
+   "8 km/h",
+   "11 km/h",
+   "4 km/h"
+  ],
+  "why": "The downstream speed is 16 km/h and the upstream speed is 8 km/h. Half their sum is 12 km/h."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 2 that divides 118!? Give the exponent.",
+  "options": [
+   "113",
+   "59",
+   "111",
+   "112"
+  ],
+  "why": "Add the quotients of 118 by successive powers of 2: 59 + 29 + 14 + 7 + 3 + 1 = 113."
+ },
+ {
+  "t": "chord",
+  "stem": "A circle has radius 41 cm. How long is a chord that lies 40 cm from the centre?",
+  "options": [
+   "18 cm",
+   "20 cm",
+   "81 cm",
+   "42 cm"
+  ],
+  "why": "Half the chord is √(41² − 40²) = 9 cm, so the chord is 18 cm."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A spice trader marks the price 15% above cost but gives only 625 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "84%",
+   "79%",
+   "89%",
+   "82%"
+  ],
+  "why": "The buyer pays for 1000 g with a 15% markup but gets 625 g. The profit is (1150 − 625) ÷ 625 × 100 = 84%."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive odd factors does 350 have?",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "why": "350 = 2 × 5² × 7. Odd factors use only the odd primes, giving 6."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₄(1024) − log₄(4)?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "why": "log₄(1024) = 5 and log₄(4) = 1, so the value is 4."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 2, 3, 5, 6, 8 without repetition, how many 3-digit numbers that are divisible by 5 can be formed?",
+  "options": [
+   "12",
+   "24",
+   "16",
+   "25"
+  ],
+  "why": "The last digit must be 5. The other places can be filled in 12 ways."
+ },
+ {
+  "t": "two_sets",
+  "stem": "Of 124 people surveyed, 67 enjoy gardening, 67 enjoy cooking and 27 enjoy both. How many enjoy exactly one of the two?",
+  "options": [
+   "80",
+   "97",
+   "107",
+   "40"
+  ],
+  "why": "Only gardening: 67 − 27 = 40. Only cooking: 67 − 27 = 40. Together that is 80."
+ },
+ {
+  "t": "replace",
+  "stem": "A can holds 90 litres of pure syrup. 18 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "57.6 litres",
+   "72 litres",
+   "55.6 litres",
+   "54 litres"
+  ],
+  "why": "Each round keeps 0.8 of the original. 90 × (0.8)² = 57.6 litres."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Imran starts a business with ₹6000. After 8 months Arjun joins with ₹6000. At the end of a year the profit is ₹2400, shared by money × time. What is Arjun's share?",
+  "options": [
+   "₹600",
+   "₹1200",
+   "₹1800",
+   "₹2400"
+  ],
+  "why": "The ratio is 6000 × 12 : 6000 × 4 = 3:1. Arjun gets 1/4 of ₹2400 = ₹600."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 4^188 is divided by 5?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "why": "The remainders repeat every 2 powers. 188 leaves 0 on division by 2, so the remainder is 1."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 15x + 54 = 0, what is p³ + q³?",
+  "options": [
+   "945",
+   "999",
+   "2565",
+   "3375"
+  ],
+  "why": "p³ + q³ = (p + q)³ − 3pq(p + q) = 3375 − 2430 = 945."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Udaipur for Salem, 360 km away, at 75 km/h. 2 hours later a car leaves Salem for Udaipur at 30 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "4 hours",
+   "5 hours",
+   "3 hours",
+   "2 hours"
+  ],
+  "why": "The bus covers 150 km first. The remaining 210 km closes at 105 km/h in 2 hours, so they meet 4 hours after the bus starts."
+ },
+ {
+  "t": "zeros",
+  "stem": "The product 1 × 2 × 3 × … × 56 ends in how many zeros?",
+  "options": [
+   "13",
+   "15",
+   "12",
+   "11"
+  ],
+  "why": "Count the factors of 5: 11 + 2 = 13."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The length of a rectangle is increased by 30% and its breadth is decreased by 20%. By what percent does the area increase?",
+  "options": [
+   "4%",
+   "10%",
+   "50%",
+   "2%"
+  ],
+  "why": "The area factor is 1.3 × 0.8 = 1.04, an increase of 4%."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 66 km/h passes a cyclist riding at 12 km/h in the same direction in 21 seconds. What is the length of the train?",
+  "options": [
+   "315 m",
+   "285 m",
+   "345 m",
+   "455 m"
+  ],
+  "why": "The relative speed is 66 − 12 = 54 km/h = 15 m/s. Length = 15 × 21 = 315 m."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 20 m, 34 m and 42 m. What is its area?",
+  "options": [
+   "336 m²",
+   "324 m²",
+   "672 m²",
+   "340 m²"
+  ],
+  "why": "By Heron's formula with s = 48, area = √(48 × 28 × 14 × 6) = 336 m²."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Tara solves a puzzle with probability 1/6 and Ravi with probability 1/4, independently. What is the probability that exactly one of them solves it?",
+  "options": [
+   "1/3",
+   "1/6",
+   "5/8",
+   "3/8"
+  ],
+  "why": "1/6 × 3/4 + 1/4 × 5/6 = 1/3."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 3x + 4y = 111?",
+  "options": [
+   "9",
+   "10",
+   "8",
+   "11"
+  ],
+  "why": "x goes up in steps of 4, starting at 1 and ending at 33. That gives 9 pairs."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Asha can do a job in 24 days and Kabir in 48 days. Asha works alone for 21 days, after which Kabir joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "23 days",
+   "37 days",
+   "25 days",
+   "16 days"
+  ],
+  "why": "After 21 days, 0.125 of the job remains. Together they need 2 days, so the total is 23 days."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word PEPPER be arranged?",
+  "options": [
+   "60",
+   "120",
+   "72",
+   "30"
+  ],
+  "why": "There are 6! = 720 orders, divided by 3! × 2! for repeated letters, giving 60."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 2.5 m stick casts a 1.5 m shadow and a nearby mobile tower casts a 24 m shadow. How tall is the mobile tower?",
+  "options": [
+   "40 m",
+   "24 m",
+   "25 m",
+   "38 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 2.5/1.5 = H/24, so H = 40 m."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹38000 at 15% a year for 2 years?",
+  "options": [
+   "₹855",
+   "₹1710",
+   "₹1285",
+   "₹981"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 38000 × (15/100)² = ₹855."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 23 people like idli, 35 like poha and 46 like upma. 10 like both idli and poha, 16 both poha and upma, 10 both upma and idli, and 8 all three. How many have exactly one of the three?",
+  "options": [
+   "56",
+   "48",
+   "76",
+   "68"
+  ],
+  "why": "At least one is 76. Exactly two are 2 + 8 + 2, and all three are 8. So exactly one is 56."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Farah can finish a job alone in 36 days and Priya in 45 days. They work together for 16 days, then Farah leaves. How many more days does Priya need to finish?",
+  "options": [
+   "9 days",
+   "13 days",
+   "29 days",
+   "7 days"
+  ],
+  "why": "Together they complete 0.8 of the job. Priya does the remaining 0.2 in 9 days."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should wheat costing ₹40/kg and ₹65/kg be mixed, in that order, so that the mixture is worth ₹50/kg?",
+  "options": [
+   "3:2",
+   "3:5",
+   "2:5",
+   "3:4"
+  ],
+  "why": "The ratio is (65 − 50) : (50 − 40) = 15 : 10, which is 3:2."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "A store offers successive discounts of 20% and 30%. What single discount is equal to this?",
+  "options": [
+   "44%",
+   "42%",
+   "46%",
+   "50%"
+  ],
+  "why": "The price left is 0.8 × 0.7 = 0.56 of the original. So the discount is 44%."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 21 is 123 and term number 27 is 159. What is term number 38?",
+  "options": [
+   "225",
+   "237",
+   "219",
+   "261"
+  ],
+  "why": "The common difference is (159 − 123) ÷ 6 = 6. Term 38 = 159 + 11 × 6 = 225."
+ },
+ {
+  "t": "round_trip",
+  "stem": "Farah drives to a town at 20 km/h and returns by the same road at 30 km/h. What is the average speed for the round trip?",
+  "options": [
+   "24 km/h",
+   "26 km/h",
+   "25 km/h",
+   "21 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 20 × 30 ÷ (20 + 30) = 24 km/h."
+ },
+ {
+  "t": "factors",
+  "stem": "In how many ways can 385 tiles be set out as a rectangle, counting length × width and width × length separately?",
+  "options": [
+   "8",
+   "3",
+   "10",
+   "6"
+  ],
+  "why": "385 = 5 × 7 × 11. Add one to each exponent and multiply: 2 × 2 × 2 = 8."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 5x + 6y = 177?",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "5"
+  ],
+  "why": "x goes up in steps of 6, starting at 3 and ending at 33. That gives 6 pairs."
+ },
+ {
+  "t": "two_sets",
+  "stem": "Of 109 people surveyed, 56 enjoy chess, 63 enjoy carrom and 20 enjoy both. How many enjoy exactly one of the two?",
+  "options": [
+   "79",
+   "99",
+   "119",
+   "89"
+  ],
+  "why": "Only chess: 56 − 20 = 36. Only carrom: 63 − 20 = 43. Together that is 79."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Meera works three times as fast as Harish. Working together they finish a job in 12 days. How many days would Harish take alone?",
+  "options": [
+   "48 days",
+   "46 days",
+   "24 days",
+   "36 days"
+  ],
+  "why": "Their daily work is in the ratio 3:1. So Harish alone needs 12 × (3 + 1) = 48 days."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 7 m, 15 m and 20 m. What is its area?",
+  "options": [
+   "42 m²",
+   "84 m²",
+   "48 m²",
+   "36 m²"
+  ],
+  "why": "By Heron's formula with s = 21, area = √(21 × 14 × 6 × 1) = 42 m²."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Nisha starts a business with ₹18000. After 9 months Sameer joins with ₹20000. At the end of a year the profit is ₹20700, shared by money × time. What is Sameer's share?",
+  "options": [
+   "₹4500",
+   "₹16200",
+   "₹3600",
+   "₹5400"
+  ],
+  "why": "The ratio is 18000 × 12 : 20000 × 3 = 18:5. Sameer gets 5/23 of ₹20700 = ₹4500."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two carpets are sold for ₹11250 each, one at a 50% profit and the other at a 50% loss. What is the overall loss percent?",
+  "options": [
+   "25%",
+   "50%",
+   "26%",
+   "10%"
+  ],
+  "why": "The costs are ₹7500 and ₹22500, a total of ₹30000, against sales of ₹22500. The loss is 25%."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word GARDEN be arranged?",
+  "options": [
+   "720",
+   "360",
+   "1440",
+   "732"
+  ],
+  "why": "There are 6! = 720 orders as all letters differ."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 12 km/h, 20 km/h and 60 km/h. What is the average speed for the journey?",
+  "options": [
+   "20 km/h",
+   "18 km/h",
+   "22 km/h",
+   "25 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/12 + 1/20 + 1/60) = 20 km/h."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 2 m stick casts a 3 m shadow and a nearby building casts a 21 m shadow. How tall is the building?",
+  "options": [
+   "14 m",
+   "21 m",
+   "12 m",
+   "20 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 2/3 = H/21, so H = 14 m."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 1, 2, 4, 5, 6, 8, 9 without repetition, how many 3-digit numbers that are odd can be formed?",
+  "options": [
+   "90",
+   "96",
+   "210",
+   "180"
+  ],
+  "why": "The last digit has 3 odd choices. The other places can be filled in 30 ways."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "A message chain starts with 2 notes on day 1, and each day's count is 3 times the previous day's. How many notes are sent in the first 7 days?",
+  "options": [
+   "2186",
+   "1458",
+   "2184",
+   "2188"
+  ],
+  "why": "Sum = 2 × (3^7 − 1) ÷ (3 − 1) = 2186."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Ravi can do a job in 16 days and Farah in 48 days. Ravi works alone for 2 days, after which Farah joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "12.5 days",
+   "12 days",
+   "14 days",
+   "10.5 days"
+  ],
+  "why": "After 2 days, 0.875 of the job remains. Together they need 10.5 days, so the total is 12.5 days."
+ },
+ {
+  "t": "replace",
+  "stem": "A can holds 120 litres of pure syrup. 30 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "67.5 litres",
+   "90 litres",
+   "60 litres",
+   "45 litres"
+  ],
+  "why": "Each round keeps 0.75 of the original. 120 × (0.75)² = 67.5 litres."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Meera solves a puzzle with probability 1/6 and Harish with probability 2/3, independently. What is the probability that exactly one of them solves it?",
+  "options": [
+   "11/18",
+   "1/18",
+   "7/18",
+   "11/36"
+  ],
+  "why": "1/6 × 1/3 + 2/3 × 5/6 = 11/18."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "A store offers successive discounts of 50% and 25%. What single discount is equal to this?",
+  "options": [
+   "62.5%",
+   "37.5%",
+   "60.5%",
+   "75%"
+  ],
+  "why": "The price left is 0.5 × 0.75 = 0.375 of the original. So the discount is 62.5%."
+ },
+ {
+  "t": "round_trip",
+  "stem": "A cab covers a distance of 480 km at 80 km/h and the same distance back at 48 km/h. What is its average speed overall?",
+  "options": [
+   "60 km/h",
+   "65 km/h",
+   "62 km/h",
+   "57 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 80 × 48 ÷ (80 + 48) = 60 km/h."
+ },
+ {
+  "t": "chord",
+  "stem": "A chord of length 10 cm is drawn in a circle of radius 13 cm. How far is the chord from the centre?",
+  "options": [
+   "12 cm",
+   "11 cm",
+   "8 cm",
+   "5 cm"
+  ],
+  "why": "The perpendicular from the centre halves the chord. Distance = √(13² − 5²) = 12 cm."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 3 that divides 35!? Give the exponent.",
+  "options": [
+   "15",
+   "16",
+   "11",
+   "13"
+  ],
+  "why": "Add the quotients of 35 by successive powers of 3: 11 + 3 + 1 = 15."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Sameer can finish a job alone in 24 days and Imran in 48 days. They work together for 14 days, then Sameer leaves. How many more days does Imran need to finish?",
+  "options": [
+   "6 days",
+   "34 days",
+   "8 days",
+   "3 days"
+  ],
+  "why": "Together they complete 0.875 of the job. Imran does the remaining 0.125 in 6 days."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 65 km/h passes a cyclist riding at 7 km/h in the opposite direction in 15 seconds. What is the length of the train?",
+  "options": [
+   "300 m",
+   "340 m",
+   "260 m",
+   "290 m"
+  ],
+  "why": "The relative speed is 65 + 7 = 72 km/h = 20 m/s. Length = 20 × 15 = 300 m."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₃(81) − log₃(3)?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "why": "log₃(81) = 4 and log₃(3) = 1, so the value is 3."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "Dev saves ₹4 in the first week and ₹6 more each week than the week before. What is the total saved in 24 weeks?",
+  "options": [
+   "₹1752",
+   "₹1776",
+   "₹3408",
+   "₹1896"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 24/2 × 146 = 1752."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 104 km downstream in 4 hours and 32 km upstream in 2 hours. What is the boat's speed in still water?",
+  "options": [
+   "21 km/h",
+   "22 km/h",
+   "20 km/h",
+   "10 km/h"
+  ],
+  "why": "The downstream speed is 26 km/h and the upstream speed is 16 km/h. Half their sum is 21 km/h."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Salem for Mysuru, 285 km away, at 45 km/h. 1 hour later a car leaves Mysuru for Salem at 75 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "3 hours",
+   "4 hours",
+   "2 hours",
+   "5 hours"
+  ],
+  "why": "The bus covers 45 km first. The remaining 240 km closes at 120 km/h in 2 hours, so they meet 3 hours after the bus starts."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive odd factors does 1375 have?",
+  "options": [
+   "8",
+   "7",
+   "10",
+   "9"
+  ],
+  "why": "1375 = 5³ × 11. Odd factors use only the odd primes, giving 8."
+ },
+ {
+  "t": "factors",
+  "stem": "How many positive factors does 486 have?",
+  "options": [
+   "12",
+   "10",
+   "14",
+   "11"
+  ],
+  "why": "486 = 2 × 3⁵. Add one to each exponent and multiply: 2 × 6 = 12."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 11 km/h in still water and the river flows at 1 km/h. How long does it take to go 120 km downstream and come back?",
+  "options": [
+   "22 hours",
+   "20 hours",
+   "21 hours",
+   "23 hours"
+  ],
+  "why": "Downstream takes 10 hours and upstream takes 12 hours, a total of 22 hours."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 3 is 18 and term number 17 is 74. What is term number 28?",
+  "options": [
+   "118",
+   "114",
+   "122",
+   "174"
+  ],
+  "why": "The common difference is (74 − 18) ÷ 14 = 4. Term 28 = 74 + 11 × 4 = 118."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 22x + 117 = 0, what is 1/p + 1/q?",
+  "options": [
+   "22/117",
+   "11/59",
+   "1/22",
+   "7/39"
+  ],
+  "why": "1/p + 1/q = (p + q) ÷ pq = 22/117."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid wooden cube of side 10 cm is cut into small cubes of side 2 cm. How many small cubes are there?",
+  "options": [
+   "125",
+   "250",
+   "150",
+   "135"
+  ],
+  "why": "Along each edge there are 5 cubes, so there are 5³ = 125."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "6 samosas and 2 cups of tea cost ₹156, while 6 samosas and 6 cups of tea cost ₹228. What is the price of one cup of tea?",
+  "options": [
+   "₹18",
+   "₹20",
+   "₹23",
+   "₹16"
+  ],
+  "why": "Solving the two equations together gives ₹20 for one samosa and ₹18 for one cup of tea."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of BASKET are there in which all the vowels stay next to each other?",
+  "options": [
+   "240",
+   "720",
+   "480",
+   "120"
+  ],
+  "why": "Treat the vowels as one block: that gives 240 arrangements with them together."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The radius of a circle decreases by 50%. By what percent does its area decrease?",
+  "options": [
+   "75%",
+   "50%",
+   "65%",
+   "100%"
+  ],
+  "why": "Area depends on the square of the length: (0.5)² = 0.25, a change of 75%."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "4 litres of a lemon concentrate with 50% lemon juice are mixed with 6 litres of one with 70% lemon juice. What is the percentage of lemon juice in the mixture?",
+  "options": [
+   "62%",
+   "64%",
+   "58%",
+   "60%"
+  ],
+  "why": "The lemon juice is 2 + 4.2 = 6.2 litres in 10 litres, which is 62%."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 5 red and 6 green tokens. Two are drawn together at random. What is the probability that the two are of the same colour?",
+  "options": [
+   "5/11",
+   "2/11",
+   "5/22",
+   "26/55"
+  ],
+  "why": "There are 55 equally likely pairs and 25 of them fit. The probability is 25/55 = 5/11."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹50000 at 8% a year for 2 years?",
+  "options": [
+   "₹320",
+   "₹640",
+   "₹490",
+   "₹352"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 50000 × (8/100)² = ₹320."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Asha alone takes 12 days for a job and Farah alone takes 24 days. They work on alternate days, one at a time, with Asha starting. In how many days is the job finished?",
+  "options": [
+   "16 days",
+   "15 days",
+   "17 days",
+   "18 days"
+  ],
+  "why": "Every two days they finish 0.125 of the job. Continuing with Asha then Farah, it ends after 16 days."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 11^148 is divided by 9?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "2"
+  ],
+  "why": "The remainders repeat every 6 powers. 148 leaves 4 on division by 6, so the remainder is 7."
+ },
+ {
+  "t": "zeros",
+  "stem": "The product 1 × 2 × 3 × … × 149 ends in how many zeros?",
+  "options": [
+   "35",
+   "14",
+   "29",
+   "34"
+  ],
+  "why": "Count the factors of 5: 29 + 5 + 1 = 35."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A fruit seller marks the price 20% above cost but gives only 500 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "140%",
+   "145%",
+   "135%",
+   "50%"
+  ],
+  "why": "The buyer pays for 1000 g with a 20% markup but gets 500 g. The profit is (1200 − 500) ÷ 500 × 100 = 140%."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 32^22 × 36^101?",
+  "options": [
+   "4",
+   "5",
+   "8",
+   "9"
+  ],
+  "why": "From the repeating cycles, 32^22 ends in 4 and 36^101 ends in 6. So the result ends in 4."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should tea costing ₹45/kg and ₹75/kg be mixed, in that order, so that the mixture is worth ₹63/kg?",
+  "options": [
+   "2:3",
+   "1:1",
+   "3:5",
+   "2:5"
+  ],
+  "why": "The ratio is (75 − 63) : (63 − 45) = 12 : 18, which is 2:3."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 50 people enjoy singing, 38 enjoy dancing and 33 enjoy drama. 13 enjoy both singing and dancing, 10 both dancing and drama, 16 both drama and singing, and 7 all three. How many have exactly one of the three?",
+  "options": [
+   "64",
+   "82",
+   "89",
+   "57"
+  ],
+  "why": "At least one is 89. Exactly two are 6 + 3 + 9, and all three are 7. So exactly one is 64."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive factors that are perfect squares does 1200 have?",
+  "options": [
+   "6",
+   "8",
+   "30",
+   "5"
+  ],
+  "why": "1200 = 2⁴ × 3 × 5². A square factor needs even powers of each prime, which gives 6 choices."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 10 m, 10 m and 12 m. What is its area?",
+  "options": [
+   "48 m²",
+   "50 m²",
+   "54 m²",
+   "42 m²"
+  ],
+  "why": "By Heron's formula with s = 16, area = √(16 × 6 × 6 × 4) = 48 m²."
+ },
+ {
+  "t": "two_sets",
+  "stem": "In a club of 109 members, 47 take part in chess, 65 in carrom and 19 in both. How many take part in neither?",
+  "options": [
+   "16",
+   "35",
+   "62",
+   "18"
+  ],
+  "why": "At least one: 47 + 65 − 19 = 93. Neither = 109 − 93 = 16."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Zoya can finish a job alone in 24 days and Nisha in 72 days. They work together for 3 days, then Zoya leaves. How many more days does Nisha need to finish?",
+  "options": [
+   "60 days",
+   "66 days",
+   "62 days",
+   "69 days"
+  ],
+  "why": "Together they complete 1/6 of the job. Nisha does the remaining 5/6 in 60 days."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of CLOUD are there in which all the vowels stay next to each other?",
+  "options": [
+   "48",
+   "96",
+   "72",
+   "24"
+  ],
+  "why": "Treat the vowels as one block: that gives 48 arrangements with them together."
+ },
+ {
+  "t": "replace",
+  "stem": "A drum holds 80 litres of pure syrup. 20 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "45 litres",
+   "60 litres",
+   "40 litres",
+   "30 litres"
+  ],
+  "why": "Each round keeps 0.75 of the original. 80 × (0.75)² = 45 litres."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 63^120 × 93^67?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "2"
+  ],
+  "why": "From the repeating cycles, 63^120 ends in 1 and 93^67 ends in 7. So the result ends in 7."
+ },
+ {
+  "t": "chord",
+  "stem": "A chord of length 48 cm is drawn in a circle of radius 30 cm. How far is the chord from the centre?",
+  "options": [
+   "18 cm",
+   "17 cm",
+   "19 cm",
+   "20 cm"
+  ],
+  "why": "The perpendicular from the centre halves the chord. Distance = √(30² − 24²) = 18 cm."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 18x + 65 = 0, what is p³ + q³?",
+  "options": [
+   "2322",
+   "2387",
+   "5832",
+   "4662"
+  ],
+  "why": "p³ + q³ = (p + q)³ − 3pq(p + q) = 5832 − 3510 = 2322."
+ },
+ {
+  "t": "round_trip",
+  "stem": "Kabir drives to a town at 75 km/h and returns by the same road at 50 km/h. What is the average speed for the round trip?",
+  "options": [
+   "60 km/h",
+   "65 km/h",
+   "62 km/h",
+   "57 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 75 × 50 ÷ (75 + 50) = 60 km/h."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Leela starts a business with ₹18000. After 6 months Ravi joins with ₹21000. At the end of a year the profit is ₹13300, shared by money × time. What is Ravi's share?",
+  "options": [
+   "₹4900",
+   "₹4200",
+   "₹5600",
+   "₹8400"
+  ],
+  "why": "The ratio is 18000 × 12 : 21000 × 6 = 12:7. Ravi gets 7/19 of ₹13300 = ₹4900."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word BUTTER be arranged?",
+  "options": [
+   "360",
+   "720",
+   "180",
+   "372"
+  ],
+  "why": "There are 6! = 720 orders, divided by 2! for repeated letters, giving 360."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid metal sphere of radius 15 cm is melted and recast into small solid spheres of radius 3 cm. How many are made, with no waste?",
+  "options": [
+   "125",
+   "375",
+   "140",
+   "62"
+  ],
+  "why": "Volume grows with the cube of the radius: (15/3)³ = 125."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 12 km/h, 24 km/h and 40 km/h. What is the average speed for the journey?",
+  "options": [
+   "20 km/h",
+   "25 km/h",
+   "22 km/h",
+   "18 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/12 + 1/24 + 1/40) = 20 km/h."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The side of a square decreases by 30%. By what percent does its area decrease?",
+  "options": [
+   "51%",
+   "30%",
+   "61%",
+   "60%"
+  ],
+  "why": "Area depends on the square of the length: (0.7)² = 0.49, a change of 51%."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 43 people practise yoga, 41 practise walking and 48 practise swimming. 18 practise both yoga and walking, 17 both walking and swimming, 12 both swimming and yoga, and 10 all three. How many have exactly one of the three?",
+  "options": [
+   "68",
+   "85",
+   "58",
+   "95"
+  ],
+  "why": "At least one is 95. Exactly two are 8 + 7 + 2, and all three are 10. So exactly one is 68."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 5^96 is divided by 7?",
+  "options": [
+   "1",
+   "4",
+   "5",
+   "6"
+  ],
+  "why": "The remainders repeat every 6 powers. 96 leaves 0 on division by 6, so the remainder is 1."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 1.5 m stick casts a 2 m shadow and a nearby tower casts a 28 m shadow. How tall is the tower?",
+  "options": [
+   "21 m",
+   "28 m",
+   "19 m",
+   "20 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 1.5/2 = H/28, so H = 21 m."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₇(343) − log₇(49)?",
+  "options": [
+   "1",
+   "6",
+   "2",
+   "3"
+  ],
+  "why": "log₇(343) = 3 and log₇(49) = 2, so the value is 1."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 21 km/h in still water and the river flows at 3 km/h. How long does it take to go 72 km downstream and come back?",
+  "options": [
+   "7 hours",
+   "8 hours",
+   "9 hours",
+   "6 hours"
+  ],
+  "why": "Downstream takes 3 hours and upstream takes 4 hours, a total of 7 hours."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 82 km/h passes a cyclist riding at 10 km/h in the same direction in 16 seconds. What is the length of the train?",
+  "options": [
+   "320 m",
+   "280 m",
+   "360 m",
+   "310 m"
+  ],
+  "why": "The relative speed is 82 − 10 = 72 km/h = 20 m/s. Length = 20 × 16 = 320 m."
+ },
+ {
+  "t": "factors",
+  "stem": "How many positive factors does 834 have?",
+  "options": [
+   "8",
+   "7",
+   "12",
+   "6"
+  ],
+  "why": "834 = 2 × 3 × 139. Add one to each exponent and multiply: 2 × 2 × 2 = 8."
+ },
+ {
+  "t": "zeros",
+  "stem": "The product 1 × 2 × 3 × … × 124 ends in how many zeros?",
+  "options": [
+   "28",
+   "27",
+   "24",
+   "29"
+  ],
+  "why": "Count the factors of 5: 24 + 4 = 28."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹45000 at 12% a year for 2 years?",
+  "options": [
+   "₹648",
+   "₹978",
+   "₹1296",
+   "₹744"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 45000 × (12/100)² = ₹648."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Kota for Mysuru, 220 km away, at 30 km/h. 2 hours later a car leaves Mysuru for Kota at 50 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "4 hours",
+   "5 hours",
+   "3 hours",
+   "6 hours"
+  ],
+  "why": "The bus covers 60 km first. The remaining 160 km closes at 80 km/h in 2 hours, so they meet 4 hours after the bus starts."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A spice trader marks the price 4% above cost but gives only 500 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "108%",
+   "50%",
+   "103%",
+   "113%"
+  ],
+  "why": "The buyer pays for 1000 g with a 4% markup but gets 500 g. The profit is (1040 − 500) ÷ 500 × 100 = 108%."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Asha solves a puzzle with probability 1/6 and Kabir with probability 1/3, independently. What is the probability that at least one of them solves it?",
+  "options": [
+   "4/9",
+   "1/2",
+   "2/9",
+   "1/4"
+  ],
+  "why": "1 − (chance both miss) = 1 − 5/6 × 2/3 = 4/9."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "An item is discounted by 10%, and then a further 10% is taken off the reduced price. What is the overall discount?",
+  "options": [
+   "19%",
+   "20%",
+   "17%",
+   "21%"
+  ],
+  "why": "The price left is 0.9 × 0.9 = 0.81 of the original. So the discount is 19%."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 3 that divides 145!? Give the exponent.",
+  "options": [
+   "70",
+   "68",
+   "69",
+   "48"
+  ],
+  "why": "Add the quotients of 145 by successive powers of 3: 48 + 16 + 5 + 1 = 70."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Vikram works twice as fast as Farah. Working together they finish a job in 10 days. How many days would Vikram take alone?",
+  "options": [
+   "15 days",
+   "25 days",
+   "20 days",
+   "13 days"
+  ],
+  "why": "Their daily work is in the ratio 2:1. So Farah alone needs 10 × (2 + 1) = 30 days, and Vikram needs 30 ÷ 2 = 15 days."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "Arjun saves ₹15 in the first week and ₹3 more each week than the week before. What is the total saved in 30 weeks?",
+  "options": [
+   "₹1755",
+   "₹1845",
+   "₹1785",
+   "₹3060"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 30/2 × 117 = 1755."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 115 km downstream in 5 hours and 65 km upstream in 5 hours. What is the boat's speed in still water?",
+  "options": [
+   "18 km/h",
+   "5 km/h",
+   "17 km/h",
+   "10 km/h"
+  ],
+  "why": "The downstream speed is 23 km/h and the upstream speed is 13 km/h. Half their sum is 18 km/h."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "What is the sum of the first 7 terms of the geometric series 2 + 6 + 18 + …?",
+  "options": [
+   "2186",
+   "2184",
+   "4374",
+   "1458"
+  ],
+  "why": "Sum = 2 × (3^7 − 1) ÷ (3 − 1) = 2186."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 9 red and 8 yellow beads. Two are drawn together at random. What is the probability that the two are of the same colour?",
+  "options": [
+   "8/17",
+   "9/34",
+   "9/17",
+   "4/17"
+  ],
+  "why": "There are 136 equally likely pairs and 64 of them fit. The probability is 64/136 = 8/17."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "4 samosas and 5 cups of tea cost ₹370, while 3 samosas and 5 cups of tea cost ₹325. What is the price of one cup of tea?",
+  "options": [
+   "₹38",
+   "₹40",
+   "₹45",
+   "₹36"
+  ],
+  "why": "Solving the two equations together gives ₹45 for one samosa and ₹38 for one cup of tea."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Ananya alone takes 9 days for a job and Rohan alone takes 18 days. They work on alternate days, one at a time, with Rohan starting. In how many days is the job finished?",
+  "options": [
+   "12 days",
+   "11 days",
+   "13 days",
+   "14 days"
+  ],
+  "why": "Every two days they finish 1/6 of the job. Continuing with Rohan then Ananya, it ends after 12 days."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "4 litres of a sugar syrup with 70% sugar are mixed with 16 litres of one with 30% sugar. What is the percentage of sugar in the mixture?",
+  "options": [
+   "38%",
+   "40%",
+   "36%",
+   "62%"
+  ],
+  "why": "The sugar is 2.8 + 4.8 = 7.6 litres in 20 litres, which is 38%."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should almonds costing ₹65/kg and ₹105/kg be mixed, in that order, so that the mixture is worth ₹73/kg?",
+  "options": [
+   "4:1",
+   "1:5",
+   "2:5",
+   "1:4"
+  ],
+  "why": "The ratio is (105 − 73) : (73 − 65) = 32 : 8, which is 4:1."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 1, 3, 6, 7, 8 without repetition, how many 3-digit numbers that are odd can be formed?",
+  "options": [
+   "36",
+   "72",
+   "40",
+   "75"
+  ],
+  "why": "The last digit has 3 odd choices. The other places can be filled in 12 ways."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 3x + 4y = 60?",
+  "options": [
+   "4",
+   "8",
+   "5",
+   "6"
+  ],
+  "why": "x goes up in steps of 4, starting at 4 and ending at 16. That gives 4 pairs."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two paintings are sold for ₹8910 each, one at a 10% profit and the other at a 10% loss. What is the overall loss percent?",
+  "options": [
+   "1%",
+   "5%",
+   "2%",
+   "3%"
+  ],
+  "why": "The costs are ₹8100 and ₹9900, a total of ₹18000, against sales of ₹17820. The loss is 1%."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 4 is 40 and term number 23 is 211. What is term number 32?",
+  "options": [
+   "292",
+   "283",
+   "301",
+   "310"
+  ],
+  "why": "The common difference is (211 − 40) ÷ 19 = 9. Term 32 = 211 + 9 × 9 = 292."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Priya can do a job in 24 days and Manoj in 72 days. Priya works alone for 20 days, after which Manoj joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "23 days",
+   "38 days",
+   "25 days",
+   "21 days"
+  ],
+  "why": "After 20 days, 1/6 of the job remains. Together they need 3 days, so the total is 23 days."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 2x + 7y = 66?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "7"
+  ],
+  "why": "x goes up in steps of 7, starting at 5 and ending at 26. That gives 4 pairs."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of MARKET are there in which the vowels are not all next to each other?",
+  "options": [
+   "480",
+   "120",
+   "960",
+   "240"
+  ],
+  "why": "Treat the vowels as one block: that gives 240 arrangements with them together. Subtract from the total 720 to get 480."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "An item is discounted by 10%, and then a further 30% is taken off the reduced price. What is the overall discount?",
+  "options": [
+   "37%",
+   "35%",
+   "20%",
+   "39%"
+  ],
+  "why": "The price left is 0.9 × 0.7 = 0.63 of the original. So the discount is 37%."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid metal sphere of radius 18 cm is melted and recast into small solid spheres of radius 3 cm. How many are made, with no waste?",
+  "options": [
+   "216",
+   "648",
+   "234",
+   "108"
+  ],
+  "why": "Volume grows with the cube of the radius: (18/3)³ = 216."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹45000 at 8% a year for 2 years?",
+  "options": [
+   "₹288",
+   "₹576",
+   "₹438",
+   "₹274"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 45000 × (8/100)² = ₹288."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Zoya alone takes 24 days for a job and Imran alone takes 40 days. They work on alternate days, one at a time, with Imran starting. In how many days is the job finished?",
+  "options": [
+   "30 days",
+   "31 days",
+   "29 days",
+   "27 days"
+  ],
+  "why": "Every two days they finish 1/15 of the job. Continuing with Imran then Zoya, it ends after 30 days."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two paintings are sold for ₹10500 each, one at a 50% profit and the other at a 50% loss. What is the overall loss in rupees?",
+  "options": [
+   "₹7000",
+   "₹3500",
+   "₹10500",
+   "₹7050"
+  ],
+  "why": "The costs are ₹7000 and ₹21000, a total of ₹28000. The sales are ₹21000, so the loss is ₹7000."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 14 km/h in still water and the river flows at 2 km/h. How long does it take to go 96 km downstream and come back?",
+  "options": [
+   "14 hours",
+   "15 hours",
+   "13 hours",
+   "12 hours"
+  ],
+  "why": "Downstream takes 6 hours and upstream takes 8 hours, a total of 14 hours."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 68^60 + 29^138?",
+  "options": [
+   "7",
+   "5",
+   "9",
+   "1"
+  ],
+  "why": "From the repeating cycles, 68^60 ends in 6 and 29^138 ends in 1. So the result ends in 7."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 13 is 123 and term number 25 is 219. What is term number 35?",
+  "options": [
+   "299",
+   "315",
+   "395",
+   "291"
+  ],
+  "why": "The common difference is (219 − 123) ÷ 12 = 8. Term 35 = 219 + 10 × 8 = 299."
+ },
+ {
+  "t": "chord",
+  "stem": "A circle has radius 15 cm. How long is a chord that lies 12 cm from the centre?",
+  "options": [
+   "18 cm",
+   "27 cm",
+   "20 cm",
+   "24 cm"
+  ],
+  "why": "Half the chord is √(15² − 12²) = 9 cm, so the chord is 18 cm."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Zoya can do a job in 10 days and Harish in 40 days. Zoya works alone for 5 days, after which Harish joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "9 days",
+   "4 days",
+   "8 days",
+   "13 days"
+  ],
+  "why": "After 5 days, 0.5 of the job remains. Together they need 4 days, so the total is 9 days."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 14x + 48 = 0, what is (p − q)²?",
+  "options": [
+   "4",
+   "196",
+   "148",
+   "2"
+  ],
+  "why": "(p − q)² = (p + q)² − 4pq = 196 − 192 = 4."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 3 m stick casts a 4 m shadow and a nearby tower casts a 48 m shadow. How tall is the tower?",
+  "options": [
+   "36 m",
+   "47 m",
+   "48 m",
+   "39 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 3/4 = H/48, so H = 36 m."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Imran starts a business with ₹14000. After 9 months Farah joins with ₹10000. At the end of a year the profit is ₹52800, shared by money × time. What is Farah's share?",
+  "options": [
+   "₹8000",
+   "₹22000",
+   "₹9600",
+   "₹6400"
+  ],
+  "why": "The ratio is 14000 × 12 : 10000 × 3 = 28:5. Farah gets 5/33 of ₹52800 = ₹8000."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₂(64) + log₂(256)?",
+  "options": [
+   "14",
+   "48",
+   "16",
+   "2"
+  ],
+  "why": "log₂(64) = 6 and log₂(256) = 8, so the value is 14."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should tea costing ₹60/kg and ₹80/kg be mixed, in that order, so that the mixture is worth ₹76/kg?",
+  "options": [
+   "1:4",
+   "3:4",
+   "2:5",
+   "4:5"
+  ],
+  "why": "The ratio is (80 − 76) : (76 − 60) = 4 : 16, which is 1:4."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive odd factors does 495 have?",
+  "options": [
+   "12",
+   "11",
+   "13",
+   "14"
+  ],
+  "why": "495 = 3² × 5 × 11. Odd factors use only the odd primes, giving 12."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word MARBLE be arranged?",
+  "options": [
+   "720",
+   "360",
+   "732",
+   "1440"
+  ],
+  "why": "There are 6! = 720 orders as all letters differ."
+ },
+ {
+  "t": "zeros",
+  "stem": "The product 1 × 2 × 3 × … × 235 ends in how many zeros?",
+  "options": [
+   "57",
+   "56",
+   "58",
+   "47"
+  ],
+  "why": "Count the factors of 5: 47 + 9 + 1 = 57."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Priya works three times as fast as Vikram. Working together they finish a job in 15 days. How many days would Vikram take alone?",
+  "options": [
+   "60 days",
+   "45 days",
+   "75 days",
+   "30 days"
+  ],
+  "why": "Their daily work is in the ratio 3:1. So Vikram alone needs 15 × (3 + 1) = 60 days."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Ananya can finish a job alone in 18 days and Rohan in 54 days. They work together for 7 days, then Ananya leaves. How many more days does Rohan need to finish?",
+  "options": [
+   "26 days",
+   "47 days",
+   "24 days",
+   "40 days"
+  ],
+  "why": "Together they complete 14/27 of the job. Rohan does the remaining 13/27 in 26 days."
+ },
+ {
+  "t": "round_trip",
+  "stem": "Kabir drives to a town at 80 km/h and returns by the same road at 120 km/h. What is the average speed for the round trip?",
+  "options": [
+   "96 km/h",
+   "101 km/h",
+   "98 km/h",
+   "100 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 80 × 120 ÷ (80 + 120) = 96 km/h."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 1, 4, 5, 7, 9 without repetition, how many 4-digit numbers that are even can be formed?",
+  "options": [
+   "24",
+   "48",
+   "36",
+   "12"
+  ],
+  "why": "The last digit has 1 even choice. The other places can be filled in 24 ways."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 3^162 is divided by 7?",
+  "options": [
+   "1",
+   "3",
+   "6",
+   "2"
+  ],
+  "why": "The remainders repeat every 6 powers. 162 leaves 0 on division by 6, so the remainder is 1."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 47 km/h passes a cyclist riding at 7 km/h in the opposite direction in 14 seconds. What is the length of the train?",
+  "options": [
+   "210 m",
+   "240 m",
+   "180 m",
+   "220 m"
+  ],
+  "why": "The relative speed is 47 + 7 = 54 km/h = 15 m/s. Length = 15 × 14 = 210 m."
+ },
+ {
+  "t": "two_sets",
+  "stem": "In a group of 94 people, 43 like puzzles, 62 like novels and 7 like neither. How many like both?",
+  "options": [
+   "18",
+   "25",
+   "11",
+   "7"
+  ],
+  "why": "94 − 7 = 87 like at least one. Both = 43 + 62 − 87 = 18."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "16 litres of a fruit squash with 45% fruit pulp are mixed with 24 litres of one with 70% fruit pulp. What is the percentage of fruit pulp in the mixture?",
+  "options": [
+   "60%",
+   "62%",
+   "55%",
+   "58%"
+  ],
+  "why": "The fruit pulp is 7.2 + 16.8 = 24 litres in 40 litres, which is 60%."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A fruit seller marks the price 20% above cost but gives only 960 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "25%",
+   "20%",
+   "24%",
+   "30%"
+  ],
+  "why": "The buyer pays for 1000 g with a 20% markup but gets 960 g. The profit is (1200 − 960) ÷ 960 × 100 = 25%."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The length of a rectangle is increased by 50% and its breadth is decreased by 20%. By what percent does the area increase?",
+  "options": [
+   "20%",
+   "22%",
+   "70%",
+   "18%"
+  ],
+  "why": "The area factor is 1.5 × 0.8 = 1.2, an increase of 20%."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "6 bus tickets and 2 metro tickets cost ₹176, while 5 bus tickets and 3 metro tickets cost ₹184. What is the price of one metro ticket?",
+  "options": [
+   "₹28",
+   "₹20",
+   "₹33",
+   "₹30"
+  ],
+  "why": "Solving the two equations together gives ₹20 for one bus ticket and ₹28 for one metro ticket."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 4 white and 5 green marbles. Two are drawn together at random. What is the probability that the two are of different colours?",
+  "options": [
+   "5/9",
+   "16/81",
+   "19/36",
+   "1/6"
+  ],
+  "why": "There are 36 equally likely pairs and 20 of them fit. The probability is 20/36 = 5/9."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "A message chain starts with 11 notes on day 1, and each day's count is 2 times the previous day's. How many notes are sent in the first 9 days?",
+  "options": [
+   "5621",
+   "5610",
+   "5632",
+   "2816"
+  ],
+  "why": "Sum = 11 × (2^9 − 1) ÷ (2 − 1) = 5621."
+ },
+ {
+  "t": "replace",
+  "stem": "A cask holds 20 litres of pure milk. 4 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "12.8 litres",
+   "10.8 litres",
+   "9.6 litres",
+   "14.8 litres"
+  ],
+  "why": "Each round keeps 0.8 of the original. 20 × (0.8)² = 12.8 litres."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 10 km/h, 24 km/h and 40 km/h. What is the average speed for the journey?",
+  "options": [
+   "18 km/h",
+   "20 km/h",
+   "23 km/h",
+   "16 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/10 + 1/24 + 1/40) = 18 km/h."
+ },
+ {
+  "t": "factors",
+  "stem": "In how many ways can 506 tiles be set out as a rectangle, counting length × width and width × length separately?",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "3"
+  ],
+  "why": "506 = 2 × 11 × 23. Add one to each exponent and multiply: 2 × 2 × 2 = 8."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Nashik for Mysuru, 650 km away, at 50 km/h. 2 hours later a car leaves Mysuru for Nashik at 60 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "7 hours",
+   "6 hours",
+   "9 hours",
+   "5 hours"
+  ],
+  "why": "The bus covers 100 km first. The remaining 550 km closes at 110 km/h in 5 hours, so they meet 7 hours after the bus starts."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "Rohan saves ₹13 in the first week and ₹5 more each week than the week before. What is the total saved in 15 weeks?",
+  "options": [
+   "₹720",
+   "₹735",
+   "₹637",
+   "₹1245"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 15/2 × 96 = 720."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 50 people practise yoga, 21 practise walking and 43 practise swimming. 13 practise both yoga and walking, 13 both walking and swimming, 19 both swimming and yoga, and 10 all three. How many have exactly one of the three?",
+  "options": [
+   "54",
+   "79",
+   "64",
+   "69"
+  ],
+  "why": "At least one is 79. Exactly two are 3 + 3 + 9, and all three are 10. So exactly one is 54."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 22 km downstream in 2 hours and 4 km upstream in 4 hours. What is the speed of the current?",
+  "options": [
+   "5 km/h",
+   "7 km/h",
+   "6 km/h",
+   "4 km/h"
+  ],
+  "why": "The downstream speed is 11 km/h and the upstream speed is 1 km/h. Half their difference is 5 km/h."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Sameer solves a puzzle with probability 1/5 and Nisha with probability 1/2, independently. What is the probability that neither of them solves it?",
+  "options": [
+   "2/5",
+   "3/5",
+   "1/10",
+   "7/20"
+  ],
+  "why": "4/5 × 1/2 = 2/5."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 5 m, 5 m and 8 m. What is its area?",
+  "options": [
+   "12 m²",
+   "24 m²",
+   "6 m²",
+   "18 m²"
+  ],
+  "why": "By Heron's formula with s = 9, area = √(9 × 4 × 4 × 1) = 12 m²."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 2 that divides 119!? Give the exponent.",
+  "options": [
+   "113",
+   "114",
+   "115",
+   "59"
+  ],
+  "why": "Add the quotients of 119 by successive powers of 2: 59 + 29 + 14 + 7 + 3 + 1 = 113."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word LETTER be arranged?",
+  "options": [
+   "180",
+   "90",
+   "120",
+   "360"
+  ],
+  "why": "There are 6! = 720 orders, divided by 2! × 2! for repeated letters, giving 180."
+ },
+ {
+  "t": "joins_late",
+  "stem": "Priya can do a job in 14 days and Nisha in 42 days. Priya works alone for 10 days, after which Nisha joins. In how many days, counted from the start, is the job done?",
+  "options": [
+   "13 days",
+   "11 days",
+   "3 days",
+   "15 days"
+  ],
+  "why": "After 10 days, 2/7 of the job remains. Together they need 3 days, so the total is 13 days."
+ },
+ {
+  "t": "two_sets",
+  "stem": "Of 113 people surveyed, 54 enjoy mangoes, 58 enjoy grapes and 22 enjoy both. How many enjoy exactly one of the two?",
+  "options": [
+   "68",
+   "91",
+   "112",
+   "32"
+  ],
+  "why": "Only mangoes: 54 − 22 = 32. Only grapes: 58 − 22 = 36. Together that is 68."
+ },
+ {
+  "t": "vowels_together",
+  "stem": "How many arrangements of the letters of MOTHER are there in which the vowels are not all next to each other?",
+  "options": [
+   "480",
+   "120",
+   "240",
+   "960"
+  ],
+  "why": "Treat the vowels as one block: that gives 240 arrangements with them together. Subtract from the total 720 to get 480."
+ },
+ {
+  "t": "round_trip",
+  "stem": "Dev drives to a town at 60 km/h and returns by the same road at 40 km/h. What is the average speed for the round trip?",
+  "options": [
+   "48 km/h",
+   "50 km/h",
+   "45 km/h",
+   "53 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 60 × 40 ÷ (60 + 40) = 48 km/h."
+ },
+ {
+  "t": "short_weight",
+  "stem": "A fruit seller marks the price 5% above cost but gives only 625 g for every kilogram charged. What is the actual profit percent?",
+  "options": [
+   "68%",
+   "63%",
+   "73%",
+   "70%"
+  ],
+  "why": "The buyer pays for 1000 g with a 5% markup but gets 625 g. The profit is (1050 − 625) ÷ 625 × 100 = 68%."
+ },
+ {
+  "t": "two_discounts",
+  "stem": "A store offers successive discounts of 25% and 30%. What single discount is equal to this?",
+  "options": [
+   "47.5%",
+   "27.5%",
+   "45.5%",
+   "49.5%"
+  ],
+  "why": "The price left is 0.75 × 0.7 = 0.525 of the original. So the discount is 47.5%."
+ },
+ {
+  "t": "chord",
+  "stem": "A circle has radius 30 cm. How long is a chord that lies 24 cm from the centre?",
+  "options": [
+   "36 cm",
+   "38 cm",
+   "54 cm",
+   "18 cm"
+  ],
+  "why": "Half the chord is √(30² − 24²) = 18 cm, so the chord is 36 cm."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 5x + 6y = 271?",
+  "options": [
+   "9",
+   "11",
+   "8",
+   "10"
+  ],
+  "why": "x goes up in steps of 6, starting at 5 and ending at 53. That gives 9 pairs."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Vikram works twice as fast as Harish. Working together they finish a job in 26 days. How many days would Vikram take alone?",
+  "options": [
+   "39 days",
+   "37 days",
+   "52 days",
+   "78 days"
+  ],
+  "why": "Their daily work is in the ratio 2:1. So Harish alone needs 26 × (2 + 1) = 78 days, and Vikram needs 78 ÷ 2 = 39 days."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid wooden cube of side 18 cm is cut into small cubes of side 2 cm. How many small cubes are there?",
+  "options": [
+   "729",
+   "1458",
+   "747",
+   "486"
+  ],
+  "why": "Along each edge there are 9 cubes, so there are 9³ = 729."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 12 km/h, 15 km/h and 60 km/h. What is the average speed for the journey?",
+  "options": [
+   "18 km/h",
+   "20 km/h",
+   "29 km/h",
+   "23 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/12 + 1/15 + 1/60) = 18 km/h."
+ },
+ {
+  "t": "digit_restrict",
+  "stem": "Using the digits 1, 2, 5, 7, 8, 9 without repetition, how many 3-digit numbers that are even can be formed?",
+  "options": [
+   "40",
+   "45",
+   "120",
+   "72"
+  ],
+  "why": "The last digit has 2 even choices. The other places can be filled in 20 ways."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₂(512) + log₂(128)?",
+  "options": [
+   "16",
+   "63",
+   "15",
+   "18"
+  ],
+  "why": "log₂(512) = 9 and log₂(128) = 7, so the value is 16."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 69^148 × 82^63?",
+  "options": [
+   "8",
+   "3",
+   "2",
+   "4"
+  ],
+  "why": "From the repeating cycles, 69^148 ends in 1 and 82^63 ends in 8. So the result ends in 8."
+ },
+ {
+  "t": "zeros",
+  "stem": "How many zeros are there at the end of 117!?",
+  "options": [
+   "27",
+   "11",
+   "26",
+   "23"
+  ],
+  "why": "Count the factors of 5: 23 + 4 = 27."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Ravi solves a puzzle with probability 1/5 and Arjun with probability 3/4, independently. What is the probability that exactly one of them solves it?",
+  "options": [
+   "13/20",
+   "19/40",
+   "13/40",
+   "7/20"
+  ],
+  "why": "1/5 × 1/4 + 3/4 × 4/5 = 13/20."
+ },
+ {
+  "t": "similar_shadow",
+  "stem": "At the same time of day, a 1.5 m stick casts a 1 m shadow and a nearby mobile tower casts a 14 m shadow. How tall is the mobile tower?",
+  "options": [
+   "21 m",
+   "14 m",
+   "24 m",
+   "18 m"
+  ],
+  "why": "The ratio of height to shadow is the same: 1.5/1 = H/14, so H = 21 m."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Nisha starts a business with ₹15000. After 6 months Zoya joins with ₹13000. At the end of a year the profit is ₹30100, shared by money × time. What is Zoya's share?",
+  "options": [
+   "₹9100",
+   "₹13975",
+   "₹21000",
+   "₹9800"
+  ],
+  "why": "The ratio is 15000 × 12 : 13000 × 6 = 30:13. Zoya gets 13/43 of ₹30100 = ₹9100."
+ },
+ {
+  "t": "mix_solutions",
+  "stem": "6 litres of a lemon concentrate with 20% lemon juice are mixed with 18 litres of one with 40% lemon juice. What is the percentage of lemon juice in the mixture?",
+  "options": [
+   "35%",
+   "37%",
+   "30%",
+   "25%"
+  ],
+  "why": "The lemon juice is 1.2 + 7.2 = 8.4 litres in 24 litres, which is 35%."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 8 is 69 and term number 25 is 222. What is term number 33?",
+  "options": [
+   "294",
+   "285",
+   "303",
+   "447"
+  ],
+  "why": "The common difference is (222 − 69) ÷ 17 = 9. Term 33 = 222 + 8 × 9 = 294."
+ },
+ {
+  "t": "factors",
+  "stem": "How many positive factors does 322 have?",
+  "options": [
+   "8",
+   "7",
+   "10",
+   "12"
+  ],
+  "why": "322 = 2 × 7 × 23. Add one to each exponent and multiply: 2 × 2 × 2 = 8."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two carpets are sold for ₹2250 each, one at a 50% profit and the other at a 50% loss. What is the overall loss in rupees?",
+  "options": [
+   "₹1500",
+   "₹1550",
+   "₹750",
+   "₹3000"
+  ],
+  "why": "The costs are ₹1500 and ₹4500, a total of ₹6000. The sales are ₹4500, so the loss is ₹1500."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "What is the sum of the first 9 terms of the geometric series 2 + 4 + 8 + …?",
+  "options": [
+   "1022",
+   "512",
+   "1024",
+   "1020"
+  ],
+  "why": "Sum = 2 × (2^9 − 1) ÷ (2 − 1) = 1022."
+ },
+ {
+  "t": "replace",
+  "stem": "A drum holds 120 litres of pure juice. 24 litres are drawn out and replaced with water, and then the same step is repeated once more. How much of the original liquid remains?",
+  "options": [
+   "76.8 litres",
+   "72 litres",
+   "57.6 litres",
+   "78.8 litres"
+  ],
+  "why": "Each round keeps 0.8 of the original. 120 × (0.8)² = 76.8 litres."
+ },
+ {
+  "t": "special_factors",
+  "stem": "How many positive odd factors does 774 have?",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "7"
+  ],
+  "why": "774 = 2 × 3² × 43. Odd factors use only the odd primes, giving 6."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Salem for Kota, 320 km away, at 65 km/h. 2 hours later a car leaves Kota for Salem at 30 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "4 hours",
+   "5 hours",
+   "3 hours",
+   "2 hours"
+  ],
+  "why": "The bus covers 130 km first. The remaining 190 km closes at 95 km/h in 2 hours, so they meet 4 hours after the bus starts."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 78 m, 82 m and 100 m. What is its area?",
+  "options": [
+   "3120 m²",
+   "3108 m²",
+   "3132 m²",
+   "6240 m²"
+  ],
+  "why": "By Heron's formula with s = 130, area = √(130 × 52 × 48 × 30) = 3120 m²."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 7 that divides 46!? Give the exponent.",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "4"
+  ],
+  "why": "46 ÷ 7 gives 6 whole multiples of 7, and 46 is below 49. So the exponent is 6."
+ },
+ {
+  "t": "alternate_days",
+  "stem": "Sameer alone takes 20 days for a job and Nisha alone takes 80 days. They work on alternate days, one at a time, with Nisha starting. In how many days is the job finished?",
+  "options": [
+   "32 days",
+   "33 days",
+   "31 days",
+   "29 days"
+  ],
+  "why": "Every two days they finish 1/16 of the job. Continuing with Nisha then Sameer, it ends after 32 days."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The side of a square increases by 30%. By what percent does its area increase?",
+  "options": [
+   "69%",
+   "30%",
+   "59%",
+   "60%"
+  ],
+  "why": "Area depends on the square of the length: (1.3)² = 1.69, a change of 69%."
+ },
+ {
+  "t": "ci_si_gap",
+  "stem": "What is the difference between compound interest (compounded yearly) and simple interest on ₹40000 at 10% a year for 2 years?",
+  "options": [
+   "₹400",
+   "₹610",
+   "₹800",
+   "₹460"
+  ],
+  "why": "For 2 years the difference is P × (r/100)² = 40000 × (10/100)² = ₹400."
+ },
+ {
+  "t": "linear_pair",
+  "stem": "4 samosas and 5 cups of tea cost ₹369, while 2 samosas and 2 cups of tea cost ₹164. What is the price of one cup of tea?",
+  "options": [
+   "₹41",
+   "₹82",
+   "₹46",
+   "₹43"
+  ],
+  "why": "Solving the two equations together gives ₹41 for one samosa and ₹41 for one cup of tea."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Meera can finish a job alone in 24 days and Farah in 48 days. They work together for 7 days, then Meera leaves. How many more days does Farah need to finish?",
+  "options": [
+   "27 days",
+   "29 days",
+   "41 days",
+   "25 days"
+  ],
+  "why": "Together they complete 7/16 of the job. Farah does the remaining 9/16 in 27 days."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 27 people like idli, 27 like poha and 38 like upma. 9 like both idli and poha, 17 both poha and upma, 10 both upma and idli, and 6 all three. How many of these people have at least one of the three?",
+  "options": [
+   "62",
+   "92",
+   "68",
+   "56"
+  ],
+  "why": "27 + 27 + 38 − 9 − 17 − 10 + 6 = 62."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should tea costing ₹30/kg and ₹40/kg be mixed, in that order, so that the mixture is worth ₹32/kg?",
+  "options": [
+   "4:1",
+   "4:5",
+   "1:4",
+   "3:4"
+  ],
+  "why": "The ratio is (40 − 32) : (32 − 30) = 8 : 2, which is 4:1."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 23x + 130 = 0, what is 1/p + 1/q?",
+  "options": [
+   "23/130",
+   "12/65",
+   "1/23",
+   "11/65"
+  ],
+  "why": "1/p + 1/q = (p + q) ÷ pq = 23/130."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 10^62 is divided by 13?",
+  "options": [
+   "9",
+   "3",
+   "5",
+   "12"
+  ],
+  "why": "The remainders repeat every 6 powers. 62 leaves 2 on division by 6, so the remainder is 9."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 7 white and 3 blue marbles. Two are drawn together at random. What is the probability that the two are of different colours?",
+  "options": [
+   "7/15",
+   "7/10",
+   "22/45",
+   "7/30"
+  ],
+  "why": "There are 45 equally likely pairs and 21 of them fit. The probability is 21/45 = 7/15."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "What is the sum of the first 30 terms of the series 3 + 9 + 15 + …?",
+  "options": [
+   "2700",
+   "2523",
+   "5310",
+   "2730"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 30/2 × 180 = 2700."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 85 km/h passes a cyclist riding at 5 km/h in the opposite direction in 14 seconds. What is the length of the train?",
+  "options": [
+   "350 m",
+   "300 m",
+   "400 m",
+   "340 m"
+  ],
+  "why": "The relative speed is 85 + 5 = 90 km/h = 25 m/s. Length = 25 × 14 = 350 m."
+ },
+ {
+  "t": "boat_round",
+  "stem": "A boat travels at 12 km/h in still water and the river flows at 3 km/h. How long does it take to go 90 km downstream and come back?",
+  "options": [
+   "16 hours",
+   "15 hours",
+   "17 hours",
+   "18 hours"
+  ],
+  "why": "Downstream takes 6 hours and upstream takes 10 hours, a total of 16 hours."
+ },
+ {
+  "t": "stream_speed",
+  "stem": "A boat goes 72 km downstream in 6 hours and 8 km upstream in 4 hours. What is the boat's speed in still water?",
+  "options": [
+   "7 km/h",
+   "6 km/h",
+   "8 km/h",
+   "9 km/h"
+  ],
+  "why": "The downstream speed is 12 km/h and the upstream speed is 2 km/h. Half their sum is 7 km/h."
+ },
+ {
+  "t": "triangle_area",
+  "stem": "A triangular plot has sides of 39 m, 42 m and 45 m. What is its area?",
+  "options": [
+   "756 m²",
+   "819 m²",
+   "738 m²",
+   "1512 m²"
+  ],
+  "why": "By Heron's formula with s = 63, area = √(63 × 24 × 21 × 18) = 756 m²."
+ },
+ {
+  "t": "meet_time",
+  "stem": "A bus leaves Kota for Salem, 550 km away, at 45 km/h. 2 hours later a car leaves Salem for Kota at 70 km/h on the same road. How many hours after the bus starts do they meet?",
+  "options": [
+   "6 hours",
+   "7 hours",
+   "4 hours",
+   "8 hours"
+  ],
+  "why": "The bus covers 90 km first. The remaining 460 km closes at 115 km/h in 4 hours, so they meet 6 hours after the bus starts."
+ },
+ {
+  "t": "two_sets",
+  "stem": "Of 102 people surveyed, 74 enjoy gardening, 38 enjoy cooking and 27 enjoy both. How many enjoy exactly one of the two?",
+  "options": [
+   "58",
+   "85",
+   "112",
+   "75"
+  ],
+  "why": "Only gardening: 74 − 27 = 47. Only cooking: 38 − 27 = 11. Together that is 58."
+ },
+ {
+  "t": "ap_sum",
+  "stem": "What is the sum of the first 20 terms of the series 12 + 19 + 26 + …?",
+  "options": [
+   "1570",
+   "1590",
+   "1425",
+   "1710"
+  ],
+  "why": "Sum = n/2 × (2a + (n − 1)d) = 20/2 × 157 = 1570."
+ },
+ {
+  "t": "prime_power",
+  "stem": "What is the highest power of 7 that divides 64!? Give the exponent.",
+  "options": [
+   "10",
+   "9",
+   "11",
+   "12"
+  ],
+  "why": "Add the quotients of 64 by successive powers of 7: 9 + 1 = 10."
+ },
+ {
+  "t": "recast",
+  "stem": "A solid metal sphere of radius 6 cm is melted and recast into small solid spheres of radius 3 cm. How many are made, with no waste?",
+  "options": [
+   "8",
+   "4",
+   "14",
+   "24"
+  ],
+  "why": "Volume grows with the cube of the radius: (6/3)³ = 8."
+ },
+ {
+  "t": "gain_loss_pair",
+  "stem": "Two radios are sold for ₹5760 each, one at a 20% profit and the other at a 20% loss. What is the overall loss percent?",
+  "options": [
+   "4%",
+   "2%",
+   "5%",
+   "10%"
+  ],
+  "why": "The costs are ₹4800 and ₹7200, a total of ₹12000, against sales of ₹11520. The loss is 4%."
+ },
+ {
+  "t": "at_least_one",
+  "stem": "Farah solves a puzzle with probability 1/4 and Arjun with probability 3/4, independently. What is the probability that neither of them solves it?",
+  "options": [
+   "3/16",
+   "1/2",
+   "3/32",
+   "1/16"
+  ],
+  "why": "3/4 × 1/4 = 3/16."
+ },
+ {
+  "t": "count_solutions",
+  "stem": "How many pairs (x, y) of positive whole numbers satisfy 3x + 7y = 170?",
+  "options": [
+   "8",
+   "9",
+   "11",
+   "7"
+  ],
+  "why": "x goes up in steps of 7, starting at 3 and ending at 52. That gives 8 pairs."
+ },
+ {
+  "t": "thirds_speed",
+  "stem": "A journey is split into three equal distances, covered at 10 km/h, 15 km/h and 30 km/h. What is the average speed for the journey?",
+  "options": [
+   "15 km/h",
+   "17 km/h",
+   "13 km/h",
+   "20 km/h"
+  ],
+  "why": "Average speed = 3 ÷ (1/10 + 1/15 + 1/30) = 15 km/h."
+ },
+ {
+  "t": "train_runner",
+  "stem": "A train running at 97 km/h passes a cyclist riding at 7 km/h in the same direction in 12 seconds. What is the length of the train?",
+  "options": [
+   "300 m",
+   "350 m",
+   "250 m",
+   "280 m"
+  ],
+  "why": "The relative speed is 97 − 7 = 90 km/h = 25 m/s. Length = 25 × 12 = 300 m."
+ },
+ {
+  "t": "word_arrange",
+  "stem": "In how many different ways can the letters of the word TOFFEE be arranged?",
+  "options": [
+   "180",
+   "360",
+   "120",
+   "720"
+  ],
+  "why": "There are 6! = 720 orders, divided by 2! × 2! for repeated letters, giving 180."
+ },
+ {
+  "t": "area_percent",
+  "stem": "The radius of a circle increases by 100%. By what percent does its area increase?",
+  "options": [
+   "300%",
+   "310%",
+   "200%",
+   "100%"
+  ],
+  "why": "Area depends on the square of the length: (2)² = 4, a change of 300%."
+ },
+ {
+  "t": "chord",
+  "stem": "A chord of length 18 cm is drawn in a circle of radius 15 cm. How far is the chord from the centre?",
+  "options": [
+   "12 cm",
+   "11 cm",
+   "14 cm",
+   "9 cm"
+  ],
+  "why": "The perpendicular from the centre halves the chord. Distance = √(15² − 9²) = 12 cm."
+ },
+ {
+  "t": "balls_two",
+  "stem": "A bag has 4 red and 3 white beads. Two are drawn together at random. What is the probability that the two are of different colours?",
+  "options": [
+   "4/7",
+   "3/7",
+   "13/21",
+   "2/7"
+  ],
+  "why": "There are 21 equally likely pairs and 12 of them fit. The probability is 12/21 = 4/7."
+ },
+ {
+  "t": "unit_digit",
+  "stem": "What is the units digit of 34^44 × 72^71?",
+  "options": [
+   "8",
+   "6",
+   "1",
+   "3"
+  ],
+  "why": "From the repeating cycles, 34^44 ends in 6 and 72^71 ends in 8. So the result ends in 8."
+ },
+ {
+  "t": "round_trip",
+  "stem": "A cab covers a distance of 240 km at 120 km/h and the same distance back at 80 km/h. What is its average speed overall?",
+  "options": [
+   "96 km/h",
+   "101 km/h",
+   "93 km/h",
+   "98 km/h"
+  ],
+  "why": "For equal distances, average speed = 2 × 120 × 80 ÷ (120 + 80) = 96 km/h."
+ },
+ {
+  "t": "zeros",
+  "stem": "The product 1 × 2 × 3 × … × 169 ends in how many zeros?",
+  "options": [
+   "40",
+   "33",
+   "41",
+   "16"
+  ],
+  "why": "Count the factors of 5: 33 + 6 + 1 = 40."
+ },
+ {
+  "t": "roots_expr",
+  "stem": "If p and q are the roots of x² − 25x + 154 = 0, what is p² + q²?",
+  "options": [
+   "317",
+   "471",
+   "163",
+   "625"
+  ],
+  "why": "p² + q² = (p + q)² − 2pq = 625 − 308 = 317."
+ },
+ {
+  "t": "gp_sum",
+  "stem": "What is the sum of the first 6 terms of the geometric series 2 + 4 + 8 + …?",
+  "options": [
+   "126",
+   "128",
+   "64",
+   "124"
+  ],
+  "why": "Sum = 2 × (2^6 − 1) ÷ (2 − 1) = 126."
+ },
+ {
+  "t": "ap_term",
+  "stem": "In an arithmetic progression, term number 3 is 28 and term number 10 is 63. What is term number 24?",
+  "options": [
+   "133",
+   "138",
+   "168",
+   "128"
+  ],
+  "why": "The common difference is (63 − 28) ÷ 7 = 5. Term 24 = 63 + 14 × 5 = 133."
+ },
+ {
+  "t": "logs",
+  "stem": "What is the value of log₂(8) + log₂(32)?",
+  "options": [
+   "8",
+   "2",
+   "10",
+   "9"
+  ],
+  "why": "log₂(8) = 3 and log₂(32) = 5, so the value is 8."
+ },
+ {
+  "t": "power_rem",
+  "stem": "What is the remainder when 5^147 is divided by 7?",
+  "options": [
+   "6",
+   "5",
+   "2",
+   "3"
+  ],
+  "why": "The remainders repeat every 6 powers. 147 leaves 3 on division by 6, so the remainder is 6."
+ },
+ {
+  "t": "late_partner",
+  "stem": "Dev starts a business with ₹15000. After 6 months Asha joins with ₹5000. At the end of a year the profit is ₹4900, shared by money × time. What is Asha's share?",
+  "options": [
+   "₹700",
+   "₹1225",
+   "₹1400",
+   "₹2800"
+  ],
+  "why": "The ratio is 15000 × 12 : 5000 × 6 = 6:1. Asha gets 1/7 of ₹4900 = ₹700."
+ },
+ {
+  "t": "leaves_midway",
+  "stem": "Priya can finish a job alone in 18 days and Arjun in 54 days. They work together for 5 days, then Priya leaves. How many more days does Arjun need to finish?",
+  "options": [
+   "34 days",
+   "44 days",
+   "32 days",
+   "36 days"
+  ],
+  "why": "Together they complete 10/27 of the job. Arjun does the remaining 17/27 in 34 days."
+ },
+ {
+  "t": "alligation",
+  "stem": "In what ratio should wheat costing ₹25/kg and ₹55/kg be mixed, in that order, so that the mixture is worth ₹43/kg?",
+  "options": [
+   "2:3",
+   "2:5",
+   "3:2",
+   "1:1"
+  ],
+  "why": "The ratio is (55 − 43) : (43 − 25) = 12 : 18, which is 2:3."
+ },
+ {
+  "t": "three_sets",
+  "stem": "In a survey, 50 people practise yoga, 42 practise walking and 46 practise swimming. 10 practise both yoga and walking, 9 both walking and swimming, 15 both swimming and yoga, and 4 all three. How many have exactly one of the three?",
+  "options": [
+   "82",
+   "104",
+   "78",
+   "86"
+  ],
+  "why": "At least one is 108. Exactly two are 6 + 5 + 11, and all three are 4. So exactly one is 82."
+ },
+ {
+  "t": "efficiency",
+  "stem": "Asha works five times as fast as Priya. Working together they finish a job in 10 days. How many days would Priya take alone?",
+  "options": [
+   "60 days",
+   "58 days",
+   "70 days",
+   "50 days"
+  ],
+  "why": "Their daily work is in the ratio 5:1. So Priya alone needs 10 × (5 + 1) = 60 days."
+ }
+]

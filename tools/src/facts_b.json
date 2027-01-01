@@ -1,0 +1,1002 @@
+[
+ {
+  "category": "Animals",
+  "title": "Octopuses have three hearts and blue blood",
+  "fact": "An octopus has three hearts and blue blood.",
+  "more": "Two hearts serve the gills and the third serves the body. The blue comes from haemocyanin, a copper-based molecule that carries oxygen.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "An octopus's arms can taste what they touch",
+  "fact": "Each arm of an octopus can taste, touch and move on its own, while the central brain can still take charge when needed.",
+  "more": "A large share of the nervous system sits in the arms, so they can handle local decisions themselves.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Seahorse fathers carry the babies",
+  "fact": "In seahorses, the male carries the developing young in a pouch on the front of his body.",
+  "more": "The female places her eggs in the male's pouch, and he carries the fertilised eggs until the tiny seahorses emerge.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/are-seahorses-the-quirkiest-fish.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Whale ancestors walked on four legs",
+  "fact": "The ancestors of whales and dolphins lived on land around 50 million years ago and walked on four legs.",
+  "more": "Fossils such as Pakicetus show how, over millions of years, their bodies adapted to life in water.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/when-whales-walked-on-four-legs.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Manatees are cousins of elephants",
+  "fact": "Manatees may look like chunky porpoises, but they are more closely related to elephants.",
+  "more": "Manatees and elephants are thought to descend from a common ancestor. Manatees also keep growing new molars to replace worn ones.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/what-is-a-sea-cow.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Birds are living dinosaurs",
+  "fact": "Birds evolved from small, two-legged, meat-eating dinosaurs, so a sparrow is a living member of the dinosaur family.",
+  "more": "Fossils of feathered dinosaurs show features shared with birds appearing gradually.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Dumbo octopuses flap ear-like fins",
+  "fact": "Dumbo octopuses are named for the ear-like fins on their bodies, and live thousands of metres down in the ocean.",
+  "more": "They are among the deepest-living octopuses known; one was filmed almost 7,000 metres down.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/what-is-a-dumbo-octopus.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Most twilight zone life can glow",
+  "fact": "Between about 500 and 1,000 metres deep in the sea, it is thought that up to 90% of life makes light.",
+  "more": "The light comes from a chemical reaction inside the body.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/what-is-bioluminescence.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Jellyfish manage without a brain",
+  "fact": "Jellyfish have no brain, heart, bones or blood, yet their lineage has drifted through the seas for over 500 million years.",
+  "more": "A simple net of nerves lets them sense their surroundings and move.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/what-is-a-jellyfish.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Jellyfish are mostly water",
+  "fact": "A jellyfish is about 95% water.",
+  "more": "Only about five percent of its body is solid matter. Much of it is a thick, elastic, jelly-like layer called mesoglea.",
+  "source": {
+   "name": "NOAA Ocean Service",
+   "url": "https://oceanservice.noaa.gov/facts/jellyfish.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Corals have sunlit partners inside them",
+  "fact": "Many corals host microscopic algae inside their tissues, and these algae help feed them.",
+  "more": "The algae capture sunlight and share the food they make, while the coral gives them shelter.",
+  "source": {
+   "name": "NOAA Ocean Service",
+   "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Sea cucumbers clean the seabed",
+  "fact": "Sea cucumbers swallow seabed sediment, take out the nutrients and leave the rest behind.",
+  "more": "This turning over of sediment recycles material that other living things can use.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/what-is-a-sea-cucumber.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Some sand comes from parrotfish",
+  "fact": "Some tropical sand has passed through a parrotfish.",
+  "more": "Parrotfish bite and scrape coral and rock to feed, grind it up inside and release it as fine sand.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/parrotfish-and-sand.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Mantis shrimps see an unusual rainbow",
+  "fact": "Mantis shrimps have some of the most complex eyes known, and can detect kinds of light that humans cannot.",
+  "more": "Their eyes carry many types of light receptor, including ones for ultraviolet light.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/mantis-shrimps.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Sea urchins chew with five teeth",
+  "fact": "A sea urchin chews with a clever jaw structure that holds five self-sharpening teeth.",
+  "more": "The structure is called Aristotle's lantern, and its muscles push the teeth out and pull them in.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/sea-urchins-strange-and-spiny-wonders-of-the-ocean.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Horseshoe crabs are not true crabs",
+  "fact": "Horseshoe crabs are more closely related to spiders and scorpions than to crabs.",
+  "more": "Their body plan and family tree place them apart from crustaceans.",
+  "source": {
+   "name": "NOAA Ocean Service",
+   "url": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Belugas are canaries of the sea",
+  "fact": "Beluga whales make such a wide range of calls that they are nicknamed the canaries of the sea.",
+  "more": "Sound helps these social whales keep in touch and find their way.",
+  "source": {
+   "name": "NOAA Fisheries",
+   "url": "https://www.fisheries.noaa.gov/species/beluga-whale"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "A bee dance that gives directions",
+  "fact": "A honey bee can tell nestmates where flowers are by performing a waggle dance.",
+  "more": "The dance conveys both the distance to the flower patch and its direction from the hive.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/bee-dance-game/introduction.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Tardigrades can pause life by drying",
+  "fact": "Tiny tardigrades, mostly smaller than a pencil dot, can dry out, wait, and become active again when water returns.",
+  "more": "In this dry resting state their body processes almost stop, which helps them endure harsh conditions.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/explore/tardigrades"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Feathers and fingernails share a material",
+  "fact": "Bird feathers are made of keratin, the same kind of material as your hair and fingernails.",
+  "more": "Keratin is a protein that is strong yet light, which suits flight.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/explore/feather-biology"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "A trunk with enormous muscle power",
+  "fact": "An Asian elephant's trunk has no bones and about 150,000 muscle units and tendons.",
+  "more": "So many small muscle units give it both strength and delicate control.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/asian-elephant"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Beaver teeth are orange and ever-growing",
+  "fact": "A beaver's front teeth are orange and keep growing all its life.",
+  "more": "Iron in the enamel gives the colour and strength, and daily gnawing keeps the teeth worn and sharp.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/american-beaver"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Flamingo pink comes from food",
+  "fact": "A flamingo's pink colour comes from pigments in the food it eats.",
+  "more": "The pigments are carried into new feathers as they grow.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/american-flamingo"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Sloths can grow a green coat",
+  "fact": "Algae grow in a sloth's fur and can give it a greenish tinge.",
+  "more": "Each hair has grooves where algae settle in the moist rainforest, which can help the sloth blend in.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/two-toed-sloth"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Kiwis have nostrils near the tip",
+  "fact": "The kiwi is unusual among birds for having nostrils near the tip of its long bill.",
+  "more": "This lets it sniff for food while probing soil and leaf litter.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/north-island-brown-kiwi"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "From zero to speed in seconds",
+  "fact": "A cheetah can go from standstill to 72 kilometres per hour in about 2.5 seconds.",
+  "more": "Long strides and a flexible body help it cover up to 7 metres in a single bound at top speed.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/cheetah"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Lions can be heard kilometres away",
+  "fact": "A lion's roar can be heard up to about 8 kilometres away.",
+  "more": "Both males and females roar to announce where their territory is.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/lion"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Giant salamanders breathe through their skin",
+  "fact": "The Japanese giant salamander, which can reach 1.5 metres, takes in oxygen mainly through its skin.",
+  "more": "Wrinkles and flaps of skin add surface area, and cold, fast streams carry plenty of oxygen.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/japanese-giant-salamander"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Frogs that freeze and thaw",
+  "fact": "Wood frogs can spend winter partly frozen, then thaw in spring and hop away.",
+  "more": "Their livers flood their cells with glucose, which helps protect them while ice forms around their organs.",
+  "source": {
+   "name": "National Park Service",
+   "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "A forest that can be one being",
+  "fact": "A whole stand of quaking aspen can be one organism, with many trunks sprouting from a shared root system.",
+  "more": "New stems grow up from the roots, so neighbouring trunks can be genetically identical.",
+  "source": {
+   "name": "National Park Service",
+   "url": "https://www.nps.gov/brca/learn/nature/quakingaspen.htm"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "A tree more than 4,700 years old",
+  "fact": "A Great Basin bristlecone pine named Methuselah has been counted at more than 4,700 years old.",
+  "more": "These pines live on exposed, dry, rocky mountain slopes, and can go through periods when they do not grow at all.",
+  "source": {
+   "name": "National Park Service",
+   "url": "https://www.nps.gov/brca/learn/nature/bristleconepine.htm"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "The largest tree by volume",
+  "fact": "General Sherman, a giant sequoia in California, is the largest tree in the world by volume.",
+  "more": "Giant sequoias keep adding wood over lifetimes that can stretch to thousands of years.",
+  "source": {
+   "name": "National Park Service",
+   "url": "https://www.nps.gov/seki/learn/nature/bigtrees.htm"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "A giant from a tiny seed",
+  "fact": "A coast redwood can grow over 100 metres tall from a seed about as small as a tomato seed.",
+  "more": "Mild, moist conditions, including summer fog, help these trees keep growing for centuries.",
+  "source": {
+   "name": "National Park Service",
+   "url": "https://www.nps.gov/redw/learn/nature/about-the-trees.htm"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "A cactus that takes its time",
+  "fact": "A saguaro cactus may grow only 2.5 to 4 centimetres in its first eight years.",
+  "more": "Water is scarce in the desert, and young saguaros often shelter under a nurse tree.",
+  "source": {
+   "name": "National Park Service",
+   "url": "https://www.nps.gov/articles/saguaro-cactus.htm"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "One oak, an ocean of vapour",
+  "fact": "A large oak tree can release about 151,000 litres of water vapour in a year.",
+  "more": "Water drawn up by the roots evaporates through tiny pores in the leaves, a process called transpiration.",
+  "source": {
+   "name": "U.S. Geological Survey",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/evapotranspiration-and-water-cycle"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "Forests that stand on stilts",
+  "fact": "Many mangroves rise on tangled prop roots that let them live where tides flood them daily.",
+  "more": "The roots steady the trees in soft mud and slow the water around them.",
+  "source": {
+   "name": "NOAA Ocean Service",
+   "url": "https://oceanservice.noaa.gov/facts/mangroves.html"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "Magnesium sits at the heart of green",
+  "fact": "Each chlorophyll molecule, which helps plants capture light, has a single magnesium atom at its centre.",
+  "more": "The surrounding ring structure absorbs light energy that powers photosynthesis.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/12/magnesium"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "Powerhouses that were once free-living",
+  "fact": "Chloroplasts and mitochondria in cells are thought to descend from free-living bacteria that moved in long ago.",
+  "more": "They still carry their own DNA, a clue to their independent past.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/explore/cells-living-in-cells"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "Maize revealed jumping genes",
+  "fact": "Barbara McClintock discovered that some genes can move around, by studying coloured kernels of maize.",
+  "more": "A genetic element jumping in or out of a gene changes kernel colour, leaving visible patches. It won a 1983 Nobel Prize.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/medicine/1983/press-release/"
+  }
+ },
+ {
+  "category": "Plants",
+  "title": "Ants that guard their tree home",
+  "fact": "Some acacia trees grow hollow thorns where ants live, and the ants defend the tree in return.",
+  "more": "This partnership that helps both sides is called mutualism.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/explore/ant-plant-mutualisms"
+  }
+ },
+ {
+  "category": "Fungi",
+  "title": "Mushrooms are just the visible part",
+  "fact": "A mushroom is only the fruiting body of a fungus; much of the organism is a hidden web called mycelium.",
+  "more": "Mycelium is made of fine threads that spread through soil or wood, absorbing food.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/growing-mushrooms-in-the-city.html"
+  }
+ },
+ {
+  "category": "Fungi",
+  "title": "Fungi are built from fine threads",
+  "fact": "Most fungi are made of long, thread-like chains of cells called hyphae.",
+  "more": "The threads spread through whatever the fungus is feeding on, absorbing nutrients as they go.",
+  "source": {
+   "name": "University of California Museum of Paleontology",
+   "url": "https://ucmp.berkeley.edu/fungi/fungimm.html"
+  }
+ },
+ {
+  "category": "Fungi",
+  "title": "Crunchy mushrooms contain chitin",
+  "fact": "Fungal cell walls contain chitin, which makes fresh mushrooms crisp.",
+  "more": "Chitin is a tough material that also occurs in the outer coverings of insects; plant walls use cellulose instead.",
+  "source": {
+   "name": "University of California Museum of Paleontology",
+   "url": "https://ucmp.berkeley.edu/fungi/fungimm.html"
+  }
+ },
+ {
+  "category": "Fungi",
+  "title": "Some fungi glow green at night",
+  "fact": "More than 100 species of fungi can give off an eerie green light.",
+  "more": "The glow comes from a chemical reaction, and may attract insects that help spread spores.",
+  "source": {
+   "name": "Journal of Fungi (PubMed Central)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11766655/"
+  }
+ },
+ {
+  "category": "Fungi",
+  "title": "Fungi helped plants move onto land",
+  "fact": "More than 400 million years ago, fungal partners helped early plants make the move from water to land.",
+  "more": "Fungi gathered nutrients from the ground, while plants shared food made from sunlight.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/future-proofing-with-fungi.html"
+  }
+ },
+ {
+  "category": "Fungi",
+  "title": "An underground trade with plant roots",
+  "fact": "Many fungi supply plant roots with nitrogen and phosphorus, and receive sugars in return.",
+  "more": "Their fine threads reach through soil far better than roots alone.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/future-proofing-with-fungi.html"
+  }
+ },
+ {
+  "category": "Fungi",
+  "title": "Yeast helps unlock genetic secrets",
+  "fact": "Yeast, a single-celled fungus, is a widely used tool for studying genetics.",
+  "more": "It is tiny and made of just one cell, so scientists can follow how changes in its DNA affect growth.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/explore/yeast-mutation-phenotype"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your DNA is mostly shared",
+  "fact": "More than 99% of the roughly 3 billion bases in human DNA are the same in all people.",
+  "more": "The small remainder contributes to the differences that make each of us individual.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/genetics/understanding/basics/dna/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Only a sliver codes for proteins",
+  "fact": "Only about 1% of human DNA is made of genes that code for proteins.",
+  "more": "Some of the rest helps control when and where genes are switched on.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Even identical twins differ at fingertips",
+  "fact": "Identical twins share the same DNA, yet their fingerprints are different.",
+  "more": "Ridge patterns form before birth and are shaped by conditions in the womb as well as genes.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "We share many genes with flies",
+  "fact": "About 60% of genes are conserved between fruit flies and humans.",
+  "more": "Both inherited a core toolkit of genes from a very distant common ancestor.",
+  "source": {
+   "name": "National Human Genome Research Institute",
+   "url": "https://www.genome.gov/about-genomics/fact-sheets/Comparative-Genomics-Fact-Sheet"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your kidneys are tireless filters",
+  "fact": "Healthy kidneys filter more than 140 litres of blood in a day.",
+  "more": "About a million tiny units in each kidney clean the blood, then return almost all the water to the body.",
+  "source": {
+   "name": "NIH (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Three tiny bones help you hear",
+  "fact": "Sound reaches your inner ear through three tiny bones that sit behind the eardrum.",
+  "more": "They amplify the vibrations before passing them to the fluid-filled cochlea.",
+  "source": {
+   "name": "NIH (NIDCD)",
+   "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your ear sorts sounds by pitch",
+  "fact": "Different places along the snail-shaped cochlea respond to different pitches, from high at one end to low at the other.",
+  "more": "Tiny hair cells at each spot turn vibrations into nerve signals for the brain.",
+  "source": {
+   "name": "NIH (NIDCD)",
+   "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your brain builds what you see",
+  "fact": "Your eyes send electrical signals along the optic nerve, and your brain turns them into the images you see.",
+  "more": "Light-sensitive cells in the retina first change light into those signals.",
+  "source": {
+   "name": "NIH (National Eye Institute)",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Sleep helps you keep memories",
+  "fact": "While you sleep, your brain works to strengthen and store memories from the day.",
+  "more": "Both dreaming (REM) sleep and deeper non-REM sleep are thought to be needed.",
+  "source": {
+   "name": "NIH (NINDS)",
+   "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "A clock inside your brain",
+  "fact": "A tiny cluster of cells in your brain acts as a master clock, coordinating daily rhythms.",
+  "more": "It takes cues from light reaching your eyes and keeps other body clocks in step.",
+  "source": {
+   "name": "NIH (NIGMS)",
+   "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your brain's inner positioning system",
+  "fact": "Special brain cells, called place cells and grid cells, help you work out where you are.",
+  "more": "Together they build a kind of inner map. Their discovery earned the 2014 Nobel Prize.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/medicine/2014/press-release/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Why chilli feels warm",
+  "fact": "Capsaicin in chillies triggers the same kind of nerve sensor that responds to heat.",
+  "more": "Studying it helped David Julius find a temperature sensor, part of Nobel-winning work in 2021.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your nose has a huge toolkit",
+  "fact": "Mammals have hundreds to thousands of genes for odour receptors, and humans have about 400 working ones.",
+  "more": "Signals from different receptors are combined into a pattern that is characteristic of each smell. Research on these receptors won a 2004 Nobel Prize.",
+  "source": {
+   "name": "Genome Research study (PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4158756/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Savoury is a basic taste",
+  "fact": "Alongside sweet, sour, salty and bitter, humans can taste umami, a savoury flavour found in foods like cheese.",
+  "more": "Taste receptor cells on the tongue and mouth detect the molecules behind it.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/explore/how-do-we-sense-taste"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your skin is your biggest organ",
+  "fact": "Skin is the body's largest organ.",
+  "more": "It acts as a protective covering, helps control temperature and lets you sense touch.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/skinconditions.html"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Colour needs cone cells",
+  "fact": "Your retina uses cone cells to pick up colour and rod cells to help you see in dim light.",
+  "more": "Different cones respond best to different wavelengths, and the brain compares their signals.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your brain is mostly water",
+  "fact": "By one classic measure, your brain and heart are about 73% water.",
+  "more": "Water fills cells and cushions the brain and spinal cord.",
+  "source": {
+   "name": "U.S. Geological Survey",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "The universe loves hydrogen",
+  "fact": "Hydrogen is by far the most abundant element in the universe.",
+  "more": "It is the simplest atom and formed in the early universe.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/1/hydrogen"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "A village that named elements",
+  "fact": "The element yttrium is named after Ytterby, a village in Sweden.",
+  "more": "An unusual black rock from a quarry there led chemists to several new elements.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/39/yttrium"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "Mendeleev predicted missing elements",
+  "fact": "Dmitri Mendeleev predicted germanium before anyone had found it.",
+  "more": "Gaps in his periodic table let him estimate the properties of undiscovered elements from their neighbours.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/32/germanium"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "Insects that walk on water",
+  "fact": "Water striders walk on water, helped by the water's surface tension.",
+  "more": "Water molecules cling to one another at the surface, and long water-repelling legs spread the weight.",
+  "source": {
+   "name": "U.S. Geological Survey",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/surface-tension-and-water"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "A jellyfish protein that lights labs",
+  "fact": "A green glowing protein first found in jellyfish now helps scientists watch processes inside living cells.",
+  "more": "Attached to another protein, it glows under ultraviolet light and shows where that protein goes.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2008/press-release/"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "Cells have private water channels",
+  "fact": "Special protein channels let water rush through cell membranes while keeping other molecules and ions out.",
+  "more": "Peter Agre identified one, and shared the 2003 Nobel Prize in Chemistry.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2003/press-release/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Raman found light changing colour",
+  "fact": "In 1928, C.V. Raman found that a little scattered light changes wavelength. This is now called the Raman effect.",
+  "more": "Light can swap some energy with molecules, leaving a fingerprint that helps identify materials.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/physics/1930/raman/facts/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Khorana helped crack the genetic code",
+  "fact": "Har Gobind Khorana helped work out how the genetic code guides the making of proteins.",
+  "more": "He built chains of nucleic acids with known sequences and saw which proteins resulted. He shared a 1968 Nobel Prize.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/medicine/1968/khorana/facts/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Chandrasekhar studied the lives of stars",
+  "fact": "Indian-born Subrahmanyan Chandrasekhar explored how stars evolve, including the compact stars called white dwarfs.",
+  "more": "He worked out that a white dwarf can only be so heavy, about 1.4 times the mass of the Sun. This is now called the Chandrasekhar limit. He shared the 1983 Nobel Prize in Physics.",
+  "source": {
+   "name": "NASA Imagine the Universe",
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs2.html"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Ramakrishnan mapped the protein factory",
+  "fact": "Venkatraman Ramakrishnan helped reveal the structure of the ribosome, the cell's protein-making machine.",
+  "more": "X-ray crystallography showed the positions of its many atoms. He shared the 2009 Chemistry Nobel.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2009/ramakrishnan/facts/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "A letter that reached Einstein",
+  "fact": "In 1924, S.N. Bose sent Einstein a new way to count light particles, and Einstein championed it.",
+  "more": "This grew into Bose-Einstein statistics; particles that follow them are called bosons.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bose/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "A self-taught genius writes to England",
+  "fact": "Srinivasa Ramanujan, largely self-taught in advanced mathematics, sent his results to G.H. Hardy at Cambridge in 1913.",
+  "more": "Hardy recognised their originality, and the two went on to work together.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Aryabhata explained the turning sky",
+  "fact": "Around 499 CE, Aryabhata held that the sky seems to rotate because Earth spins on its axis.",
+  "more": "He also used 3.1416 as a close value for pi.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Kerala's head start on infinite series",
+  "fact": "Madhava of Kerala found infinite series for sine and cosine more than two centuries before Europe rediscovered them.",
+  "more": "An infinite series adds ever smaller terms to get closer and closer to a value.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "A statistician's measure lives on",
+  "fact": "P.C. Mahalanobis devised a way to measure how different groups are, now called the Mahalanobis distance.",
+  "more": "It accounts for how measurements vary together. He also set up the Indian Statistical Institute.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Mahalanobis/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "J.C. Bose explored millimetre waves",
+  "fact": "In the 1890s, J.C. Bose pioneered experiments that generated and received radio waves only millimetres long.",
+  "more": "Short waves let him study radio behaviour with compact equipment. He later turned to plant physiology.",
+  "source": {
+   "name": "D. T. Emerson (NRAO), The work of Jagadis Chandra Bose",
+   "url": "https://www.qsl.net/aa7fv/bose.html"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Ada Lovelace looked beyond numbers",
+  "fact": "In 1843, Ada Lovelace described how a proposed mechanical computer could be programmed to calculate Bernoulli numbers.",
+  "more": "In her notes on Charles Babbage's Analytical Engine, she wrote that it weaves algebraical patterns just as a loom weaves flowers and leaves.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Noether linked symmetry and conservation",
+  "fact": "Emmy Noether proved that symmetries in physics are linked to conservation laws, such as conservation of energy.",
+  "more": "If the laws stay the same over time, for example, energy is conserved.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Curie won in two sciences",
+  "fact": "Marie Curie received Nobel Prizes in two different sciences: Physics in 1903 and Chemistry in 1911.",
+  "more": "The first recognised work on radiation, the second the discovery of polonium and radium.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Hodgkin saw molecules with X-rays",
+  "fact": "Dorothy Hodgkin used X-ray images to work out the structures of penicillin and vitamin B12.",
+  "more": "X-rays scatter from atoms in a crystal, and the pattern can be decoded into a 3D shape.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Seahorses hold on with their tails",
+  "fact": "Instead of a tail fin, a seahorse has a long grasping tail that it wraps around seagrass, seaweed or coral.",
+  "more": "The grip lets this weak swimmer stay anchored while water moves around it.",
+  "source": {
+   "name": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/are-seahorses-the-quirkiest-fish.html"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Gorillas make fresh beds each night",
+  "fact": "Each evening, grown gorillas build fresh sleeping nests.",
+  "more": "Before dusk they make a place to sleep, while babies snuggle into their mother's nest. Adults may also nap in day nests.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/western-lowland-gorilla"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Bats can see quite well",
+  "fact": "Bats are not blind. Many also find insects in the dark by listening to the echoes of their calls.",
+  "more": "Returning sound waves reveal where objects are, a skill called echolocation.",
+  "source": {
+   "name": "Arizona State University, Ask A Biologist",
+   "url": "https://askabiologist.asu.edu/explore/bats"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Tortoises that see a century",
+  "fact": "Aldabra tortoises, among the world's largest land tortoises, can live to around 150 years.",
+  "more": "They grow and live at an unhurried pace on their island home in the Indian Ocean.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/aldabra-tortoise"
+  }
+ },
+ {
+  "category": "Animals",
+  "title": "Fennec ears do double duty",
+  "fact": "A fennec fox's large ears release heat and help it find prey moving under the sand.",
+  "more": "Big ears give a large surface for shedding warmth and for catching faint sounds.",
+  "source": {
+   "name": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/fennec-fox"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Your DNA comes neatly packaged",
+  "fact": "Inside the cell nucleus, DNA is packed into thread-like structures called chromosomes.",
+  "more": "The long molecule winds tightly around proteins, which lets it fit into a tiny space.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/genetics/understanding/basics/chromosome/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Human cells have powerhouses",
+  "fact": "Mitochondria turn energy from food into a form that your cells can use.",
+  "more": "They even carry a small set of their own genetic material, separate from the DNA in the nucleus.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/genetics/understanding/basics/cell/"
+  }
+ },
+ {
+  "category": "Body and brain",
+  "title": "Twenty thousand or so genes",
+  "fact": "Humans have about 20,000 protein-making genes; a recent count puts it at about 19,900.",
+  "more": "Genes range from a few hundred DNA letters to more than two million.",
+  "source": {
+   "name": "MedlinePlus (NIH)",
+   "url": "https://medlineplus.gov/genetics/understanding/basics/gene/"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "Argon is named for being idle",
+  "fact": "The name argon comes from the Greek word 'argos', meaning idle.",
+  "more": "Argon rarely reacts with other substances, which is how it earned the name.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/18/argon"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "Iodine is named for violet",
+  "fact": "Iodine takes its name from the Greek word for violet.",
+  "more": "When heated, the dark solid can turn straight into a purple vapour, a change called sublimation.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/53/iodine"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "Neon simply means new",
+  "fact": "Neon's name comes from the Greek 'neos', meaning new.",
+  "more": "William Ramsay and Morris Travers found it in 1898, noticing its vivid red glow.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/10/neon"
+  }
+ },
+ {
+  "category": "Chemistry",
+  "title": "A stranger among the elements",
+  "fact": "The name xenon comes from the Greek 'xenos', meaning stranger.",
+  "more": "It is a rare gas that makes up a very small part of the air.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/54/xenon"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Drawing the wiring of the brain",
+  "fact": "Camillo Golgi and Santiago Ramón y Cajal shared a 1906 Nobel Prize for revealing the structure of the nervous system.",
+  "more": "Golgi's staining method made single nerve cells visible, and Cajal used it to trace how they are arranged.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/medicine/1906/summary/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "A maths book with a poetic name",
+  "fact": "In 12th-century India, Bhaskara II wrote Lilavati, a celebrated book of mathematics whose name means the beautiful.",
+  "more": "It teaches arithmetic and geometry, often through lively word problems.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "A science institute born in Bangalore",
+  "fact": "The Indian Institute of Science began in Bangalore in 1909, following a vision of industrialist Jamsetji Tata.",
+  "more": "The Mysore royal family gave land and funds to help build it.",
+  "source": {
+   "name": "Indian Institute of Science",
+   "url": "https://www.iisc.ac.in/about/history/"
+  }
+ },
+ {
+  "category": "History of science",
+  "title": "Harish-Chandra explored hidden symmetries",
+  "fact": "Indian-born Harish-Chandra did fundamental work in representation theory, a branch of mathematics for studying symmetry.",
+  "more": "It turns abstract symmetries into concrete forms that can be calculated with.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Harish-Chandra/"
+  }
+ }
+]

@@ -1,0 +1,2367 @@
+[
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The trustees were ___ about the donation, thanking the giver again and again.”",
+  "options": [
+   "effusive",
+   "reticent",
+   "grudging",
+   "evasive"
+  ],
+  "why": "Repeated thanks show gratitude that pours out, which is “effusive”."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “nuanced” mean here? “Her review offered a nuanced view of the film.”",
+  "options": [
+   "attentive to fine differences",
+   "strongly hostile",
+   "hastily formed",
+   "entirely favourable"
+  ],
+  "why": "A nuanced view notes shades of difference instead of a flat verdict."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The quality of these mangoes is excellent.",
+   "The quality of these mangoes are excellent.",
+   "The quality of these mango are excellent.",
+   "The quality of these mangoes have been excellent."
+  ],
+  "why": "The subject is “quality”, which is singular."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. She decided to track every rupee for a month.\nB. Anita could never say where her salary went.\nC. With that figure in front of her, she began cooking more at home.\nD. The record showed that a third of it went on food delivery.",
+  "options": [
+   "BADC",
+   "ABDC",
+   "BDAC",
+   "DBAC"
+  ],
+  "why": "Problem, decision, finding, then the action based on “that figure”."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Reading aloud to children builds their vocabulary.\nB. It lets them hear words they would rarely meet in daily talk.\nC. Bookshops often stay open late during festivals.\nD. It also shows them how sentences rise and fall.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "The other three describe what reading aloud does for children."
+ },
+ {
+  "t": "summary",
+  "stem": "We tend to think creativity needs total freedom. Yet a blank page often freezes a writer, while a tight rule, say a poem of fourteen lines, gets the pen moving. Limits narrow the field so that the mind can start searching.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Constraints can aid creativity by giving the mind a place to begin.",
+   "Poems should always have fourteen lines.",
+   "Freedom destroys creativity in every case.",
+   "Writers fear blank pages more than anything else."
+  ],
+  "why": "The passage says limits help one start; it does not call freedom always harmful."
+ },
+ {
+  "t": "passage",
+  "stem": "Of course the new portal is “user friendly”. It took me only eleven clicks and two password resets to find the form I had filled in last year.\n\nWhat is the writer's tone?",
+  "options": [
+   "sarcastic",
+   "admiring",
+   "neutral",
+   "apologetic"
+  ],
+  "why": "The praise is contradicted by the trouble described."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A gym found that members who attend morning classes renew more often than others. It concludes that moving members to mornings will raise renewals.\n\nWhich of these, if true, most weakens the conclusion?",
+  "options": [
+   "Members who are already keen tend to choose morning classes.",
+   "Morning classes are held in a larger room.",
+   "The gym opens at six.",
+   "Some members renew online."
+  ],
+  "why": "If keenness drives both choices, changing the timing may not change renewals."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Rather than answer the question, the spokesperson chose to ___, talking at length about other things.”",
+  "options": [
+   "prevaricate",
+   "elaborate",
+   "concede",
+   "corroborate"
+  ],
+  "why": "To prevaricate is to avoid giving a direct answer."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “reticent” mean here? “He is reticent about his achievements.”",
+  "options": [
+   "unwilling to talk much",
+   "boastful",
+   "unsure of the facts",
+   "proud but loud"
+  ],
+  "why": "Reticent people hold back from speaking."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She has been working here since April.",
+   "She is working here since April.",
+   "She works here since April.",
+   "She has been work here since April."
+  ],
+  "why": "An action running from a past point to now takes the present perfect continuous."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. This is why water stored in it stays cool.\nB. An unglazed clay pot has countless tiny pores.\nC. As it evaporates, it takes heat away from the pot.\nD. Water seeps through them to the outer surface.",
+  "options": [
+   "BDCA",
+   "BCDA",
+   "DBCA",
+   "CBDA"
+  ],
+  "why": "Pores, seepage through “them”, evaporation, conclusion."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A good summary keeps the main claim.\nB. It drops examples that only repeat the point.\nC. It does not add opinions of its own.\nD. Some summaries are printed in blue ink.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three state what makes a summary good."
+ },
+ {
+  "t": "summary",
+  "stem": "A thank-you note costs the writer a few minutes. Writers often expect the reader to find it slightly awkward. Readers, in fact, tend to be far more pleased than writers predict. The mismatch leads many of us to leave kind words unsent.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "We underrate how welcome our thanks will be, and so often withhold it.",
+   "Thank-you notes make most readers feel awkward.",
+   "Writing notes takes too long to be worth it.",
+   "Readers can predict what writers will say."
+  ],
+  "why": "The key point is the gap between expected and actual reaction, and its result."
+ },
+ {
+  "t": "passage",
+  "stem": "Sunil has bought three cookery books this month. His family reports that dinner is still mostly from the shop on the corner.\n\nWhat is the tone of this remark?",
+  "options": [
+   "gently teasing",
+   "bitterly angry",
+   "solemn",
+   "full of admiration"
+  ],
+  "why": "The contrast is light and mocking without hostility."
+ },
+ {
+  "t": "reasoning",
+  "stem": "Sales of umbrellas and of hot snacks rise together in our town. A shopkeeper concludes that buying an umbrella makes people hungry.\n\nWhat is the best explanation that challenges this?",
+  "options": [
+   "Rainy weather raises demand for both.",
+   "Umbrellas are sold near the bus stand.",
+   "Snacks have become costlier.",
+   "Some people own two umbrellas."
+  ],
+  "why": "A common cause explains the link without one purchase causing the other."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The new evidence served to ___ her theory, which until then had rested on a single study.”",
+  "options": [
+   "bolster",
+   "undermine",
+   "abandon",
+   "parody"
+  ],
+  "why": "A theory with thin support is helped by evidence that strengthens, or bolsters, it."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “arbitrary” mean here? “The cut-off date seemed arbitrary.”",
+  "options": [
+   "chosen without a clear reason",
+   "fixed by careful study",
+   "agreed by everyone",
+   "easy to remember"
+  ],
+  "why": "An arbitrary choice has no reasoned basis."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Bread and butter is his usual breakfast.",
+   "Bread and butter are his usual breakfasts.",
+   "Bread and butter be his usual breakfast.",
+   "Bread and butter were being his usual breakfast."
+  ],
+  "why": "“Bread and butter” names a single dish, so it takes a singular verb."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Soon, however, the list grew to forty items.\nB. Rahul began each day by writing down what he had to do.\nC. He now writes only three things.\nD. Faced with so many, he finished none of them.",
+  "options": [
+   "BADC",
+   "ABDC",
+   "BDAC",
+   "BACD"
+  ],
+  "why": "Habit, growth, the effect of “so many”, then the fix."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Deciding what to wear each morning takes a little attention.\nB. Our stock of attention in a day is limited.\nC. Cotton is grown in several Indian states.\nD. So some people simplify small choices to save it for large ones.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "The argument is about attention, not where cotton grows."
+ },
+ {
+  "t": "summary",
+  "stem": "Old stepwells are sometimes restored only as tourist sights. Cleaned and lit, they look fine, but remain dry because the channels that fed them stay blocked. A true restoration would attend to the water as much as to the stone.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Restoring a stepwell should revive its water supply, not just its appearance.",
+   "Stepwells should not be opened to tourists.",
+   "Lighting damages old stone structures.",
+   "All stepwells are now beyond repair."
+  ],
+  "why": "The passage contrasts cosmetic repair with restoring the water."
+ },
+ {
+  "t": "passage",
+  "stem": "The proposal has merit, particularly its focus on repair. I am less sure that the budget will stretch to all twelve sites, and would like to see the figures.\n\nHow would you describe the writer's attitude?",
+  "options": [
+   "supportive but cautious",
+   "wholly opposed",
+   "uncritically enthusiastic",
+   "indifferent"
+  ],
+  "why": "Praise is followed by a specific doubt."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A school will give every pupil a library card so that they read more.\n\nThe plan assumes which of the following?",
+  "options": [
+   "Lack of a card is one thing that keeps pupils from reading.",
+   "Every pupil already reads daily.",
+   "The library has only new books.",
+   "Cards are costly to print."
+  ],
+  "why": "A card can raise reading only if not having one was a barrier."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “He is so ___ that he checks the lock three times before leaving the house.”",
+  "options": [
+   "circumspect",
+   "cavalier",
+   "impetuous",
+   "nonchalant"
+  ],
+  "why": "Repeated checking shows caution, which is what “circumspect” means."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “prolific” mean here? “She is a prolific writer of short stories.”",
+  "options": [
+   "producing a great many works",
+   "widely translated",
+   "slow and careful",
+   "newly published"
+  ],
+  "why": "Prolific means producing a lot."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The manager, along with her assistants, is attending the fair.",
+   "The manager, along with her assistants, are attending the fair.",
+   "The manager, along with her assistants, were attending the fair tomorrow.",
+   "The manager, along with her assistants, have attended the fair."
+  ],
+  "why": "A phrase beginning with “along with” does not change the singular subject."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Once collected, it can be used to water gardens or refill wells.\nB. Much of the rain that falls on a city is wasted.\nC. A simple system of pipes and tanks can catch it.\nD. It runs off roofs and roads into drains.",
+  "options": [
+   "BDCA",
+   "BCDA",
+   "BDAC",
+   "DBCA"
+  ],
+  "why": "Claim, how it is wasted, how to catch it, what to do after."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. The sari has been draped in many ways across India.\nB. Each style suited local work and weather.\nC. Washing machines come in two main designs.\nD. Fisherwomen, for instance, wore it so as to move freely.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three discuss styles of draping the sari."
+ },
+ {
+  "t": "summary",
+  "stem": "Maps on phones guide us turn by turn, and we arrive without fail. But a traveller who only follows prompts may learn little of the city. Those who now and then find their own way build a picture of it that no voice can supply.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Relying only on prompts can limit what we learn about a place, while finding our way builds knowledge.",
+   "Phone maps are usually wrong.",
+   "Travellers should never use phones.",
+   "Cities are too complex to be understood."
+  ],
+  "why": "The passage weighs convenience against learning without rejecting maps."
+ },
+ {
+  "t": "passage",
+  "stem": "For forty years the old radio sat on that shelf, crackling out cricket scores while my grandfather shushed us all. I cannot hear static now without smiling.\n\nWhich word best describes the tone?",
+  "options": [
+   "nostalgic",
+   "resentful",
+   "detached",
+   "alarmed"
+  ],
+  "why": "The writer recalls the past with affection."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A town replaced its street lamps with brighter ones. The next month, shops reported more evening customers.\n\nWhich, if true, most strengthens the view that the lamps caused the rise?",
+  "options": [
+   "A nearby town with no new lamps saw no such rise that month.",
+   "The lamps were made locally.",
+   "A festival fell in the same month.",
+   "Shopkeepers had wanted the lamps for years."
+  ],
+  "why": "A comparison without the change helps rule out other causes."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The rules are not ___; officers may relax them when there is good reason.”",
+  "options": [
+   "immutable",
+   "flexible",
+   "negotiable",
+   "lenient"
+  ],
+  "why": "If the rules can be relaxed, they are not unchangeable."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “conjecture” mean here? “The figure is mere conjecture.”",
+  "options": [
+   "guesswork without firm proof",
+   "an official count",
+   "a printing error",
+   "a settled fact"
+  ],
+  "why": "Conjecture is an opinion formed on incomplete evidence."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "By the time we reached the station, the train had left.",
+   "By the time we reached the station, the train has left.",
+   "By the time we had reached the station, the train leaves.",
+   "By the time we reach the station, the train had left."
+  ],
+  "why": "The earlier of two past events takes the past perfect."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Only then did the others begin to speak up.\nB. For weeks the new team met in near silence.\nC. The meetings have been lively ever since.\nD. Then the leader admitted a mistake of her own.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "DBAC",
+   "BDCA"
+  ],
+  "why": "Silence, admission, response to it, lasting result."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A queue works because each person trusts the rest to wait.\nB. If a few push ahead, that trust weakens.\nC. Others then feel foolish for waiting and push too.\nD. Ticket paper is often thin and glossy.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three trace how a queue holds or breaks."
+ },
+ {
+  "t": "summary",
+  "stem": "Experts advise us to read the instructions first. Most of us start pressing buttons instead, and turn to the manual only when stuck. This is not mere impatience: a manual makes far more sense once we know what puzzles us.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Reading instructions after trying can make sense because we then know what to look for.",
+   "Manuals are badly written and best ignored.",
+   "Impatient people never read instructions.",
+   "Experts are wrong about all appliances."
+  ],
+  "why": "The passage defends turning to the manual late as more than impatience."
+ },
+ {
+  "t": "passage",
+  "stem": "Every shop in the row put up a “sale” sign in March. By April it was clear that the prices below the signs were the prices of February.\n\nWhat can be inferred?",
+  "options": [
+   "The signs did not reflect real price cuts.",
+   "The shops closed in April.",
+   "Prices doubled in March.",
+   "Customers stopped visiting the row."
+  ],
+  "why": "Unchanged prices under sale signs mean there was no real discount."
+ },
+ {
+  "t": "reasoning",
+  "stem": "“This app has a million downloads, so it must improve memory.”\n\nWhat is the flaw in this argument?",
+  "options": [
+   "Popularity does not show that the app works.",
+   "A million is too small a number.",
+   "Memory cannot be measured at all.",
+   "Downloads are always counted wrongly."
+  ],
+  "why": "The number of users is not evidence of effect."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Her ___ remarks kept the audience laughing through an otherwise dry session.”",
+  "options": [
+   "droll",
+   "sombre",
+   "pedantic",
+   "turgid"
+  ],
+  "why": "Remarks that make people laugh are droll."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “volatile” mean here? “Vegetable prices were volatile this quarter.”",
+  "options": [
+   "liable to change suddenly",
+   "steadily rising",
+   "unusually low",
+   "fixed by law"
+  ],
+  "why": "Volatile things swing quickly and unpredictably."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "He is senior to me by three years.",
+   "He is senior than me by three years.",
+   "He is more senior than I by three years.",
+   "He is senior from me by three years."
+  ],
+  "why": "“Senior” takes “to”, not “than” or “from”."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. They then act as though the matter were closed.\nB. Many people read only the headline of a news story.\nC. The details below it often tell a more careful tale.\nD. A headline, however, has room for only one idea.",
+  "options": [
+   "BADC",
+   "BDCA",
+   "ABDC",
+   "BCAD"
+  ],
+  "why": "A habit comes first, then its effect. “However” says why that is risky, and “below it” shows what the details add."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Octopuses can change colour in a moment.\nB. Many seaside towns depend on tourism.\nC. Special cells in their skin expand and shrink to do this.\nD. The change helps them blend into rocks and sand.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "The paragraph explains how and why octopuses change colour."
+ },
+ {
+  "t": "summary",
+  "stem": "A city counts the cars that pass a junction, but rarely the people who wish to cross it. What is counted gets planned for. So the road widens, and the walker waits longer.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Planning favours what is measured, which can leave pedestrians worse off.",
+   "Cities should ban cars from junctions.",
+   "Walkers are too few to be counted.",
+   "Wider roads reduce waiting for everyone."
+  ],
+  "why": "The argument runs from what is counted to what is built."
+ },
+ {
+  "t": "passage",
+  "stem": "Meena's train is due at six. She always rings home once it arrives. It is half past seven, and the railway site shows heavy fog along the route.\n\nWhich is the most reasonable inference?",
+  "options": [
+   "The train is probably running late.",
+   "Meena has decided not to ring again.",
+   "The train has certainly been cancelled.",
+   "Meena took a flight instead."
+  ],
+  "why": "Fog commonly delays trains, and she has not yet rung."
+ },
+ {
+  "t": "reasoning",
+  "stem": "All the winners of the baking contest used a particular flour. The flour maker claims that it is the secret of winning.\n\nWhich fact would most undermine the claim?",
+  "options": [
+   "Nearly all the losing entrants used the same flour.",
+   "The flour is sold in two pack sizes.",
+   "One winner had baked for years.",
+   "The contest is held every winter."
+  ],
+  "why": "If losers used it too, the flour does not separate winners from others."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The scheme looked generous, but the fine print ___ most of its benefits.”",
+  "options": [
+   "negated",
+   "conferred",
+   "amplified",
+   "guaranteed"
+  ],
+  "why": "“But” signals that the fine print cancelled the benefits."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “astute” mean here? “It was an astute purchase.”",
+  "options": [
+   "shrewd",
+   "lucky",
+   "wasteful",
+   "impulsive"
+  ],
+  "why": "Astute means showing sharp judgement."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The furniture in this room needs polishing.",
+   "The furnitures in this room need polishing.",
+   "The furniture in this room need polishing.",
+   "The furnitures in this room needs polishing."
+  ],
+  "why": "“Furniture” is uncountable and takes a singular verb."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. The second is to leave it for a day and read it again.\nB. There are two good ways to check your own writing.\nC. Both let you meet the words as a stranger would.\nD. The first is to read it aloud.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "DBAC",
+   "BCDA"
+  ],
+  "why": "“Two ways”, then the first, the second, and “both”."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Open-plan offices were meant to encourage talk.\nB. In some of them people wear headphones and send messages instead.\nC. Office chairs can usually be raised or lowered.\nD. Being always overheard may make them guarded.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three concern the effect of open layouts on conversation."
+ },
+ {
+  "t": "summary",
+  "stem": "When a friend brings us a problem, we often rush to offer a fix. The friend may not be short of fixes. Often what helps is to be heard to the end, after which they find their own way forward.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Listening fully can help more than quickly offering solutions.",
+   "Friends never want advice.",
+   "Problems solve themselves if ignored.",
+   "Good friends always know the best fix."
+  ],
+  "why": "“Often” keeps the claim moderate: hearing someone out can matter more than fixes."
+ },
+ {
+  "t": "passage",
+  "stem": "The café's suggestion box used to fill up within a week. Since the owner stopped posting replies on the wall, it has held two slips in three months.\n\nWhat does the passage suggest?",
+  "options": [
+   "People wrote more when they saw that they were heard.",
+   "Customers now have no complaints.",
+   "The box was too small.",
+   "The café has lost all its customers."
+  ],
+  "why": "The drop followed the end of visible replies."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A clerk argues: “We have always filed by date, so filing by date is the best method.”\n\nWhat does the argument overlook?",
+  "options": [
+   "A long habit may persist even when a better method exists.",
+   "Dates can be written in words.",
+   "Files are made of paper.",
+   "Some clerks are new."
+  ],
+  "why": "Age of a practice is not proof of its merit."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Without a ___ of proof, the accusation was quietly dropped.”",
+  "options": [
+   "shred",
+   "surplus",
+   "wealth",
+   "torrent"
+  ],
+  "why": "“Not a shred of proof” means none at all, which is why a claim is dropped."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “inherent” mean here? “Some risk is inherent in any new venture.”",
+  "options": [
+   "built into its very nature",
+   "added later by mistake",
+   "easy to remove",
+   "wrongly imagined"
+  ],
+  "why": "Inherent means forming a natural part of something."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Seldom have I seen such a neat garden.",
+   "Seldom I have seen such a neat garden.",
+   "Seldom have I saw such a neat garden.",
+   "Seldom I did see such a neat garden."
+  ],
+  "why": "A fronted “seldom” needs the verb before the subject."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. By evening, the whole street had joined in.\nB. Mrs Iyer began sweeping the patch outside her gate.\nC. Her neighbour, seeing this, fetched a broom too.\nD. The lane has been noticeably cleaner since that day.",
+  "options": [
+   "BCAD",
+   "BACD",
+   "CBAD",
+   "BCDA"
+  ],
+  "why": "One person, then a neighbour, then the street, then the lasting effect."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Handwritten notes force us to choose what to record.\nB. Pens were once made from bird feathers.\nC. We cannot write as fast as a person speaks.\nD. That act of choosing helps us understand.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three argue that handwriting aids understanding."
+ },
+ {
+  "t": "summary",
+  "stem": "A forecast that is nearly always right can still be useless. In a desert town, saying “no rain today” every morning would score well, yet it would never warn of the one wet day that matters.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "High accuracy can hide a failure to predict the rare events that matter.",
+   "Desert forecasts are always wrong.",
+   "Rain cannot be forecast at all.",
+   "Accuracy is the only test of a forecast."
+  ],
+  "why": "The example shows a high score with no useful warning."
+ },
+ {
+  "t": "passage",
+  "stem": "Only members who had paid by June could vote. Harish voted in the election held that August.\n\nWhat must be true, if the rule was followed?",
+  "options": [
+   "Harish had paid by June.",
+   "Harish paid in August.",
+   "Everyone who paid by June voted.",
+   "Harish stood for election."
+  ],
+  "why": "Paying by June was necessary for voting."
+ },
+ {
+  "t": "reasoning",
+  "stem": "Commuters on the new route spend less on fuel. The council says the route therefore saves the city money.\n\nWhich information is most needed to judge this?",
+  "options": [
+   "what the route cost to build and maintain",
+   "the colour of the road signs",
+   "the names of the commuters",
+   "how many cars are white"
+  ],
+  "why": "Savings to commuters must be weighed against the city's costs."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The two departments worked in ___, each unaware of what the other was doing.”",
+  "options": [
+   "isolation",
+   "tandem",
+   "concert",
+   "partnership"
+  ],
+  "why": "Being unaware of each other means they worked apart."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “alleviate” mean here? “A short break can alleviate fatigue.”",
+  "options": [
+   "ease",
+   "deepen",
+   "conceal",
+   "postpone"
+  ],
+  "why": "To alleviate is to make a burden lighter."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "If she had left earlier, she would have caught the bus.",
+   "If she would have left earlier, she would have caught the bus.",
+   "If she had left earlier, she will have caught the bus.",
+   "If she has left earlier, she would have caught the bus."
+  ],
+  "why": "An unreal past condition pairs “had left” with “would have caught”."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. When that happens, the same route suddenly feels new.\nB. We stop noticing what we see every day.\nC. Then a visitor asks about a tree we have passed a thousand times.\nD. As a result, familiar things fade into the background.",
+  "options": [
+   "BDCA",
+   "BCDA",
+   "DBCA",
+   "BADC"
+  ],
+  "why": "Observation, its result, the interruption, its effect."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. The first railway timetables forced towns to agree on the time.\nB. Until then each town set its clocks by its own noon.\nC. A shared standard time followed.\nD. Many travellers enjoy a window seat.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three explain how railways led to standard time."
+ },
+ {
+  "t": "summary",
+  "stem": "Museums once kept objects behind glass and visitors at a distance. Many now invite people to touch replicas and try old tools. The aim is not to entertain at the cost of learning; handling a thing often teaches what a label cannot.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Hands-on displays can deepen learning rather than merely amuse.",
+   "Museums have given up teaching in favour of fun.",
+   "Labels in museums are inaccurate.",
+   "Original objects should be handled by all visitors."
+  ],
+  "why": "The passage says touch teaches, and it concerns replicas and tools."
+ },
+ {
+  "t": "passage",
+  "stem": "The author does not claim that screens are harmful. Her worry is narrower: a screen at the dinner table takes the place of talk, and talk is where children pick up much of their language.\n\nWhat is the author's concern?",
+  "options": [
+   "Screens at meals crowd out conversation that builds language.",
+   "All screen use damages children.",
+   "Children talk too much at dinner.",
+   "Language can be learnt only from screens."
+  ],
+  "why": "The passage limits the worry to the lost talk at meals."
+ },
+ {
+  "t": "reasoning",
+  "stem": "If the water filter is due for change, the red light comes on. The red light is off.\n\nWhat follows, if the statement is true?",
+  "options": [
+   "The filter is not yet due for change.",
+   "The filter has just been changed.",
+   "The light is broken.",
+   "The water is unsafe."
+  ],
+  "why": "If being due always turns the light on, no light means it is not due."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “What began as a ___ interest in pottery soon became a full-time occupation.”",
+  "options": [
+   "casual",
+   "consuming",
+   "professional",
+   "lifelong"
+  ],
+  "why": "The contrast with “full-time occupation” needs a light early interest."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “conducive” mean here? “A quiet room is conducive to study.”",
+  "options": [
+   "helpful for",
+   "harmful to",
+   "unrelated to",
+   "reserved for"
+  ],
+  "why": "Conducive conditions make something more likely."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "One should take care of one's health.",
+   "One should take care of their own one's health.",
+   "One should takes care of one's health.",
+   "One should take care of ones health."
+  ],
+  "why": "The possessive of “one” is “one's”, and “should” takes the base verb."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Even so, the habit is worth keeping.\nB. Keeping a diary takes a few minutes each night.\nC. Years later, those pages recall what memory has dropped.\nD. On busy days it can feel like one chore too many.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "DCBA",
+   "BCDA"
+  ],
+  "why": "Cost, its worst case, “even so”, then the payoff."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Composting turns kitchen waste into food for the soil.\nB. It needs air, moisture and a mix of wet and dry matter.\nC. Supermarkets arrange goods to catch the eye.\nD. A dry layer on top helps keep smells down.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about making compost."
+ },
+ {
+  "t": "summary",
+  "stem": "We praise the worker who stays late. Yet long hours can be a sign that the work is poorly arranged. An office that rewards presence may get plenty of it, and little else.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Rewarding long hours may encourage presence rather than good work.",
+   "Staying late is always a sign of laziness.",
+   "Offices should shorten every working day to four hours.",
+   "Good workers never stay late."
+  ],
+  "why": "The passage questions what is rewarded, without condemning every late evening."
+ },
+ {
+  "t": "passage",
+  "stem": "“We value your time,” said the recorded voice, for the ninth time in half an hour.\n\nWhat does the sentence convey?",
+  "options": [
+   "irony, since the long wait contradicts the words",
+   "sincere gratitude",
+   "excitement about the service",
+   "the caller's patience"
+  ],
+  "why": "Repeating the line during a long wait undercuts it."
+ },
+ {
+  "t": "reasoning",
+  "stem": "Every sweet in this box contains nuts. Ravi ate a sweet that contained nuts.\n\nWhich conclusion is correct?",
+  "options": [
+   "The sweet may or may not have come from this box.",
+   "The sweet came from this box.",
+   "The sweet did not come from this box.",
+   "All sweets with nuts are in this box."
+  ],
+  "why": "Nuts in a sweet do not show which box it came from."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The manual is admirably ___: it says all that is needed in twelve pages.”",
+  "options": [
+   "concise",
+   "verbose",
+   "cryptic",
+   "exhaustive"
+  ],
+  "why": "Saying all that is needed in little space is being concise."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “cursory” mean here? “He gave the contract a cursory glance.”",
+  "options": [
+   "quick and not thorough",
+   "long and careful",
+   "suspicious",
+   "admiring"
+  ],
+  "why": "Cursory means done in a hurry without attention to detail."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The police are looking into the matter.",
+   "The police is looking into the matter.",
+   "The polices are looking into the matter.",
+   "The police has been looking into the matter."
+  ],
+  "why": "“Police” is a plural noun."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. To test this, the gardener moved one pot to the window.\nB. The tulsi on the balcony was turning pale.\nC. Within two weeks its leaves were green again.\nD. A lack of sunlight seemed the likely cause.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "ABDC",
+   "DBAC"
+  ],
+  "why": "Symptom, suspected cause, test, result."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Chess rewards planning several moves ahead.\nB. The opening sets up the middle game.\nC. A careless early move can limit choices later.\nD. The board may be made of wood or plastic.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three concern strategy and consequences within a game."
+ },
+ {
+  "t": "summary",
+  "stem": "Standard sizes are a quiet triumph. Because a bulb made in one town fits a socket made in another, neither maker needs to know the other. We notice standards only when a plug will not fit.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Shared standards let parts work together so smoothly that we rarely notice them.",
+   "Every bulb should be made in one town.",
+   "Plugs often fail to fit sockets.",
+   "Makers must know each other to cooperate."
+  ],
+  "why": "The passage praises the unnoticed coordination that standards provide."
+ },
+ {
+  "t": "passage",
+  "stem": "In a blind tasting, most guests preferred the cheaper tea. Told the prices beforehand, a second group preferred the costlier one.\n\nWhat can reasonably be concluded?",
+  "options": [
+   "Knowing the price may have influenced judgements of taste.",
+   "The cheaper tea is better for health.",
+   "The second group had a poor sense of taste.",
+   "Costly tea always tastes better."
+  ],
+  "why": "The preference flipped when price was known."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A firm saw fewer sick days after it added plants to the office. The manager credits the plants.\n\nWhich, if true, offers another explanation?",
+  "options": [
+   "The firm began allowing work from home in the same month.",
+   "The plants need water twice a week.",
+   "The office has large windows that were always there.",
+   "Some staff dislike gardening."
+  ],
+  "why": "A second change at the same time could account for the fall."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Critics found the plot so ___ that they guessed the ending in the first act.”",
+  "options": [
+   "predictable",
+   "intricate",
+   "baffling",
+   "unforeseeable"
+  ],
+  "why": "An ending guessed early points to a predictable plot."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “dissent” mean here? “Two members voiced their dissent.”",
+  "options": [
+   "disagreement",
+   "support",
+   "confusion",
+   "gratitude"
+  ],
+  "why": "Dissent is holding a view opposed to the majority."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She asked me where I lived.",
+   "She asked me where did I live.",
+   "She asked me that where I lived.",
+   "She asked to me where I lived."
+  ],
+  "why": "A reported question keeps statement word order and needs no “that”."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Its real value, then, lies in what it forces us to leave out.\nB. A budget is often seen as a list of limits.\nC. Yet it is better understood as a list of choices.\nD. Every rupee given to one thing is held back from another.",
+  "options": [
+   "BCDA",
+   "BCAD",
+   "BACD",
+   "CBDA"
+  ],
+  "why": "“Yet” corrects the common view, the rupee example supports it, and “then” concludes."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. We often judge a book by its first few pages.\nB. Writers therefore work hard on openings.\nC. The library closes for stocktaking once a year.\nD. A weak start can lose a reader who would have loved the ending.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about the importance of openings."
+ },
+ {
+  "t": "summary",
+  "stem": "A child who asks “why” five times can tire any adult. Each answer, though, exposes something the adult had taken on trust. The honest reply at the end, “I don't know”, is a fine place to start finding out.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "A child's repeated questions can reveal gaps in adult knowledge and prompt inquiry.",
+   "Adults should discourage repeated questions.",
+   "Children know more than adults.",
+   "Every question has a ready answer."
+  ],
+  "why": "The passage treats the questions as a way into what we do not know."
+ },
+ {
+  "t": "passage",
+  "stem": "The ant carries loads many times its weight. Before we feel humbled, we should note that small bodies get this advantage from their size: an ant as large as a goat could hardly stand.\n\nWhat is the passage's main purpose?",
+  "options": [
+   "to explain that the ant's strength comes largely from being small",
+   "to argue that ants are stronger than goats in every way",
+   "to urge readers to carry heavier loads",
+   "to claim that giant ants once existed"
+  ],
+  "why": "The writer tempers admiration with an explanation of scale."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A coaching centre says 90% of its students who took the exam passed.\n\nWhich question would best test how impressive this is?",
+  "options": [
+   "How many enrolled students did not take the exam?",
+   "What time do classes start?",
+   "How old is the building?",
+   "Which colour are the study books?"
+  ],
+  "why": "If weak students were held back, the pass rate would look higher."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The garden, once ___ with weeds, is now a neat vegetable patch.”",
+  "options": [
+   "overrun",
+   "barren",
+   "devoid",
+   "bereft"
+  ],
+  "why": "Weeds that take over a place have overrun it; the others do not take “with” in this sense."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “empirical” mean here? “The claim needs empirical support.”",
+  "options": [
+   "based on observation or experiment",
+   "based on theory alone",
+   "backed by a famous person",
+   "written in formal language"
+  ],
+  "why": "Empirical evidence comes from what is observed."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Neha is taller than any other girl in her class.",
+   "Neha is taller than all other girl in her class.",
+   "Neha is more taller than any other girl in her class.",
+   "Neha is tallest than any other girl in her class."
+  ],
+  "why": "The comparative “taller” takes “than”, and “any other” is followed by a singular noun."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. The bus company put screens at its stops to show arrival times.\nB. Passengers complained that the wait was too long.\nC. Complaints fell, though the buses ran no faster.\nD. People, it turned out, disliked the uncertainty more than the delay.",
+  "options": [
+   "BACD",
+   "ABCD",
+   "BADC",
+   "BCAD"
+  ],
+  "why": "Complaint, response, surprising result, explanation."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Bamboo grows very fast.\nB. It can be cut without uprooting the plant.\nC. Fresh shoots then rise from the same roots.\nD. Pandas are popular in cartoons.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three explain why bamboo is a renewable material."
+ },
+ {
+  "t": "summary",
+  "stem": "It is tempting to copy the morning routine of a successful person. But we hear about the routines of those who succeeded, not of the many who woke just as early and did not. The routine may matter less than it seems.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Copying successful people's habits can mislead because those who failed with the same habits go unseen.",
+   "Waking early prevents success.",
+   "Successful people hide their routines.",
+   "Routines have no use of any kind."
+  ],
+  "why": "The point is that we see only one side of the evidence."
+ },
+ {
+  "t": "passage",
+  "stem": "Ritu took up running in order to get fit. She kept it up, she says, because of the people she met at the park gate each morning.\n\nWhat does the passage imply?",
+  "options": [
+   "The reason for starting a habit may differ from the reason for keeping it.",
+   "Ritu never became fit.",
+   "Running is dull for everyone.",
+   "Ritu joined the group before she began running."
+  ],
+  "why": "Fitness started the habit; company sustained it."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A survey of people leaving a bookshop found that most read every day. A journalist concludes that most city residents read daily.\n\nWhy is this conclusion doubtful?",
+  "options": [
+   "Bookshop visitors are likely to read more than residents in general.",
+   "The survey was done in daylight.",
+   "Some books are long.",
+   "The shop also sells pens."
+  ],
+  "why": "The sample is not representative of the city."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Her calm manner ___ the anxiety she felt before every performance.”",
+  "options": [
+   "belied",
+   "betrayed",
+   "revealed",
+   "displayed"
+  ],
+  "why": "A calm surface that hides anxiety gives a false impression, so it belies it."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “eschew” mean here? “They eschew plastic bags.”",
+  "options": [
+   "deliberately avoid",
+   "collect",
+   "recycle",
+   "manufacture"
+  ],
+  "why": "To eschew is to keep away from something on purpose."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "I object to being kept waiting.",
+   "I object to be kept waiting.",
+   "I object being keep waiting.",
+   "I object on being kept waiting."
+  ],
+  "why": "“Object to” is followed by the -ing form."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Each reader then passes the book to the next.\nB. Our building has a small shelf by the lift.\nC. Anyone may take a book from it and leave another.\nD. In this way a dozen titles have travelled through forty homes.",
+  "options": [
+   "BCAD",
+   "BACD",
+   "CBAD",
+   "BCDA"
+  ],
+  "why": "The shelf, the rule, what happens next, the total effect."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Negotiation goes better when each side states its needs.\nB. A need can often be met in more than one way.\nC. A position, by contrast, allows only yes or no.\nD. Meeting rooms are often booked in hourly slots.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three contrast needs and positions in negotiation."
+ },
+ {
+  "t": "summary",
+  "stem": "Repairing a torn shirt takes longer than buying a new one. Those who mend, however, often say the patched shirt becomes the one they will not give up. Effort spent on a thing can make it dearer to us.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Putting effort into something can increase how much we value it.",
+   "Mending is always cheaper than buying.",
+   "New shirts are of poor quality.",
+   "People should never discard clothes."
+  ],
+  "why": "The shirt example supports the link between effort and attachment."
+ },
+ {
+  "t": "passage",
+  "stem": "The committee's report runs to three hundred pages and recommends, after much deliberation, that a further committee be formed.\n\nWhat is the tone?",
+  "options": [
+   "dryly mocking",
+   "deeply impressed",
+   "hopeful",
+   "plainly factual with no judgement"
+  ],
+  "why": "The anticlimax after “much deliberation” pokes fun."
+ },
+ {
+  "t": "reasoning",
+  "stem": "Cutting the fare will bring more riders to the metro, and more riders will mean more revenue.\n\nWhich is a hidden assumption in the second step?",
+  "options": [
+   "The extra riders will more than make up for the lower fare per trip.",
+   "The metro runs on all days.",
+   "Riders prefer window seats.",
+   "Buses charge the same fare."
+  ],
+  "why": "Revenue rises only if the gain in riders outweighs the price cut."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The committee will ___ the proposal before voting, examining each clause.”",
+  "options": [
+   "scrutinise",
+   "endorse",
+   "shelve",
+   "overlook"
+  ],
+  "why": "Examining each clause is scrutiny."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “fastidious” mean here? “He is fastidious about his desk.”",
+  "options": [
+   "very particular about neatness and detail",
+   "careless",
+   "secretive",
+   "indifferent"
+  ],
+  "why": "A fastidious person is hard to satisfy on details."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She suggested that we take a cab.",
+   "She suggested us to take a cab.",
+   "She suggested us taking a cab.",
+   "She suggested to us to take a cab."
+  ],
+  "why": "“Suggest” is followed by a “that” clause, not by a person and an infinitive."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. But the colour shows only where the pen has been, not what has stayed in the mind.\nB. After an hour with a highlighter, a page glows yellow.\nC. The glow feels like proof of work well done.\nD. So before trusting it, try explaining the page to someone.",
+  "options": [
+   "BCAD",
+   "BACD",
+   "CBAD",
+   "BCDA"
+  ],
+  "why": "The glow, the feeling it gives, the “but”, then the advice that follows."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Street names can preserve a town's history.\nB. Traffic lights follow a fixed cycle.\nC. A lane of weavers may keep that name long after the looms have gone.\nD. The name then becomes a clue to how people once lived.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three are about what street names remember."
+ },
+ {
+  "t": "summary",
+  "stem": "Meetings often end with everyone agreeing that something should be done. A week later nothing has happened, since each assumed another would do it. A name and a date beside each task prevent this.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Assigning each task to a person with a deadline stops shared agreement from turning into inaction.",
+   "Meetings should be abolished.",
+   "People who attend meetings are careless.",
+   "Agreement in meetings is usually false."
+  ],
+  "why": "Problem, cause and remedy are all in the correct summary."
+ },
+ {
+  "t": "passage",
+  "stem": "A gardener who digs up seeds each day to see whether they have sprouted will have no garden.\n\nWhat is the writer's point?",
+  "options": [
+   "Some efforts need patience and suffer from constant checking.",
+   "Seeds should be planted very deep.",
+   "Gardening is not worth the trouble.",
+   "One should never look at a garden."
+  ],
+  "why": "The seeds stand for work that needs time."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A family noticed that their plants do better when they talk to them. They conclude that plants enjoy conversation.\n\nWhich alternative is most plausible?",
+  "options": [
+   "People who talk to plants also check and water them more often.",
+   "Plants can understand only Hindi.",
+   "The plants are green.",
+   "Some families have no plants."
+  ],
+  "why": "Extra attention could explain the better growth."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Far from being a ___, the idea of rooftop farming has been practised for years.”",
+  "options": [
+   "novelty",
+   "tradition",
+   "custom",
+   "habit"
+  ],
+  "why": "“Far from” rejects the idea that it is something new."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “gratuitous” mean here? “The speech contained gratuitous insults.”",
+  "options": [
+   "uncalled for",
+   "well deserved",
+   "mild",
+   "witty"
+  ],
+  "why": "Gratuitous means done without good reason."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The sooner we start, the sooner we shall finish.",
+   "Sooner we start, sooner we shall finish.",
+   "The sooner we start, sooner we shall finish.",
+   "The soonest we start, the soonest we shall finish."
+  ],
+  "why": "The paired form is “the sooner …, the sooner …”."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Flour and water alone will do it.\nB. Making a sourdough starter needs patience more than skill.\nC. Over several days, wild yeast in the mix begins to multiply.\nD. When the mixture bubbles and doubles, it is ready to use.",
+  "options": [
+   "BACD",
+   "ABCD",
+   "BCAD",
+   "BADC"
+  ],
+  "why": "Claim, ingredients, process, sign of readiness."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A thermostat switches a heater off when the room is warm enough.\nB. Many heaters are sold with a one-year warranty.\nC. When the room cools, it switches the heater on again.\nD. This loop holds the temperature near the target.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three describe a feedback loop."
+ },
+ {
+  "t": "summary",
+  "stem": "Bees that find flowers report the route to others by dancing. The dance is not a perfect map, and followers often search a while. It is enough to bring them close, where scent and sight do the rest.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "The bees' dance gives approximate directions, which other senses complete.",
+   "Bees locate flowers only by scent.",
+   "The dance is too vague to be of use.",
+   "Followers find flowers exactly from the dance alone."
+  ],
+  "why": "The passage says the dance brings bees close, not all the way."
+ },
+ {
+  "t": "passage",
+  "stem": "Attendance at the evening class fell sharply in May. May is also the month when the only bus to the centre stopped running after six.\n\nWhich inference is best supported?",
+  "options": [
+   "Lack of transport may explain part of the fall.",
+   "The teacher was replaced in May.",
+   "The students lost all interest in learning.",
+   "The class was moved to mornings."
+  ],
+  "why": "The timing suggests a link, though it does not prove one."
+ },
+ {
+  "t": "reasoning",
+  "stem": "The library should stay open late, because students say they would use it at night.\n\nWhich, if true, most weakens the argument?",
+  "options": [
+   "When it stayed open late last term, almost no one came.",
+   "The library has two floors.",
+   "Students also like the canteen.",
+   "Some books are new."
+  ],
+  "why": "Past behaviour suggests that stated plans may not be carried out."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “He gave an ___ account of the journey, leaving out not even the tea stops.”",
+  "options": [
+   "exhaustive",
+   "abridged",
+   "oblique",
+   "impassive"
+  ],
+  "why": "An account that leaves nothing out is exhaustive."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “hackneyed” mean here? “The slogan sounded hackneyed.”",
+  "options": [
+   "stale from overuse",
+   "fresh and clever",
+   "hard to pronounce",
+   "offensive"
+  ],
+  "why": "Hackneyed phrases have been used too often."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "He denied having taken the file.",
+   "He denied to have taken the file.",
+   "He denied to take the file.",
+   "He denied of having taken the file."
+  ],
+  "why": "“Deny” is followed by the -ing form."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. The others, she found, could simply wait.\nB. Priya used to answer every message the moment it arrived.\nC. Now she checks her phone three times a day.\nD. Very few of them turned out to be urgent.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "BCDA",
+   "DABC"
+  ],
+  "why": "Old habit, discovery about “them”, “the others”, new habit."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Public praise can motivate a team.\nB. Yet some people find it uncomfortable.\nC. A quiet word may mean more to them.\nD. Praise is a word with six letters.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three discuss how to give praise."
+ },
+ {
+  "t": "summary",
+  "stem": "Handing a learner the answer saves time today. A hint that leaves the last step to them takes longer, but what they work out tends to stay. The slower lesson is often the quicker one in the end.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Letting learners complete the thinking takes longer at first but tends to last better.",
+   "Teachers should never give answers.",
+   "Hints confuse learners more than they help.",
+   "Fast lessons are always forgotten entirely."
+  ],
+  "why": "The passage compares short-term speed with lasting learning."
+ },
+ {
+  "t": "passage",
+  "stem": "I used to think that a tidy desk showed a tidy mind. Then I shared an office with the most orderly thinker I know, whose desk looked like a paper recycling depot.\n\nWhat does the writer now believe?",
+  "options": [
+   "The state of a desk is not a reliable guide to how someone thinks.",
+   "Messy desks cause clear thinking.",
+   "Tidy people think poorly.",
+   "Offices should not be shared."
+  ],
+  "why": "One clear counter-example breaks the writer's earlier rule."
+ },
+ {
+  "t": "reasoning",
+  "stem": "No one who skipped the briefing received a badge. Farida received a badge.\n\nWhat must be true?",
+  "options": [
+   "Farida did not skip the briefing.",
+   "Farida gave the briefing.",
+   "Everyone who attended received a badge.",
+   "Farida was the first to arrive."
+  ],
+  "why": "If skipping rules out a badge, having one means she did not skip."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The instructions were so ___ that three people read them three different ways.”",
+  "options": [
+   "ambiguous",
+   "explicit",
+   "unequivocal",
+   "emphatic"
+  ],
+  "why": "Different readings arise when words are ambiguous."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “impeccable” mean here? “Her timing was impeccable.”",
+  "options": [
+   "flawless",
+   "poor",
+   "unusual",
+   "deliberate"
+  ],
+  "why": "Impeccable means without fault."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "This is the boy whose painting won the prize.",
+   "This is the boy who's painting won the prize.",
+   "This is the boy whom painting won the prize.",
+   "This is the boy which painting won the prize."
+  ],
+  "why": "“Whose” shows possession; “who's” means “who is”."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Their answer was to plant native trees along the bank.\nB. Every monsoon the stream cut further into the farmland.\nC. The roots now hold the soil in place.\nD. The villagers wanted a remedy they could afford.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "ABDC",
+   "DBAC"
+  ],
+  "why": "Problem, need, answer, effect of the roots."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Millets need far less water than rice.\nB. They can grow in poor soil.\nC. This makes them useful in dry districts.\nD. Steel plates are easy to clean.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three explain the suitability of millets for dry areas."
+ },
+ {
+  "t": "summary",
+  "stem": "A house designed for a hot region once had thick walls, high ceilings and a shaded yard. Sealed glass boxes now replace many such houses, and depend on machines to stay bearable. The older design did part of that work for free.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Traditional hot-climate design cooled homes in ways that many modern buildings leave to machines.",
+   "Glass should be banned in all buildings.",
+   "Old houses were cooler than any air-conditioned room.",
+   "Machines cannot cool glass buildings."
+  ],
+  "why": "The contrast is between passive cooling and reliance on machines."
+ },
+ {
+  "t": "passage",
+  "stem": "Nobody in the family would call Dadi a strict woman. Still, not one of us has ever left the table before she has finished her story.\n\nWhat is suggested about Dadi?",
+  "options": [
+   "She holds attention and respect without being stern.",
+   "She forces everyone to stay.",
+   "Her stories are very short.",
+   "The family dislikes mealtimes."
+  ],
+  "why": "They stay willingly although she is not strict."
+ },
+ {
+  "t": "reasoning",
+  "stem": "Since the new manager joined, profits have risen. Hence the manager is excellent.\n\nWhich, if true, most weakens this?",
+  "options": [
+   "Profits rose by a similar amount across the whole industry that year.",
+   "The manager lives near the office.",
+   "The firm has a new logo.",
+   "The previous manager retired."
+  ],
+  "why": "A general trend could explain the rise without the manager."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “A single careless comment can ___ trust that took years to build.”",
+  "options": [
+   "erode",
+   "foster",
+   "cement",
+   "nurture"
+  ],
+  "why": "A careless comment damages trust, and “erode” means to wear away."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “judicious” mean here? “A judicious use of colour lifts the room.”",
+  "options": [
+   "showing good sense",
+   "lavish",
+   "random",
+   "timid"
+  ],
+  "why": "Judicious means guided by sound judgement."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Ten kilometres is a long distance to walk.",
+   "Ten kilometres are a long distance to walk.",
+   "Ten kilometres were being a long distance to walk.",
+   "Ten kilometres have been a long distance to walk."
+  ],
+  "why": "A distance treated as one amount takes a singular verb."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. In short, the map is not the territory.\nB. A plan drawn on paper looks smooth and complete.\nC. It shows no traffic, no rain and no tired workers.\nD. These appear only when the work begins.",
+  "options": [
+   "BCDA",
+   "BDCA",
+   "ACBD",
+   "CBDA"
+  ],
+  "why": "Plan, what it omits, when “these” appear, summing up."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. An interpreter must listen and speak almost at once.\nB. The strain is so great that they often work in turns.\nC. Conference halls usually have a stage.\nD. Even brief lapses can change a meaning.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three describe the demands of interpreting."
+ },
+ {
+  "t": "summary",
+  "stem": "People often say they have no time to exercise. What they may lack is a fixed slot, since minutes left over at the end of a day are usually taken by something else. A time booked in advance is harder to lose.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Scheduling an activity in advance protects it better than waiting for spare time.",
+   "Nobody is truly busy.",
+   "Exercise is best done late at night.",
+   "Spare minutes are enough if one is determined."
+  ],
+  "why": "The remedy offered is a slot fixed beforehand."
+ },
+ {
+  "t": "passage",
+  "stem": "Let us not pretend the repair will be cheap or quick. It will be neither. It is still far better than waiting for the roof to fail.\n\nWhat is the writer's stance?",
+  "options": [
+   "frank about the cost but in favour of acting now",
+   "opposed to any repair",
+   "sure the work will be easy",
+   "undecided about the roof"
+  ],
+  "why": "The drawbacks are admitted, then action is preferred."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A cook says: “No one complained about the new dish, so everyone liked it.”\n\nWhat is wrong with this reasoning?",
+  "options": [
+   "Silence does not show approval.",
+   "The dish was new.",
+   "Complaints are always written.",
+   "Cooks cannot judge food."
+  ],
+  "why": "People may dislike something and say nothing."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The mentor's praise was ___, given only when the work truly deserved it.”",
+  "options": [
+   "sparing",
+   "lavish",
+   "profuse",
+   "indiscriminate"
+  ],
+  "why": "Praise given only when deserved is given sparingly."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “lethargic” mean here? “The heat left everyone lethargic.”",
+  "options": [
+   "sluggish",
+   "irritable",
+   "alert",
+   "thirsty"
+  ],
+  "why": "Lethargic means lacking energy."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She speaks Tamil fluently.",
+   "She speaks fluently Tamil.",
+   "She speaks Tamil fluent.",
+   "She speak Tamil fluently."
+  ],
+  "why": "The adverb follows the object, and the verb agrees with “she”."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. He had expected questions about marks and ranks.\nB. Arnav was nervous as he entered the interview room.\nC. Instead, the panel asked him what he cooked at home.\nD. The surprise put him at ease.",
+  "options": [
+   "BACD",
+   "ABCD",
+   "BCAD",
+   "BADC"
+  ],
+  "why": "Entry, expectation, contrast, effect."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Sketching a problem can reveal what words hide.\nB. A diagram shows at a glance which parts connect.\nC. Gaps in the picture point to gaps in our thinking.\nD. Crayons are sold in boxes of twelve or more.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three argue that drawing helps thinking."
+ },
+ {
+  "t": "summary",
+  "stem": "A dictionary does not make the meaning of words; it records it. When enough people use a word in a new way, editors add the sense. Those who object are often defending a usage that was once new itself.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Word meanings shift with use, and dictionaries follow rather than decree.",
+   "Dictionaries should reject all new senses.",
+   "Editors invent most new meanings.",
+   "Old usages are always wrong."
+  ],
+  "why": "The passage gives dictionaries a recording role."
+ },
+ {
+  "t": "passage",
+  "stem": "The first edition of the guide listed forty walks. The latest lists twenty-five, and its preface thanks readers who reported fences, new roads and locked gates.\n\nWhat can be inferred?",
+  "options": [
+   "Some earlier walks may no longer be open or practical.",
+   "The author has stopped walking.",
+   "The first edition was never sold.",
+   "Readers prefer shorter books."
+  ],
+  "why": "The preface points to obstacles reported on routes."
+ },
+ {
+  "t": "reasoning",
+  "stem": "Households with more books tend to have children who do better at school. A charity plans to send books to every home.\n\nWhich, if true, most weakens the hope that this alone will raise marks?",
+  "options": [
+   "The link arises mainly because parents who read with children also buy more books.",
+   "Books can be sent by post.",
+   "Some children like comics.",
+   "Schools open in June."
+  ],
+  "why": "If reading together is the real cause, delivering books alone may do little."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Though the task seemed ___ at first, it grew easier once she split it into parts.”",
+  "options": [
+   "daunting",
+   "trivial",
+   "effortless",
+   "routine"
+  ],
+  "why": "“Grew easier” shows it first looked hard or frightening."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “nominal” mean here? “The museum charges a nominal fee.”",
+  "options": [
+   "very small",
+   "compulsory",
+   "steep",
+   "yearly"
+  ],
+  "why": "A nominal sum is tiny compared with the real value."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The teacher explained the problem to us.",
+   "The teacher explained us the problem.",
+   "The teacher explained to the problem us.",
+   "The teacher explained about the problem to us."
+  ],
+  "why": "“Explain” takes the thing first and then “to” the person."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. This, in turn, draws more customers to the market.\nB. A new footpath was laid beside the market road.\nC. More customers mean that more stalls can survive.\nD. With a safe place to walk, people began to linger.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "DBAC",
+   "BDCA"
+  ],
+  "why": "Footpath, lingering, “this” draws customers, effect of “more customers”."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. The night sky changes with the seasons.\nB. This happens because the Earth moves around the Sun.\nC. Telescopes can be expensive to insure.\nD. At different times of year, our night side faces different stars.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three explain seasonal changes in the visible stars."
+ },
+ {
+  "t": "summary",
+  "stem": "Some shoppers buy the larger pack because it costs less per gram. The saving is real only if the extra gets used. Food that goes stale in the cupboard was never a bargain.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "A lower unit price saves money only when what is bought is actually used.",
+   "Large packs are always a waste.",
+   "Small packs cost less per gram.",
+   "Food in cupboards always goes stale."
+  ],
+  "why": "The condition “only if the extra gets used” is the core."
+ },
+ {
+  "t": "passage",
+  "stem": "Praise from Mr Dutta is rare. When he wrote “not bad” on her essay, Sana read it twice and then took a photograph.\n\nWhy did Sana photograph the comment?",
+  "options": [
+   "Coming from him, the mild phrase was high praise.",
+   "She thought the essay had failed.",
+   "She wanted to complain about it.",
+   "He had asked her to keep a record."
+  ],
+  "why": "The value of the words depends on who said them and how rarely."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A bakery raised prices and sold just as many loaves. The owner says that price never affects sales.\n\nWhy is the claim too strong?",
+  "options": [
+   "One case cannot show what happens for all price changes or products.",
+   "Loaves are baked daily.",
+   "The owner counted the loaves.",
+   "Bread is sold in many towns."
+  ],
+  "why": "A single result does not justify “never”."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The shopkeeper's ___ smile made even first-time buyers feel welcome.”",
+  "options": [
+   "genial",
+   "curt",
+   "wry",
+   "frosty"
+  ],
+  "why": "A smile that makes people welcome is genial."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “obsolete” mean here? “The pager is now obsolete.”",
+  "options": [
+   "no longer in use",
+   "very popular",
+   "newly improved",
+   "hard to repair"
+  ],
+  "why": "Obsolete things have gone out of use."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Unless you water it, the plant will not grow.",
+   "Unless you do not water it, the plant will not grow.",
+   "Unless you will water it, the plant will not grow.",
+   "Until you will not water it, the plant will not grow."
+  ],
+  "why": "“Unless” already carries a negative and takes the present tense for the future."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Without it, even a strong argument can fail.\nB. Facts alone seldom change a mind.\nC. People must first feel that they are being heard.\nD. That sense of being heard is what we call trust.",
+  "options": [
+   "BCDA",
+   "BDCA",
+   "CBDA",
+   "BADC"
+  ],
+  "why": "Claim, what is needed, naming it, then “without it”."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A family recipe rarely stays the same for long.\nB. Each cook adds or drops something.\nC. Kitchen tiles are available in many shades.\nD. After three generations, the dish may surprise its inventor.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about how recipes change over time."
+ },
+ {
+  "t": "summary",
+  "stem": "A scientist reported that a method had failed. Such reports are rarely printed, so others may repeat the same dead end for years. Publishing what did not work would spare much effort.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Sharing failed results could prevent others from wasting effort on the same path.",
+   "Scientists should stop testing new methods.",
+   "Only successful studies are reliable.",
+   "Failed methods will work if repeated often enough."
+  ],
+  "why": "The passage argues for the value of negative results."
+ },
+ {
+  "t": "passage",
+  "stem": "A fitness band can tell you that you slept badly. It cannot tell you that you stayed up talking with an old friend and would do so again.\n\nWhat is the writer suggesting?",
+  "options": [
+   "Measurements leave out why something happened and what it was worth.",
+   "Fitness bands record sleep wrongly.",
+   "Talking with friends harms health.",
+   "People should stop sleeping at night."
+  ],
+  "why": "The band gives a figure but not its meaning."
+ },
+ {
+  "t": "reasoning",
+  "stem": "Either we buy a new printer or we stop printing reports.\n\nWhat weakness does this argument have?",
+  "options": [
+   "It ignores other choices, such as repairing the old printer.",
+   "It mentions reports.",
+   "Printers use ink.",
+   "It is too short to be true."
+  ],
+  "why": "The argument offers only two options when more exist."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Their success was no ___; it followed two years of patient preparation.”",
+  "options": [
+   "fluke",
+   "feat",
+   "triumph",
+   "milestone"
+  ],
+  "why": "Long preparation rules out luck, so it was no fluke."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “perfunctory” mean here? “She offered a perfunctory apology.”",
+  "options": [
+   "done as a routine, without real feeling",
+   "deeply felt",
+   "long and detailed",
+   "given in writing"
+  ],
+  "why": "Perfunctory actions are done with minimum care."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "This phone is different from mine.",
+   "This phone is different of mine.",
+   "This phone is different with mine.",
+   "This phone is difference from mine."
+  ],
+  "why": "“Different from” is the standard phrase, and an adjective is needed."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. She began with the corner that bothered her most.\nB. Faced with a cluttered storeroom, Latha did not know where to start.\nC. Seeing that one space clear gave her the energy to go on.\nD. By Sunday the whole room was in order.",
+  "options": [
+   "BACD",
+   "BCAD",
+   "ABCD",
+   "BADC"
+  ],
+  "why": "Difficulty, start, effect of “that one space”, outcome."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Rumours spread fastest when facts are scarce.\nB. People fill the gap with guesses.\nC. Prompt and plain information can stop this.\nD. Loudspeakers need a steady power supply.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three concern rumours and how to check them."
+ },
+ {
+  "t": "summary",
+  "stem": "Silence in a conversation makes many people uneasy, and they hurry to fill it. Yet a pause often means the other person is thinking. Wait a little, and the better answer may arrive.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Allowing pauses can give others room to offer more considered replies.",
+   "Silence always signals disagreement.",
+   "Talking quickly leads to better answers.",
+   "Uneasy people should avoid conversations."
+  ],
+  "why": "The pause is presented as thinking time that is worth protecting."
+ },
+ {
+  "t": "passage",
+  "stem": "The survey was sent by email and asked whether people were comfortable using email. Almost all who replied said yes.\n\nWhat is the weakness the passage points to?",
+  "options": [
+   "Those uneasy with email were unlikely to reply.",
+   "The survey was too long.",
+   "People did not tell the truth about their age.",
+   "Email is no longer widely used."
+  ],
+  "why": "The method filtered out the very people who might say no."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A helmet shop found that riders who own costly helmets report more scratches on them. It claims costly helmets scratch more easily.\n\nWhich, if true, best explains the finding otherwise?",
+  "options": [
+   "Owners of costly helmets inspect them far more closely for marks.",
+   "Helmets come in several sizes.",
+   "The shop sells gloves too.",
+   "Scratches are usually thin."
+  ],
+  "why": "Closer inspection would raise reports without more actual scratching."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The report does not blame anyone; its tone is studiously ___.”",
+  "options": [
+   "neutral",
+   "accusatory",
+   "partisan",
+   "scathing"
+  ],
+  "why": "A report that blames no one takes no side."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “resilient” mean here? “The crop is resilient to dry spells.”",
+  "options": [
+   "able to cope and recover",
+   "easily damaged",
+   "slow to ripen",
+   "rarely grown"
+  ],
+  "why": "Resilient means able to withstand difficulty and bounce back."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Having finished the work, we went home.",
+   "Having finished the work, home was where we went to.",
+   "Having finish the work, we went home.",
+   "Having been finished the work, we went home."
+  ],
+  "why": "“Having” takes a past participle, and the subject “we” did the finishing."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Yet its makers never meant it to be read that way.\nB. The old recipe book gives no exact measures.\nC. To a new cook this is maddening.\nD. They assumed a reader who had watched the dish being made.",
+  "options": [
+   "BCAD",
+   "BACD",
+   "BADC",
+   "CBAD"
+  ],
+  "why": "Fact, reaction, turn, reason about “they”."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Walking meetings can loosen stiff conversations.\nB. Side by side, people feel less examined.\nC. Shoes with laces take longer to put on.\nD. The change of scene can also prompt new ideas.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three list benefits of walking meetings."
+ },
+ {
+  "t": "summary",
+  "stem": "A shared kitchen stays clean when each user washes up at once. Let one pan wait, and the next person feels free to add another. Small lapses invite larger ones.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "A small neglect can encourage others to follow, so mess builds up.",
+   "Shared kitchens can never stay clean.",
+   "Pans are the hardest things to wash.",
+   "Only one person should use a kitchen."
+  ],
+  "why": "The pan illustrates how one lapse licenses the next."
+ },
+ {
+  "t": "passage",
+  "stem": "My neighbour waters the lawn during the rains, dusts the plastic plants and irons dusters. One admires such devotion, from a safe distance.\n\nWhat is the tone?",
+  "options": [
+   "wry amusement",
+   "open fury",
+   "deep grief",
+   "earnest praise"
+  ],
+  "why": "Mock admiration and “from a safe distance” signal humour."
+ },
+ {
+  "t": "reasoning",
+  "stem": "All the monuments in the guide are open on Sundays. The old fort is closed on Sundays.\n\nWhat follows?",
+  "options": [
+   "The old fort is not among the monuments in the guide.",
+   "The guide is out of date.",
+   "The fort is open on Mondays.",
+   "No fort appears in any guide."
+  ],
+  "why": "A monument in the guide would be open on Sunday, which the fort is not."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Old habits are hard to ___, especially when the people around us share them.”",
+  "options": [
+   "shed",
+   "acquire",
+   "cultivate",
+   "instil"
+  ],
+  "why": "Old habits are something one tries to get rid of."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “superfluous” mean here? “The last slide was superfluous.”",
+  "options": [
+   "more than was needed",
+   "essential",
+   "unclear",
+   "out of order"
+  ],
+  "why": "Superfluous means extra and unnecessary."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "There is not much traffic on Sundays.",
+   "There are not many traffic on Sundays.",
+   "There is not many traffic on Sundays.",
+   "There are not much traffics on Sundays."
+  ],
+  "why": "“Traffic” is uncountable, so it takes “much” and a singular verb."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. Ask them again a week later, and many have changed their minds.\nB. Surveys capture what people say at one moment.\nC. This is one reason to repeat a survey before acting on it.\nD. Mood, weather and the wording of a question all play a part.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "DBAC",
+   "BCAD"
+  ],
+  "why": "Claim, what affects the moment, what follows later, the lesson."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A seed bank stores samples of many crop varieties.\nB. Lockers at railway stations are rented by the hour.\nC. If a variety is lost in the fields, the stored seed can revive it.\nD. It is a kind of insurance for farming.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three describe the purpose of seed banks."
+ },
+ {
+  "t": "summary",
+  "stem": "Translations of proverbs often fall flat. The words survive but the picture behind them does not travel, since listeners have never seen the well, the ox or the season it refers to. A different proverb with the same point may serve better.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Proverbs rely on shared experience, so matching the point can work better than matching the words.",
+   "Proverbs cannot be understood by anyone outside a village.",
+   "Translators usually get the words wrong.",
+   "All languages have identical proverbs."
+  ],
+  "why": "The problem is the lost picture; the remedy is an equivalent proverb."
+ },
+ {
+  "t": "passage",
+  "stem": "Although the book is short, it is not quick reading. I stopped every few pages to argue with it, and was glad to.\n\nHow did the writer find the book?",
+  "options": [
+   "demanding and rewarding",
+   "dull and repetitive",
+   "easy and forgettable",
+   "too long to finish"
+  ],
+  "why": "Arguing gladly with it shows engaged enjoyment."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A company trialled a four-day week with its most experienced team, and output held steady. It expects the same from all teams.\n\nWhat is the main risk in this expectation?",
+  "options": [
+   "Newer teams may not cope as the experienced team did.",
+   "Four is an even number.",
+   "The trial had a name.",
+   "Output was measured in writing."
+  ],
+  "why": "The trial group may differ from the others in ways that matter."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “The lecture was full of ___, wandering from economics to cooking and back.”",
+  "options": [
+   "digressions",
+   "conclusions",
+   "summaries",
+   "definitions"
+  ],
+  "why": "Wandering off the subject is digression."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “vindicate” mean here? “Later results would vindicate her method.”",
+  "options": [
+   "show to be right",
+   "show to be wrong",
+   "copy",
+   "simplify"
+  ],
+  "why": "To vindicate is to clear of doubt."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "I wish I knew the answer.",
+   "I wish I know the answer.",
+   "I wish I will know the answer.",
+   "I wish I am knowing the answer."
+  ],
+  "why": "A present wish that is not yet true takes the past form."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. After a month the queue at the counter had halved.\nB. The bank noticed that most visitors came to ask the same five questions.\nC. It put the answers on a large board by the door.\nD. Staff could now spend time on harder cases.",
+  "options": [
+   "BCAD",
+   "BACD",
+   "ABCD",
+   "CBAD"
+  ],
+  "why": "Observation, action, effect on the queue, effect on staff."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Multitasking often means switching rapidly between tasks.\nB. Each switch costs a moment of refocusing.\nC. Those moments add up over a day.\nD. Calculators became common in the last century.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three build an argument about the cost of switching."
+ },
+ {
+  "t": "summary",
+  "stem": "We remember the end of a holiday far more than its middle. A pleasant last day can colour the whole week, and a missed train can sour it. Memory is a poor accountant of time.\n\nWhich option best sums up the paragraph?",
+  "options": [
+   "Our memory of an experience is shaped unduly by how it ends.",
+   "Holidays should be only one day long.",
+   "Trains spoil most holidays.",
+   "We remember every day of a holiday equally."
+  ],
+  "why": "The examples show that the ending outweighs duration."
+ },
+ {
+  "t": "passage",
+  "stem": "All the tailors in Lal Market stop accepting cloth at eight. Imran handed cloth to a tailor who accepted it at nine last night.\n\nWhat follows?",
+  "options": [
+   "That tailor is not one of those in Lal Market.",
+   "Imran is a tailor.",
+   "Every tailor in the city closes by eight.",
+   "The cloth was stitched overnight."
+  ],
+  "why": "A Lal Market tailor would have closed by eight, so this one is not among them."
+ },
+ {
+  "t": "reasoning",
+  "stem": "“Our grandparents walked to school, and they were healthy. So walking to school guarantees good health.”\n\nWhat is the error?",
+  "options": [
+   "It treats one possible factor as a guarantee.",
+   "Grandparents cannot be trusted.",
+   "Schools were closer then.",
+   "Walking is not exercise."
+  ],
+  "why": "Health depends on many things, so one habit cannot guarantee it."
+ },
+ {
+  "t": "fill",
+  "stem": "Fill the blank: “Because funds were limited, the library had to be ___ in choosing new books.”",
+  "options": [
+   "selective",
+   "liberal",
+   "extravagant",
+   "careless"
+  ],
+  "why": "Limited money forces careful choice."
+ },
+ {
+  "t": "vocab",
+  "stem": "What does “wary” mean here? “Buyers are wary of offers that sound too good.”",
+  "options": [
+   "cautious about",
+   "fond of",
+   "ignorant of",
+   "dependent on"
+  ],
+  "why": "Wary means watchful because of possible risk."
+ },
+ {
+  "t": "sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The house needs to be painted before the festival.",
+   "The house needs to be paint before the festival.",
+   "The house needs painted to be before the festival.",
+   "The house need to be painted before the festival."
+  ],
+  "why": "A passive infinitive is “to be” plus the past participle."
+ },
+ {
+  "t": "jumble",
+  "stem": "Put the sentences in order.\nA. So an average is best read along with the spread around it.\nB. An average is a handy summary of many numbers.\nC. It can also hide a great deal.\nD. Two towns with the same average rainfall may have very different floods and dry spells.",
+  "options": [
+   "BCDA",
+   "BDCA",
+   "CBDA",
+   "BACD"
+  ],
+  "why": "Use, limit, example, then the conclusion marked by “So”."
+ },
+ {
+  "t": "odd",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Kolam patterns are drawn at the doorstep each morning.\nB. Many follow a grid of dots.\nC. Doorbells can play a range of tunes.\nD. The lines loop around the dots in careful symmetry.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three describe kolam designs."
+ },
+ {
+  "t": "passage",
+  "stem": "New volunteers often arrive wishing to change everything. The ones who last usually spend their first month asking why things are done as they are.\n\nWhat does the writer seem to value?",
+  "options": [
+   "understanding before attempting change",
+   "keeping every old practice",
+   "changing things at once",
+   "leaving after a month"
+  ],
+  "why": "Those who last begin by learning the reasons."
+ },
+ {
+  "t": "reasoning",
+  "stem": "A website shows that visitors who watch its video stay longer. It plans to play the video automatically to keep everyone longer.\n\nWhich consideration most threatens the plan?",
+  "options": [
+   "Visitors who choose to watch may already be the most interested ones.",
+   "The video has music.",
+   "The site was launched last year.",
+   "Some visitors use laptops."
+  ],
+  "why": "Forcing the video on others need not produce the interest that choosing it reflected."
+ }
+]

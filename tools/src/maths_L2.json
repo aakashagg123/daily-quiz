@@ -1,0 +1,4567 @@
+[
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 130 m and 158 m run in opposite directions at 12 m/s and 20 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "9 seconds",
+   "11 seconds",
+   "7 seconds",
+   "13 seconds"
+  ],
+  "why": "They cover 130 + 158 = 288 m at 32 m/s. That takes 9 seconds."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 180 m long runs at 72 km/h. How long does it take to pass completely across a platform 320 m long?",
+  "options": [
+   "25 seconds",
+   "9 seconds",
+   "16 seconds",
+   "23 seconds"
+  ],
+  "why": "72 km/h is 20 m/s. The distance is 180 + 320 = 500 m, and 500 ÷ 20 = 25 seconds."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 73 and differ by 63. What is the smaller number?",
+  "options": [
+   "5",
+   "4",
+   "68",
+   "7"
+  ],
+  "why": "The larger is (73 + 63) ÷ 2 = 68 and the smaller is 5."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "A mother is now 3 times as old as the son. After 4 years, their ages will total 60 years. How old is the son now?",
+  "options": [
+   "13 years",
+   "17 years",
+   "14 years",
+   "12 years"
+  ],
+  "why": "Today the total is 60 − 2 × 4 = 52. That is 4 times the son's age, so the son is 13."
+ },
+ {
+  "t": "chase",
+  "stem": "A bus leaves a town at 35 km/h. 2 hours later a car leaves the same town on the same route at 49 km/h. How many hours after the car starts does it catch up?",
+  "options": [
+   "5 hours",
+   "4 hours",
+   "7 hours",
+   "6 hours"
+  ],
+  "why": "The lead is 35 × 2 = 70 km. The gap closes at 49 − 35 = 14 km/h, so it takes 5 hours."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be subtracted from 3912 so that the result is divisible by 15?",
+  "options": [
+   "12",
+   "3",
+   "13",
+   "27"
+  ],
+  "why": "3912 leaves a remainder of 12 on division by 15. So 12 must be subtracted from it."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "Farah tosses 5 fair coins at once. What is the probability of getting exactly 5 heads?",
+  "options": [
+   "1/32",
+   "1/2",
+   "31/32",
+   "1/64"
+  ],
+  "why": "There are 32 outcomes and 1 of them fits. The probability is 1/32."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 30% of 200. A student scores 27. By how many marks does the student fall short?",
+  "options": [
+   "33",
+   "43",
+   "38",
+   "28"
+  ],
+  "why": "The pass mark is 30% of 200 = 60. 60 − 27 = 33."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "₹17500 earns simple interest of ₹1400 in 2 years. What is the yearly rate?",
+  "options": [
+   "4%",
+   "8%",
+   "3%",
+   "5%"
+  ],
+  "why": "One year's interest is ₹1400 ÷ 2 = ₹700. As a share of ₹17500, that is 4%."
+ },
+ {
+  "t": "partnership",
+  "stem": "Zoya invests ₹3000 for 12 months and Kabir invests ₹8000 for 6 months. They share a profit of ₹3500 in proportion to money × time. What is Zoya's share?",
+  "options": [
+   "₹1500",
+   "₹2000",
+   "₹1750",
+   "₹500"
+  ],
+  "why": "The shares are in the ratio 36000 : 48000 = 3:4. Zoya gets 3/7 of ₹3500 = ₹1500."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a craft fair, adult tickets cost ₹170 and child tickets ₹60. A total of 36 tickets sold for ₹3920. How many child tickets were sold?",
+  "options": [
+   "20",
+   "26",
+   "25",
+   "16"
+  ],
+  "why": "If all 36 were adult tickets, the sales would be ₹6120. The shortfall of ₹2200, divided by ₹110, gives 20."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 22 coins, all of ₹1 or ₹5, worth ₹70 in total. How many ₹1 coins are there?",
+  "options": [
+   "10",
+   "9",
+   "11",
+   "12"
+  ],
+  "why": "If all were ₹1, the value would be ₹22. The extra ₹48 comes from 12 coins of ₹5, leaving 10 of ₹1."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹23000, Vikram spends 40% on rent, then 10% of what remains on groceries. How much is left?",
+  "options": [
+   "₹12420",
+   "₹13420",
+   "₹11500",
+   "₹13800"
+  ],
+  "why": "After rent, ₹13800 remains. Groceries take 10% of that, leaving ₹12420."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a mixer for ₹2300, marks it 25% above cost and then gives 15% off the marked price. What is the profit?",
+  "options": [
+   "₹143.75",
+   "₹230",
+   "₹575",
+   "₹258.75"
+  ],
+  "why": "The marked price is ₹2875. After 15% off it sells for ₹2443.75. The profit is ₹2443.75 − ₹2300 = ₹143.75."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 3-digit numbers can be formed from the digits 1, 2, 4, 7, 8, 9? No digit may be used twice.",
+  "options": [
+   "120",
+   "126",
+   "216",
+   "138"
+  ],
+  "why": "There are 6 × 5 × 4 = 120 ways to fill the 3 places."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 98 litre mixture has syrup and water in the ratio 9:5. How many litres of water must be added to make the ratio 3:2?",
+  "options": [
+   "7 litres",
+   "42 litres",
+   "14 litres",
+   "9 litres"
+  ],
+  "why": "There are 63 litres of syrup and 35 of water. For 3:2, water must be 42 litres, so add 7."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty large water tank in 12 hours, while a drain empties the full large water tank in 48 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "16 hours",
+   "36 hours",
+   "60 hours",
+   "14 hours"
+  ],
+  "why": "The net gain each hour is 1/12 − 1/48 = 1/16. So it takes 16 hours."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular lawn is 15 m by 15 m. A path 3 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "216 m²",
+   "252 m²",
+   "99 m²",
+   "441 m²"
+  ],
+  "why": "The outer rectangle is 21 × 21 = 441 m². Subtract 225 m² to get 216 m²."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Zoya buys 2 candles at ₹80 each and sells the whole lot for ₹192. What is the profit percent?",
+  "options": [
+   "20%",
+   "30%",
+   "25%",
+   "15%"
+  ],
+  "why": "The cost is 2 × ₹80 = ₹160. The profit is ₹32, which is 20% of the cost."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 12 sacks of rice is 63 kg. When one is removed, the average of the rest is 60 kg. What is the weight of the one removed?",
+  "options": [
+   "96 kg",
+   "84 kg",
+   "66 kg",
+   "60 kg"
+  ],
+  "why": "The total was 12 × 63 = 756. Now it is 11 × 60 = 660. The difference is 96."
+ },
+ {
+  "t": "handshakes",
+  "stem": "In a league of 22 teams, every team plays every other team exactly once. How many matches are played?",
+  "options": [
+   "231",
+   "253",
+   "484",
+   "209"
+  ],
+  "why": "Each pair of teams plays once: 22 × 21 ÷ 2 = 231."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Imran scored 65, 53, 50, 67 in 4 tests. What score in the next test makes the average of all 5 tests exactly 62?",
+  "options": [
+   "75",
+   "59",
+   "62",
+   "80"
+  ],
+  "why": "The total needed is 5 × 62 = 310. The tests so far add to 235, so the next score must be 75."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "One printer can print a batch in 30 minutes and a second printer in 60 minutes. Working together, how many minutes do they take to print it?",
+  "options": [
+   "20 minutes",
+   "22 minutes",
+   "25 minutes",
+   "45 minutes"
+  ],
+  "why": "In one minute they do 1/30 + 1/60 = 1/20 of the job. So they need 20 minutes."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Asha drives at 40 km/h for 4 hours and then at 70 km/h for 1 hour. What is the average speed for the whole drive?",
+  "options": [
+   "46 km/h",
+   "41 km/h",
+   "55 km/h",
+   "64 km/h"
+  ],
+  "why": "The distance is 160 + 70 = 230 km in 5 hours. That gives 46 km/h."
+ },
+ {
+  "t": "compound",
+  "stem": "₹1500 is invested at 10% a year, compounded yearly. What is the total amount after 2 years?",
+  "options": [
+   "₹1815",
+   "₹1830",
+   "₹1800",
+   "₹1650"
+  ],
+  "why": "Amount = 1500 × 1.1² = ₹1815."
+ },
+ {
+  "t": "man_days",
+  "stem": "14 weavers can finish a batch of rugs in 13 days. Working at the same rate, how many days will 26 weavers take?",
+  "options": [
+   "7 days",
+   "1 day",
+   "11 days",
+   "15 days"
+  ],
+  "why": "The job needs 14 × 13 = 182 worker-days. 182 ÷ 26 = 7 days."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 40 students with an average score of 55. Section B has 10 students with an average score of 50. What is the average score of both sections together?",
+  "options": [
+   "54",
+   "53",
+   "51",
+   "55"
+  ],
+  "why": "The total marks are 40 × 55 + 10 × 50 = 2700. Divide by 50 students to get 54."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "A player rolls a pair of fair dice. What is the probability that the total is less than 10?",
+  "options": [
+   "5/6",
+   "1/11",
+   "1/6",
+   "8/9"
+  ],
+  "why": "30 of the 36 outcomes give a total of less than 10. The probability is 30/36 = 5/6."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 3 of 5 different dancers be chosen for a group for a skit, if order does not matter?",
+  "options": [
+   "10",
+   "4",
+   "15",
+   "60"
+  ],
+  "why": "C(5, 3) = 5 × 4 × 3 ÷ 6 = 10."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Kabir is 10 years older than Harish. 3 years ago, their ages added up to 38 years. How old is Kabir now?",
+  "options": [
+   "27 years",
+   "17 years",
+   "30 years",
+   "24 years"
+  ],
+  "why": "Now their ages add to 38 + 6 = 44. Then Kabir is (44 + 10) ÷ 2 = 27."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "The ratio of red beads to blue beads is 6:5, and the ratio of blue beads to white beads is 4:7. What is the ratio of red beads to white beads?",
+  "options": [
+   "24:35",
+   "35:24",
+   "6:7",
+   "5:7"
+  ],
+  "why": "6/5 × 4/7 = 24/35, so the ratio is 24:35."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Dev, Harish and Arjun share ₹6480 in the ratio 1:4:7. What is the difference between the shares of Dev and Arjun?",
+  "options": [
+   "₹3240",
+   "₹1620",
+   "₹3780",
+   "₹3280"
+  ],
+  "why": "One part is ₹6480 ÷ 12 = ₹540. The difference is 6 parts, which is ₹3240."
+ },
+ {
+  "t": "successive",
+  "stem": "The fee for a course first rises by 15% and then rises by 40%. What is the overall change?",
+  "options": [
+   "61% increase",
+   "56% increase",
+   "71% increase",
+   "55% increase"
+  ],
+  "why": "Start at 100. It becomes 115 and then 161. The overall result is a 61% increase."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of fiction books to other books is 2:5. After 3 more of each are added, the ratio is 11:26. How many fiction books were there at first?",
+  "options": [
+   "30",
+   "15",
+   "32",
+   "33"
+  ],
+  "why": "Let the numbers be 2k and 5k. Solving (2k + 3) : (5k + 3) = 11:26 gives k = 15, so 2k = 30."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A square of side 8 cm is cut from one corner of a 23 cm by 14 cm sheet. What area of the sheet remains?",
+  "options": [
+   "258 cm²",
+   "290 cm²",
+   "322 cm²",
+   "386 cm²"
+  ],
+  "why": "The sheet is 23 × 14 = 322 cm². Remove 8 × 8 = 64 cm² to leave 258 cm²."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 25% discount, a sofa cover costs ₹4275. What was its price before the discount?",
+  "options": [
+   "₹5700",
+   "₹5800",
+   "₹4300",
+   "₹5600"
+  ],
+  "why": "₹4275 is 75% of the old price. So the old price is 4275 × 100 ÷ 75 = ₹5700."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The number of plants in a nursery went from 280 to 266. What was the percentage decrease?",
+  "options": [
+   "5%",
+   "15%",
+   "14%",
+   "10%"
+  ],
+  "why": "The change is 14. As a share of the starting value 280, that is 5%."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "A number leaves a remainder of 7 when divided by 9. What remainder does 7 times the number leave when divided by 9?",
+  "options": [
+   "4",
+   "5",
+   "7",
+   "3"
+  ],
+  "why": "7 × 7 = 49, which leaves a remainder of 4 on division by 9."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A round table has a circumference of 220 cm. What is its radius? Take π = 22/7.",
+  "options": [
+   "35 cm",
+   "70 cm",
+   "28 cm",
+   "42 cm"
+  ],
+  "why": "Radius = 220 ÷ (2 × 22/7) = 35 cm."
+ },
+ {
+  "t": "ladder",
+  "stem": "Harish walks 21 m due east and then 72 m due north. How far, in a straight line, is the end point from the start?",
+  "options": [
+   "75 m",
+   "77 m",
+   "93 m",
+   "74 m"
+  ],
+  "why": "The two walks are at right angles. Distance² = 21² + 72² = 5625, so it is 75 m."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 8 members of a trekking group is 28 years. One more person joins and the average rises to 30 years. What is the newcomer's age?",
+  "options": [
+   "46 years",
+   "44 years",
+   "54 years",
+   "30 years"
+  ],
+  "why": "The new total is 9 × 30 = 270. The old total is 224. The difference is 46."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 5 consecutive odd numbers is 165. What is the largest of them?",
+  "options": [
+   "37",
+   "31",
+   "35",
+   "33"
+  ],
+  "why": "The numbers are 29, 31, 33, 35, 37. The largest is 37."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Harish buys 12 mugs at ₹20 each and sells the whole lot for ₹288. What is the profit percent?",
+  "options": [
+   "20%",
+   "15%",
+   "48%",
+   "30%"
+  ],
+  "why": "The cost is 12 × ₹20 = ₹240. The profit is ₹48, which is 20% of the cost."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of fiction books to other books is 2:3. After 15 more of each are added, the ratio is 5:6. How many fiction books were there at first?",
+  "options": [
+   "10",
+   "25",
+   "5",
+   "15"
+  ],
+  "why": "Let the numbers be 2k and 3k. Solving (2k + 15) : (3k + 15) = 5:6 gives k = 5, so 2k = 10."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A design joins a 20 cm by 18 cm rectangle to a separate triangle with base 22 cm and height 9 cm. What is the total area?",
+  "options": [
+   "459 cm²",
+   "360 cm²",
+   "558 cm²",
+   "481 cm²"
+  ],
+  "why": "The rectangle is 360 cm² and the triangle is ½ × 22 × 9 = 99 cm². The total is 459 cm²."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 40 coins, all of ₹10 or ₹20, worth ₹470 in total. How many ₹20 coins are there?",
+  "options": [
+   "7",
+   "33",
+   "12",
+   "8"
+  ],
+  "why": "If all were ₹10, the value would be ₹400. The extra ₹70 comes from 7 coins of ₹20, leaving 33 of ₹10."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 4 consecutive odd numbers is 80. What is the smallest of them?",
+  "options": [
+   "17",
+   "20",
+   "15",
+   "19"
+  ],
+  "why": "The numbers are 17, 19, 21, 23. The smallest is 17."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 11 sacks of rice is 42 kg. When one is removed, the average of the rest is 44 kg. What is the weight of the one removed?",
+  "options": [
+   "22 kg",
+   "33 kg",
+   "44 kg",
+   "11 kg"
+  ],
+  "why": "The total was 11 × 42 = 462. Now it is 10 × 44 = 440. The difference is 22."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 60 m long runs at 72 km/h. How long does it take to pass completely across a platform 400 m long?",
+  "options": [
+   "23 seconds",
+   "20 seconds",
+   "21 seconds",
+   "25 seconds"
+  ],
+  "why": "72 km/h is 20 m/s. The distance is 60 + 400 = 460 m, and 460 ÷ 20 = 23 seconds."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 9 players in a club is 22 years. One more person joins and the average rises to 24 years. What is the newcomer's age?",
+  "options": [
+   "42 years",
+   "51 years",
+   "40 years",
+   "24 years"
+  ],
+  "why": "The new total is 10 × 24 = 240. The old total is 198. The difference is 42."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "Two numbers leave remainders 2 and 8 when divided by 9. What remainder does their product leave when divided by 9?",
+  "options": [
+   "7",
+   "6",
+   "2",
+   "8"
+  ],
+  "why": "The product of the remainders is 16. On division by 9, it leaves 7."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "Pipe A fills a tank in 4 hours and pipe B in 12 hours. Working together, how many hours do they take to fill it?",
+  "options": [
+   "3 hours",
+   "1 hour",
+   "8 hours",
+   "5 hours"
+  ],
+  "why": "In one hour they do 1/4 + 1/12 = 1/3 of the job. So they need 3 hours."
+ },
+ {
+  "t": "compound",
+  "stem": "What is the compound interest on ₹4000 at 12% a year for 2 years, compounded yearly?",
+  "options": [
+   "₹1017.60",
+   "₹1057.60",
+   "₹480",
+   "₹960"
+  ],
+  "why": "Amount = 4000 × 1.12² = ₹5017.60. Subtract ₹4000 to get ₹1017.60."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "A player rolls a pair of fair dice. What is the probability that the total is exactly 4?",
+  "options": [
+   "1/12",
+   "1/18",
+   "1/9",
+   "11/12"
+  ],
+  "why": "3 of the 36 outcomes give a total of exactly 4. The probability is 3/36 = 1/12."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Sameer scored 54, 65, 54, 60, 63 in 5 tests. What score in the next test makes the average of all 6 tests exactly 63?",
+  "options": [
+   "82",
+   "77",
+   "87",
+   "63"
+  ],
+  "why": "The total needed is 6 × 63 = 378. The tests so far add to 296, so the next score must be 82."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 230 m and 178 m run in opposite directions at 22 m/s and 12 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "12 seconds",
+   "14 seconds",
+   "16 seconds",
+   "10 seconds"
+  ],
+  "why": "They cover 230 + 178 = 408 m at 34 m/s. That takes 12 seconds."
+ },
+ {
+  "t": "man_days",
+  "stem": "16 tailors can stitch an order of uniforms in 9 days. Working at the same rate, how many days will 18 tailors take?",
+  "options": [
+   "8 days",
+   "11 days",
+   "7 days",
+   "10 days"
+  ],
+  "why": "The job needs 16 × 9 = 144 worker-days. 144 ÷ 18 = 8 days."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "In a fruit stall, the ratio of mangoes to bananas is 2:7, and the ratio of bananas to oranges is 2:7. What is the ratio of mangoes to oranges?",
+  "options": [
+   "4:49",
+   "2:7",
+   "49:4",
+   "1:1"
+  ],
+  "why": "2/7 × 2/7 = 4/49, so the ratio is 4:49."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 35% of 500. A student scores 161. By how many marks does the student fall short?",
+  "options": [
+   "14",
+   "19",
+   "175",
+   "9"
+  ],
+  "why": "The pass mark is 35% of 500 = 175. 175 − 161 = 14."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be subtracted from 2150 so that the result is divisible by 7?",
+  "options": [
+   "1",
+   "6",
+   "2",
+   "8"
+  ],
+  "why": "2150 leaves a remainder of 1 on division by 7. So 1 must be subtracted from it."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹59000, Ravi spends 30% on rent, then 10% of what remains on groceries. How much is left?",
+  "options": [
+   "₹37170",
+   "₹41300",
+   "₹38170",
+   "₹35400"
+  ],
+  "why": "After rent, ₹41300 remains. Groceries take 10% of that, leaving ₹37170."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "A fair coin is tossed 4 times. What is the probability of getting exactly 1 head?",
+  "options": [
+   "1/4",
+   "3/4",
+   "1/8",
+   "1/16"
+  ],
+  "why": "There are 16 outcomes and 4 of them fit. The probability is 4/16 = 1/4."
+ },
+ {
+  "t": "successive",
+  "stem": "The price of a ticket first falls by 15% and then rises by 25%. What is the overall change?",
+  "options": [
+   "6.25% increase",
+   "10% increase",
+   "11.25% increase",
+   "1.25% increase"
+  ],
+  "why": "Start at 100. It becomes 85 and then 106.25. The overall result is a 6.25% increase."
+ },
+ {
+  "t": "handshakes",
+  "stem": "23 friends each send one greeting card to every other friend. How many cards are sent?",
+  "options": [
+   "506",
+   "483",
+   "529",
+   "253"
+  ],
+  "why": "Each of the 23 friends sends 22 cards: 23 × 22 = 506."
+ },
+ {
+  "t": "partnership",
+  "stem": "Farah invests ₹11000 for 8 months and Dev invests ₹5000 for 12 months. They share a profit of ₹37000 in proportion to money × time. What is Farah's share?",
+  "options": [
+   "₹22000",
+   "₹18500",
+   "₹15000",
+   "₹23000"
+  ],
+  "why": "The shares are in the ratio 88000 : 60000 = 22:15. Farah gets 22/37 of ₹37000 = ₹22000."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 79 and differ by 65. What is their product?",
+  "options": [
+   "504",
+   "576",
+   "497",
+   "514"
+  ],
+  "why": "The larger is (79 + 65) ÷ 2 = 72 and the smaller is 7. Their product is 504."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "A sum earns ₹8000 as simple interest in 5 years at 10% a year. What is the sum?",
+  "options": [
+   "₹16000",
+   "₹16500",
+   "₹40000",
+   "₹15500"
+  ],
+  "why": "One year's interest is ₹8000 ÷ 5 = ₹1600. That is 10% of ₹16000."
+ },
+ {
+  "t": "chase",
+  "stem": "A bus leaves a town at 30 km/h. 2 hours later a car leaves the same town on the same route at 45 km/h. How many hours after the car starts does it catch up?",
+  "options": [
+   "4 hours",
+   "6 hours",
+   "3 hours",
+   "2 hours"
+  ],
+  "why": "The lead is 30 × 2 = 60 km. The gap closes at 45 − 30 = 15 km/h, so it takes 4 hours."
+ },
+ {
+  "t": "ladder",
+  "stem": "A 29 m cable runs straight from the top of a mast to a point on the ground 20 m from its base. How tall is the mast?",
+  "options": [
+   "21 m",
+   "9 m",
+   "23 m",
+   "20 m"
+  ],
+  "why": "By Pythagoras, height² = 29² − 20² = 441, so the height is 21 m."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 10 students with an average score of 67. Section B has 40 students with an average score of 59. What is the average score of both sections together?",
+  "options": [
+   "60.6",
+   "61.6",
+   "65.4",
+   "63"
+  ],
+  "why": "The total marks are 10 × 67 + 40 × 59 = 3030. Divide by 50 students to get 60.6."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 21 litre mixture has juice and water in the ratio 5:2. How many litres of water must be added to make the ratio 5:4?",
+  "options": [
+   "6 litres",
+   "4 litres",
+   "8 litres",
+   "12 litres"
+  ],
+  "why": "There are 15 litres of juice and 6 of water. For 5:4, water must be 12 litres, so add 6."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a painting for ₹1100, marks it 50% above cost and then gives 5% off the marked price. What is the profit?",
+  "options": [
+   "₹467.50",
+   "₹1567.50",
+   "₹550",
+   "₹495"
+  ],
+  "why": "The marked price is ₹1650. After 5% off it sells for ₹1567.50. The profit is ₹1567.50 − ₹1100 = ₹467.50."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Manoj is 4 years older than Zoya. 3 years ago, their ages added up to 36 years. How old is Manoj now?",
+  "options": [
+   "23 years",
+   "20 years",
+   "26 years",
+   "19 years"
+  ],
+  "why": "Now their ages add to 36 + 6 = 42. Then Manoj is (42 + 4) ÷ 2 = 23."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Zoya drives at 30 km/h for 2 hours and then at 40 km/h for 3 hours. What is the average speed for the whole drive?",
+  "options": [
+   "36 km/h",
+   "35 km/h",
+   "41 km/h",
+   "34 km/h"
+  ],
+  "why": "The distance is 60 + 120 = 180 km in 5 hours. That gives 36 km/h."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 3 of 7 different fruits be chosen for a fruit salad, if order does not matter?",
+  "options": [
+   "35",
+   "21",
+   "42",
+   "20"
+  ],
+  "why": "C(7, 3) = 7 × 6 × 5 ÷ 6 = 35."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 25% discount, a jacket costs ₹1275. What was its price before the discount?",
+  "options": [
+   "₹1700",
+   "₹1600",
+   "₹1300",
+   "₹1800"
+  ],
+  "why": "₹1275 is 75% of the old price. So the old price is 1275 × 100 ÷ 75 = ₹1700."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "An uncle is now 4 times as old as the nephew. After 10 years, their ages will total 55 years. How old is the nephew now?",
+  "options": [
+   "7 years",
+   "17 years",
+   "8 years",
+   "9 years"
+  ],
+  "why": "Today the total is 55 − 2 × 10 = 35. That is 5 times the nephew's age, so the nephew is 7."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A circular track has a radius of 56 m. What is its circumference? Take π = 22/7.",
+  "options": [
+   "352 m",
+   "374 m",
+   "330 m",
+   "176 m"
+  ],
+  "why": "Circumference = 2 × 22/7 × 56 = 352 m."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty large water tank in 15 hours, while a drain empties the full large water tank in 20 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "60 hours",
+   "62 hours",
+   "58 hours",
+   "35 hours"
+  ],
+  "why": "The net gain each hour is 1/15 − 1/20 = 1/60. So it takes 60 hours."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular pool is 25 m by 11 m. A path 3 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "252 m²",
+   "288 m²",
+   "216 m²",
+   "527 m²"
+  ],
+  "why": "The outer rectangle is 31 × 17 = 527 m². Subtract 275 m² to get 252 m²."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The daily footfall at a craft fair went from 260 to 208. What was the percentage decrease?",
+  "options": [
+   "20%",
+   "25%",
+   "15%",
+   "30%"
+  ],
+  "why": "The change is 52. As a share of the starting value 260, that is 20%."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 2-digit numbers can be formed from the digits 1, 2, 3, 4, 6, 7, 8, 9? No digit may be used twice.",
+  "options": [
+   "56",
+   "28",
+   "16",
+   "64"
+  ],
+  "why": "There are 8 × 7 = 56 ways to fill the 2 places."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Kabir, Sameer and Zoya share ₹6760 in the ratio 7:2:4. What is the difference between the shares of Kabir and Zoya?",
+  "options": [
+   "₹1560",
+   "₹2080",
+   "₹2600",
+   "₹520"
+  ],
+  "why": "One part is ₹6760 ÷ 13 = ₹520. The difference is 3 parts, which is ₹1560."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a planetarium, adult tickets cost ₹120 and child tickets ₹30. A total of 99 tickets sold for ₹6300. How many child tickets were sold?",
+  "options": [
+   "62",
+   "67",
+   "57",
+   "89"
+  ],
+  "why": "If all 99 were adult tickets, the sales would be ₹11880. The shortfall of ₹5580, divided by ₹90, gives 62."
+ },
+ {
+  "t": "compound",
+  "stem": "What is the compound interest on ₹5500 at 4% a year for 2 years, compounded yearly?",
+  "options": [
+   "₹448.80",
+   "₹220",
+   "₹440",
+   "₹503.80"
+  ],
+  "why": "Amount = 5500 × 1.04² = ₹5948.80. Subtract ₹5500 to get ₹448.80."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of cushions to pillows is 2:5. After 14 more of each are added, the ratio is 17:32. How many cushions were there at first?",
+  "options": [
+   "20",
+   "10",
+   "22",
+   "50"
+  ],
+  "why": "Let the numbers be 2k and 5k. Solving (2k + 14) : (5k + 14) = 17:32 gives k = 10, so 2k = 20."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty fish pond in 30 hours, while a drain empties the full fish pond in 60 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "60 hours",
+   "30 hours",
+   "90 hours",
+   "62 hours"
+  ],
+  "why": "The net gain each hour is 1/30 − 1/60 = 1/60. So it takes 60 hours."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 36 litre mixture has juice and water in the ratio 3:1. How many litres of water must be added to make the ratio 1:1?",
+  "options": [
+   "18 litres",
+   "16 litres",
+   "27 litres",
+   "20 litres"
+  ],
+  "why": "There are 27 litres of juice and 9 of water. For 1:1, water must be 27 litres, so add 18."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "The ratio of apples to bananas is 3:2, and the ratio of bananas to cherries is 3:2. What is the ratio of apples to cherries?",
+  "options": [
+   "9:4",
+   "1:1",
+   "4:9",
+   "5:2"
+  ],
+  "why": "3/2 × 3/2 = 9/4, so the ratio is 9:4."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Asha, Imran and Farah share ₹2880 in the ratio 3:4:2. What is the difference between the shares of Asha and Farah?",
+  "options": [
+   "₹320",
+   "₹640",
+   "₹960",
+   "₹260"
+  ],
+  "why": "One part is ₹2880 ÷ 9 = ₹320. The difference is 1 part, which is ₹320."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "Pipe A fills a tank in 21 hours and pipe B in 42 hours. Working together, how many hours do they take to fill it?",
+  "options": [
+   "14 hours",
+   "12 hours",
+   "21 hours",
+   "19 hours"
+  ],
+  "why": "In one hour they do 1/21 + 1/42 = 1/14 of the job. So they need 14 hours."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The weekly sales of a bakery went from 320 to 128. What was the percentage decrease?",
+  "options": [
+   "60%",
+   "150%",
+   "192%",
+   "55%"
+  ],
+  "why": "The change is 192. As a share of the starting value 320, that is 60%."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Leela buys 6 caps at ₹100 each and sells the whole lot for ₹660. What is the profit percent?",
+  "options": [
+   "10%",
+   "15%",
+   "20%",
+   "60%"
+  ],
+  "why": "The cost is 6 × ₹100 = ₹600. The profit is ₹60, which is 10% of the cost."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 210 m and 271 m run in opposite directions at 21 m/s and 16 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "13 seconds",
+   "15 seconds",
+   "11 seconds",
+   "17 seconds"
+  ],
+  "why": "They cover 210 + 271 = 481 m at 37 m/s. That takes 13 seconds."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Kabir is 3 years older than Nisha. 6 years ago, their ages added up to 15 years. How old is Kabir now?",
+  "options": [
+   "15 years",
+   "12 years",
+   "21 years",
+   "9 years"
+  ],
+  "why": "Now their ages add to 15 + 12 = 27. Then Kabir is (27 + 3) ÷ 2 = 15."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Dev scored 85, 76, 70 in 3 tests. What score in the next test makes the average of all 4 tests exactly 79?",
+  "options": [
+   "85",
+   "79",
+   "77",
+   "80"
+  ],
+  "why": "The total needed is 4 × 79 = 316. The tests so far add to 231, so the next score must be 85."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 2 of 7 different dancers be chosen for a group for a skit, if order does not matter?",
+  "options": [
+   "21",
+   "28",
+   "42",
+   "14"
+  ],
+  "why": "C(7, 2) = 7 × 6 ÷ 2 = 21."
+ },
+ {
+  "t": "ladder",
+  "stem": "A rectangular field is 20 m by 21 m. How long is its diagonal?",
+  "options": [
+   "29 m",
+   "30 m",
+   "28 m",
+   "31 m"
+  ],
+  "why": "Diagonal² = 20² + 21² = 841, so the diagonal is 29 m."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹60000, Sameer spends 20% on rent, then 40% of what remains on groceries. How much is left?",
+  "options": [
+   "₹28800",
+   "₹19200",
+   "₹24000",
+   "₹29800"
+  ],
+  "why": "After rent, ₹48000 remains. Groceries take 40% of that, leaving ₹28800."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 425 m long runs at 90 km/h. How long does it take to pass a signal pole?",
+  "options": [
+   "17 seconds",
+   "19 seconds",
+   "22 seconds",
+   "15 seconds"
+  ],
+  "why": "90 km/h is 25 m/s. 425 ÷ 25 = 17 seconds."
+ },
+ {
+  "t": "handshakes",
+  "stem": "At a gathering of 10 people, each pair shakes hands exactly once. How many handshakes are there?",
+  "options": [
+   "45",
+   "55",
+   "90",
+   "35"
+  ],
+  "why": "Each pair is counted once: 10 × 9 ÷ 2 = 45."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 40 coins, all of ₹1 or ₹5, worth ₹172 in total. How many ₹5 coins are there?",
+  "options": [
+   "33",
+   "38",
+   "32",
+   "34"
+  ],
+  "why": "If all were ₹1, the value would be ₹40. The extra ₹132 comes from 33 coins of ₹5, leaving 7 of ₹1."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular flower bed is 10 m by 12 m. A path 2 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "104 m²",
+   "48 m²",
+   "120 m²",
+   "224 m²"
+  ],
+  "why": "The outer rectangle is 14 × 16 = 224 m². Subtract 120 m² to get 104 m²."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 12 members of a choir is 20 years. One more person joins and the average rises to 23 years. What is the newcomer's age?",
+  "options": [
+   "59 years",
+   "23 years",
+   "56 years",
+   "71 years"
+  ],
+  "why": "The new total is 13 × 23 = 299. The old total is 240. The difference is 59."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 10 students with an average score of 64. Section B has 40 students with an average score of 47. What is the average score of both sections together?",
+  "options": [
+   "50.4",
+   "60.6",
+   "55.5",
+   "49.4"
+  ],
+  "why": "The total marks are 10 × 64 + 40 × 47 = 2520. Divide by 50 students to get 50.4."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 15% discount, a jacket costs ₹4590. What was its price before the discount?",
+  "options": [
+   "₹5400",
+   "₹4605",
+   "₹5300",
+   "₹5500"
+  ],
+  "why": "₹4590 is 85% of the old price. So the old price is 4590 × 100 ÷ 85 = ₹5400."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "Two numbers leave remainders 2 and 3 when divided by 8. What remainder does their sum leave when divided by 8?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3"
+  ],
+  "why": "The sum of the remainders is 5. On division by 8, it leaves 5."
+ },
+ {
+  "t": "man_days",
+  "stem": "22 workers can paint a school in 6 days. Working at the same rate, how many days will 33 workers take?",
+  "options": [
+   "4 days",
+   "8 days",
+   "9 days",
+   "3 days"
+  ],
+  "why": "The job needs 22 × 6 = 132 worker-days. 132 ÷ 33 = 4 days."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "A player rolls a pair of fair dice. What is the probability that the total is less than 7?",
+  "options": [
+   "5/12",
+   "1/11",
+   "7/12",
+   "7/18"
+  ],
+  "why": "15 of the 36 outcomes give a total of less than 7. The probability is 15/36 = 5/12."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Ira drives at 35 km/h for 1 hour and then at 70 km/h for 4 hours. What is the average speed for the whole drive?",
+  "options": [
+   "63 km/h",
+   "58 km/h",
+   "42 km/h",
+   "68 km/h"
+  ],
+  "why": "The distance is 35 + 280 = 315 km in 5 hours. That gives 63 km/h."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "A fair coin is tossed 6 times. What is the probability of getting exactly 1 head?",
+  "options": [
+   "3/32",
+   "1/2",
+   "7/64",
+   "1/6"
+  ],
+  "why": "There are 64 outcomes and 6 of them fit. The probability is 6/64 = 3/32."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a bicycle for ₹1200, marks it 60% above cost and then gives 5% off the marked price. What is the profit?",
+  "options": [
+   "₹624",
+   "₹684",
+   "₹1824",
+   "₹720"
+  ],
+  "why": "The marked price is ₹1920. After 5% off it sells for ₹1824. The profit is ₹1824 − ₹1200 = ₹624."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a puppet show, adult tickets cost ₹100 and child tickets ₹70. A total of 61 tickets sold for ₹5470. How many child tickets were sold?",
+  "options": [
+   "21",
+   "16",
+   "51",
+   "40"
+  ],
+  "why": "If all 61 were adult tickets, the sales would be ₹6100. The shortfall of ₹630, divided by ₹30, gives 21."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A design joins a 14 cm by 20 cm rectangle to a separate triangle with base 22 cm and height 11 cm. What is the total area?",
+  "options": [
+   "401 cm²",
+   "522 cm²",
+   "159 cm²",
+   "423 cm²"
+  ],
+  "why": "The rectangle is 280 cm² and the triangle is ½ × 22 × 11 = 121 cm². The total is 401 cm²."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 4 consecutive multiples of 5 is 250. What is the smallest of them?",
+  "options": [
+   "55",
+   "60",
+   "50",
+   "65"
+  ],
+  "why": "The numbers are 55, 60, 65, 70. The smallest is 55."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 8 parcels is 60 kg. When one is removed, the average of the rest is 62 kg. What is the weight of the one removed?",
+  "options": [
+   "46 kg",
+   "58 kg",
+   "62 kg",
+   "38 kg"
+  ],
+  "why": "The total was 8 × 60 = 480. Now it is 7 × 62 = 434. The difference is 46."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "A mother is now 4 times as old as the son. After 3 years, their ages will total 41 years. How old is the son now?",
+  "options": [
+   "7 years",
+   "8 years",
+   "6 years",
+   "9 years"
+  ],
+  "why": "Today the total is 41 − 2 × 3 = 35. That is 5 times the son's age, so the son is 7."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 2-digit numbers can be formed from the digits 1, 3, 5, 6, 9? No digit may be used twice.",
+  "options": [
+   "20",
+   "25",
+   "10",
+   "5"
+  ],
+  "why": "There are 5 × 4 = 20 ways to fill the 2 places."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "₹5000 earns simple interest of ₹1800 in 3 years. What is the yearly rate?",
+  "options": [
+   "12%",
+   "11%",
+   "14%",
+   "13%"
+  ],
+  "why": "One year's interest is ₹1800 ÷ 3 = ₹600. As a share of ₹5000, that is 12%."
+ },
+ {
+  "t": "successive",
+  "stem": "The number of visitors to a garden first rises by 25% and then rises by 10%. What is the overall change?",
+  "options": [
+   "37.5% increase",
+   "42.5% increase",
+   "32.5% increase",
+   "no change"
+  ],
+  "why": "Start at 100. It becomes 125 and then 137.5. The overall result is a 37.5% increase."
+ },
+ {
+  "t": "chase",
+  "stem": "A truck leaves a town at 30 km/h. 2 hours later a van leaves the same town on the same route at 60 km/h. How many hours after the van starts does it catch up?",
+  "options": [
+   "2 hours",
+   "4 hours",
+   "1 hour",
+   "5 hours"
+  ],
+  "why": "The lead is 30 × 2 = 60 km. The gap closes at 60 − 30 = 30 km/h, so it takes 2 hours."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be subtracted from 315 so that the result is divisible by 18?",
+  "options": [
+   "9",
+   "10",
+   "8",
+   "11"
+  ],
+  "why": "315 leaves a remainder of 9 on division by 18. So 9 must be subtracted from it."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A round table has a radius of 28 cm. What is its circumference? Take π = 22/7.",
+  "options": [
+   "176 cm",
+   "198 cm",
+   "154 cm",
+   "88 cm"
+  ],
+  "why": "Circumference = 2 × 22/7 × 28 = 176 cm."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 45% of 800. A student scores 325. By how many marks does the student fall short?",
+  "options": [
+   "35",
+   "40",
+   "45",
+   "30"
+  ],
+  "why": "The pass mark is 45% of 800 = 360. 360 − 325 = 35."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 69 and differ by 39. What is the larger number?",
+  "options": [
+   "54",
+   "53",
+   "15",
+   "39"
+  ],
+  "why": "The larger is (69 + 39) ÷ 2 = 54 and the smaller is 15."
+ },
+ {
+  "t": "partnership",
+  "stem": "Sameer invests ₹11000 for 9 months and Meera invests ₹2000 for 6 months. They share a profit of ₹11100 in proportion to money × time. What is Sameer's share?",
+  "options": [
+   "₹9900",
+   "₹5550",
+   "₹10200",
+   "₹10500"
+  ],
+  "why": "The shares are in the ratio 99000 : 12000 = 33:4. Sameer gets 33/37 of ₹11100 = ₹9900."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be added to 1086 so that the result is divisible by 16?",
+  "options": [
+   "2",
+   "3",
+   "14",
+   "1"
+  ],
+  "why": "1086 leaves a remainder of 14 on division by 16. So 2 must be added to it."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 62 and differ by 40. What is the smaller number?",
+  "options": [
+   "11",
+   "51",
+   "12",
+   "40"
+  ],
+  "why": "The larger is (62 + 40) ÷ 2 = 51 and the smaller is 11."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a science museum, adult tickets cost ₹160 and child tickets ₹60. A total of 107 tickets sold for ₹12020. How many child tickets were sold?",
+  "options": [
+   "51",
+   "97",
+   "46",
+   "56"
+  ],
+  "why": "If all 107 were adult tickets, the sales would be ₹17120. The shortfall of ₹5100, divided by ₹100, gives 51."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Meera, Ananya and Dev share ₹3120 in the ratio 2:4:6. What is the difference between the shares of Meera and Dev?",
+  "options": [
+   "₹1040",
+   "₹520",
+   "₹260",
+   "₹1300"
+  ],
+  "why": "One part is ₹3120 ÷ 12 = ₹260. The difference is 4 parts, which is ₹1040."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 36 litre mixture has syrup and water in the ratio 2:1. How many litres of water must be added to make the ratio 3:2?",
+  "options": [
+   "4 litres",
+   "16 litres",
+   "12 litres",
+   "6 litres"
+  ],
+  "why": "There are 24 litres of syrup and 12 of water. For 3:2, water must be 16 litres, so add 4."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Manoj is 9 years older than Priya. 3 years ago, their ages added up to 37 years. How old is Manoj now?",
+  "options": [
+   "26 years",
+   "17 years",
+   "23 years",
+   "29 years"
+  ],
+  "why": "Now their ages add to 37 + 6 = 43. Then Manoj is (43 + 9) ÷ 2 = 26."
+ },
+ {
+  "t": "partnership",
+  "stem": "Tara invests ₹11000 for 6 months and Manoj invests ₹9000 for 12 months. They share a profit of ₹14500 in proportion to money × time. What is Tara's share?",
+  "options": [
+   "₹5500",
+   "₹7250",
+   "₹7975",
+   "₹9000"
+  ],
+  "why": "The shares are in the ratio 66000 : 108000 = 11:18. Tara gets 11/29 of ₹14500 = ₹5500."
+ },
+ {
+  "t": "ladder",
+  "stem": "Rohan walks 24 m due east and then 10 m due north. How far, in a straight line, is the end point from the start?",
+  "options": [
+   "26 m",
+   "34 m",
+   "28 m",
+   "14 m"
+  ],
+  "why": "The two walks are at right angles. Distance² = 24² + 10² = 676, so it is 26 m."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular lawn is 40 m by 6 m. A path 1 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "96 m²",
+   "336 m²",
+   "47 m²",
+   "100 m²"
+  ],
+  "why": "The outer rectangle is 42 × 8 = 336 m². Subtract 240 m² to get 96 m²."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "The ratio of apples to bananas is 3:5, and the ratio of bananas to cherries is 7:5. What is the ratio of apples to cherries?",
+  "options": [
+   "21:25",
+   "22:25",
+   "25:21",
+   "3:5"
+  ],
+  "why": "3/5 × 7/5 = 21/25, so the ratio is 21:25."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 170 m and 181 m run in opposite directions at 24 m/s and 15 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "9 seconds",
+   "7 seconds",
+   "13 seconds",
+   "11 seconds"
+  ],
+  "why": "They cover 170 + 181 = 351 m at 39 m/s. That takes 9 seconds."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Meera scored 71, 82, 79, 88, 72 in 5 tests. What score in the next test makes the average of all 6 tests exactly 81?",
+  "options": [
+   "94",
+   "99",
+   "89",
+   "78"
+  ],
+  "why": "The total needed is 6 × 81 = 486. The tests so far add to 392, so the next score must be 94."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 255 m long runs at 54 km/h. How long does it take to pass a signal pole?",
+  "options": [
+   "17 seconds",
+   "22 seconds",
+   "15 seconds",
+   "34 seconds"
+  ],
+  "why": "54 km/h is 15 m/s. 255 ÷ 15 = 17 seconds."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 6 people in an office team is 37 years. One more person joins and the average rises to 39 years. What is the newcomer's age?",
+  "options": [
+   "51 years",
+   "49 years",
+   "57 years",
+   "39 years"
+  ],
+  "why": "The new total is 7 × 39 = 273. The old total is 222. The difference is 51."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "Two fair six-sided dice are rolled together. What is the probability that the total is less than 9?",
+  "options": [
+   "13/18",
+   "25/36",
+   "1/11",
+   "7/9"
+  ],
+  "why": "26 of the 36 outcomes give a total of less than 9. The probability is 26/36 = 13/18."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Harish drives at 60 km/h for 2 hours and then at 50 km/h for 3 hours. What is the average speed for the whole drive?",
+  "options": [
+   "54 km/h",
+   "49 km/h",
+   "55 km/h",
+   "59 km/h"
+  ],
+  "why": "The distance is 120 + 150 = 270 km in 5 hours. That gives 54 km/h."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Meera buys 3 notebooks at ₹40 each and sells the whole lot for ₹60. What is the loss percent?",
+  "options": [
+   "50%",
+   "45%",
+   "55%",
+   "100%"
+  ],
+  "why": "The cost is 3 × ₹40 = ₹120. The loss is ₹60, which is 50% of the cost."
+ },
+ {
+  "t": "handshakes",
+  "stem": "12 friends each send one greeting card to every other friend. How many cards are sent?",
+  "options": [
+   "132",
+   "66",
+   "144",
+   "120"
+  ],
+  "why": "Each of the 12 friends sends 11 cards: 12 × 11 = 132."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹82000, Manoj spends 40% on rent, then 40% of what remains on groceries. How much is left?",
+  "options": [
+   "₹29520",
+   "₹49200",
+   "₹19680",
+   "₹16400"
+  ],
+  "why": "After rent, ₹49200 remains. Groceries take 40% of that, leaving ₹29520."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 2 of 9 different volunteers be chosen for a welcome team, if order does not matter?",
+  "options": [
+   "36",
+   "18",
+   "9",
+   "28"
+  ],
+  "why": "C(9, 2) = 9 × 8 ÷ 2 = 36."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "A fair coin is tossed 4 times. What is the probability of getting at least 1 head?",
+  "options": [
+   "15/16",
+   "1/2",
+   "7/8",
+   "15/32"
+  ],
+  "why": "There are 16 outcomes and 15 of them fit. The probability is 15/16."
+ },
+ {
+  "t": "man_days",
+  "stem": "16 gardeners can plant a park in 28 days. Working at the same rate, how many days will 28 gardeners take?",
+  "options": [
+   "16 days",
+   "49 days",
+   "30 days",
+   "26 days"
+  ],
+  "why": "The job needs 16 × 28 = 448 worker-days. 448 ÷ 28 = 16 days."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty pool in 25 hours, while a drain empties the full pool in 50 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "50 hours",
+   "48 hours",
+   "75 hours",
+   "52 hours"
+  ],
+  "why": "The net gain each hour is 1/25 − 1/50 = 1/50. So it takes 50 hours."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a bag for ₹800, marks it 50% above cost and then gives 5% off the marked price. What is the profit?",
+  "options": [
+   "₹340",
+   "₹400",
+   "₹360",
+   "₹380"
+  ],
+  "why": "The marked price is ₹1200. After 5% off it sells for ₹1140. The profit is ₹1140 − ₹800 = ₹340."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "A number leaves a remainder of 12 when divided by 13. What remainder does 4 times the number leave when divided by 13?",
+  "options": [
+   "9",
+   "11",
+   "12",
+   "7"
+  ],
+  "why": "4 × 12 = 48, which leaves a remainder of 9 on division by 13."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A circular garden has a radius of 70 m. What is its circumference? Take π = 22/7.",
+  "options": [
+   "440 m",
+   "220 m",
+   "462 m",
+   "418 m"
+  ],
+  "why": "Circumference = 2 × 22/7 × 70 = 440 m."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of green cups to white cups is 3:4. After 26 more of each are added, the ratio is 19:21. How many green cups were there at first?",
+  "options": [
+   "12",
+   "4",
+   "38",
+   "16"
+  ],
+  "why": "Let the numbers be 3k and 4k. Solving (3k + 26) : (4k + 26) = 19:21 gives k = 4, so 3k = 12."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 5 boxes of fruit is 56 kg. When one is removed, the average of the rest is 53 kg. What is the weight of the one removed?",
+  "options": [
+   "68 kg",
+   "73 kg",
+   "53 kg",
+   "59 kg"
+  ],
+  "why": "The total was 5 × 56 = 280. Now it is 4 × 53 = 212. The difference is 68."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 3-digit numbers can be formed from the digits 1, 2, 3, 5, 7, 8, 9? Digits may be repeated.",
+  "options": [
+   "343",
+   "350",
+   "210",
+   "364"
+  ],
+  "why": "There are 7 × 7 × 7 = 343 ways to fill the 3 places."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 20% discount, a heater costs ₹3680. What was its price before the discount?",
+  "options": [
+   "₹4600",
+   "₹3700",
+   "₹4500",
+   "₹4700"
+  ],
+  "why": "₹3680 is 80% of the old price. So the old price is 3680 × 100 ÷ 80 = ₹4600."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "₹4000 earns simple interest of ₹2400 in 5 years. What is the yearly rate?",
+  "options": [
+   "12%",
+   "11%",
+   "14%",
+   "60%"
+  ],
+  "why": "One year's interest is ₹2400 ÷ 5 = ₹480. As a share of ₹4000, that is 12%."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 35% of 300. A student scores 80. By how many marks does the student fall short?",
+  "options": [
+   "25",
+   "30",
+   "20",
+   "35"
+  ],
+  "why": "The pass mark is 35% of 300 = 105. 105 − 80 = 25."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 3 consecutive odd numbers is 129. What is the largest of them?",
+  "options": [
+   "45",
+   "43",
+   "47",
+   "51"
+  ],
+  "why": "The numbers are 41, 43, 45. The largest is 45."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A square of side 17 cm is cut from one corner of a 31 cm by 23 cm sheet. What area of the sheet remains?",
+  "options": [
+   "424 cm²",
+   "679 cm²",
+   "645 cm²",
+   "1002 cm²"
+  ],
+  "why": "The sheet is 31 × 23 = 713 cm². Remove 17 × 17 = 289 cm² to leave 424 cm²."
+ },
+ {
+  "t": "successive",
+  "stem": "The price of a phone cover first rises by 25% and then falls by 20%. What is the overall change?",
+  "options": [
+   "no change",
+   "10% increase",
+   "5% decrease",
+   "5% increase"
+  ],
+  "why": "Start at 100. It becomes 125 and then 100. So there is no overall change."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 20 students with an average score of 51. Section B has 30 students with an average score of 87. What is the average score of both sections together?",
+  "options": [
+   "72.6",
+   "73.6",
+   "69",
+   "65.4"
+  ],
+  "why": "The total marks are 20 × 51 + 30 × 87 = 3630. Divide by 50 students to get 72.6."
+ },
+ {
+  "t": "chase",
+  "stem": "A truck leaves a town at 50 km/h. 1 hour later a van leaves the same town on the same route at 60 km/h. How many hours after the van starts does it catch up?",
+  "options": [
+   "5 hours",
+   "7 hours",
+   "4 hours",
+   "6 hours"
+  ],
+  "why": "The lead is 50 × 1 = 50 km. The gap closes at 60 − 50 = 10 km/h, so it takes 5 hours."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "One cook can make the lunch boxes in 36 minutes and another in 45 minutes. Working together, how many minutes do they take to make them?",
+  "options": [
+   "20 minutes",
+   "9 minutes",
+   "22 minutes",
+   "18 minutes"
+  ],
+  "why": "In one minute they do 1/36 + 1/45 = 1/20 of the job. So they need 20 minutes."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The weekly sales of a bakery went from 160 to 184. What was the percentage increase?",
+  "options": [
+   "15%",
+   "10%",
+   "24%",
+   "25%"
+  ],
+  "why": "The change is 24. As a share of the starting value 160, that is 15%."
+ },
+ {
+  "t": "compound",
+  "stem": "₹2500 is invested at 5% a year, compounded yearly. What is the total amount after 2 years?",
+  "options": [
+   "₹2756.25",
+   "₹2781.25",
+   "₹2625",
+   "₹2750"
+  ],
+  "why": "Amount = 2500 × 1.05² = ₹2756.25."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 48 coins, all of ₹2 or ₹5, worth ₹201 in total. How many ₹2 coins are there?",
+  "options": [
+   "13",
+   "18",
+   "12",
+   "14"
+  ],
+  "why": "If all were ₹2, the value would be ₹96. The extra ₹105 comes from 35 coins of ₹5, leaving 13 of ₹2."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "An aunt is now 4 times as old as the niece. After 10 years, their ages will total 60 years. How old is the niece now?",
+  "options": [
+   "8 years",
+   "9 years",
+   "18 years",
+   "10 years"
+  ],
+  "why": "Today the total is 60 − 2 × 10 = 40. That is 5 times the niece's age, so the niece is 8."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The monthly orders at a tiffin service went from 680 to 510. What was the percentage decrease?",
+  "options": [
+   "25%",
+   "30%",
+   "20%",
+   "35%"
+  ],
+  "why": "The change is 170. As a share of the starting value 680, that is 25%."
+ },
+ {
+  "t": "partnership",
+  "stem": "Rohan invests ₹6000 for 9 months and Asha invests ₹7000 for 6 months. They share a profit of ₹8000 in proportion to money × time. What is Rohan's share?",
+  "options": [
+   "₹4500",
+   "₹3500",
+   "₹4000",
+   "₹5000"
+  ],
+  "why": "The shares are in the ratio 54000 : 42000 = 9:7. Rohan gets 9/16 of ₹8000 = ₹4500."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Manoj buys 2 towels at ₹60 each and sells the whole lot for ₹180. What is the profit percent?",
+  "options": [
+   "50%",
+   "45%",
+   "55%",
+   "60%"
+  ],
+  "why": "The cost is 2 × ₹60 = ₹120. The profit is ₹60, which is 50% of the cost."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular play court is 35 m by 12 m. A path 1 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "98 m²",
+   "102 m²",
+   "94 m²",
+   "48 m²"
+  ],
+  "why": "The outer rectangle is 37 × 14 = 518 m². Subtract 420 m² to get 98 m²."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be added to 2685 so that the result is divisible by 8?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "why": "2685 leaves a remainder of 5 on division by 8. So 3 must be added to it."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of cushions to pillows is 3:5. After 6 more of each are added, the ratio is 7:11. How many cushions were there at first?",
+  "options": [
+   "36",
+   "12",
+   "42",
+   "39"
+  ],
+  "why": "Let the numbers be 3k and 5k. Solving (3k + 6) : (5k + 6) = 7:11 gives k = 12, so 3k = 36."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 12 members of a trekking group is 39 years. One more person joins and the average rises to 41 years. What is the newcomer's age?",
+  "options": [
+   "65 years",
+   "77 years",
+   "63 years",
+   "41 years"
+  ],
+  "why": "The new total is 13 × 41 = 533. The old total is 468. The difference is 65."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "A fair coin is tossed 4 times. What is the probability of getting exactly 0 heads?",
+  "options": [
+   "1/16",
+   "1/32",
+   "1/2",
+   "15/16"
+  ],
+  "why": "There are 16 outcomes and 1 of them fits. The probability is 1/16."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 80 m and 261 m run in opposite directions at 15 m/s and 16 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "11 seconds",
+   "15 seconds",
+   "9 seconds",
+   "13 seconds"
+  ],
+  "why": "They cover 80 + 261 = 341 m at 31 m/s. That takes 11 seconds."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "The ratio of red beads to blue beads is 5:4, and the ratio of blue beads to white beads is 5:4. What is the ratio of red beads to white beads?",
+  "options": [
+   "25:16",
+   "5:4",
+   "1:1",
+   "13:8"
+  ],
+  "why": "5/4 × 5/4 = 25/16, so the ratio is 25:16."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 70 litre mixture has milk and water in the ratio 9:5. How many litres of water must be added to make the ratio 5:4?",
+  "options": [
+   "11 litres",
+   "16 litres",
+   "36 litres",
+   "13 litres"
+  ],
+  "why": "There are 45 litres of milk and 25 of water. For 5:4, water must be 36 litres, so add 11."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a flower show, adult tickets cost ₹200 and child tickets ₹50. A total of 87 tickets sold for ₹13500. How many child tickets were sold?",
+  "options": [
+   "26",
+   "61",
+   "77",
+   "31"
+  ],
+  "why": "If all 87 were adult tickets, the sales would be ₹17400. The shortfall of ₹3900, divided by ₹150, gives 26."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 60 and differ by 38. What is their product?",
+  "options": [
+   "539",
+   "528",
+   "588",
+   "549"
+  ],
+  "why": "The larger is (60 + 38) ÷ 2 = 49 and the smaller is 11. Their product is 539."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Imran scored 58, 60, 72, 55, 76 in 5 tests. What score in the next test makes the average of all 6 tests exactly 69?",
+  "options": [
+   "93",
+   "98",
+   "64",
+   "69"
+  ],
+  "why": "The total needed is 6 × 69 = 414. The tests so far add to 321, so the next score must be 93."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 50 coins, all of ₹1 or ₹5, worth ₹182 in total. How many ₹1 coins are there?",
+  "options": [
+   "17",
+   "22",
+   "33",
+   "18"
+  ],
+  "why": "If all were ₹1, the value would be ₹50. The extra ₹132 comes from 33 coins of ₹5, leaving 17 of ₹1."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 15 students with an average score of 89. Section B has 10 students with an average score of 63. What is the average score of both sections together?",
+  "options": [
+   "78.6",
+   "76",
+   "73.4",
+   "79.6"
+  ],
+  "why": "The total marks are 15 × 89 + 10 × 63 = 1965. Divide by 25 students to get 78.6."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "A mother is now 4 times as old as the son. After 6 years, their ages will total 52 years. How old is the son now?",
+  "options": [
+   "8 years",
+   "7 years",
+   "14 years",
+   "10 years"
+  ],
+  "why": "Today the total is 52 − 2 × 6 = 40. That is 5 times the son's age, so the son is 8."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 3 of 6 different dancers be chosen for a group for a skit, if order does not matter?",
+  "options": [
+   "20",
+   "26",
+   "15",
+   "10"
+  ],
+  "why": "C(6, 3) = 6 × 5 × 4 ÷ 6 = 20."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 12 boxes of fruit is 51 kg. When one is removed, the average of the rest is 49 kg. What is the weight of the one removed?",
+  "options": [
+   "73 kg",
+   "49 kg",
+   "53 kg",
+   "61 kg"
+  ],
+  "why": "The total was 12 × 51 = 612. Now it is 11 × 49 = 539. The difference is 73."
+ },
+ {
+  "t": "handshakes",
+  "stem": "22 friends each send one greeting card to every other friend. How many cards are sent?",
+  "options": [
+   "462",
+   "440",
+   "231",
+   "484"
+  ],
+  "why": "Each of the 22 friends sends 21 cards: 22 × 21 = 462."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 2-digit numbers can be formed from the digits 2, 3, 4, 6, 7, 8, 9? No digit may be used twice.",
+  "options": [
+   "42",
+   "49",
+   "21",
+   "14"
+  ],
+  "why": "There are 7 × 6 = 42 ways to fill the 2 places."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty overhead tank in 6 hours, while a drain empties the full overhead tank in 18 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "9 hours",
+   "11 hours",
+   "12 hours",
+   "24 hours"
+  ],
+  "why": "The net gain each hour is 1/6 − 1/18 = 1/9. So it takes 9 hours."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Harish is 10 years older than Arjun. 3 years ago, their ages added up to 34 years. How old is Harish now?",
+  "options": [
+   "25 years",
+   "22 years",
+   "15 years",
+   "28 years"
+  ],
+  "why": "Now their ages add to 34 + 6 = 40. Then Harish is (40 + 10) ÷ 2 = 25."
+ },
+ {
+  "t": "ladder",
+  "stem": "A 10 m ladder rests against a vertical wall with its foot 6 m from the wall. How high up the wall does it reach?",
+  "options": [
+   "8 m",
+   "10 m",
+   "7 m",
+   "4 m"
+  ],
+  "why": "By Pythagoras, height² = 10² − 6² = 64, so the height is 8 m."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A square of side 4 cm is cut from one corner of a 28 cm by 18 cm sheet. What area of the sheet remains?",
+  "options": [
+   "488 cm²",
+   "496 cm²",
+   "504 cm²",
+   "520 cm²"
+  ],
+  "why": "The sheet is 28 × 18 = 504 cm². Remove 4 × 4 = 16 cm² to leave 488 cm²."
+ },
+ {
+  "t": "successive",
+  "stem": "The price of a ticket first rises by 20% and then falls by 25%. What is the overall change?",
+  "options": [
+   "10% decrease",
+   "5% decrease",
+   "10% increase",
+   "15% decrease"
+  ],
+  "why": "Start at 100. It becomes 120 and then 90. The overall result is a 10% decrease."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "A number leaves a remainder of 12 when divided by 13. What remainder does 6 times the number leave when divided by 13?",
+  "options": [
+   "7",
+   "9",
+   "6",
+   "12"
+  ],
+  "why": "6 × 12 = 72, which leaves a remainder of 7 on division by 13."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A circular track has a circumference of 176 m. What is its radius? Take π = 22/7.",
+  "options": [
+   "28 m",
+   "35 m",
+   "56 m",
+   "21 m"
+  ],
+  "why": "Radius = 176 ÷ (2 × 22/7) = 28 m."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹39000, Ravi spends 20% on rent, then 50% of what remains on groceries. How much is left?",
+  "options": [
+   "₹15600",
+   "₹11700",
+   "₹16600",
+   "₹31200"
+  ],
+  "why": "After rent, ₹31200 remains. Groceries take 50% of that, leaving ₹15600."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 40% discount, a blender costs ₹1620. What was its price before the discount?",
+  "options": [
+   "₹2700",
+   "₹2800",
+   "₹2600",
+   "₹1660"
+  ],
+  "why": "₹1620 is 60% of the old price. So the old price is 1620 × 100 ÷ 60 = ₹2700."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 50% of 200. A student scores 62. By how many marks does the student fall short?",
+  "options": [
+   "38",
+   "100",
+   "43",
+   "33"
+  ],
+  "why": "The pass mark is 50% of 200 = 100. 100 − 62 = 38."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Dev, Nisha and Asha share ₹3120 in the ratio 6:4:3. What is the difference between the shares of Dev and Asha?",
+  "options": [
+   "₹720",
+   "₹960",
+   "₹240",
+   "₹1440"
+  ],
+  "why": "One part is ₹3120 ÷ 13 = ₹240. The difference is 3 parts, which is ₹720."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 4 consecutive whole numbers is 122. What is the largest of them?",
+  "options": [
+   "32",
+   "30",
+   "31",
+   "33"
+  ],
+  "why": "The numbers are 29, 30, 31, 32. The largest is 32."
+ },
+ {
+  "t": "chase",
+  "stem": "A bus leaves a town at 35 km/h. 2 hours later a car leaves the same town on the same route at 70 km/h. How many hours after the car starts does it catch up?",
+  "options": [
+   "2 hours",
+   "4 hours",
+   "1 hour",
+   "5 hours"
+  ],
+  "why": "The lead is 35 × 2 = 70 km. The gap closes at 70 − 35 = 35 km/h, so it takes 2 hours."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "₹8500 earns simple interest of ₹1020 in 3 years. What is the yearly rate?",
+  "options": [
+   "4%",
+   "6%",
+   "5%",
+   "12%"
+  ],
+  "why": "One year's interest is ₹1020 ÷ 3 = ₹340. As a share of ₹8500, that is 4%."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "A player rolls a pair of fair dice. What is the probability that the total is more than 3?",
+  "options": [
+   "11/12",
+   "8/9",
+   "35/36",
+   "17/18"
+  ],
+  "why": "33 of the 36 outcomes give a total of more than 3. The probability is 33/36 = 11/12."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Asha drives at 50 km/h for 3 hours and then at 65 km/h for 2 hours. What is the average speed for the whole drive?",
+  "options": [
+   "56 km/h",
+   "61 km/h",
+   "51 km/h",
+   "59 km/h"
+  ],
+  "why": "The distance is 150 + 130 = 280 km in 5 hours. That gives 56 km/h."
+ },
+ {
+  "t": "compound",
+  "stem": "What is the compound interest on ₹1500 at 5% a year for 2 years, compounded yearly?",
+  "options": [
+   "₹153.75",
+   "₹168.75",
+   "₹150",
+   "₹75"
+  ],
+  "why": "Amount = 1500 × 1.05² = ₹1653.75. Subtract ₹1500 to get ₹153.75."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "Dev can weed a garden in 28 hours and a helper can do it in 70 hours. Working together, how many hours do they take to finish it?",
+  "options": [
+   "20 hours",
+   "25 hours",
+   "22 hours",
+   "18 hours"
+  ],
+  "why": "In one hour they do 1/28 + 1/70 = 1/20 of the job. So they need 20 hours."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a mixer for ₹700, marks it 80% above cost and then gives 25% off the marked price. What is the profit?",
+  "options": [
+   "₹245",
+   "₹560",
+   "₹280",
+   "₹385"
+  ],
+  "why": "The marked price is ₹1260. After 25% off it sells for ₹945. The profit is ₹945 − ₹700 = ₹245."
+ },
+ {
+  "t": "man_days",
+  "stem": "15 workers can paint a school in 27 days. Working at the same rate, how many days will 27 workers take?",
+  "options": [
+   "15 days",
+   "29 days",
+   "25 days",
+   "14 days"
+  ],
+  "why": "The job needs 15 × 27 = 405 worker-days. 405 ÷ 27 = 15 days."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 120 m long runs at 54 km/h. How long does it take to pass completely across a platform 210 m long?",
+  "options": [
+   "22 seconds",
+   "14 seconds",
+   "8 seconds",
+   "24 seconds"
+  ],
+  "why": "54 km/h is 15 m/s. The distance is 120 + 210 = 330 m, and 330 ÷ 15 = 22 seconds."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹34000, Rohan spends 35% on rent, then 25% of what remains on groceries. How much is left?",
+  "options": [
+   "₹16575",
+   "₹22100",
+   "₹13600",
+   "₹5525"
+  ],
+  "why": "After rent, ₹22100 remains. Groceries take 25% of that, leaving ₹16575."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Ravi, Meera and Nisha share ₹2880 in the ratio 3:2:7. What is the difference between the shares of Ravi and Nisha?",
+  "options": [
+   "₹960",
+   "₹1200",
+   "₹1680",
+   "₹240"
+  ],
+  "why": "One part is ₹2880 ÷ 12 = ₹240. The difference is 4 parts, which is ₹960."
+ },
+ {
+  "t": "handshakes",
+  "stem": "6 friends each send one greeting card to every other friend. How many cards are sent?",
+  "options": [
+   "30",
+   "24",
+   "15",
+   "36"
+  ],
+  "why": "Each of the 6 friends sends 5 cards: 6 × 5 = 30."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 50% of 800. A student scores 365. By how many marks does the student fall short?",
+  "options": [
+   "35",
+   "45",
+   "30",
+   "40"
+  ],
+  "why": "The pass mark is 50% of 800 = 400. 400 − 365 = 35."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a watch for ₹2200, marks it 25% above cost and then gives 5% off the marked price. What is the profit?",
+  "options": [
+   "₹412.50",
+   "₹440",
+   "₹550",
+   "₹522.50"
+  ],
+  "why": "The marked price is ₹2750. After 5% off it sells for ₹2612.50. The profit is ₹2612.50 − ₹2200 = ₹412.50."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 140 m and 340 m run in opposite directions at 24 m/s and 16 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "12 seconds",
+   "10 seconds",
+   "16 seconds",
+   "14 seconds"
+  ],
+  "why": "They cover 140 + 340 = 480 m at 40 m/s. That takes 12 seconds."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "In a fruit stall, the ratio of mangoes to bananas is 5:4, and the ratio of bananas to oranges is 3:5. What is the ratio of mangoes to oranges?",
+  "options": [
+   "3:4",
+   "8:9",
+   "1:1",
+   "4:5"
+  ],
+  "why": "5/4 × 3/5 = 15/20, so the ratio is 3:4."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 48 coins, all of ₹10 or ₹20, worth ₹650 in total. How many ₹10 coins are there?",
+  "options": [
+   "31",
+   "32",
+   "36",
+   "30"
+  ],
+  "why": "If all were ₹10, the value would be ₹480. The extra ₹170 comes from 17 coins of ₹20, leaving 31 of ₹10."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular lawn is 12 m by 12 m. A path 3 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "180 m²",
+   "216 m²",
+   "144 m²",
+   "324 m²"
+  ],
+  "why": "The outer rectangle is 18 × 18 = 324 m². Subtract 144 m² to get 180 m²."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of fiction books to other books is 3:4. After 12 more of each are added, the ratio is 11:14. How many fiction books were there at first?",
+  "options": [
+   "54",
+   "72",
+   "18",
+   "66"
+  ],
+  "why": "Let the numbers be 3k and 4k. Solving (3k + 12) : (4k + 12) = 11:14 gives k = 18, so 3k = 54."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Ira is 7 years older than Imran. 4 years ago, their ages added up to 37 years. How old is Ira now?",
+  "options": [
+   "26 years",
+   "22 years",
+   "19 years",
+   "30 years"
+  ],
+  "why": "Now their ages add to 37 + 8 = 45. Then Ira is (45 + 7) ÷ 2 = 26."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The monthly orders at a tiffin service went from 400 to 600. What was the percentage increase?",
+  "options": [
+   "50%",
+   "200%",
+   "60%",
+   "55%"
+  ],
+  "why": "The change is 200. As a share of the starting value 400, that is 50%."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 3 consecutive odd numbers is 183. What is the smallest of them?",
+  "options": [
+   "59",
+   "57",
+   "61",
+   "65"
+  ],
+  "why": "The numbers are 59, 61, 63. The smallest is 59."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Zoya buys 4 caps at ₹50 each and sells the whole lot for ₹260. What is the profit percent?",
+  "options": [
+   "30%",
+   "25%",
+   "60%",
+   "40%"
+  ],
+  "why": "The cost is 4 × ₹50 = ₹200. The profit is ₹60, which is 30% of the cost."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 11 students in an evening class is 30 years. One more person joins and the average rises to 31 years. What is the newcomer's age?",
+  "options": [
+   "42 years",
+   "41 years",
+   "31 years",
+   "53 years"
+  ],
+  "why": "The new total is 12 × 31 = 372. The old total is 330. The difference is 42."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "A sum earns ₹4440 as simple interest in 3 years at 8% a year. What is the sum?",
+  "options": [
+   "₹18500",
+   "₹18000",
+   "₹13320",
+   "₹19000"
+  ],
+  "why": "One year's interest is ₹4440 ÷ 3 = ₹1480. That is 8% of ₹18500."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 143 litre mixture has syrup and water in the ratio 8:3. How many litres of water must be added to make the ratio 4:3?",
+  "options": [
+   "39 litres",
+   "65 litres",
+   "41 litres",
+   "78 litres"
+  ],
+  "why": "There are 104 litres of syrup and 39 of water. For 4:3, water must be 78 litres, so add 39."
+ },
+ {
+  "t": "chase",
+  "stem": "A truck leaves a town at 55 km/h. 2 hours later a van leaves the same town on the same route at 77 km/h. How many hours after the van starts does it catch up?",
+  "options": [
+   "5 hours",
+   "7 hours",
+   "4 hours",
+   "8 hours"
+  ],
+  "why": "The lead is 55 × 2 = 110 km. The gap closes at 77 − 55 = 22 km/h, so it takes 5 hours."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 15 students with an average score of 43. Section B has 35 students with an average score of 58. What is the average score of both sections together?",
+  "options": [
+   "53.5",
+   "52.5",
+   "54.5",
+   "47.5"
+  ],
+  "why": "The total marks are 15 × 43 + 35 × 58 = 2675. Divide by 50 students to get 53.5."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 2 of 11 different plants be chosen for a balcony display, if order does not matter?",
+  "options": [
+   "55",
+   "45",
+   "22",
+   "66"
+  ],
+  "why": "C(11, 2) = 11 × 10 ÷ 2 = 55."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "One cook can make the lunch boxes in 24 minutes and another in 72 minutes. Working together, how many minutes do they take to make them?",
+  "options": [
+   "18 minutes",
+   "23 minutes",
+   "16 minutes",
+   "20 minutes"
+  ],
+  "why": "In one minute they do 1/24 + 1/72 = 1/18 of the job. So they need 18 minutes."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A pond has a radius of 91 m. What is its area? Take π = 22/7.",
+  "options": [
+   "26026 m²",
+   "104104 m²",
+   "26180 m²",
+   "52052 m²"
+  ],
+  "why": "Area = 22/7 × 91 × 91 = 26026 m²."
+ },
+ {
+  "t": "partnership",
+  "stem": "Ira invests ₹12000 for 10 months and Imran invests ₹13000 for 8 months. They share a profit of ₹22400 in proportion to money × time. What is Ira's share?",
+  "options": [
+   "₹12000",
+   "₹11200",
+   "₹10752",
+   "₹10400"
+  ],
+  "why": "The shares are in the ratio 120000 : 104000 = 15:13. Ira gets 15/28 of ₹22400 = ₹12000."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "Kabir rolls two fair dice. What is the probability that the total is exactly 11?",
+  "options": [
+   "1/18",
+   "17/18",
+   "1/11",
+   "1/36"
+  ],
+  "why": "2 of the 36 outcomes give a total of exactly 11. The probability is 2/36 = 1/18."
+ },
+ {
+  "t": "successive",
+  "stem": "The price of a phone cover first rises by 40% and then falls by 25%. What is the overall change?",
+  "options": [
+   "5% increase",
+   "no change",
+   "5% decrease",
+   "15% increase"
+  ],
+  "why": "Start at 100. It becomes 140 and then 105. The overall result is a 5% increase."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "Nisha tosses 3 fair coins at once. What is the probability of getting at least 2 heads?",
+  "options": [
+   "1/2",
+   "1/8",
+   "3/8",
+   "2/3"
+  ],
+  "why": "There are 8 outcomes and 4 of them fit. The probability is 4/8 = 1/2."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 2-digit numbers can be formed from the digits 4, 5, 6, 8, 9? No digit may be used twice.",
+  "options": [
+   "20",
+   "10",
+   "25",
+   "35"
+  ],
+  "why": "There are 5 × 4 = 20 ways to fill the 2 places."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Zoya drives at 50 km/h for 2 hours and then at 65 km/h for 4 hours. What is the average speed for the whole drive?",
+  "options": [
+   "60 km/h",
+   "55 km/h",
+   "65 km/h",
+   "56 km/h"
+  ],
+  "why": "The distance is 100 + 260 = 360 km in 6 hours. That gives 60 km/h."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "Two numbers leave remainders 5 and 4 when divided by 8. What remainder does their product leave when divided by 8?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "2"
+  ],
+  "why": "The product of the remainders is 20. On division by 8, it leaves 4."
+ },
+ {
+  "t": "ladder",
+  "stem": "A rectangular field is 12 m by 35 m. How long is its diagonal?",
+  "options": [
+   "37 m",
+   "38 m",
+   "36 m",
+   "47 m"
+  ],
+  "why": "Diagonal² = 12² + 35² = 1369, so the diagonal is 37 m."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "A mother is now 4 times as old as the daughter. After 11 years, their ages will total 82 years. How old is the daughter now?",
+  "options": [
+   "12 years",
+   "11 years",
+   "23 years",
+   "14 years"
+  ],
+  "why": "Today the total is 82 − 2 × 11 = 60. That is 5 times the daughter's age, so the daughter is 12."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be added to 4823 so that the result is divisible by 9?",
+  "options": [
+   "1",
+   "2",
+   "10",
+   "8"
+  ],
+  "why": "4823 leaves a remainder of 8 on division by 9. So 1 must be added to it."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 40% discount, a jacket costs ₹3000. What was its price before the discount?",
+  "options": [
+   "₹5000",
+   "₹5100",
+   "₹3040",
+   "₹4900"
+  ],
+  "why": "₹3000 is 60% of the old price. So the old price is 3000 × 100 ÷ 60 = ₹5000."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A square of side 5 cm is cut from one corner of a 13 cm by 17 cm sheet. What area of the sheet remains?",
+  "options": [
+   "196 cm²",
+   "221 cm²",
+   "246 cm²",
+   "211 cm²"
+  ],
+  "why": "The sheet is 13 × 17 = 221 cm². Remove 5 × 5 = 25 cm² to leave 196 cm²."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Rohan scored 91, 72, 91 in 3 tests. What score in the next test makes the average of all 4 tests exactly 83?",
+  "options": [
+   "78",
+   "83",
+   "73",
+   "85"
+  ],
+  "why": "The total needed is 4 × 83 = 332. The tests so far add to 254, so the next score must be 78."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a puppet show, adult tickets cost ₹130 and child tickets ₹70. A total of 51 tickets sold for ₹5850. How many child tickets were sold?",
+  "options": [
+   "13",
+   "38",
+   "8",
+   "18"
+  ],
+  "why": "If all 51 were adult tickets, the sales would be ₹6630. The shortfall of ₹780, divided by ₹60, gives 13."
+ },
+ {
+  "t": "man_days",
+  "stem": "13 workers can paint a school in 19 days. Working at the same rate, how many days will 19 workers take?",
+  "options": [
+   "13 days",
+   "17 days",
+   "21 days",
+   "14 days"
+  ],
+  "why": "The job needs 13 × 19 = 247 worker-days. 247 ÷ 19 = 13 days."
+ },
+ {
+  "t": "compound",
+  "stem": "₹16500 is invested at 8% a year, compounded yearly. What is the total amount after 2 years?",
+  "options": [
+   "₹19245.60",
+   "₹19410.60",
+   "₹17820",
+   "₹19140"
+  ],
+  "why": "Amount = 16500 × 1.08² = ₹19245.60."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty large water tank in 13 hours, while a drain empties the full large water tank in 26 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "26 hours",
+   "13 hours",
+   "28 hours",
+   "39 hours"
+  ],
+  "why": "The net gain each hour is 1/13 − 1/26 = 1/26. So it takes 26 hours."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 60 and differ by 48. What is their product?",
+  "options": [
+   "324",
+   "378",
+   "334",
+   "318"
+  ],
+  "why": "The larger is (60 + 48) ÷ 2 = 54 and the smaller is 6. Their product is 324."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 120 m long runs at 72 km/h. How long does it take to pass completely across a platform 420 m long?",
+  "options": [
+   "27 seconds",
+   "21 seconds",
+   "25 seconds",
+   "29 seconds"
+  ],
+  "why": "72 km/h is 20 m/s. The distance is 120 + 420 = 540 m, and 540 ÷ 20 = 27 seconds."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 5 bags of grain is 42 kg. When one is removed, the average of the rest is 45 kg. What is the weight of the one removed?",
+  "options": [
+   "30 kg",
+   "35 kg",
+   "25 kg",
+   "45 kg"
+  ],
+  "why": "The total was 5 × 42 = 210. Now it is 4 × 45 = 180. The difference is 30."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 240 m and 208 m run in opposite directions at 17 m/s and 15 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "14 seconds",
+   "18 seconds",
+   "12 seconds",
+   "16 seconds"
+  ],
+  "why": "They cover 240 + 208 = 448 m at 32 m/s. That takes 14 seconds."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 35% of 600. A student scores 184. By how many marks does the student fall short?",
+  "options": [
+   "26",
+   "31",
+   "36",
+   "21"
+  ],
+  "why": "The pass mark is 35% of 600 = 210. 210 − 184 = 26."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 24 litre mixture has juice and water in the ratio 2:1. How many litres of water must be added to make the ratio 4:3?",
+  "options": [
+   "4 litres",
+   "6 litres",
+   "2 litres",
+   "12 litres"
+  ],
+  "why": "There are 16 litres of juice and 8 of water. For 4:3, water must be 12 litres, so add 4."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 11 sacks of rice is 41 kg. When one is removed, the average of the rest is 44 kg. What is the weight of the one removed?",
+  "options": [
+   "11 kg",
+   "38 kg",
+   "44 kg",
+   "22 kg"
+  ],
+  "why": "The total was 11 × 41 = 451. Now it is 10 × 44 = 440. The difference is 11."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be added to 903 so that the result is divisible by 13?",
+  "options": [
+   "7",
+   "20",
+   "6",
+   "8"
+  ],
+  "why": "903 leaves a remainder of 6 on division by 13. So 7 must be added to it."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 25% discount, a heater costs ₹2775. What was its price before the discount?",
+  "options": [
+   "₹3700",
+   "₹3600",
+   "₹3800",
+   "₹2800"
+  ],
+  "why": "₹2775 is 75% of the old price. So the old price is 2775 × 100 ÷ 75 = ₹3700."
+ },
+ {
+  "t": "partnership",
+  "stem": "Kabir invests ₹14000 for 8 months and Sameer invests ₹10000 for 12 months. They share a profit of ₹17400 in proportion to money × time. What is Kabir's share?",
+  "options": [
+   "₹8400",
+   "₹9000",
+   "₹8700",
+   "₹10150"
+  ],
+  "why": "The shares are in the ratio 112000 : 120000 = 14:15. Kabir gets 14/29 of ₹17400 = ₹8400."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of mango trees to guava trees is 3:4. After 24 more of each are added, the ratio is 33:40. How many mango trees were there at first?",
+  "options": [
+   "42",
+   "56",
+   "14",
+   "66"
+  ],
+  "why": "Let the numbers be 3k and 4k. Solving (3k + 24) : (4k + 24) = 33:40 gives k = 14, so 3k = 42."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 3-digit numbers can be formed from the digits 2, 4, 5, 7, 8? Digits may be repeated.",
+  "options": [
+   "125",
+   "60",
+   "130",
+   "110"
+  ],
+  "why": "There are 5 × 5 × 5 = 125 ways to fill the 3 places."
+ },
+ {
+  "t": "compound",
+  "stem": "What is the compound interest on ₹16000 at 8% a year for 2 years, compounded yearly?",
+  "options": [
+   "₹2662.40",
+   "₹2822.40",
+   "₹2560",
+   "₹1280"
+  ],
+  "why": "Amount = 16000 × 1.08² = ₹18662.40. Subtract ₹16000 to get ₹2662.40."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular garden is 29 m by 7 m. A path 2 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "160 m²",
+   "176 m²",
+   "76 m²",
+   "144 m²"
+  ],
+  "why": "The outer rectangle is 33 × 11 = 363 m². Subtract 203 m² to get 160 m²."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 4 students in an evening class is 38 years. One more person joins and the average rises to 40 years. What is the newcomer's age?",
+  "options": [
+   "48 years",
+   "46 years",
+   "52 years",
+   "40 years"
+  ],
+  "why": "The new total is 5 × 40 = 200. The old total is 152. The difference is 48."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Leela scored 86, 84, 76 in 3 tests. What score in the next test makes the average of all 4 tests exactly 81?",
+  "options": [
+   "78",
+   "81",
+   "73",
+   "83"
+  ],
+  "why": "The total needed is 4 × 81 = 324. The tests so far add to 246, so the next score must be 78."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Priya drives at 45 km/h for 3 hours and then at 65 km/h for 2 hours. What is the average speed for the whole drive?",
+  "options": [
+   "53 km/h",
+   "48 km/h",
+   "55 km/h",
+   "58 km/h"
+  ],
+  "why": "The distance is 135 + 130 = 265 km in 5 hours. That gives 53 km/h."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a table for ₹300, marks it 60% above cost and then gives 15% off the marked price. What is the profit?",
+  "options": [
+   "₹108",
+   "₹135",
+   "₹180",
+   "₹123"
+  ],
+  "why": "The marked price is ₹480. After 15% off it sells for ₹408. The profit is ₹408 − ₹300 = ₹108."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The membership of a reading club went from 640 to 1024. What was the percentage increase?",
+  "options": [
+   "60%",
+   "55%",
+   "65%",
+   "70%"
+  ],
+  "why": "The change is 384. As a share of the starting value 640, that is 60%."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "A sum earns ₹3240 as simple interest in 3 years at 12% a year. What is the sum?",
+  "options": [
+   "₹9000",
+   "₹9720",
+   "₹9500",
+   "₹27000"
+  ],
+  "why": "One year's interest is ₹3240 ÷ 3 = ₹1080. That is 12% of ₹9000."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "A mother is now 3 times as old as the son. After 10 years, their ages will total 64 years. How old is the son now?",
+  "options": [
+   "11 years",
+   "12 years",
+   "16 years",
+   "13 years"
+  ],
+  "why": "Today the total is 64 − 2 × 10 = 44. That is 4 times the son's age, so the son is 11."
+ },
+ {
+  "t": "successive",
+  "stem": "A shop's rent first falls by 20% and then rises by 30%. What is the overall change?",
+  "options": [
+   "4% increase",
+   "14% increase",
+   "10% increase",
+   "no change"
+  ],
+  "why": "Start at 100. It becomes 80 and then 104. The overall result is a 4% increase."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Imran, Harish and Ravi share ₹1360 in the ratio 6:7:4. What is the difference between the shares of Imran and Ravi?",
+  "options": [
+   "₹160",
+   "₹240",
+   "₹480",
+   "₹320"
+  ],
+  "why": "One part is ₹1360 ÷ 17 = ₹80. The difference is 2 parts, which is ₹160."
+ },
+ {
+  "t": "chase",
+  "stem": "A bus leaves a town at 40 km/h. 2 hours later a car leaves the same town on the same route at 56 km/h. How many hours after the car starts does it catch up?",
+  "options": [
+   "5 hours",
+   "7 hours",
+   "4 hours",
+   "2 hours"
+  ],
+  "why": "The lead is 40 × 2 = 80 km. The gap closes at 56 − 40 = 16 km/h, so it takes 5 hours."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "Pipe A fills a tank in 12 hours and pipe B in 24 hours. Working together, how many hours do they take to fill it?",
+  "options": [
+   "8 hours",
+   "12 hours",
+   "6 hours",
+   "18 hours"
+  ],
+  "why": "In one hour they do 1/12 + 1/24 = 1/8 of the job. So they need 8 hours."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 3 of 8 different plants be chosen for a balcony display, if order does not matter?",
+  "options": [
+   "56",
+   "35",
+   "24",
+   "64"
+  ],
+  "why": "C(8, 3) = 8 × 7 × 6 ÷ 6 = 56."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "The ratio of pens to rulers is 4:5, and the ratio of rulers to erasers is 7:3. What is the ratio of pens to erasers?",
+  "options": [
+   "28:15",
+   "4:3",
+   "12:35",
+   "7:5"
+  ],
+  "why": "4/5 × 7/3 = 28/15, so the ratio is 28:15."
+ },
+ {
+  "t": "handshakes",
+  "stem": "At a gathering of 15 people, each pair shakes hands exactly once. How many handshakes are there?",
+  "options": [
+   "105",
+   "90",
+   "210",
+   "120"
+  ],
+  "why": "Each pair is counted once: 15 × 14 ÷ 2 = 105."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a boat ride, adult tickets cost ₹90 and child tickets ₹70. A total of 92 tickets sold for ₹7120. How many child tickets were sold?",
+  "options": [
+   "58",
+   "82",
+   "53",
+   "34"
+  ],
+  "why": "If all 92 were adult tickets, the sales would be ₹8280. The shortfall of ₹1160, divided by ₹20, gives 58."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "Vikram tosses 5 fair coins at once. What is the probability of getting exactly 2 heads?",
+  "options": [
+   "5/16",
+   "9/32",
+   "11/16",
+   "2/5"
+  ],
+  "why": "There are 32 outcomes and 10 of them fit. The probability is 10/32 = 5/16."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A square of side 3 cm is cut from one corner of a 14 cm by 27 cm sheet. What area of the sheet remains?",
+  "options": [
+   "369 cm²",
+   "372 cm²",
+   "366 cm²",
+   "378 cm²"
+  ],
+  "why": "The sheet is 14 × 27 = 378 cm². Remove 3 × 3 = 9 cm² to leave 369 cm²."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Ravi is 6 years older than Nisha. 6 years ago, their ages added up to 46 years. How old is Ravi now?",
+  "options": [
+   "32 years",
+   "26 years",
+   "38 years",
+   "30 years"
+  ],
+  "why": "Now their ages add to 46 + 12 = 58. Then Ravi is (58 + 6) ÷ 2 = 32."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 3 consecutive multiples of 5 is 165. What is the smallest of them?",
+  "options": [
+   "50",
+   "55",
+   "45",
+   "35"
+  ],
+  "why": "The numbers are 50, 55, 60. The smallest is 50."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A round mirror has a radius of 63 cm. What is its circumference? Take π = 22/7.",
+  "options": [
+   "396 cm",
+   "418 cm",
+   "374 cm",
+   "198 cm"
+  ],
+  "why": "Circumference = 2 × 22/7 × 63 = 396 cm."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 34 and differ by 6. What is the larger number?",
+  "options": [
+   "20",
+   "6",
+   "14",
+   "21"
+  ],
+  "why": "The larger is (34 + 6) ÷ 2 = 20 and the smaller is 14."
+ },
+ {
+  "t": "ladder",
+  "stem": "A rectangular field is 8 m by 6 m. How long is its diagonal?",
+  "options": [
+   "10 m",
+   "11 m",
+   "9 m",
+   "14 m"
+  ],
+  "why": "Diagonal² = 8² + 6² = 100, so the diagonal is 10 m."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 50 coins, all of ₹5 or ₹10, worth ₹325 in total. How many ₹5 coins are there?",
+  "options": [
+   "35",
+   "34",
+   "40",
+   "36"
+  ],
+  "why": "If all were ₹5, the value would be ₹250. The extra ₹75 comes from 15 coins of ₹10, leaving 35 of ₹5."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 35 students with an average score of 75. Section B has 15 students with an average score of 51. What is the average score of both sections together?",
+  "options": [
+   "67.8",
+   "66.8",
+   "58.2",
+   "68.8"
+  ],
+  "why": "The total marks are 35 × 75 + 15 × 51 = 3390. Divide by 50 students to get 67.8."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty pool in 12 hours, while a drain empties the full pool in 16 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "48 hours",
+   "28 hours",
+   "46 hours",
+   "50 hours"
+  ],
+  "why": "The net gain each hour is 1/12 − 1/16 = 1/48. So it takes 48 hours."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹53000, Vikram spends 25% on rent, then 40% of what remains on groceries. How much is left?",
+  "options": [
+   "₹23850",
+   "₹24850",
+   "₹15900",
+   "₹18550"
+  ],
+  "why": "After rent, ₹39750 remains. Groceries take 40% of that, leaving ₹23850."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Tara buys 2 plants at ₹20 each and sells the whole lot for ₹50. What is the profit percent?",
+  "options": [
+   "25%",
+   "35%",
+   "10%",
+   "20%"
+  ],
+  "why": "The cost is 2 × ₹20 = ₹40. The profit is ₹10, which is 25% of the cost."
+ },
+ {
+  "t": "man_days",
+  "stem": "15 tailors can stitch an order of uniforms in 29 days. Working at the same rate, how many days will 5 tailors take?",
+  "options": [
+   "87 days",
+   "27 days",
+   "31 days",
+   "39 days"
+  ],
+  "why": "The job needs 15 × 29 = 435 worker-days. 435 ÷ 5 = 87 days."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "Two fair six-sided dice are rolled together. What is the probability that the total is more than 8?",
+  "options": [
+   "5/18",
+   "1/4",
+   "11/36",
+   "5/6"
+  ],
+  "why": "10 of the 36 outcomes give a total of more than 8. The probability is 10/36 = 5/18."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "Two numbers leave remainders 9 and 8 when divided by 11. What remainder does their sum leave when divided by 11?",
+  "options": [
+   "6",
+   "9",
+   "4",
+   "8"
+  ],
+  "why": "The sum of the remainders is 17. On division by 11, it leaves 6."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 450 m long runs at 90 km/h. How long does it take to pass a signal pole?",
+  "options": [
+   "18 seconds",
+   "16 seconds",
+   "36 seconds",
+   "5 seconds"
+  ],
+  "why": "90 km/h is 25 m/s. 450 ÷ 25 = 18 seconds."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 10 players in a club is 31 years. One more person joins and the average rises to 34 years. What is the newcomer's age?",
+  "options": [
+   "64 years",
+   "74 years",
+   "61 years",
+   "34 years"
+  ],
+  "why": "The new total is 11 × 34 = 374. The old total is 310. The difference is 64."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "Two numbers leave remainders 6 and 4 when divided by 7. What remainder does their product leave when divided by 7?",
+  "options": [
+   "3",
+   "1",
+   "6",
+   "4"
+  ],
+  "why": "The product of the remainders is 24. On division by 7, it leaves 3."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "Sameer can weed a garden in 18 hours and a helper can do it in 90 hours. Working together, how many hours do they take to finish it?",
+  "options": [
+   "15 hours",
+   "54 hours",
+   "72 hours",
+   "13 hours"
+  ],
+  "why": "In one hour they do 1/18 + 1/90 = 1/15 of the job. So they need 15 hours."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 35% of 200. A student scores 42. By how many marks does the student fall short?",
+  "options": [
+   "28",
+   "38",
+   "70",
+   "33"
+  ],
+  "why": "The pass mark is 35% of 200 = 70. 70 − 42 = 28."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 12 bags of grain is 44 kg. When one is removed, the average of the rest is 41 kg. What is the weight of the one removed?",
+  "options": [
+   "77 kg",
+   "89 kg",
+   "47 kg",
+   "65 kg"
+  ],
+  "why": "The total was 12 × 44 = 528. Now it is 11 × 41 = 451. The difference is 77."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Zoya is 15 years older than Tara. 5 years ago, their ages added up to 27 years. How old is Zoya now?",
+  "options": [
+   "26 years",
+   "31 years",
+   "21 years",
+   "11 years"
+  ],
+  "why": "Now their ages add to 27 + 10 = 37. Then Zoya is (37 + 15) ÷ 2 = 26."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 2-digit numbers can be formed from the digits 1, 7, 8, 9? No digit may be used twice.",
+  "options": [
+   "12",
+   "16",
+   "6",
+   "8"
+  ],
+  "why": "There are 4 × 3 = 12 ways to fill the 2 places."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 220 m and 228 m run in opposite directions at 14 m/s and 18 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "14 seconds",
+   "12 seconds",
+   "18 seconds",
+   "16 seconds"
+  ],
+  "why": "They cover 220 + 228 = 448 m at 32 m/s. That takes 14 seconds."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Tara, Leela and Dev share ₹5400 in the ratio 2:1:7. What is the difference between the shares of Tara and Dev?",
+  "options": [
+   "₹2700",
+   "₹1080",
+   "₹3780",
+   "₹3240"
+  ],
+  "why": "One part is ₹5400 ÷ 10 = ₹540. The difference is 5 parts, which is ₹2700."
+ },
+ {
+  "t": "compound",
+  "stem": "What is the compound interest on ₹3500 at 4% a year for 2 years, compounded yearly?",
+  "options": [
+   "₹285.60",
+   "₹320.60",
+   "₹280",
+   "₹140"
+  ],
+  "why": "Amount = 3500 × 1.04² = ₹3785.60. Subtract ₹3500 to get ₹285.60."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be added to 4977 so that the result is divisible by 13?",
+  "options": [
+   "2",
+   "11",
+   "15",
+   "1"
+  ],
+  "why": "4977 leaves a remainder of 11 on division by 13. So 2 must be added to it."
+ },
+ {
+  "t": "ladder",
+  "stem": "Ravi walks 9 m due east and then 12 m due north. How far, in a straight line, is the end point from the start?",
+  "options": [
+   "15 m",
+   "17 m",
+   "14 m",
+   "21 m"
+  ],
+  "why": "The two walks are at right angles. Distance² = 9² + 12² = 225, so it is 15 m."
+ },
+ {
+  "t": "handshakes",
+  "stem": "26 friends each send one greeting card to every other friend. How many cards are sent?",
+  "options": [
+   "650",
+   "325",
+   "676",
+   "624"
+  ],
+  "why": "Each of the 26 friends sends 25 cards: 26 × 25 = 650."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "A fair coin is tossed 5 times. What is the probability of getting at least 1 head?",
+  "options": [
+   "31/32",
+   "15/16",
+   "31/64",
+   "1/2"
+  ],
+  "why": "There are 32 outcomes and 31 of them fit. The probability is 31/32."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "An uncle is now 3 times as old as the nephew. After 5 years, their ages will total 70 years. How old is the nephew now?",
+  "options": [
+   "15 years",
+   "17 years",
+   "14 years",
+   "20 years"
+  ],
+  "why": "Today the total is 70 − 2 × 5 = 60. That is 4 times the nephew's age, so the nephew is 15."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The weekly sales of a bakery went from 500 to 350. What was the percentage decrease?",
+  "options": [
+   "30%",
+   "25%",
+   "40%",
+   "35%"
+  ],
+  "why": "The change is 150. As a share of the starting value 500, that is 30%."
+ },
+ {
+  "t": "partnership",
+  "stem": "Tara invests ₹3000 for 6 months and Zoya invests ₹3000 for 12 months. They share a profit of ₹1800 in proportion to money × time. What is Tara's share?",
+  "options": [
+   "₹600",
+   "₹1200",
+   "₹900",
+   "₹1800"
+  ],
+  "why": "The shares are in the ratio 18000 : 36000 = 1:2. Tara gets 1/3 of ₹1800 = ₹600."
+ },
+ {
+  "t": "successive",
+  "stem": "The fee for a course first falls by 50% and then rises by 10%. What is the overall change?",
+  "options": [
+   "45% decrease",
+   "35% decrease",
+   "40% decrease",
+   "50% decrease"
+  ],
+  "why": "Start at 100. It becomes 50 and then 55. The overall result is a 45% decrease."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 43 and differ by 23. What is their product?",
+  "options": [
+   "330",
+   "340",
+   "363",
+   "320"
+  ],
+  "why": "The larger is (43 + 23) ÷ 2 = 33 and the smaller is 10. Their product is 330."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 15 students with an average score of 86. Section B has 30 students with an average score of 59. What is the average score of both sections together?",
+  "options": [
+   "68",
+   "69",
+   "77",
+   "67"
+  ],
+  "why": "The total marks are 15 × 86 + 30 × 59 = 3060. Divide by 45 students to get 68."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "In a fruit stall, the ratio of mangoes to bananas is 7:2, and the ratio of bananas to oranges is 7:2. What is the ratio of mangoes to oranges?",
+  "options": [
+   "49:4",
+   "7:2",
+   "25:2",
+   "1:1"
+  ],
+  "why": "7/2 × 7/2 = 49/4, so the ratio is 49:4."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 3 of 12 different volunteers be chosen for a welcome team, if order does not matter?",
+  "options": [
+   "220",
+   "66",
+   "165",
+   "232"
+  ],
+  "why": "C(12, 3) = 12 × 11 × 10 ÷ 6 = 220."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Rohan drives at 50 km/h for 1 hour and then at 45 km/h for 4 hours. What is the average speed for the whole drive?",
+  "options": [
+   "46 km/h",
+   "51 km/h",
+   "41 km/h",
+   "49 km/h"
+  ],
+  "why": "The distance is 50 + 180 = 230 km in 5 hours. That gives 46 km/h."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a table for ₹1300, marks it 60% above cost and then gives 10% off the marked price. What is the profit?",
+  "options": [
+   "₹572",
+   "₹1872",
+   "₹650",
+   "₹637"
+  ],
+  "why": "The marked price is ₹2080. After 10% off it sells for ₹1872. The profit is ₹1872 − ₹1300 = ₹572."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A design joins a 39 cm by 24 cm rectangle to a separate triangle with base 12 cm and height 13 cm. What is the total area?",
+  "options": [
+   "1014 cm²",
+   "1092 cm²",
+   "1026 cm²",
+   "936 cm²"
+  ],
+  "why": "The rectangle is 936 cm² and the triangle is ½ × 12 × 13 = 78 cm². The total is 1014 cm²."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Tara buys 10 towels at ₹100 each and sells the whole lot for ₹1100. What is the profit percent?",
+  "options": [
+   "10%",
+   "100%",
+   "20%",
+   "15%"
+  ],
+  "why": "The cost is 10 × ₹100 = ₹1000. The profit is ₹100, which is 10% of the cost."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹49000, Leela spends 20% on rent, then 25% of what remains on groceries. How much is left?",
+  "options": [
+   "₹29400",
+   "₹39200",
+   "₹30400",
+   "₹26950"
+  ],
+  "why": "After rent, ₹39200 remains. Groceries take 25% of that, leaving ₹29400."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty pool in 18 hours, while a drain empties the full pool in 36 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "36 hours",
+   "34 hours",
+   "18 hours",
+   "54 hours"
+  ],
+  "why": "The net gain each hour is 1/18 − 1/36 = 1/36. So it takes 36 hours."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a flower show, adult tickets cost ₹110 and child tickets ₹70. A total of 86 tickets sold for ₹7780. How many child tickets were sold?",
+  "options": [
+   "42",
+   "76",
+   "47",
+   "44"
+  ],
+  "why": "If all 86 were adult tickets, the sales would be ₹9460. The shortfall of ₹1680, divided by ₹40, gives 42."
+ },
+ {
+  "t": "man_days",
+  "stem": "22 tailors can stitch an order of uniforms in 22 days. Working at the same rate, how many days will 11 tailors take?",
+  "options": [
+   "44 days",
+   "33 days",
+   "24 days",
+   "11 days"
+  ],
+  "why": "The job needs 22 × 22 = 484 worker-days. 484 ÷ 11 = 44 days."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 25% discount, a blender costs ₹3600. What was its price before the discount?",
+  "options": [
+   "₹4800",
+   "₹4900",
+   "₹3625",
+   "₹4500"
+  ],
+  "why": "₹3600 is 75% of the old price. So the old price is 3600 × 100 ÷ 75 = ₹4800."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 100 m long runs at 36 km/h. How long does it take to pass a signal pole?",
+  "options": [
+   "10 seconds",
+   "12 seconds",
+   "8 seconds",
+   "20 seconds"
+  ],
+  "why": "36 km/h is 10 m/s. 100 ÷ 10 = 10 seconds."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Leela scored 74, 70, 56, 61 in 4 tests. What score in the next test makes the average of all 5 tests exactly 66?",
+  "options": [
+   "69",
+   "64",
+   "66",
+   "74"
+  ],
+  "why": "The total needed is 5 × 66 = 330. The tests so far add to 261, so the next score must be 69."
+ },
+ {
+  "t": "chase",
+  "stem": "A scooter leaves a town at 30 km/h. 1 hour later a car leaves the same town on the same route at 45 km/h. How many hours after the car starts does it catch up?",
+  "options": [
+   "2 hours",
+   "3 hours",
+   "1 hour",
+   "4 hours"
+  ],
+  "why": "The lead is 30 × 1 = 30 km. The gap closes at 45 − 30 = 15 km/h, so it takes 2 hours."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "₹10500 earns simple interest of ₹1680 in 4 years. What is the yearly rate?",
+  "options": [
+   "4%",
+   "3%",
+   "5%",
+   "6%"
+  ],
+  "why": "One year's interest is ₹1680 ÷ 4 = ₹420. As a share of ₹10500, that is 4%."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A round table has a radius of 56 cm. What is its circumference? Take π = 22/7.",
+  "options": [
+   "352 cm",
+   "176 cm",
+   "374 cm",
+   "330 cm"
+  ],
+  "why": "Circumference = 2 × 22/7 × 56 = 352 cm."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "Two fair six-sided dice are rolled together. What is the probability that the total is exactly 9?",
+  "options": [
+   "1/9",
+   "8/9",
+   "1/12",
+   "1/6"
+  ],
+  "why": "4 of the 36 outcomes give a total of exactly 9. The probability is 4/36 = 1/9."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular play court is 35 m by 14 m. A path 2 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "212 m²",
+   "702 m²",
+   "102 m²",
+   "228 m²"
+  ],
+  "why": "The outer rectangle is 39 × 18 = 702 m². Subtract 490 m² to get 212 m²."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 5 consecutive odd numbers is 135. What is the smallest of them?",
+  "options": [
+   "23",
+   "21",
+   "25",
+   "27"
+  ],
+  "why": "The numbers are 23, 25, 27, 29, 31. The smallest is 23."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 28 coins, all of ₹1 or ₹5, worth ₹76 in total. How many ₹1 coins are there?",
+  "options": [
+   "16",
+   "12",
+   "17",
+   "21"
+  ],
+  "why": "If all were ₹1, the value would be ₹28. The extra ₹48 comes from 12 coins of ₹5, leaving 16 of ₹1."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 90 litre mixture has milk and water in the ratio 7:2. How many litres of water must be added to make the ratio 1:1?",
+  "options": [
+   "50 litres",
+   "70 litres",
+   "60 litres",
+   "52 litres"
+  ],
+  "why": "There are 70 litres of milk and 20 of water. For 1:1, water must be 70 litres, so add 50."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of fiction books to other books is 2:3. After 13 more of each are added, the ratio is 27:34. How many fiction books were there at first?",
+  "options": [
+   "14",
+   "16",
+   "7",
+   "27"
+  ],
+  "why": "Let the numbers be 2k and 3k. Solving (2k + 13) : (3k + 13) = 27:34 gives k = 7, so 2k = 14."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Asha is 3 years older than Ravi. 3 years ago, their ages added up to 45 years. How old is Asha now?",
+  "options": [
+   "27 years",
+   "30 years",
+   "24 years",
+   "26 years"
+  ],
+  "why": "Now their ages add to 45 + 6 = 51. Then Asha is (51 + 3) ÷ 2 = 27."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of adults to children is 2:3. After 15 more of each are added, the ratio is 31:39. How many adults were there at first?",
+  "options": [
+   "16",
+   "18",
+   "14",
+   "8"
+  ],
+  "why": "Let the numbers be 2k and 3k. Solving (2k + 15) : (3k + 15) = 31:39 gives k = 8, so 2k = 16."
+ },
+ {
+  "t": "leaver",
+  "stem": "The average weight of 12 sacks of rice is 50 kg. When one is removed, the average of the rest is 48 kg. What is the weight of the one removed?",
+  "options": [
+   "72 kg",
+   "60 kg",
+   "84 kg",
+   "48 kg"
+  ],
+  "why": "The total was 12 × 50 = 600. Now it is 11 × 48 = 528. The difference is 72."
+ },
+ {
+  "t": "handshakes",
+  "stem": "24 friends each send one greeting card to every other friend. How many cards are sent?",
+  "options": [
+   "552",
+   "276",
+   "528",
+   "576"
+  ],
+  "why": "Each of the 24 friends sends 23 cards: 24 × 23 = 552."
+ },
+ {
+  "t": "compound",
+  "stem": "What is the compound interest on ₹16500 at 4% a year for 2 years, compounded yearly?",
+  "options": [
+   "₹1346.40",
+   "₹660",
+   "₹1511.40",
+   "₹1320"
+  ],
+  "why": "Amount = 16500 × 1.04² = ₹17846.40. Subtract ₹16500 to get ₹1346.40."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A square of side 7 cm is cut from one corner of a 22 cm by 18 cm sheet. What area of the sheet remains?",
+  "options": [
+   "347 cm²",
+   "445 cm²",
+   "368 cm²",
+   "396 cm²"
+  ],
+  "why": "The sheet is 22 × 18 = 396 cm². Remove 7 × 7 = 49 cm² to leave 347 cm²."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The membership of a reading club went from 80 to 60. What was the percentage decrease?",
+  "options": [
+   "25%",
+   "35%",
+   "20%",
+   "30%"
+  ],
+  "why": "The change is 20. As a share of the starting value 80, that is 25%."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 3-digit numbers can be formed from the digits 1, 4, 6, 7, 9? Digits may be repeated.",
+  "options": [
+   "125",
+   "130",
+   "60",
+   "135"
+  ],
+  "why": "There are 5 × 5 × 5 = 125 ways to fill the 3 places."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "Two fair six-sided dice are rolled together. What is the probability that the total is less than 5?",
+  "options": [
+   "1/6",
+   "1/2",
+   "5/36",
+   "7/36"
+  ],
+  "why": "6 of the 36 outcomes give a total of less than 5. The probability is 6/36 = 1/6."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 80 m long runs at 54 km/h. How long does it take to pass completely across a platform 280 m long?",
+  "options": [
+   "24 seconds",
+   "22 seconds",
+   "26 seconds",
+   "18 seconds"
+  ],
+  "why": "54 km/h is 15 m/s. The distance is 80 + 280 = 360 m, and 360 ÷ 15 = 24 seconds."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Rohan scored 65, 68, 69, 53, 71 in 5 tests. What score in the next test makes the average of all 6 tests exactly 65?",
+  "options": [
+   "64",
+   "65",
+   "69",
+   "59"
+  ],
+  "why": "The total needed is 6 × 65 = 390. The tests so far add to 326, so the next score must be 64."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Zoya, Leela and Ira share ₹2160 in the ratio 7:2:3. What is the difference between the shares of Zoya and Ira?",
+  "options": [
+   "₹720",
+   "₹540",
+   "₹1260",
+   "₹180"
+  ],
+  "why": "One part is ₹2160 ÷ 12 = ₹180. The difference is 4 parts, which is ₹720."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular flower bed is 28 m by 13 m. A path 2 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "180 m²",
+   "164 m²",
+   "196 m²",
+   "544 m²"
+  ],
+  "why": "The outer rectangle is 32 × 17 = 544 m². Subtract 364 m² to get 180 m²."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹82000, Kabir spends 20% on rent, then 50% of what remains on groceries. How much is left?",
+  "options": [
+   "₹32800",
+   "₹65600",
+   "₹24600",
+   "₹33800"
+  ],
+  "why": "After rent, ₹65600 remains. Groceries take 50% of that, leaving ₹32800."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 9 members of a choir is 21 years. One more person joins and the average rises to 22 years. What is the newcomer's age?",
+  "options": [
+   "31 years",
+   "30 years",
+   "40 years",
+   "22 years"
+  ],
+  "why": "The new total is 10 × 22 = 220. The old total is 189. The difference is 31."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "Two numbers leave remainders 2 and 4 when divided by 8. What remainder does their sum leave when divided by 8?",
+  "options": [
+   "6",
+   "5",
+   "1",
+   "4"
+  ],
+  "why": "The sum of the remainders is 6. On division by 8, it leaves 6."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 20 litre mixture has milk and water in the ratio 3:1. How many litres of water must be added to make the ratio 1:1?",
+  "options": [
+   "10 litres",
+   "8 litres",
+   "12 litres",
+   "15 litres"
+  ],
+  "why": "There are 15 litres of milk and 5 of water. For 1:1, water must be 15 litres, so add 10."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "A fair coin is tossed 4 times. What is the probability of getting exactly 3 heads?",
+  "options": [
+   "1/4",
+   "1/2",
+   "3/4",
+   "3/16"
+  ],
+  "why": "There are 16 outcomes and 4 of them fit. The probability is 4/16 = 1/4."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Sameer drives at 45 km/h for 2 hours and then at 75 km/h for 3 hours. What is the average speed for the whole drive?",
+  "options": [
+   "63 km/h",
+   "60 km/h",
+   "57 km/h",
+   "68 km/h"
+  ],
+  "why": "The distance is 90 + 225 = 315 km in 5 hours. That gives 63 km/h."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "In a fruit stall, the ratio of mangoes to bananas is 4:3, and the ratio of bananas to oranges is 5:6. What is the ratio of mangoes to oranges?",
+  "options": [
+   "10:9",
+   "2:3",
+   "9:10",
+   "5:3"
+  ],
+  "why": "4/3 × 5/6 = 20/18, so the ratio is 10:9."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a boat ride, adult tickets cost ₹130 and child tickets ₹50. A total of 52 tickets sold for ₹5080. How many child tickets were sold?",
+  "options": [
+   "21",
+   "26",
+   "42",
+   "31"
+  ],
+  "why": "If all 52 were adult tickets, the sales would be ₹6760. The shortfall of ₹1680, divided by ₹80, gives 21."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 40% of 800. A student scores 299. By how many marks does the student fall short?",
+  "options": [
+   "21",
+   "26",
+   "16",
+   "31"
+  ],
+  "why": "The pass mark is 40% of 800 = 320. 320 − 299 = 21."
+ },
+ {
+  "t": "chase",
+  "stem": "A bus leaves a town at 60 km/h. 2 hours later a car leaves the same town on the same route at 84 km/h. How many hours after the car starts does it catch up?",
+  "options": [
+   "5 hours",
+   "4 hours",
+   "7 hours",
+   "6 hours"
+  ],
+  "why": "The lead is 60 × 2 = 120 km. The gap closes at 84 − 60 = 24 km/h, so it takes 5 hours."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a bicycle for ₹2100, marks it 80% above cost and then gives 10% off the marked price. What is the profit?",
+  "options": [
+   "₹1302",
+   "₹1680",
+   "₹1407",
+   "₹1470"
+  ],
+  "why": "The marked price is ₹3780. After 10% off it sells for ₹3402. The profit is ₹3402 − ₹2100 = ₹1302."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 240 m and 320 m run in opposite directions at 16 m/s and 19 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "16 seconds",
+   "20 seconds",
+   "14 seconds",
+   "18 seconds"
+  ],
+  "why": "They cover 240 + 320 = 560 m at 35 m/s. That takes 16 seconds."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "Pipe A fills a tank in 5 hours and pipe B in 20 hours. Working together, how many hours do they take to fill it?",
+  "options": [
+   "4 hours",
+   "9 hours",
+   "6 hours",
+   "2 hours"
+  ],
+  "why": "In one hour they do 1/5 + 1/20 = 1/4 of the job. So they need 4 hours."
+ },
+ {
+  "t": "successive",
+  "stem": "A shop's rent first falls by 50% and then rises by 15%. What is the overall change?",
+  "options": [
+   "42.5% decrease",
+   "42.5% increase",
+   "no change",
+   "32.5% decrease"
+  ],
+  "why": "Start at 100. It becomes 50 and then 57.5. The overall result is a 42.5% decrease."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 10 students with an average score of 70. Section B has 35 students with an average score of 88. What is the average score of both sections together?",
+  "options": [
+   "84",
+   "85",
+   "74",
+   "83"
+  ],
+  "why": "The total marks are 10 × 70 + 35 × 88 = 3780. Divide by 45 students to get 84."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 51 coins, all of ₹1 or ₹5, worth ₹127 in total. How many ₹1 coins are there?",
+  "options": [
+   "32",
+   "31",
+   "37",
+   "33"
+  ],
+  "why": "If all were ₹1, the value would be ₹51. The extra ₹76 comes from 19 coins of ₹5, leaving 32 of ₹1."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A pond has a circumference of 440 m. What is its radius? Take π = 22/7.",
+  "options": [
+   "70 m",
+   "63 m",
+   "77 m",
+   "140 m"
+  ],
+  "why": "Radius = 440 ÷ (2 × 22/7) = 70 m."
+ },
+ {
+  "t": "partnership",
+  "stem": "Nisha invests ₹14000 for 12 months and Vikram invests ₹10000 for 8 months. They share a profit of ₹34100 in proportion to money × time. What is Nisha's share?",
+  "options": [
+   "₹23100",
+   "₹17050",
+   "₹11000",
+   "₹24200"
+  ],
+  "why": "The shares are in the ratio 168000 : 80000 = 21:10. Nisha gets 21/31 of ₹34100 = ₹23100."
+ },
+ {
+  "t": "man_days",
+  "stem": "7 volunteers can catalogue a library in 25 days. Working at the same rate, how many days will 35 volunteers take?",
+  "options": [
+   "5 days",
+   "23 days",
+   "125 days",
+   "27 days"
+  ],
+  "why": "The job needs 7 × 25 = 175 worker-days. 175 ÷ 35 = 5 days."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "₹14500 earns simple interest of ₹1450 in 2 years. What is the yearly rate?",
+  "options": [
+   "5%",
+   "10%",
+   "4%",
+   "7%"
+  ],
+  "why": "One year's interest is ₹1450 ÷ 2 = ₹725. As a share of ₹14500, that is 5%."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty large water tank in 2 hours, while a drain empties the full large water tank in 4 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "4 hours",
+   "6 hours",
+   "2 hours",
+   "3 hours"
+  ],
+  "why": "The net gain each hour is 1/2 − 1/4 = 1/4. So it takes 4 hours."
+ },
+ {
+  "t": "original_price",
+  "stem": "After a 15% discount, a sofa cover costs ₹4080. What was its price before the discount?",
+  "options": [
+   "₹4800",
+   "₹4700",
+   "₹4692",
+   "₹4900"
+  ],
+  "why": "₹4080 is 85% of the old price. So the old price is 4080 × 100 ÷ 85 = ₹4800."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 32 and differ by 8. What is their product?",
+  "options": [
+   "240",
+   "228",
+   "250",
+   "260"
+  ],
+  "why": "The larger is (32 + 8) ÷ 2 = 20 and the smaller is 12. Their product is 240."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "An aunt is now 5 times as old as the niece. After 9 years, their ages will total 66 years. How old is the niece now?",
+  "options": [
+   "8 years",
+   "17 years",
+   "9 years",
+   "10 years"
+  ],
+  "why": "Today the total is 66 − 2 × 9 = 48. That is 6 times the niece's age, so the niece is 8."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 4 consecutive whole numbers is 138. What is the largest of them?",
+  "options": [
+   "36",
+   "37",
+   "34",
+   "35"
+  ],
+  "why": "The numbers are 33, 34, 35, 36. The largest is 36."
+ },
+ {
+  "t": "ladder",
+  "stem": "Farah walks 5 m due east and then 12 m due north. How far, in a straight line, is the end point from the start?",
+  "options": [
+   "13 m",
+   "15 m",
+   "17 m",
+   "7 m"
+  ],
+  "why": "The two walks are at right angles. Distance² = 5² + 12² = 169, so it is 13 m."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be subtracted from 740 so that the result is divisible by 12?",
+  "options": [
+   "8",
+   "9",
+   "7",
+   "20"
+  ],
+  "why": "740 leaves a remainder of 8 on division by 12. So 8 must be subtracted from it."
+ },
+ {
+  "t": "profit_percent",
+  "stem": "Nisha buys 10 candles at ₹50 each and sells the whole lot for ₹550. What is the profit percent?",
+  "options": [
+   "10%",
+   "20%",
+   "50%",
+   "15%"
+  ],
+  "why": "The cost is 10 × ₹50 = ₹500. The profit is ₹50, which is 10% of the cost."
+ },
+ {
+  "t": "pick_team",
+  "stem": "In how many ways can 2 of 12 different plants be chosen for a balcony display, if order does not matter?",
+  "options": [
+   "66",
+   "78",
+   "24",
+   "132"
+  ],
+  "why": "C(12, 2) = 12 × 11 ÷ 2 = 66."
+ },
+ {
+  "t": "markup",
+  "stem": "A trader buys a painting for ₹500, marks it 60% above cost and then gives 20% off the marked price. What is the profit?",
+  "options": [
+   "₹140",
+   "₹165",
+   "₹200",
+   "₹300"
+  ],
+  "why": "The marked price is ₹800. After 20% off it sells for ₹640. The profit is ₹640 − ₹500 = ₹140."
+ },
+ {
+  "t": "speed_two_legs",
+  "stem": "Farah drives at 40 km/h for 2 hours and then at 35 km/h for 3 hours. What is the average speed for the whole drive?",
+  "options": [
+   "37 km/h",
+   "42 km/h",
+   "38 km/h",
+   "32 km/h"
+  ],
+  "why": "The distance is 80 + 105 = 185 km in 5 hours. That gives 37 km/h."
+ },
+ {
+  "t": "coins",
+  "stem": "A box holds 29 notes, all of ₹20 or ₹50, worth ₹1210 in total. How many ₹50 notes are there?",
+  "options": [
+   "21",
+   "8",
+   "22",
+   "20"
+  ],
+  "why": "If all were ₹20, the value would be ₹580. The extra ₹630 comes from 21 notes of ₹50, leaving 8 of ₹20."
+ },
+ {
+  "t": "newcomer",
+  "stem": "The average age of 12 members of a choir is 23 years. One more person joins and the average rises to 26 years. What is the newcomer's age?",
+  "options": [
+   "62 years",
+   "59 years",
+   "74 years",
+   "26 years"
+  ],
+  "why": "The new total is 13 × 26 = 338. The old total is 276. The difference is 62."
+ },
+ {
+  "t": "dice_sum",
+  "stem": "A player rolls a pair of fair dice. What is the probability that the total is exactly 8?",
+  "options": [
+   "5/36",
+   "31/36",
+   "1/6",
+   "1/9"
+  ],
+  "why": "5 of the 36 outcomes give a total of exactly 8. The probability is 5/36."
+ },
+ {
+  "t": "combined_average",
+  "stem": "Section A has 40 students with an average score of 63. Section B has 10 students with an average score of 53. What is the average score of both sections together?",
+  "options": [
+   "61",
+   "62",
+   "60",
+   "55"
+  ],
+  "why": "The total marks are 40 × 63 + 10 × 53 = 3050. Divide by 50 students to get 61."
+ },
+ {
+  "t": "percent_change",
+  "stem": "The weekly sales of a bakery went from 180 to 216. What was the percentage increase?",
+  "options": [
+   "20%",
+   "30%",
+   "25%",
+   "36%"
+  ],
+  "why": "The change is 36. As a share of the starting value 180, that is 20%."
+ },
+ {
+  "t": "ages_ratio",
+  "stem": "A mother is now 4 times as old as the daughter. After 6 years, their ages will total 67 years. How old is the daughter now?",
+  "options": [
+   "11 years",
+   "13 years",
+   "17 years",
+   "12 years"
+  ],
+  "why": "Today the total is 67 − 2 × 6 = 55. That is 5 times the daughter's age, so the daughter is 11."
+ },
+ {
+  "t": "path_area",
+  "stem": "A rectangular pool is 32 m by 17 m. A path 3 m wide runs all around it on the outside. What is the area of the path?",
+  "options": [
+   "330 m²",
+   "156 m²",
+   "294 m²",
+   "874 m²"
+  ],
+  "why": "The outer rectangle is 38 × 23 = 874 m². Subtract 544 m² to get 330 m²."
+ },
+ {
+  "t": "trains_opposite",
+  "stem": "Two trains of lengths 210 m and 119 m run in opposite directions at 24 m/s and 23 m/s. How long do they take to pass each other completely?",
+  "options": [
+   "7 seconds",
+   "11 seconds",
+   "5 seconds",
+   "9 seconds"
+  ],
+  "why": "They cover 210 + 119 = 329 m at 47 m/s. That takes 7 seconds."
+ },
+ {
+  "t": "ratio_chain",
+  "stem": "In a fruit stall, the ratio of mangoes to bananas is 7:4, and the ratio of bananas to oranges is 5:6. What is the ratio of mangoes to oranges?",
+  "options": [
+   "35:24",
+   "7:6",
+   "5:4",
+   "3:2"
+  ],
+  "why": "7/4 × 5/6 = 35/24, so the ratio is 35:24."
+ },
+ {
+  "t": "ratio_after_add",
+  "stem": "The ratio of cushions to pillows is 2:5. After 22 more of each are added, the ratio is 19:31. How many cushions were there at first?",
+  "options": [
+   "16",
+   "18",
+   "14",
+   "38"
+  ],
+  "why": "Let the numbers be 2k and 5k. Solving (2k + 22) : (5k + 22) = 19:31 gives k = 8, so 2k = 16."
+ },
+ {
+  "t": "three_way_share",
+  "stem": "Meera, Tara and Leela share ₹6080 in the ratio 5:7:4. What is the difference between the shares of Meera and Leela?",
+  "options": [
+   "₹380",
+   "₹1520",
+   "₹760",
+   "₹420"
+  ],
+  "why": "One part is ₹6080 ÷ 16 = ₹380. The difference is 1 part, which is ₹380."
+ },
+ {
+  "t": "ladder",
+  "stem": "Farah walks 3 m due east and then 4 m due north. How far, in a straight line, is the end point from the start?",
+  "options": [
+   "5 m",
+   "7 m",
+   "1 m",
+   "4 m"
+  ],
+  "why": "The two walks are at right angles. Distance² = 3² + 4² = 25, so it is 5 m."
+ },
+ {
+  "t": "add_water",
+  "stem": "A 108 litre mixture has juice and water in the ratio 7:2. How many litres of water must be added to make the ratio 1:1?",
+  "options": [
+   "60 litres",
+   "58 litres",
+   "62 litres",
+   "84 litres"
+  ],
+  "why": "There are 84 litres of juice and 24 of water. For 1:1, water must be 84 litres, so add 60."
+ },
+ {
+  "t": "leak",
+  "stem": "An inlet fills an empty fish pond in 15 hours, while a drain empties the full fish pond in 24 hours. With both open from empty, how long does filling take?",
+  "options": [
+   "40 hours",
+   "38 hours",
+   "39 hours",
+   "42 hours"
+  ],
+  "why": "The net gain each hour is 1/15 − 1/24 = 1/40. So it takes 40 hours."
+ },
+ {
+  "t": "two_pipes",
+  "stem": "One printer can print a batch in 9 minutes and a second printer in 72 minutes. Working together, how many minutes do they take to print it?",
+  "options": [
+   "8 minutes",
+   "63 minutes",
+   "10 minutes",
+   "13 minutes"
+  ],
+  "why": "In one minute they do 1/9 + 1/72 = 1/8 of the job. So they need 8 minutes."
+ },
+ {
+  "t": "train_pole",
+  "stem": "A train 580 m long runs at 72 km/h. How long does it take to pass a signal pole?",
+  "options": [
+   "29 seconds",
+   "31 seconds",
+   "58 seconds",
+   "34 seconds"
+  ],
+  "why": "72 km/h is 20 m/s. 580 ÷ 20 = 29 seconds."
+ },
+ {
+  "t": "man_days",
+  "stem": "21 gardeners can plant a park in 24 days. Working at the same rate, how many days will 18 gardeners take?",
+  "options": [
+   "28 days",
+   "26 days",
+   "22 days",
+   "27 days"
+  ],
+  "why": "The job needs 21 × 24 = 504 worker-days. 504 ÷ 18 = 28 days."
+ },
+ {
+  "t": "make_divisible",
+  "stem": "What is the smallest number that must be added to 846 so that the result is divisible by 16?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "why": "846 leaves a remainder of 14 on division by 16. So 2 must be added to it."
+ },
+ {
+  "t": "ages_past",
+  "stem": "Arjun is 9 years older than Nisha. 3 years ago, their ages added up to 45 years. How old is Arjun now?",
+  "options": [
+   "30 years",
+   "21 years",
+   "33 years",
+   "27 years"
+  ],
+  "why": "Now their ages add to 45 + 6 = 51. Then Arjun is (51 + 9) ÷ 2 = 30."
+ },
+ {
+  "t": "partnership",
+  "stem": "Imran invests ₹4000 for 9 months and Farah invests ₹12000 for 6 months. They share a profit of ₹1800 in proportion to money × time. What is Imran's share?",
+  "options": [
+   "₹600",
+   "₹450",
+   "₹1200",
+   "₹900"
+  ],
+  "why": "The shares are in the ratio 36000 : 72000 = 1:2. Imran gets 1/3 of ₹1800 = ₹600."
+ },
+ {
+  "t": "shape_cut",
+  "stem": "A square of side 15 cm is cut from one corner of a 28 cm by 18 cm sheet. What area of the sheet remains?",
+  "options": [
+   "279 cm²",
+   "729 cm²",
+   "504 cm²",
+   "444 cm²"
+  ],
+  "why": "The sheet is 28 × 18 = 504 cm². Remove 15 × 15 = 225 cm² to leave 279 cm²."
+ },
+ {
+  "t": "compound",
+  "stem": "₹9500 is invested at 5% a year, compounded yearly. What is the total amount after 2 years?",
+  "options": [
+   "₹10473.75",
+   "₹10568.75",
+   "₹9975",
+   "₹10450"
+  ],
+  "why": "Amount = 9500 × 1.05² = ₹10473.75."
+ },
+ {
+  "t": "remainder_ops",
+  "stem": "Two numbers leave remainders 5 and 6 when divided by 7. What remainder does their sum leave when divided by 7?",
+  "options": [
+   "4",
+   "6",
+   "3",
+   "5"
+  ],
+  "why": "The sum of the remainders is 11. On division by 7, it leaves 4."
+ },
+ {
+  "t": "consecutive",
+  "stem": "The sum of 5 consecutive multiples of 5 is 400. What is the largest of them?",
+  "options": [
+   "90",
+   "95",
+   "85",
+   "80"
+  ],
+  "why": "The numbers are 70, 75, 80, 85, 90. The largest is 90."
+ },
+ {
+  "t": "si_reverse",
+  "stem": "In how many years will ₹9500 earn ₹3420 as simple interest at 12% a year?",
+  "options": [
+   "3 years",
+   "4 years",
+   "5 years",
+   "2 years"
+  ],
+  "why": "One year's interest is 12% of ₹9500 = ₹1140. ₹3420 ÷ ₹1140 = 3 years."
+ },
+ {
+  "t": "coin_toss",
+  "stem": "Priya tosses 4 fair coins at once. What is the probability of getting exactly 4 heads?",
+  "options": [
+   "1/16",
+   "1/8",
+   "1/32",
+   "15/16"
+  ],
+  "why": "There are 16 outcomes and 1 of them fits. The probability is 1/16."
+ },
+ {
+  "t": "circle_measure",
+  "stem": "A circular track has a radius of 63 m. What is its area? Take π = 22/7.",
+  "options": [
+   "12474 m²",
+   "49896 m²",
+   "12628 m²",
+   "24948 m²"
+  ],
+  "why": "Area = 22/7 × 63 × 63 = 12474 m²."
+ },
+ {
+  "t": "chase",
+  "stem": "A bus leaves a town at 60 km/h. 2 hours later a car leaves the same town on the same route at 100 km/h. How many hours after the car starts does it catch up?",
+  "options": [
+   "3 hours",
+   "5 hours",
+   "2 hours",
+   "4 hours"
+  ],
+  "why": "The lead is 60 × 2 = 120 km. The gap closes at 100 − 60 = 40 km/h, so it takes 3 hours."
+ },
+ {
+  "t": "budget_split",
+  "stem": "From a monthly income of ₹85000, Arjun spends 20% on rent, then 40% of what remains on groceries. How much is left?",
+  "options": [
+   "₹40800",
+   "₹68000",
+   "₹27200",
+   "₹41800"
+  ],
+  "why": "After rent, ₹68000 remains. Groceries take 40% of that, leaving ₹40800."
+ },
+ {
+  "t": "tickets",
+  "stem": "At a flower show, adult tickets cost ₹140 and child tickets ₹40. A total of 28 tickets sold for ₹2320. How many child tickets were sold?",
+  "options": [
+   "16",
+   "12",
+   "18",
+   "21"
+  ],
+  "why": "If all 28 were adult tickets, the sales would be ₹3920. The shortfall of ₹1600, divided by ₹100, gives 16."
+ },
+ {
+  "t": "handshakes",
+  "stem": "14 friends each send one greeting card to every other friend. How many cards are sent?",
+  "options": [
+   "182",
+   "91",
+   "168",
+   "196"
+  ],
+  "why": "Each of the 14 friends sends 13 cards: 14 × 13 = 182."
+ },
+ {
+  "t": "digit_numbers",
+  "stem": "How many 2-digit numbers can be formed from the digits 1, 2, 3, 4, 6, 7, 8, 9? Digits may be repeated.",
+  "options": [
+   "64",
+   "72",
+   "28",
+   "56"
+  ],
+  "why": "There are 8 × 8 = 64 ways to fill the 2 places."
+ },
+ {
+  "t": "needed_score",
+  "stem": "Leela scored 73, 75, 74, 55, 55 in 5 tests. What score in the next test makes the average of all 6 tests exactly 69?",
+  "options": [
+   "82",
+   "87",
+   "66",
+   "77"
+  ],
+  "why": "The total needed is 6 × 69 = 414. The tests so far add to 332, so the next score must be 82."
+ },
+ {
+  "t": "sum_difference",
+  "stem": "Two numbers add up to 81 and differ by 51. What is the larger number?",
+  "options": [
+   "66",
+   "68",
+   "65",
+   "67"
+  ],
+  "why": "The larger is (81 + 51) ÷ 2 = 66 and the smaller is 15."
+ },
+ {
+  "t": "pass_marks",
+  "stem": "The pass mark in an exam is 45% of 600. A student scores 240. By how many marks does the student fall short?",
+  "options": [
+   "30",
+   "35",
+   "25",
+   "40"
+  ],
+  "why": "The pass mark is 45% of 600 = 270. 270 − 240 = 30."
+ }
+]

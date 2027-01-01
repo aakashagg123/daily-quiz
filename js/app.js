@@ -1,9 +1,12 @@
 import * as E from "./engine.js";
 import { line } from "./copy.js";
 import { load, save } from "./store.js";
+import { TROPHIES, award, trophySvg, svgUrl } from "./trophies.js";
 
 const root = document.getElementById("app");
 const banks = {};
+const byId = new Map();
+let facts = [];
 let { state, problem } = load();
 let today = E.dateKey();
 
@@ -15,7 +18,7 @@ function h(tag, props = {}, ...kids) {
     else if (k === "class") el.className = v;
     else if (v !== false && v != null) el.setAttribute(k, v === true ? "" : v);
   }
-  el.append(...kids.flat().filter((c) => c != null && c !== false));
+  el.append(...kids.flat().filter((c) => c != null && c !== false && c !== ""));
   return el;
 }
 
@@ -33,87 +36,127 @@ function leaf(soft) {
 
 const button = (label, onclick, extra = "") => h("button", { type: "button", class: `btn ${extra}`.trim(), onclick }, label);
 const baby = () => state.settings.babyLines;
-const setOf = (id) => banks[Number(id.slice(1, id.indexOf("-")))]?.find((s) => s.id === id);
-const questionsFor = (id) => setOf(id)?.questions;
 const levelName = (n) => `Level ${n} · ${E.LEVELS[n - 1]}`;
 const niceDate = (key) => new Date(`${key}T12:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short", weekday: "short" });
+const trophyImg = (t, locked, cls = "") => h("img", { src: svgUrl(trophySvg(t, locked)), alt: "", class: cls, width: 600, height: 600 });
 
+// ---------- data ----------
+async function getJson(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${res.status} ${url}`);
+  return res.json();
+}
+
+async function need(level) {
+  banks[level] ??= getJson(`data/bank-L${level}.json`).then((bank) => {
+    for (const section of E.SECTIONS) for (const q of bank[section]) byId.set(q.id, { ...q, section });
+    return bank;
+  }).catch((error) => { delete banks[level]; throw error; });
+  return banks[level];
+}
+
+const needIds = (ids) => Promise.all([...new Set(ids.map((id) => Number(id[1])))].map(need));
+const questionsFor = (ids) => { const out = ids.map((id) => byId.get(id)); return out.every(Boolean) ? out : null; };
+
+// ---------- frame ----------
 function persist() {
   if (!save(state)) problem = "This browser did not save your progress. Turn off private browsing.";
 }
 
-function show(...nodes) {
+function show(tab, ...nodes) {
   document.documentElement.dataset.size = state.settings.largeText ? "large" : "";
-  root.replaceChildren(
-    h("header", { class: "row row--between" },
-      h("span", { class: "brand" }, "Little Leaves"),
-      h("span", { class: "row" }, button("Home", home, "btn--quiet"), button("Settings", settings, "btn--quiet"))),
-    problem ? h("p", { class: "card card--note", role: "alert" }, problem) : "",
-    ...nodes);
+  const item = (id, label, go) => h("button", { type: "button", "aria-current": tab === id ? "page" : false, onclick: go }, label);
+  root.replaceChildren(...[
+    h("header", { class: "row row--between" }, h("span", { class: "brand" }, "Little Leaves"), h("span", { class: "badge" }, levelName(state.level))),
+    problem ? h("p", { class: "card card--note", role: "alert" }, problem) : null,
+    ...nodes,
+    h("nav", { class: "tabs", "aria-label": "Main" },
+      item("home", "Quiz", home), item("trophies", "Trophies", hall), item("science", "Science", science), item("settings", "Settings", settings)),
+  ].flat().filter(Boolean));
   window.scrollTo(0, 0);
-  root.focus();
+  root.focus({ preventScroll: true });
 }
 
-function refresh() {
+// Close old daily quizzes and record any new trophy.
+async function refresh() {
   today = E.dateKey();
+  await needIds(state.rounds.filter((r) => !r.done && r.daily).flatMap((r) => r.ids));
   const up = E.settle(state, today, questionsFor);
+  const won = award(state, today);
   persist();
-  return up;
+  return { up, won };
 }
 
-function home() {
-  const up = refresh();
-  const day = state.days[today];
-  const played = E.leaves(state);
+const wonCard = (won) => won.length ? h("section", { class: "card card--soft stack" },
+  h("h2", {}, won.length === 1 ? "A new trophy" : `${won.length} new trophies`),
+  h("div", { class: "hall" }, won.map((t) => h("button", { type: "button", class: "trophy", onclick: () => trophy(t) }, trophyImg(t), t.name)))) : null;
+
+// ---------- quiz ----------
+async function home() {
+  const { up, won } = await refresh();
+  const bank = await need(state.level);
+  const daily = E.dailyFor(state, today);
+  const open = [...state.rounds].reverse().find((r) => !r.daily && !r.done && r.date === today);
+  const grown = E.playedDates(state).length;
+  const streak = E.streaks(state, today).current;
   const total = state.window.reduce((a, b) => a + b, 0);
-  const label = !day ? "Start today’s quiz" : day.done ? "See today’s quiz" : "Continue today’s quiz";
-  const left = E.unusedCount(state, banks[state.level]);
-  show(
-    up ? h("p", { class: "card card--soft" }, `${line("levelUp", baby(), today)} Welcome to ${levelName(up)}.`) : "",
-    h("section", { class: "card card--soft" },
-      h("p", { class: "small soft" }, "Today’s thought"),
-      h("h2", {}, line("thought", baby(), today))),
+  const section = h("select", { "aria-label": "Subject for an extra quiz" },
+    h("option", { value: "Mixed" }, "Mixed"), E.SECTIONS.map((s) => h("option", { value: s }, s)));
+  show("home",
+    up ? h("p", { class: "card card--soft" }, `${line("levelUp", baby(), today)} Welcome to ${levelName(up)}.`) : null,
+    wonCard(won),
+    h("section", { class: "card card--soft" }, h("p", { class: "small soft" }, "Today’s thought"), h("h2", {}, line("thought", baby(), today))),
     h("section", { class: "card stack" },
-      h("div", { class: "row row--between" }, h("span", { class: "badge" }, levelName(state.level)), h("span", { class: "small soft" }, "6 questions · about 10 minutes")),
-      h("div", { class: "meter", role: "img", "aria-label": `${total} of ${E.PASS} points to the next level` },
-        h("span", { style: `width:${Math.min(100, (total / E.PASS) * 100)}%` })),
+      h("div", { class: "row row--between" }, h("h3", {}, "Daily quiz"), h("span", { class: "small soft" }, "6 questions · about 10 minutes")),
+      h("div", { class: "meter", role: "img", "aria-label": `${total} of ${E.PASS} points to the next level` }, h("span", { style: `width:${Math.min(100, (total / E.PASS) * 100)}%` })),
       h("p", { class: "small soft" }, state.level < E.MAX_LEVEL
-        ? `Points: ${total} of ${E.PASS}. Counted days: ${state.window.length} of ${E.WINDOW}. Reach ${E.PASS} to level up.`
-        : "You are at the highest level for now. New levels will come."),
-      h("button", { type: "button", class: "btn btn--block", onclick: play }, label)),
+        ? `Points: ${total} of ${E.PASS}. Counted days: ${state.window.length} of ${E.WINDOW}. Only the daily quiz moves your level.`
+        : "You are at the top level."),
+      button(!daily ? "Start today’s quiz" : daily.done ? "See today’s result" : "Continue today’s quiz", () => play({ daily: true }), "btn--block")),
+    h("section", { class: "card stack" },
+      h("h3", {}, "Extra quizzes"),
+      h("p", { class: "small soft" }, "Play as many as you like. They are practice and do not change your level."),
+      open ? button(`Continue your ${open.section.toLowerCase() === "dilr" ? "DILR" : open.section.toLowerCase()} quiz`, () => run(open), "btn--block") : null,
+      h("div", { class: "row" }, section, button("Start a new one", () => play({ section: section.value }), "btn--quiet")),
+      h("p", { class: "small soft" }, `${E.freshLeft(state, bank).toLocaleString("en-IN")} fresh questions left at this level.`)),
     h("section", { class: "card stack" },
       h("h3", {}, "Your garden"),
-      h("div", { class: "garden" }, Array.from({ length: played }, (_, i) => leaf(i % 3 === 2))),
-      h("p", { class: "small soft" }, played ? `${played} ${played === 1 ? "day" : "days"} grown. Missed days take nothing away.` : "Your first leaf is six questions away."),
-      played ? button("Past days", past, "btn--quiet") : ""),
-    !day && left <= 5 ? h("p", { class: "card card--note" }, left ? `New questions needed soon: ${left} days left at this level.` : "No new questions at this level. Today is a revisit.") : "");
+      h("p", {}, streak ? `Streak: ${streak} ${streak === 1 ? "day" : "days"}.` : "A new streak starts with one quiz."),
+      h("div", { class: "garden" }, Array.from({ length: Math.min(grown, 120) }, (_, i) => leaf(i % 3 === 2))),
+      h("p", { class: "small soft" }, grown ? `${grown} ${grown === 1 ? "day" : "days"} grown. Trophies stay yours for good.` : "Your first leaf is six questions away."),
+      grown ? button("Past quizzes", past, "btn--quiet") : null));
 }
 
-function play() {
-  refresh();
-  E.startDay(state, banks[state.level], today);
+async function play(options) {
+  await refresh();
+  const bank = await need(state.level);
+  const round = E.startRound(state, bank, today, options);
   persist();
-  next();
+  await run(round);
 }
 
-function next() {
-  const day = state.days[today];
-  const questions = day && questionsFor(day.set);
-  if (!questions) return home();
-  if (day.done || day.answers.length >= questions.length) return summary();
-  question(day, questions, day.answers.length, false);
+async function run(round) {
+  await needIds(round.ids);
+  const questions = questionsFor(round.ids);
+  if (!questions) {   // a question was withdrawn after this round was made
+    state.rounds.splice(state.rounds.indexOf(round), 1);
+    persist();
+    return home();
+  }
+  if (round.done || round.answers.length >= questions.length) return summary(round, questions);
+  question(round, questions, round.answers.length, false);
 }
 
-function question(day, questions, i, answered) {
+function question(round, questions, i, answered) {
   const q = questions[i];
-  const picked = day.answers[i];
+  const picked = round.answers[i];
   const choose = (choice) => {
     // A tab left open past midnight starts the new day.
     if (E.dateKey() !== today) return home();
-    if (day.answers.length !== i) return next();
-    day.answers.push(choice);
+    if (round.answers.length !== i) return run(round);
+    round.answers.push(choice);
     persist();
-    question(day, questions, i, true);
+    question(round, questions, i, true);
   };
   const option = (text, k) => {
     const right = answered && k === q.answer;
@@ -123,65 +166,192 @@ function question(day, questions, i, answered) {
       right ? h("span", { class: "option__tag" }, mine ? "✓ Yours" : "✓ Answer") : mine ? h("span", { class: "option__tag" }, "Your pick") : null);
   };
   const mood = picked === null ? "skip" : picked === q.answer ? "right" : "yet";
-  show(
+  show("home",
     h("div", { class: "progress", role: "img", "aria-label": `Question ${i + 1} of ${questions.length}` },
       questions.map((_, k) => h("span", { class: k < i || (k === i && answered) ? "is-done" : k === i ? "is-now" : "" }))),
     h("div", { class: "row row--between" }, h("span", { class: "badge" }, q.section), h("span", { class: "small soft" }, q.id)),
-    q.context ? h("section", { class: "card context" }, q.context) : "",
+    q.context ? h("section", { class: "card context" }, q.context) : null,
     h("p", { class: "stem" }, q.stem),
     h("div", { class: "stack" }, q.options.map(option)),
     answered
       ? h("section", { class: "card card--soft", "aria-live": "polite" },
           h("h3", {}, line(mood, baby(), q.id + today)),
-          h("p", {}, q.why),
-          h("button", { type: "button", class: "btn btn--block", onclick: next }, i + 1 < questions.length ? "Next question" : "See my day"))
+          h("p", { class: "context" }, q.why),
+          button(i + 1 < questions.length ? "Next question" : "See my result", () => run(round), "btn--block"))
       : button("Skip this one", () => choose(null), "btn--quiet"));
 }
 
-function summary() {
-  const day = state.days[today];
-  const questions = questionsFor(day.set);
-  const up = E.finishDay(state, today, questions);
+function summary(round, questions) {
+  const up = E.finishRound(state, round, questions);
+  const won = award(state, today);
   persist();
-  const bySection = ["English", "DILR", "Maths"].map((s) => {
+  const bySection = E.SECTIONS.map((s) => {
     const idx = questions.map((q, i) => (q.section === s ? i : -1)).filter((i) => i >= 0);
-    return [s, idx.filter((i) => day.answers[i] === questions[i].answer).length, idx.length];
-  });
-  show(
-    h("section", { class: "card card--soft" }, h("h1", {}, line("done", baby(), today))),
-    up ? h("section", { class: "card card--soft" }, h("h2", {}, line("levelUp", baby(), today)), h("p", {}, `From tomorrow: ${levelName(up)}.`)) : "",
+    return [s, idx.filter((i) => round.answers[i] === questions[i].answer).length, idx.length];
+  }).filter(([, , of]) => of);
+  show("home",
+    h("section", { class: "card card--soft" }, h("h1", {}, line("done", baby(), `${round.date}-${state.rounds.length}`))),
+    up ? h("section", { class: "card card--soft" }, h("h2", {}, line("levelUp", baby(), today)), h("p", {}, `From your next quiz: ${levelName(up)}.`)) : null,
+    wonCard(won),
     h("section", { class: "card stack" },
-      h("h2", {}, `${day.score} of ${questions.length} today`),
+      h("h2", {}, `${round.score} of ${questions.length}`),
       bySection.map(([s, got, of]) => h("div", { class: "field" }, h("span", {}, s), h("span", { class: "badge" }, `${got} of ${of}`))),
-      E.answeredCount(day) < E.MIN_ANSWERED ? h("p", { class: "small soft" }, "A gentle day. It does not count for or against your level.") : "",
-      h("div", { class: "garden" }, leaf(false))),
-    button("Review the answers", () => review(today), "btn--quiet btn--block"));
+      round.daily && E.answeredCount(round) < E.MIN_ANSWERED ? h("p", { class: "small soft" }, "A gentle day. It does not count for or against your level.") : null),
+    button("One more quiz", () => play({ section: round.section }), "btn--block"),
+    button("Review the answers", () => review(round), "btn--quiet btn--block"));
 }
 
 function past() {
-  const dates = Object.keys(state.days).filter((d) => state.days[d].done).sort().reverse();
-  show(h("h1", {}, "Past days"),
-    dates.length ? h("div", { class: "stack" }, dates.map((d) =>
-      h("button", { type: "button", class: "option", onclick: () => review(d) },
-        h("span", {}, niceDate(d)), h("span", { class: "option__tag" }, `${state.days[d].score} of 6`))))
-      : h("p", { class: "soft" }, "No finished days yet."));
+  const done = state.rounds.filter((r) => r.done).reverse().slice(0, 60);
+  show("home", h("h1", {}, "Past quizzes"),
+    done.length ? h("div", { class: "stack" }, done.map((r) =>
+      h("button", { type: "button", class: "option", onclick: () => review(r) },
+        h("span", {}, `${niceDate(r.date)} · ${r.daily ? "Daily" : r.section}`), h("span", { class: "option__tag" }, `${r.score} of 6`))))
+      : h("p", { class: "soft" }, "No finished quizzes yet."));
 }
 
-function review(date) {
-  const day = state.days[date];
-  const questions = questionsFor(day.set) ?? [];
-  show(h("h1", {}, niceDate(date)),
-    questions.map((q, i) => h("section", { class: "card stack" },
-      h("div", { class: "row row--between" }, h("span", { class: "badge" }, q.section), h("span", { class: "small soft" }, q.id)),
-      q.context ? h("p", { class: "context small" }, q.context) : "",
-      h("p", { class: "context" }, q.stem),
-      h("p", { class: "option option--right" }, h("span", {}, q.options[q.answer]), h("span", { class: "option__tag" }, "✓ Answer")),
-      day.answers[i] !== q.answer && day.answers[i] != null ? h("p", { class: "small soft" }, `Your pick: ${q.options[day.answers[i]]}`) : "",
-      h("p", { class: "small" }, q.why))));
+async function review(round) {
+  await needIds(round.ids);
+  show("home", h("h1", {}, niceDate(round.date)),
+    round.ids.map((id, i) => {
+      const q = byId.get(id);
+      if (!q) return h("p", { class: "card soft" }, "This question was withdrawn.");
+      return h("section", { class: "card stack" },
+        h("div", { class: "row row--between" }, h("span", { class: "badge" }, q.section), h("span", { class: "small soft" }, q.id)),
+        q.context ? h("p", { class: "context small" }, q.context) : null,
+        h("p", { class: "context" }, q.stem),
+        h("p", { class: "option option--right" }, h("span", {}, q.options[q.answer]), h("span", { class: "option__tag" }, "✓ Answer")),
+        round.answers[i] !== q.answer && round.answers[i] != null ? h("p", { class: "small soft" }, `Your pick: ${q.options[round.answers[i]]}`) : null,
+        h("p", { class: "small context" }, q.why));
+    }));
 }
 
-function download(name, text, type) {
-  const a = h("a", { href: URL.createObjectURL(new Blob([text], { type })), download: name });
+// ---------- trophies ----------
+function hall() {
+  const won = TROPHIES.filter((t) => state.trophies[t.id]).length;
+  show("trophies",
+    h("h1", {}, "Hall of fame"),
+    h("p", { class: "soft" }, `${won} of ${TROPHIES.length} baby mama trophies collected.`),
+    h("div", { class: "hall" }, TROPHIES.map((t) => {
+      const locked = !state.trophies[t.id];
+      return h("button", { type: "button", class: `trophy${locked ? " trophy--locked" : ""}`, onclick: () => trophy(t) }, trophyImg(t, locked), t.name);
+    })));
+}
+
+function trophy(t) {
+  const date = state.trophies[t.id];
+  show("trophies",
+    h("section", { class: "card stack" },
+      trophyImg(t, !date, "trophy-big"),
+      h("h1", {}, t.name),
+      h("p", {}, date ? `Yours since ${niceDate(date)}.` : t.hint),
+      date ? button("Show it off", () => share(t, date), "btn--block") : null,
+      button("Back to the hall", hall, "btn--quiet btn--block")));
+}
+
+// A 1170 × 2532 picture: the full screen of an iPhone 14 at 3 times density.
+async function share(t, date) {
+  const W = 1170, H = 2532;
+  const canvas = h("canvas", { width: W, height: H });
+  const g = canvas.getContext("2d");
+  const img = new Image();
+  img.src = svgUrl(trophySvg(t).replace('width="600" height="600"', 'width="900" height="900"'));
+  await Promise.all([img.decode(), document.fonts.load('700 90px "Inter"'), document.fonts.load('500 48px "Inter"')]);
+  g.fillStyle = "#f1f7ee"; g.fillRect(0, 0, W, H);
+  g.drawImage(img, 135, 620, 900, 900);
+  g.textAlign = "center"; g.fillStyle = "#35763d"; g.font = '700 60px "Inter"';
+  g.fillText("Little Leaves · Hall of fame", W / 2, 420);
+  g.fillStyle = "#1d2a1f"; g.font = '700 84px "Inter"';
+  const words = t.name.split(" ");
+  let row = "", y = 1700;
+  for (const w of words) {
+    if (row && g.measureText(`${row} ${w}`).width > W - 120) { g.fillText(row, W / 2, y); y += 104; row = w; }
+    else row = row ? `${row} ${w}` : w;
+  }
+  g.fillText(row, W / 2, y);
+  g.fillStyle = "#52635a"; g.font = '500 48px "Inter"';
+  g.fillText(`Earned ${niceDate(date)}`, W / 2, y + 120);
+  canvas.toBlob(async (blob) => {
+    const file = new File([blob], `little-leaves-${t.id}.png`, { type: "image/png" });
+    if (navigator.canShare?.({ files: [file] })) {
+      try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === "AbortError") return; }
+    }
+    download(file.name, blob);
+  }, "image/png");
+}
+
+// ---------- science ----------
+function nextFact() {
+  const seen = new Set(state.facts.seen);
+  let fact = facts.find((f) => !seen.has(f.id));
+  if (!fact) { state.facts.seen = []; fact = facts[0]; }
+  return fact;
+}
+
+function factCard(f, extra) {
+  return h("article", { class: "card fact" },
+    h("span", { class: "badge" }, f.category),
+    h("h2", { class: "fact__title" }, f.title),
+    h("p", { class: "fact__text" }, f.fact),
+    h("details", { class: "fact__more" }, h("summary", {}, "Tell me more"), h("p", {}, f.more),
+      h("a", { href: f.source.url, target: "_blank", rel: "noopener noreferrer" }, `Source: ${f.source.name}`)),
+    extra);
+}
+
+function science() {
+  if (!facts.length) return show("science", h("h1", {}, "Science, biatch"), h("p", { class: "card card--note" }, "The cards did not load. Connect to the internet and reload."));
+  const f = nextFact();
+  let gone = false;
+  const act = (keep) => {
+    if (gone) return;
+    gone = true;
+    card.style.transform = `translateX(${keep ? 120 : -120}%) rotate(${keep ? 14 : -14}deg)`;
+    card.style.opacity = "0";
+    if (!state.facts.seen.includes(f.id)) state.facts.seen.push(f.id);
+    if (keep && !state.facts.saved.includes(f.id)) state.facts.saved.push(f.id);
+    const won = award(state, E.dateKey());
+    persist();
+    setTimeout(() => (won.length ? trophy(won[0]) : science()), 180);
+  };
+  const card = factCard(f);
+  let start = null, dx = 0;
+  card.addEventListener("pointerdown", (ev) => {
+    if (ev.target.closest("summary, a")) return;
+    start = ev.clientX; dx = 0; card.setPointerCapture(ev.pointerId); card.classList.add("is-dragging");
+  });
+  card.addEventListener("pointermove", (ev) => {
+    if (start === null) return;
+    dx = ev.clientX - start;
+    card.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
+  });
+  const end = (cancelled) => {
+    if (start === null) return;
+    start = null; card.classList.remove("is-dragging");
+    if (!cancelled && Math.abs(dx) > 90) act(dx > 0);
+    else card.style.transform = "";
+  };
+  card.addEventListener("pointerup", () => end(false));
+  card.addEventListener("pointercancel", () => end(true));
+  show("science",
+    h("h1", {}, "Science, biatch"),
+    h("p", { class: "small soft" }, "Swipe right to keep a card. Swipe left for the next one."),
+    h("div", { class: "deck", tabindex: 0, "aria-label": "Science card. Left arrow: next. Right arrow: keep.",
+      onkeydown: (ev) => { if (ev.key === "ArrowLeft") act(false); if (ev.key === "ArrowRight") act(true); } }, card),
+    h("div", { class: "row" }, button("Next", () => act(false), "btn--quiet"), button("Keep it", () => act(true))),
+    button(`My kept cards (${state.facts.saved.length})`, kept, "btn--quiet btn--block"));
+}
+
+function kept() {
+  const list = state.facts.saved.map((id) => facts.find((f) => f.id === id)).filter(Boolean).reverse();
+  show("science", h("h1", {}, "Kept cards"),
+    list.length ? list.map((f) => factCard(f, button("Remove", () => { state.facts.saved = state.facts.saved.filter((x) => x !== f.id); persist(); kept(); }, "btn--quiet")))
+      : h("p", { class: "soft" }, "No cards yet. Swipe right on one you love."),
+    button("Back to the cards", science, "btn--quiet btn--block"));
+}
+
+// ---------- settings ----------
+function download(name, blob) {
+  const a = h("a", { href: URL.createObjectURL(blob), download: name });
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
@@ -189,18 +359,18 @@ function download(name, text, type) {
 function reminder(time) {
   const [hh, mm] = time.split(":");
   const stamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g, "");
-  download("little-leaves-reminder.ics", [
+  download("little-leaves-reminder.ics", new Blob([[
     "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Little Leaves//EN", "BEGIN:VEVENT",
     "UID:daily@little-leaves", `DTSTAMP:${stamp}`, `DTSTART:${today.replaceAll("-", "")}T${hh}${mm}00`,
     "DURATION:PT10M", "RRULE:FREQ=DAILY", "SUMMARY:Little Leaves: today’s quiz",
     `URL:${location.href.split("#")[0]}`, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Little Leaves",
     "TRIGGER:PT0M", "END:VALARM", "END:VEVENT", "END:VCALENDAR", "",
-  ].join("\r\n"), "text/calendar");
+  ].join("\r\n")], { type: "text/calendar" }));
 }
 
 async function restore(file) {
   let data = null;
-  try { data = JSON.parse(await file.text()); } catch { /* not JSON */ }
+  try { data = E.migrate(JSON.parse(await file.text())); } catch { /* not JSON */ }
   if (!E.isValidState(data)) {
     problem = "This file is not a Little Leaves backup. Select the backup file.";
     return settings();
@@ -222,7 +392,7 @@ function settings() {
   const level = h("select", { "aria-label": "Level", onchange: () => { E.setLevel(state, Number(level.value)); persist(); settings(); } },
     Array.from({ length: state.highest }, (_, i) => h("option", { value: i + 1, selected: i + 1 === state.level }, levelName(i + 1))));
   const file = h("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: () => file.files[0] && restore(file.files[0]) });
-  show(h("h1", {}, "Settings"),
+  show("settings", h("h1", {}, "Settings"),
     h("section", { class: "card stack" },
       toggle("babyLines", "Baby lines"), toggle("largeText", "Larger text"),
       h("div", { class: "field" }, "Level", level),
@@ -235,23 +405,24 @@ function settings() {
       h("h3", {}, "Backup"),
       h("p", { class: "small soft" }, "Progress stays on this device. Save a backup now and then."),
       h("div", { class: "row" },
-        button("Back up", () => download(`little-leaves-${today}.json`, JSON.stringify(state), "application/json"), "btn--quiet"),
+        button("Back up", () => download(`little-leaves-${today}.json`, new Blob([JSON.stringify(state)], { type: "application/json" })), "btn--quiet"),
         button("Restore", () => file.click(), "btn--quiet"), file)),
     h("p", { class: "small soft" }, "These puzzles are for your enjoyment. They are not medical advice, and they promise nothing about your baby."));
 }
 
+function failed() {
+  root.replaceChildren(h("p", { class: "card card--note", role: "alert" }, "The questions did not load. Connect to the internet and reload the page."));
+}
+
 async function boot() {
   try {
-    await Promise.all(Array.from({ length: E.MAX_LEVEL }, async (_, i) => {
-      const res = await fetch(`data/level-${i + 1}.json`);
-      if (!res.ok) throw new Error(res.status);
-      banks[i + 1] = await res.json();
-    }));
+    await need(state.level);
+    facts = await getJson("data/facts.json").catch(() => []);
+    await home();
   } catch {
-    root.replaceChildren(h("p", { class: "card card--note", role: "alert" }, "The questions did not load. Connect to the internet and reload the page."));
-    return;
+    return failed();
   }
-  home();
+  addEventListener("unhandledrejection", failed);
   addEventListener("storage", () => { ({ state, problem } = load()); home(); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && E.dateKey() !== today) home(); });
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

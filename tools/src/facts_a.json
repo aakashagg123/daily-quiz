@@ -1,0 +1,1002 @@
+[
+ {
+  "category": "space",
+  "title": "Venus spins slower than it orbits",
+  "fact": "Venus takes about 243 Earth days to spin once, but only about 225 Earth days to circle the Sun.",
+  "more": "Venus rotates very slowly, and in the opposite direction from most planets.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/venus/venus-facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Saturn is less dense than water",
+  "fact": "Saturn's average density is lower than water's. In a big enough bathtub, it could float.",
+  "more": "Saturn is a giant made mostly of hydrogen and helium, the two lightest elements.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/saturn/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Saturn's rings are countless icy pieces",
+  "fact": "Saturn's rings are billions of small chunks of ice and rock, mostly ranging from tiny dust-sized grains to pieces as big as a house.",
+  "more": "They look solid from far away, but each piece travels on its own orbit around the planet.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/saturn/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Jupiter has the shortest planetary day",
+  "fact": "Jupiter, the largest planet, spins once in about 10 hours, giving it the shortest day in the solar system.",
+  "more": "Its fast spin helps stretch its clouds into the striped bands we see.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "A moon bigger than a planet",
+  "fact": "Ganymede, a moon of Jupiter, is the largest moon in the solar system and is even bigger than the planet Mercury.",
+  "more": "It is still a moon because it orbits Jupiter rather than travelling around the Sun on its own.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Uranus rolls around the Sun sideways",
+  "fact": "Uranus is tilted about 98 degrees, so it appears to spin on its side as it orbits the Sun.",
+  "more": "Scientists think an ancient collision with a large object may have tipped it over.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/uranus/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Neptune was found with mathematics",
+  "fact": "Neptune was the first planet located through mathematical predictions before it was identified through a telescope.",
+  "more": "Uranus was not moving quite as expected, so astronomers calculated where an unseen planet might be pulling on it.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/neptune/neptune-facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Saturn's moon Titan has rain",
+  "fact": "Titan has clouds, rain, rivers, lakes and seas, made of liquid hydrocarbons such as methane and ethane.",
+  "more": "It is so cold there that methane can flow as a liquid, much as water does on Earth.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/saturn/moons/titan/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "An icy moon sprays into space",
+  "fact": "Saturn's small moon Enceladus has geyser-like jets that spray water vapour and ice particles into space.",
+  "more": "The jets come from a salty ocean hidden beneath its icy crust.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "The shiniest world in the solar system",
+  "fact": "Enceladus has the whitest, most reflective surface of any body known in our solar system.",
+  "more": "Fresh ice from its own jets keeps coating the surface, so it bounces back most sunlight.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Io is bursting with volcanoes",
+  "fact": "Jupiter's moon Io is the most volcanically active world in the solar system, with hundreds of volcanoes.",
+  "more": "Jupiter and neighbouring moons squeeze and stretch Io, which heats its insides.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "The Moon keeps one face toward us",
+  "fact": "The Moon spins once in the same time it takes to orbit Earth, so we always see the same side.",
+  "more": "This matching of spin and orbit is called synchronous rotation.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/moon/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "The Moon is slowly drifting away",
+  "fact": "The Moon moves about an inch, or a few centimetres, farther from Earth each year.",
+  "more": "Tides raised on Earth gently nudge the Moon into a slightly higher orbit.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/moon/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "A lucky match makes total eclipses",
+  "fact": "The Sun is about 400 times wider than the Moon, and also about 400 times farther away.",
+  "more": "So both look nearly the same size in our sky, and the Moon can just cover the Sun.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/moon/eclipses/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "The Sun holds almost all the mass",
+  "fact": "The Sun contains about 99.8 percent of all the mass in our solar system.",
+  "more": "Most of the original cloud of gas and dust fell to the centre, leaving only a little to build planets.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/sun/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Over a million Earths could fit",
+  "fact": "It would take about 1.3 million Earths to fill the volume of the Sun.",
+  "more": "The Sun is about 100 times as wide as Earth, and volume grows much faster than width.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/sun/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "The Sun spins at different speeds",
+  "fact": "The Sun's equator turns once in about 25 Earth days, while regions near its poles take about 36.",
+  "more": "The Sun is not solid, so different latitudes can rotate at different rates.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/sun/facts/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "A sugar cube as heavy as a mountain",
+  "fact": "A sugar-cube-sized piece of neutron star would weigh about a billion tonnes on Earth.",
+  "more": "Gravity has squeezed the star's matter into a ball about the size of a city that still holds more mass than our Sun.",
+  "source": {
+   "name": "NASA",
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html"
+  }
+ },
+ {
+  "category": "space",
+  "title": "A golden record travels among stars",
+  "fact": "Each Voyager spacecraft carries a golden record with pictures, music, greetings and natural sounds, including whale song.",
+  "more": "It is a time capsule meant to describe life on Earth to anyone who might one day find it.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Voyager 1 has reached interstellar space",
+  "fact": "Launched in 1977, Voyager 1 crossed into interstellar space in 2012 and has kept sending data.",
+  "more": "It passed the boundary where the Sun's stream of particles gives way to the gas between stars.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Sixteen sunrises in one day",
+  "fact": "Astronauts on the International Space Station see about 16 sunrises and 16 sunsets every 24 hours.",
+  "more": "The station circles Earth about every 90 minutes.",
+  "source": {
+   "name": "NASA",
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+  }
+ },
+ {
+  "category": "space",
+  "title": "Webb looks out from far away",
+  "fact": "The James Webb Space Telescope works about 1.5 million kilometres from Earth, orbiting the Sun near a point called L2.",
+  "more": "There, one sunshield can block light and heat from the Sun, Earth and Moon together.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/mission/webb/orbit/"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Light sets the length of a metre",
+  "fact": "A metre is defined as the distance light travels in a vacuum in 1/299,792,458 of a second.",
+  "more": "The speed of light in a vacuum never changes, which makes it an ideal ruler.",
+  "source": {
+   "name": "NIST",
+   "url": "https://www.nist.gov/si-redefinition/meter"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Atoms tell us what a second is",
+  "fact": "One second is defined by counting 9,192,631,770 oscillations of radiation linked to caesium-133 atoms.",
+  "more": "Every caesium-133 atom behaves the same way, so the count can be reproduced anywhere.",
+  "source": {
+   "name": "NIST",
+   "url": "https://www.nist.gov/si-redefinition/second-introduction"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "The kilogram rests on nature itself",
+  "fact": "Since 2019 the kilogram has been defined using the Planck constant, not a metal object.",
+  "more": "A constant of nature cannot be scratched, cleaned or slowly changed like a physical block.",
+  "source": {
+   "name": "NIST",
+   "url": "https://www.nist.gov/si-redefinition/kilogram-introduction"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "The coldest ring near Geneva",
+  "fact": "The Large Hadron Collider cools its magnets to about minus 271°C, colder than outer space.",
+  "more": "At this temperature the magnets become superconducting and carry large currents without resistance.",
+  "source": {
+   "name": "CERN",
+   "url": "https://home.cern/science/accelerators/large-hadron-collider"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Protons lap the collider thousands of times",
+  "fact": "In the Large Hadron Collider, protons circle the 27-kilometre ring more than 11,000 times each second.",
+  "more": "They move at very nearly the speed of light, guided by powerful superconducting magnets.",
+  "source": {
+   "name": "CERN",
+   "url": "https://home.cern/science/accelerators/large-hadron-collider"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Most matter is unseen",
+  "fact": "Dark matter appears to outweigh ordinary visible matter about six to one.",
+  "more": "We cannot see it, but its gravity affects how galaxies move and hold together.",
+  "source": {
+   "name": "CERN",
+   "url": "https://home.cern/science/physics/dark-matter"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Matter has a mirror twin",
+  "fact": "Each kind of matter particle has an antiparticle partner with the same mass. If the particle is charged, its partner has the opposite charge.",
+  "more": "The electron's partner, the positron, was predicted from theory and then discovered in 1932.",
+  "source": {
+   "name": "CERN",
+   "url": "https://home.cern/science/physics/antimatter"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Detectors that sense a tiny stretch",
+  "fact": "At its most sensitive, LIGO can detect a change in mirror distance of one ten-thousandth of a proton's width.",
+  "more": "Laser light travels along 4-kilometre arms, and tiny shifts change how the beams combine.",
+  "source": {
+   "name": "LIGO Lab, Caltech",
+   "url": "https://www.ligo.caltech.edu/page/facts"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Space itself can ripple",
+  "fact": "Gravitational waves are ripples in space-time. Einstein predicted them, and LIGO first detected them directly in 2015.",
+  "more": "Very massive objects moving quickly, such as orbiting black holes, send these ripples outward.",
+  "source": {
+   "name": "LIGO Lab, Caltech",
+   "url": "https://www.ligo.caltech.edu/page/what-are-gw"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Atoms can act as one wave",
+  "fact": "Near absolute zero, a cloud of atoms can form a Bose-Einstein condensate, often called a fifth state of matter.",
+  "more": "At such low temperatures the atoms' quantum waves overlap and they behave together.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/mission/cold-atom-laboratory/"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Laser light can cool atoms",
+  "fact": "Carefully tuned laser beams can slow atoms down, cooling them to within a tiny fraction of a degree above absolute zero.",
+  "more": "Atoms absorb light coming head-on, and each small kick reduces their speed.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/physics/1997/press-release/"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Blue light scatters the most",
+  "fact": "The daytime sky looks blue because air scatters blue light more than the longer red and yellow waves.",
+  "more": "Scattered blue light reaches our eyes from every part of the sky.",
+  "source": {
+   "name": "NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/blue-sky/en/"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Water swallows red light first",
+  "fact": "Deep, clear water looks blue because it absorbs red light more strongly than blue.",
+  "more": "With the reds filtered out, mostly blue light is left to come back to our eyes.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Electricity without any resistance",
+  "fact": "Some materials, cooled enough, become superconductors that carry electric current with no resistance.",
+  "more": "In 1986 researchers found ceramic materials that do this at higher temperatures than anyone had managed before.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/physics/1987/press-release/"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Blue LEDs completed white light",
+  "fact": "Efficient blue LEDs made bright, energy-saving white LED lamps possible, and earned a Nobel Prize in 2014.",
+  "more": "Red and green LEDs existed for years; blue was the missing piece for white light.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/physics/2014/press-release/"
+  }
+ },
+ {
+  "category": "physics",
+  "title": "Seven constants define every SI unit",
+  "fact": "All seven base units of measurement, including the second and metre, now rest on fixed constants of nature.",
+  "more": "This means a laboratory anywhere can, in principle, recreate the units exactly.",
+  "source": {
+   "name": "NIST",
+   "url": "https://www.nist.gov/si-redefinition/meet-constants"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Tilt, not distance, makes seasons",
+  "fact": "Earth's seasons come mainly from its tilted axis, not from changes in its distance to the Sun.",
+  "more": "Each hemisphere gets more direct sunlight and longer days when tipped toward the Sun.",
+  "source": {
+   "name": "NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/seasons/en/"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Our planet wears a magnetic shield",
+  "fact": "Earth's spinning, molten iron-nickel core helps generate a magnetic field that reaches far into space.",
+  "more": "The field steers much of the solar wind, a stream of charged particles, around our planet.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/earth/facts/"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Green auroras come from oxygen",
+  "fact": "The most common aurora colour, green, is produced by oxygen high in the atmosphere.",
+  "more": "Energetic particles excite the oxygen atoms, which then release that energy as light.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/sun/auroras/"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "The Moon may come from a collision",
+  "fact": "Scientists think the Moon formed after a large body, called Theia, struck the young Earth long ago.",
+  "more": "Debris thrown into orbit gathered together to form the Moon.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/moon/formation/"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Our planet is billions of years old",
+  "fact": "Earth is about 4.54 billion years old.",
+  "more": "Scientists worked this out by measuring radioactive decay in meteorites and very old Earth materials, which acts like a natural clock.",
+  "source": {
+   "name": "USGS",
+   "url": "https://pubs.usgs.gov/gip/geotime/age.html"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Continents were once joined",
+  "fact": "Around 225 to 200 million years ago, today's continents began separating from a supercontinent called Pangaea.",
+  "more": "Earth's outer shell is made of moving plates that slowly carry the continents.",
+  "source": {
+   "name": "USGS",
+   "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "All our water in one ball",
+  "fact": "If all of Earth's water were gathered into one ball, it would be only about 1,385 kilometres wide.",
+  "more": "Water covers most of the surface, but as a thin layer compared with the size of the planet.",
+  "source": {
+   "name": "USGS",
+   "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Water is densest above freezing",
+  "fact": "Fresh water is densest at about 4°C, and ice is less dense still, so ice floats.",
+  "more": "This lets lakes freeze from the top down, leaving liquid water below.",
+  "source": {
+   "name": "USGS",
+   "url": "https://www.usgs.gov/water-science-school/science/water-density"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Saharan dust feeds the Amazon",
+  "fact": "Wind carries dust from the Sahara across the Atlantic, delivering phosphorus to the Amazon rainforest.",
+  "more": "The dust includes remains from an ancient lake bed, and phosphorus helps plants grow.",
+  "source": {
+   "name": "NASA",
+   "url": "https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants/"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Lightning air beats the Sun's surface",
+  "fact": "Lightning can heat the air it passes through to about five times the temperature of the Sun's surface.",
+  "more": "A huge current squeezes through a narrow channel of air, heating it in an instant.",
+  "source": {
+   "name": "NOAA National Weather Service",
+   "url": "https://www.weather.gov/safety/lightning-temperature"
+  }
+ },
+ {
+  "category": "Earth",
+  "title": "Rainbows are made inside raindrops",
+  "fact": "A rainbow appears when sunlight bends and reflects inside water droplets, spreading into its colours.",
+  "more": "Each colour bends by a slightly different amount, so the colours separate.",
+  "source": {
+   "name": "NOAA NESDIS",
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "The longest mountain range is underwater",
+  "fact": "The mid-ocean ridge system stretches about 65,000 kilometres, and over 90 percent of it lies under the sea.",
+  "more": "It forms where Earth's plates pull apart and new seafloor is made.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanexplorer.noaa.gov/ocean-fact/mid-ocean-ridge/"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "The ocean holds most of Earth's water",
+  "fact": "About 97 percent of Earth's water is in the ocean.",
+  "more": "Only a small share is fresh, and much of that is frozen in ice.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "The sea is very deep",
+  "fact": "The average depth of the ocean is about 3,700 metres, or more than 3.5 kilometres.",
+  "more": "Measurements from ships and satellites reveal deep plains, trenches and mountains below.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Half our oxygen starts at sea",
+  "fact": "Roughly half of the oxygen produced on Earth comes from the ocean, much of it from tiny drifting plankton.",
+  "more": "Plankton photosynthesise like land plants. Ocean life also uses up about as much oxygen as it makes.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "One tiny microbe, plenty of oxygen",
+  "fact": "Prochlorococcus, the smallest known photosynthetic organism, carries out about 5 percent of the world's photosynthesis.",
+  "more": "It is tiny, but it lives in enormous numbers across sunlit ocean water.",
+  "source": {
+   "name": "MIT News",
+   "url": "https://news.mit.edu/2022/prochlorococcus-microbes-food-1103"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Rocks help make the sea salty",
+  "fact": "Much of the salt in the ocean comes from rocks on land, worn down by rain and carried by rivers.",
+  "more": "Rainwater is slightly acidic, so it slowly dissolves minerals. Seafloor openings add salts too.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "A sea with no shores",
+  "fact": "The Sargasso Sea has no land boundary. Its edges are set by ocean currents.",
+  "more": "Four currents circle it, and floating brown seaweed called Sargassum gives it its name.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/sargassosea.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Living things that make light",
+  "fact": "Many ocean creatures can glow, using chemical reactions to produce their own light.",
+  "more": "This is called bioluminescence, the same kind of process that lights up a firefly.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/biolum.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "The sea has a sound channel",
+  "fact": "A layer in the ocean called the SOFAR channel can carry sounds for thousands of kilometres.",
+  "more": "Temperature and pressure bend sound waves back into the layer, so less energy is lost.",
+  "source": {
+   "name": "Woods Hole Oceanographic Institution",
+   "url": "https://divediscover.whoi.edu/archives/expedition12/hottopics/sound.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "A conveyor belt beneath the waves",
+  "fact": "Seawater can take about 1,000 years to complete one journey around the global ocean conveyor belt.",
+  "more": "Differences in temperature and saltiness make water sink and rise, helping drive the slow loop.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Snow falls in the deep sea",
+  "fact": "Flakes of organic material, called marine snow, drift down from upper waters into the deep ocean.",
+  "more": "This gentle shower carries food to many creatures living far below the sunlight.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/marinesnow.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Sunlight fades quickly underwater",
+  "fact": "There is rarely any significant light deeper than about 200 metres in the ocean.",
+  "more": "Water absorbs and scatters sunlight, so most of the ocean's depth is dim or dark.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "The largest animal eats tiny prey",
+  "fact": "Blue whales are the largest animals known to have lived on Earth, yet they feed almost entirely on small krill.",
+  "more": "They gulp huge volumes of water and filter out krill with comb-like baleen.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Humpbacks fish with bubble nets",
+  "fact": "Some humpback whales work together, blowing curtains of bubbles to herd fish into tight groups.",
+  "more": "The whales then lunge upward through the ring of bubbles to gulp the gathered fish.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://www.fisheries.noaa.gov/species/humpback-whale"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Turtles find their way home",
+  "fact": "Female green turtles usually return to nest near the beach region where they themselves hatched.",
+  "more": "They can travel hundreds to thousands of miles between feeding areas and nesting beaches.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://www.fisheries.noaa.gov/species/green-turtle"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "The narwhal's tusk is a tooth",
+  "fact": "The long spiral tusk of a male narwhal is actually a tooth.",
+  "more": "It grows outward in a left-handed spiral, looking much like a unicorn horn.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://www.fisheries.noaa.gov/species/narwhal"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Kelp can grow remarkably fast",
+  "fact": "Giant kelp can grow up to about two feet, or 60 centimetres, in a single day.",
+  "more": "In cool, nutrient-rich, sunlit water it builds tall underwater forests that shelter many animals.",
+  "source": {
+   "name": "NOAA National Marine Sanctuaries",
+   "url": "https://sanctuaries.noaa.gov/visit/ecosystems/kelpdesc.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Corals are built by tiny animals",
+  "fact": "A coral is usually made of many small animals called polyps, each with a mouth ringed by tentacles.",
+  "more": "Many polyps live joined together, and reef-building kinds lay down hard skeletons.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral01_intro.html"
+  }
+ },
+ {
+  "category": "oceans",
+  "title": "Barnacles make a powerful natural glue",
+  "fact": "Barnacles attach themselves with a fast-setting cement that is among the strongest natural glues known.",
+  "more": "Researchers are trying to work out how this remarkable cement could be put to use.",
+  "source": {
+   "name": "NOAA",
+   "url": "https://oceanservice.noaa.gov/facts/barnacles.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Twenty-three people, likely shared birthday",
+  "fact": "In a group of just 23 people, the chance that two share a birthday is just over 50 percent.",
+  "more": "There are 253 different pairs among 23 people, giving many chances for a match. This assumes birthdays are evenly spread.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/BirthdayProblem.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "A surface with only one side",
+  "fact": "Give a paper strip a half twist and join the ends: you get a Möbius strip with only one side.",
+  "more": "Trace a line along the middle and you will cover what looked like both faces before returning.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/MoebiusStrip.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "The primes never run out",
+  "fact": "There are infinitely many prime numbers. Euclid proved this more than two thousand years ago.",
+  "more": "Multiply any list of primes and add one: the result must have a prime factor not on the list.",
+  "source": {
+   "name": "PrimePages",
+   "url": "https://t5k.org/notes/proofs/infinite/euclids.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Pi never ends or repeats",
+  "fact": "The decimal digits of pi go on forever without settling into a repeating pattern.",
+  "more": "Pi is irrational: it cannot be written exactly as one whole number divided by another.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/Pi.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "All roads lead to 6174",
+  "fact": "Take a four-digit number with digits not all alike, arrange them largest and smallest, subtract, and repeat. You reach 6174.",
+  "more": "Keep leading zeros. It takes at most seven steps, and 6174 then repeats itself.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/KaprekarRoutine.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "A famous taxi number",
+  "fact": "1729 is the smallest number that is a sum of two positive cubes in two different ways.",
+  "more": "It equals 1³ + 12³ and also 9³ + 10³, a fact Ramanujan famously pointed out.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/TaxicabNumber.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Only five perfectly regular solids",
+  "fact": "There are exactly five Platonic solids: tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+  "more": "Their faces are identical regular polygons, and only five combinations can close up around each corner.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/PlatonicSolid.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Corners, edges and faces balance",
+  "fact": "For any convex polyhedron, corners minus edges plus faces always equals 2.",
+  "more": "A cube shows it: 8 corners minus 12 edges plus 6 faces gives 2.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/PolyhedralFormula.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Honeycombs save on walls",
+  "fact": "Among ways to divide a flat surface into equal areas, a regular hexagonal grid uses the least boundary.",
+  "more": "Mathematician Thomas Hales proved this, known as the honeycomb conjecture, around 1999.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/HoneycombConjecture.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "The circle is wonderfully efficient",
+  "fact": "Of all flat closed shapes with the same perimeter, the circle encloses the largest area.",
+  "more": "Any dent or corner can be reshaped to fit more space inside the same length of edge.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/Circle.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Fibonacci leads to the golden ratio",
+  "fact": "Divide each Fibonacci number by the one before it, and the results approach the golden ratio, about 1.618.",
+  "more": "Each Fibonacci number is the sum of the previous two, and that rule steers the ratios to one value.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/FibonacciNumber.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Some infinities are bigger than others",
+  "fact": "There are more real numbers than counting numbers, even though both collections are infinite.",
+  "more": "Cantor showed that any attempted list of real numbers must always leave some out.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/CantorDiagonalMethod.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Four squares are always enough",
+  "fact": "Every positive whole number can be written as the sum of at most four square numbers.",
+  "more": "For example, 7 is 4 + 1 + 1 + 1. Lagrange proved the general rule in 1770.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/LagrangesFour-SquareTheorem.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "A hairy ball has a cowlick",
+  "fact": "You cannot comb hair smoothly flat all over a sphere without at least one bald spot or cowlick.",
+  "more": "This hairy ball theorem also means some point on Earth has no horizontal wind.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/HairyBallTheorem.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "The shape of a hanging chain",
+  "fact": "A chain hanging freely from two points forms a catenary, which looks like a parabola but is not one.",
+  "more": "Each link balances the pull of its neighbours against the weight below.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/Catenary.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "The fastest slide is curved",
+  "fact": "Without friction, the quickest slide between two points under gravity is not straight: it follows a cycloid curve.",
+  "more": "A steeper start builds speed early, which more than makes up for the longer path.",
+  "source": {
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/BrachistochroneProblem.html"
+  }
+ },
+ {
+  "category": "mathematics",
+  "title": "Zero gained its rules in India",
+  "fact": "In the seventh century, the Indian mathematician Brahmagupta set out rules for calculating with zero and negative numbers.",
+  "more": "Treating zero as a number, not just a placeholder, opened the way to modern arithmetic and algebra.",
+  "source": {
+   "name": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "A sheet one atom thick",
+  "fact": "Graphene is a sheet of carbon just one atom thick, and it is extremely strong for its thickness.",
+  "more": "Its carbon atoms are bonded in a honeycomb pattern. It was first isolated using sticky tape.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/physics/2010/press-release/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Carbon can form a tiny football",
+  "fact": "A molecule of 60 carbon atoms, buckminsterfullerene, has the same pattern as a classic football.",
+  "more": "Its atoms form 20 hexagons and 12 pentagons in a hollow cage.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1996/press-release/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Crystals that never quite repeat",
+  "fact": "Quasicrystals have atoms in ordered patterns that never repeat exactly. Their discovery won a 2011 Nobel Prize.",
+  "more": "The patterns resemble some Islamic mosaics and overturned long-held ideas about how solids can be arranged.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2011/press-release/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Some plastics conduct electricity",
+  "fact": "Specially modified polymers can conduct electricity, even though ordinary plastic is used as insulation.",
+  "more": "Alternating bonds and added dopants let electrons move along the long molecular chains.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2000/press-release/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Size alone can change colour",
+  "fact": "Quantum dots are particles so small that their colour depends on their size.",
+  "more": "At the nanometre scale, squeezing electrons into a smaller space changes the light they give off.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2023/press-release/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "A football pitch in your hand",
+  "fact": "A couple of grams of a porous material called MOF-5 has inner surface area about equal to a football pitch.",
+  "more": "Its metal and organic building blocks form a framework full of tiny cavities.",
+  "source": {
+   "name": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2025/popular-information/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Aerogel caught comet dust",
+  "fact": "NASA's Stardust mission used aerogel, a very low-density, porous silica solid, to catch comet particles.",
+  "more": "Its airy structure slowed the fast-moving grains gently enough to preserve them.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/mission/stardust/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Webb's mirrors wear thin gold",
+  "fact": "The James Webb Space Telescope's mirrors are coated with a layer of gold only about 100 nanometres thick.",
+  "more": "Gold is very good at reflecting the infrared light the telescope studies.",
+  "source": {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "A metal that remembers its shape",
+  "fact": "Shape memory alloys, such as nickel titanium, can return to their original shape when heated.",
+  "more": "Heat makes their crystal structure switch back. NASA has also used these alloys to build springy rover tyres.",
+  "source": {
+   "name": "NASA",
+   "url": "https://technology.nasa.gov/patent/LEW-TOPS-99"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Gallium can melt in your hand",
+  "fact": "Gallium is a metal that melts at about 30°C, below normal body temperature.",
+  "more": "Body temperature is about 37°C, so the warmth of your skin is enough to melt it.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/31/gallium"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Tungsten stays solid in fierce heat",
+  "fact": "Tungsten melts at about 3,414°C, the highest melting point of any metal.",
+  "more": "Strong bonds between its atoms take a great deal of energy to break.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/74/tungsten"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Gold stretches into whisper-thin sheets",
+  "fact": "Gold is the most malleable metal and can be beaten into extremely thin gold leaf.",
+  "more": "Layers of gold atoms can slide past one another without the metal cracking.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/79/gold"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Bismuth can form tiny staircases",
+  "fact": "Melted bismuth that cools can form stepped cubes with a faintly pink, iridescent sheen.",
+  "more": "A very thin oxide layer on the surface creates the colour.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/83/bismuth"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Helium was spotted on the Sun",
+  "fact": "Helium was first detected in the Sun's light, and its name comes from the Greek word for Sun.",
+  "more": "Each element leaves its own pattern of lines in a spectrum, so light can reveal chemistry far away.",
+  "source": {
+   "name": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/2/helium"
+  }
+ },
+ {
+  "category": "materials",
+  "title": "Ancient concrete that can mend itself",
+  "fact": "Roman concrete contains lime lumps that can help it heal small cracks when water seeps in.",
+  "more": "Dissolved calcium from the lumps can recrystallise and fill the gaps, researchers found.",
+  "source": {
+   "name": "MIT News",
+   "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+  }
+ }
+]

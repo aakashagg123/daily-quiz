@@ -1,42 +1,45 @@
 # Little Leaves
 
-A calm daily quiz: 2 English, 2 DILR and 2 maths questions, about 10 minutes.
+A calm daily quiz with extra rounds, trophies and science cards.
 Static site. No server, no libraries, no tracking.
 
-## Rules of the quiz
-- One new quiz each day. A missed day creates no backlog.
-- A day counts from 4 answered questions.
+## What is in it
+- **Daily quiz:** 2 English, 2 DILR and 2 maths questions. Only this quiz moves the level.
+- **Extra quizzes:** no limit. Mixed or one subject.
+- **Question bank:** 5,100 questions, 1,020 at each of 5 levels.
+- **Trophies:** for levels, streaks and milestones. A trophy is never taken away.
+- **Science, biatch:** 200 swipe cards, each with a source link.
+
+## Rules
+- A daily quiz counts from 4 answered questions.
 - 24 of 30 over the last 5 counted days moves up one level. There is no automatic move down.
-- Levels 1 to 3 have 20 days of questions each. Levels 4 and 5 are not written yet.
+- A streak survives one rest day at a time.
 
 ## Run on your computer
 1. Run `python3 -m http.server 8000`.
 2. Open `http://localhost:8000`.
 
-## Check before a push
-1. Run `npm test`.
-2. Run `python3 tools/validate_bank.py`.
+## Change content
+The files in `tools/src/` are the source. The files in `data/` are built from them.
 
-## Publish
-1. Open **Settings**, then **Pages**, in the GitHub repository.
-2. Set **Source** to **GitHub Actions**.
-3. Push to `main`.
+1. Edit a file in `tools/src/`.
+2. Run `python3 -B tools/build_bank.py`.
+3. Run `python3 -B tools/validate_bank.py`.
+4. Run `npm test`.
+5. Ask a person or a solver without the answer key to answer each changed question.
+6. Push to `main`.
+
+CAUTION: The id of a question comes from its text. An edit gives the question a new id.
+Past quizzes then show it as withdrawn.
+
+## How answers were checked
+Separate AI solvers answered the questions without the key. Science cards were checked against
+sources by a second AI. No person has reviewed the full bank. The checks can miss things.
 
 ## Add to a phone
 1. Open the site in Safari or Chrome.
 2. On iPhone, tap **Share**, then **Add to Home Screen**.
 3. On Android, open the menu, then tap **Install app** or **Add to Home screen**.
 
-## Questions
-`tools/build_bank.py` writes `data/`. Maths and DILR answers are computed.
-English questions are in `tools/english.py`.
-
-CAUTION: A rebuild can change the questions behind a saved set ID.
-1. Do not rebuild a level that is in use without a reason.
-2. To correct one question, edit the source, rebuild, then check the difference with `git diff data/`.
-
-All questions are original. A separate AI solver answered all 360 without the key, then checked the
-explanations. No person has reviewed them yet. Repeat the blind check after any change to `data/`.
-
 ## Design
-See `DESIGN.md` and `styleguide.html`.
+See `DESIGN.md` and `styleguide.html`. Inter is licensed under `fonts/OFL.txt`.

@@ -1,0 +1,2807 @@
+[
+ {
+  "t": "inference",
+  "stem": "A housing society found that flats with individual water meters used a fifth less water than flats billed by floor area. When the unmetered flats were later fitted with meters that displayed usage but left billing unchanged, their consumption barely moved.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Seeing one's usage was not, by itself, enough to produce the saving seen in metered flats.",
+   "Residents of unmetered flats did not look at their new meters.",
+   "Charging households by floor area leads the people who live in them to waste water quite deliberately.",
+   "Charging by usage would cut consumption by exactly a fifth in every society."
+  ],
+  "why": "Display without a change in billing did little. Nothing shows whether residents looked, or what they intended."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. This habit of sorting money into separate mental accounts looks irrational on paper.\nB. Economists once assumed that a person would treat every rupee alike.\nC. Yet the same habit can protect savings that a purely calculating mind might raid.\nD. Experiments, however, showed people guarding salary carefully while spending a windfall freely.",
+  "options": [
+   "BDAC",
+   "BADC",
+   "ACBD",
+   "BDCA"
+  ],
+  "why": "Assumption, contrary evidence, “this habit”, then a turn in its defence."
+ },
+ {
+  "t": "assumption",
+  "stem": "Commuters who cycle to the office report feeling more alert than those who drive. So the company can raise alertness by giving every employee a bicycle.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Cycling contributes to the alertness rather than merely being chosen by already alert people.",
+   "Every employee who now drives would be willing and able to leave home early enough to complete the same journey on a bicycle instead.",
+   "Driving is the only alternative to cycling.",
+   "Alertness is the most valued quality at the company."
+  ],
+  "why": "If alert people simply choose to cycle, handing out bicycles would change nothing."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “qualified” most nearly mean here? “The reviewer gave the novel only qualified praise.”",
+  "options": [
+   "limited by reservations",
+   "given by an expert",
+   "fully deserved",
+   "formally certified"
+  ],
+  "why": "Here to qualify praise is to hold part of it back."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Habits free attention. A person who must decide each morning whether to exercise spends effort on the decision that could have gone into the exercise. Yet the same automatic quality that spares us effort also keeps bad routines running after their reasons have gone.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Habits save effort by removing decisions, but that automaticity can also sustain routines that no longer serve us.",
+   "Habits should replace all decisions because decisions waste effort.",
+   "Bad routines persist mainly because people dislike exercise so much that they avoid making any decision about it at all.",
+   "Attention is limited, so one should exercise in the morning."
+  ],
+  "why": "Both the benefit and the cost of automaticity must appear."
+ },
+ {
+  "t": "weaken",
+  "stem": "After a city painted cycle lanes on five roads, near misses reported by cyclists on those roads fell. The lanes, officials say, made cycling safer.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Cycling on those five roads dropped by far more than reported near misses did.",
+   "Cyclists using the five roads say that the painted lanes feel too narrow for overtaking slower riders, particularly near the busier junctions.",
+   "Near misses also fell on a few unpainted roads elsewhere in the city.",
+   "Motorists often park across parts of the new lanes."
+  ],
+  "why": "If far fewer rode there, the risk per rider actually rose."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Memory is reconstructive rather than photographic.\nB. Each recall rebuilds an event from fragments and expectations.\nC. Some families keep photographs in carefully labelled albums.\nD. This is why two honest people can remember one evening quite differently.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "The outsider moves from how recall works to how pictures are stored."
+ },
+ {
+  "t": "main-idea",
+  "stem": "We are told that the expert's advantage is knowing more. Yet a library knows more than any expert and solves nothing. What marks the expert is knowing which of a thousand facts bears on the case in front of them, and which can be safely ignored.\n\nWhich best states the main idea?",
+  "options": [
+   "Expertise lies chiefly in judging relevance, not in the amount known.",
+   "Libraries, however large their collections, are of much less practical use to a person with a problem than any single expert.",
+   "Experts should ignore most of what they learn.",
+   "Knowing facts is unnecessary for expertise."
+  ],
+  "why": "The library example shows quantity is not the mark; selecting relevant facts is."
+ },
+ {
+  "t": "strengthen",
+  "stem": "A nursery claims that seedlings touched gently each day grow sturdier stems than those left alone.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Trays were assigned to touching by lot and kept under identical light and water, with the same result repeatedly.",
+   "The gardeners who touched the seedlings were confident that the method would work.",
+   "Wild plants that are exposed to a steady wind for most of the year often develop thicker stems than sheltered plants of the same kind.",
+   "The touched seedlings in one trial also had greener leaves."
+  ],
+  "why": "Random assignment and replication rule out other causes."
+ },
+ {
+  "t": "inference",
+  "stem": "In a library, the books most often marked “to read later” on the online catalogue are rarely the books most often borrowed. Books borrowed most are usually requested within a day of being noticed, and the “later” list is seldom reopened.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Marking a book for later is a weak predictor that it will be borrowed.",
+   "Readers who mark a book to read later tend to lose their liking for it by the time they next open the online catalogue.",
+   "The catalogue should remove the “later” list.",
+   "Books borrowed quickly are better written than those saved."
+  ],
+  "why": "Saved books are rarely the borrowed ones and the list is seldom reopened. Quality and dislike are not mentioned."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. Every useful map therefore leaves things out.\nB. A map that showed everything would be as large as the land it described.\nC. To read a map well is thus to ask whose needs shaped it.\nD. The omissions are not random, since they follow from what the maker thinks the reader needs.",
+  "options": [
+   "BADC",
+   "DCBA",
+   "BACD",
+   "ABDC"
+  ],
+  "why": "Premise, consequence, nature of the omissions, conclusion."
+ },
+ {
+  "t": "assumption",
+  "stem": "The town library should stay open till midnight, because the reading room is full when it closes at eight.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "At least some of those present at eight, or others, would use the library later if they could.",
+   "The library is the only place in the town where people can find both a quiet seat and good light in the late evening hours.",
+   "Staff prefer to work late.",
+   "The reading room is empty in the morning."
+  ],
+  "why": "A full room at eight matters only if demand continues past eight."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “The witness was not evasive but ___: she answered each question and volunteered nothing.”",
+  "options": [
+   "reticent",
+   "voluble",
+   "mendacious",
+   "obsequious"
+  ],
+  "why": "Answering but offering nothing extra is reserve, not lying or flattery."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Specialised words are often mocked as jargon. Some jargon does hide thin ideas. But among experts, a single technical term can stand for a page of explanation, and insisting on plain words there would slow talk without making it more honest.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Jargon can disguise weak thought, but among experts it is often a useful shorthand.",
+   "All jargon is a way of hiding thin ideas.",
+   "Experts should explain every term at length to stay honest.",
+   "Plain words are always slower than technical ones."
+  ],
+  "why": "The paragraph concedes one fault and defends expert use."
+ },
+ {
+  "t": "weaken",
+  "stem": "Employees who take a short walk after lunch report better concentration. So the walk improves concentration.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Employees walk mainly on days when their workload is light enough to concentrate easily anyway.",
+   "Several employees prefer to take their short walk before lunch rather than after it, and report feeling just as comfortable doing so.",
+   "Employees who walk also say that they enjoy it.",
+   "The gain in concentration fades by late afternoon."
+  ],
+  "why": "A light workload would explain both the walk and the focus."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A currency note has little value as paper.\nB. It is accepted because each person expects the next to accept it.\nC. Notes are printed with fine patterns to make forgery difficult.\nD. Money is thus held up by a web of mutual expectation.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Forgery features do not continue the argument about why money is accepted."
+ },
+ {
+  "t": "main-idea",
+  "stem": "A city that removes a crowded market in the name of order often finds the crowd has merely moved, now without drains or shade. Disorder that is forbidden rarely disappears. Planning for it tends to serve better than wishing it away.\n\nWhich best states the main idea?",
+  "options": [
+   "Accommodating unruly activity usually works better than banning it.",
+   "Markets that grow crowded should always be moved to places that already have drains and shade, whatever the traders may prefer.",
+   "Cities cannot keep any order.",
+   "Drains are the key to good markets."
+  ],
+  "why": "The market is an illustration of the general advice."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Writing notes by hand leads to better understanding than typing, says a teacher whose hand-writing pupils score higher.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "When pupils were assigned a method at random, the hand-writers again scored higher.",
+   "Pupils who write by hand say that they feel more involved in lessons.",
+   "The teacher's hand-writing pupils have scored higher for three years running.",
+   "Typed notes are on average much longer than hand-written ones."
+  ],
+  "why": "Random assignment removes self-selection."
+ },
+ {
+  "t": "inference",
+  "stem": "Every potter in the cooperative who uses the new kiln has reported fewer cracked pots. Some potters who report fewer cracked pots have also changed their supplier of clay. No potter who kept the old supplier uses the new kiln.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "No potter using the new kiln has kept the old clay supplier.",
+   "Every potter who changed supplier uses the new kiln.",
+   "The new clay is the reason pots crack less.",
+   "Potters with the old kiln have not seen any fall in cracked pots."
+  ],
+  "why": "No one with the old supplier uses the kiln, so all kiln users have left that supplier. The converse does not follow."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. The counts revealed that in many weeks there was almost nothing to kill.\nB. Then a neighbour showed him how to count the insects in traps before deciding.\nC. He now sprays half as often and loses no more fruit than before.\nD. For years the orchard's owner sprayed on fixed dates.",
+  "options": [
+   "DBAC",
+   "BDAC",
+   "DABC",
+   "BADC"
+  ],
+  "why": "Old practice, new method, its finding, the result."
+ },
+ {
+  "t": "assumption",
+  "stem": "Since the new recipe cards show a photograph of each dish, fewer customers will send dishes back as not what they expected.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Some dishes are sent back because customers pictured something different from what arrives.",
+   "Customers read the written description of every dish on the menu carefully before they decide what they are going to order.",
+   "Photographs make food taste better.",
+   "No dish is ever sent back for being cold."
+  ],
+  "why": "Photos can help only if wrong expectations cause some returns."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “arrest” most nearly mean here? “Early pruning can arrest the spread of the branches.”",
+  "options": [
+   "halt",
+   "seize by law",
+   "attract",
+   "hasten"
+  ],
+  "why": "In this context arrest means to stop progress."
+ },
+ {
+  "t": "para-summary",
+  "stem": "A forecast that is never wrong is usually one that says nothing definite. To be useful, a prediction must stick its neck out, and one that does so will sometimes fail. We should judge forecasters by how often their stated chances come true, not by whether they ever miss.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Useful forecasts take definite risks, so forecasters should be judged by the accuracy of their stated odds rather than by single misses.",
+   "The most reliable forecasters are those who avoid definite statements, since that is how they keep from ever being shown to be wrong.",
+   "Forecasts are useless since they sometimes fail.",
+   "Forecasters should never be judged because chance governs outcomes."
+  ],
+  "why": "It keeps the need for definiteness and the proposed test."
+ },
+ {
+  "t": "weaken",
+  "stem": "A seed company reports that farms using its seed have higher yields than other farms in the district, proving the seed is superior.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "The company sold the seed mainly to farms that already had the best irrigation.",
+   "Farms using the seed spend somewhat more on it than others spend on theirs.",
+   "A few of the farms that used the company's seed recorded yields lower than the average for the district.",
+   "Other seed companies in the district make similar claims about their own seed."
+  ],
+  "why": "Irrigation, not seed, may explain the gap."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Deserts are defined by lack of moisture, not by heat.\nB. By that measure, large parts of Antarctica qualify.\nC. Very little snow falls there, though what falls rarely melts.\nD. Camels can go for long stretches without drinking.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "The paragraph is about what counts as a desert, not animal adaptation."
+ },
+ {
+  "t": "main-idea",
+  "stem": "The history of a word is a poor guide to its present meaning. “Nice” once meant foolish, yet no one who calls a meal nice is insulting it. Origins explain how a word reached us, not what it now does.\n\nWhich best states the main idea?",
+  "options": [
+   "A word's origin does not fix its current meaning.",
+   "The meanings of words tend to grow kinder and more polite as a language passes from one generation to the next.",
+   "People use “nice” incorrectly.",
+   "Studying word history is pointless."
+  ],
+  "why": "The example supports the separation of origin from present use."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The fall in the lake's algae is due to the new ban on phosphate detergents.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "A similar lake nearby, where detergents are still allowed, saw no fall under the same weather.",
+   "The lake's algae had also declined briefly in one earlier year, well before anyone had proposed a ban on phosphate detergents.",
+   "Most households near the lake say they have obeyed the ban.",
+   "Phosphate is known to be one of several things algae feed on."
+  ],
+  "why": "A matched comparison isolates the ban."
+ },
+ {
+  "t": "inference",
+  "stem": "A translator observed that her first drafts are most faithful where the original is dull, and freest where it is beautiful. She does not regard the freedom as carelessness: a beautiful line, copied word for word, often arrives in the new language as a flat one.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "For her, departing from the words can be a way of staying true to a line's effect.",
+   "Dull passages are harder to translate than beautiful ones.",
+   "Word-for-word translation is wrong in every case.",
+   "Her later drafts remove all the freedom of the first."
+  ],
+  "why": "She defends freedom because literal copying loses the beauty. She makes no claim about all cases or later drafts."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. The first printed books imitated manuscripts, down to the shapes of the letters.\nB. Only later did printers discover what their own machine did well.\nC. Buyers expected a book to look a certain way, and printers obliged.\nD. Page numbers, title pages and uniform type followed from that discovery.",
+  "options": [
+   "ACBD",
+   "ACDB",
+   "ABCD",
+   "BDAC"
+  ],
+  "why": "Imitation, its reason, the later discovery, what came of it."
+ },
+ {
+  "t": "assumption",
+  "stem": "Our website received twice as many visits this month. Clearly, our advertising campaign is working.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The rise is not mainly due to something unrelated to the campaign.",
+   "Every visitor bought something.",
+   "Last month's visits were the lowest ever recorded.",
+   "Advertising is the cheapest way to get visits."
+  ],
+  "why": "Crediting the campaign requires that no other cause explains the rise."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “His objections were so ___ that removing any one of them would have left the proposal just as doubtful.”",
+  "options": [
+   "manifold",
+   "trivial",
+   "tentative",
+   "identical"
+  ],
+  "why": "Many separate objections means dropping one changes little."
+ },
+ {
+  "t": "para-summary",
+  "stem": "City planners long treated pavements as leftover space beside the road. But a pavement is where children first travel alone, where vendors earn and where neighbours meet. Designing it is designing much of a city's public life.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Pavements, once treated as leftovers, host much of public life and deserve to be designed as such.",
+   "Vendors, being the people who earn there, should have first claim on pavement space ahead of children and neighbours.",
+   "Roads matter less to cities than pavements.",
+   "Children cannot travel safely in cities."
+  ],
+  "why": "The point is the overlooked public role of pavements."
+ },
+ {
+  "t": "weaken",
+  "stem": "Since the school began a breakfast programme, late arrivals have fallen. The programme is drawing pupils in on time.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "A new bus route that reaches the school before the bell started in the same week.",
+   "Pupils who arrive late usually miss the breakfast.",
+   "A few pupils now arrive far too early for the gates.",
+   "Attendance, as distinct from punctuality, has not changed."
+  ],
+  "why": "A rival cause began at the same time."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Farm machinery has become much cheaper to hire in recent years.\nB. Many proverbs about patience come from farming communities.\nC. A crop cannot be hurried, and those who grow it learn to wait.\nD. Their sayings carry that lesson into matters far from the field.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Hiring costs have nothing to do with the origin of sayings."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Efficiency is admired without limit. But a system with no slack, whether a timetable or a supply chain, turns each small delay into a large one. What looks like waste is often the margin that keeps the whole thing working.\n\nWhich best states the main idea?",
+  "options": [
+   "Some apparent inefficiency is a necessary buffer against disruption.",
+   "Timetables and supply chains should be designed without any thought for efficiency, since delay is bound to occur in any case.",
+   "Delays are caused by supply chains.",
+   "All waste is useful."
+  ],
+  "why": "Slack is defended in qualified terms."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Ancient traders reached this island, argues an archaeologist, since beads found there resemble mainland ones.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Chemical analysis shows the glass was made from sand found only on the mainland.",
+   "Beads of a broadly similar shape and colour are displayed in several museums, both on the island and across the mainland.",
+   "The mainland had skilled glass workers in many periods.",
+   "The island has no record of making any other kind of ornament."
+  ],
+  "why": "Source material ties the beads to the mainland."
+ },
+ {
+  "t": "inference",
+  "stem": "A city widened one arterial road to relieve congestion. Travel times on it fell for a few months and then returned to their earlier level, although the city's population had not changed over the period and the number of registered vehicles had risen only slightly.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Something other than growth in residents or vehicle ownership likely filled the added space.",
+   "Widening roads always increases congestion.",
+   "The number of registered vehicles was recorded wrongly and had in fact risen steeply over the period.",
+   "The road was narrowed again after a few months."
+  ],
+  "why": "Population was flat and vehicles nearly so, yet traffic returned. The passage supports no universal law."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. We often praise a decision because it turned out well.\nB. A better test is to ask what could be known when the choice was made.\nC. Judging choices by results alone therefore teaches the wrong lessons.\nD. But a reckless choice can succeed by luck, and a careful one can fail.",
+  "options": [
+   "ADCB",
+   "CBAD",
+   "ACDB",
+   "ADBC"
+  ],
+  "why": "Common practice, objection, consequence, remedy."
+ },
+ {
+  "t": "assumption",
+  "stem": "To preserve a dialect, it is enough to record thousands of hours of its speakers.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Preserving a dialect does not require that people go on speaking it.",
+   "Recordings never deteriorate.",
+   "The speakers of the dialect are people who enjoy being recorded and would willingly give many hours to it.",
+   "The dialect has no written form."
+  ],
+  "why": "Calling recordings enough assumes living use is not part of preservation."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “sanction” most nearly mean here? “The board refused to sanction the extra spending.”",
+  "options": [
+   "approve",
+   "penalise",
+   "record",
+   "examine"
+  ],
+  "why": "Sanction here means give permission, not punish."
+ },
+ {
+  "t": "para-summary",
+  "stem": "We imagine that an invention's use is fixed by its inventor. In practice, users bend tools to purposes never foreseen: a device meant for office dictation becomes a way to enjoy music. The meaning of a technology is settled as much by those who adopt it as by those who build it.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "What a technology is for is shaped by its users as well as by its makers.",
+   "Inventors usually misunderstand their own devices, and so the purposes they announce for them should be given little weight.",
+   "Office tools are better used for entertainment.",
+   "Makers should prevent unforeseen uses."
+  ],
+  "why": "The conclusion gives joint authorship, not a failure of inventors."
+ },
+ {
+  "t": "weaken",
+  "stem": "A website changed its signup button from grey to green, and signups rose the next week. Green buttons attract more signups.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "That week a popular newsletter recommended the website.",
+   "Many visitors cannot recall the old button's colour.",
+   "Some who signed up that week never returned to the site.",
+   "Signups had also risen briefly once last year, for reasons no one recorded."
+  ],
+  "why": "The newsletter offers another explanation for the jump."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. An octopus has a large share of its neurons in its arms.\nB. Each arm can therefore respond to what it touches with some independence.\nC. The central brain need not direct every small movement.\nD. Octopus dishes are popular in several coastal cuisines.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Cuisine is unrelated to how control is distributed."
+ },
+ {
+  "t": "main-idea",
+  "stem": "We praise the reader who finishes every book begun. Finishing has its virtues, but hours are limited, and loyalty to a dull volume is paid for by the better one left unopened.\n\nWhich best states the main idea?",
+  "options": [
+   "Finishing every book can be a poor use of limited reading time.",
+   "Dull books should not be published.",
+   "Readers lack loyalty today.",
+   "One should never finish a long book."
+  ],
+  "why": "The cost of finishing is the foregone better book."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Flexible start times will reduce staff turnover at our firm.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Most staff who left last year named rigid hours as their main reason.",
+   "Several rival firms in the same industry have recently introduced flexible start times and have announced that they are pleased.",
+   "Current staff say that they would welcome flexible hours.",
+   "Turnover at the firm has been higher this year than last."
+  ],
+  "why": "It shows the remedy addresses the actual cause."
+ },
+ {
+  "t": "inference",
+  "stem": "An orchestra's members were asked to rate their own section's playing and that of other sections. Each section rated itself higher than others rated it, including the section that the conductor considered the strongest.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Overrating one's own section was not confined to the weaker sections.",
+   "The conductor's judgement is less accurate than the players'.",
+   "The strongest section rated itself higher than every other section rated itself.",
+   "Players deliberately marked other sections down."
+  ],
+  "why": "Even the strongest section rated itself above others' view. No comparison of self-scores or motive is given."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. A young banyan often begins life in the branches of another tree.\nB. From that perch it sends thin roots down toward the soil.\nC. In time the host may vanish, leaving a hollow column where it stood.\nD. Once these reach the ground, they thicken and close around the host.",
+  "options": [
+   "ABDC",
+   "ADBC",
+   "ABCD",
+   "BADC"
+  ],
+  "why": "The stages of growth follow strictly in time."
+ },
+ {
+  "t": "assumption",
+  "stem": "This sorting method took less time than the old one on our test list of fifty names. We should therefore use it for the national register.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Its advantage on a small list will hold on a very much larger one.",
+   "The old method made errors.",
+   "The register contains only fifty names.",
+   "No third method exists."
+  ],
+  "why": "The argument moves from fifty names to millions."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “What the critic called originality was merely ___: old devices combined with more noise.”",
+  "options": [
+   "pastiche",
+   "austerity",
+   "candour",
+   "prescience"
+  ],
+  "why": "A medley of borrowed devices is pastiche."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Praise of multitasking rests on an illusion. What feels like doing two demanding things at once is mostly rapid switching, and each switch has a small cost. Tasks that run on habit, such as walking, can share attention; two that both need thought largely cannot.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Apparent multitasking on demanding tasks is mostly costly switching, though habitual tasks can be combined.",
+   "No two activities can ever be done together.",
+   "Walking helps people to think more clearly, and so it should be combined with any demanding task that they face.",
+   "Switching between tasks is free if they are habitual or demanding."
+  ],
+  "why": "It keeps the exception for habitual tasks."
+ },
+ {
+  "t": "weaken",
+  "stem": "Plays with longer runs are better, since the audience keeps coming.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Long runs in this city depend mostly on which theatres receive tour-bus bookings.",
+   "Some plays that closed after only a short run received warmer reviews from critics than plays that ran for many months.",
+   "Audiences at long-running plays often include people seeing them again.",
+   "Tickets for long-running plays grow cheaper over time."
+  ],
+  "why": "If bookings decide run length, it says little about quality."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Public clocks once served people who owned no watches.\nB. Today nearly everyone carries the time in a pocket.\nC. Yet many towns repair their tower clocks, which now work more as landmarks than as instruments.\nD. The earliest pocket watches were often inaccurate by several minutes.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "The paragraph concerns the changing role of tower clocks."
+ },
+ {
+  "t": "main-idea",
+  "stem": "A photograph seems to show simply what was there. Someone, though, chose where to stand, when to press and what to leave outside the frame. It is a true record and also an argument.\n\nWhich best states the main idea?",
+  "options": [
+   "Photographs record reality through choices that shape what viewers conclude.",
+   "Photographs are usually altered or staged, so a viewer should not treat any of them as a record of what was there.",
+   "Photographers argue with their subjects.",
+   "Only unplanned photographs are true."
+  ],
+  "why": "Both truth and selection are asserted."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The drop in packaging waste at our store comes from charging for carry bags.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Waste fell sharply the week charging began, and stores that did not charge saw no change.",
+   "Shoppers say they are now more aware of packaging waste.",
+   "Waste at the store had been falling slowly for two years before the charge.",
+   "The money collected from bags is given to a cleaning drive."
+  ],
+  "why": "Timing and a control group support causation."
+ },
+ {
+  "t": "inference",
+  "stem": "Seeds of a certain grass germinate only after being exposed to smoke. In a reserve where all fires have been prevented for thirty years, the grass is still found, though only along a road where villagers burn dry leaves every winter.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The smoke from leaf burning may be what allows the grass to persist there.",
+   "The grass is unable to survive anywhere except beside roads, whatever the conditions of smoke or soil happen to be.",
+   "Fire prevention has removed all other grasses from the reserve.",
+   "Villagers burn leaves in order to help the grass."
+  ],
+  "why": "The grass needs smoke and survives only where smoke occurs. The other options add claims about roads, other grasses or intent."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. They told him which mistakes he was inclined to make again.\nB. He struck out a wrong figure with a single line, so that it could still be read.\nC. The crossed figures, he said, were the most useful entries in the book.\nD. My grandfather kept accounts in a notebook he never allowed anyone to correct.",
+  "options": [
+   "DBCA",
+   "DCBA",
+   "CADB",
+   "BDCA"
+  ],
+  "why": "Notebook, method of striking out, his claim about the struck figures, the reason."
+ },
+ {
+  "t": "assumption",
+  "stem": "Students who use the practice app daily score higher in mathematics. Schools that want higher scores should make daily use compulsory.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Pupils made to use the app would gain from it much as those who chose to use it did.",
+   "The app is free for all schools.",
+   "Mathematics is the subject in which pupils at every school are at present weaker than in any other.",
+   "Students who do not use the app never practise."
+  ],
+  "why": "The evidence comes from voluntary users; the policy concerns compelled ones."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “disinterested” most nearly mean here? “We asked a disinterested neighbour to settle the boundary.”",
+  "options": [
+   "having no personal stake",
+   "bored by the matter",
+   "poorly informed",
+   "unwilling to help"
+  ],
+  "why": "Disinterested means impartial."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Old recipes seldom give exact times or temperatures. This was not carelessness. Fires varied, and so did grain and milk; a cook had to watch the food rather than the clock, and the recipe trusted them to do so.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "The vagueness of old recipes reflected variable conditions and reliance on the cook's judgement.",
+   "Cooks in earlier times were careless about measurement, and their recipes passed that carelessness on to those who followed.",
+   "Modern recipes are worse because they use clocks.",
+   "Fires made exact cooking impossible to enjoy."
+  ],
+  "why": "Reason for vagueness plus the trust in judgement."
+ },
+ {
+  "t": "weaken",
+  "stem": "Households with smart thermostats use less electricity, so distributing them free will cut the city's consumption.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Owners who bought them were already trying hard to save power and cut use before installing them.",
+   "Owners tend to check the readings on the thermostat much less often once the first month after installation has passed.",
+   "The saving is smaller in summer than in winter.",
+   "A few households with the device use more electricity than before."
+  ],
+  "why": "The savings came from motivation, which free recipients may lack."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Reviews online tend to come from the delighted and the furious.\nB. Those who found a product merely adequate seldom bother to write.\nC. The spread of ratings therefore exaggerates how divided buyers are.\nD. Sellers often offer free delivery on larger orders.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Delivery offers are not about who writes reviews."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Learners often choose the practice they are already good at, because it feels rewarding. Improvement lives elsewhere, at the edge where attempts still fail. Comfort is a fair sign that little is being learnt.\n\nWhich best states the main idea?",
+  "options": [
+   "Real progress requires practising what one cannot yet do comfortably.",
+   "Learners should avoid feeling rewarded ever.",
+   "Failure is better than success.",
+   "Practice is useless once a skill is comfortable for anyone."
+  ],
+  "why": "The writer directs practice to the edge of ability."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Birds in this city sing at a higher pitch to be heard over traffic.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "The same birds lower their pitch on days when traffic is stopped.",
+   "Birds in quieter villages belong to species that sing at lower pitches.",
+   "High-pitched sounds are common among small city birds.",
+   "The city has grown steadily noisier over twenty years."
+  ],
+  "why": "Pitch tracking noise in the same birds is strong support."
+ },
+ {
+  "t": "inference",
+  "stem": "When a bookshop arranged novels by the colour of their covers for a month, browsing time rose sharply while sales stayed level. Staff reported that many visitors photographed the shelves.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Longer browsing did not, in this case, translate into more sales.",
+   "The visitors who stopped to photograph the shelves were people who had no intention of buying any book there.",
+   "Arranging by colour made books impossible to find.",
+   "Sales would have fallen without the colour display."
+  ],
+  "why": "Only the gap between browsing and sales is established. The photographers' purchases are unknown."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. Fluency, though, is precisely what makes its errors hard to spot.\nB. A clumsy sentence warns the reader to doubt it.\nC. A smooth one that reverses the meaning gives no such warning.\nD. Machine translation has become fluent with startling speed.",
+  "options": [
+   "DABC",
+   "ABDC",
+   "ADBC",
+   "DACB"
+  ],
+  "why": "Claim, the catch, then the contrast that explains the catch."
+ },
+ {
+  "t": "assumption",
+  "stem": "The café removed its music and customers began staying longer. The music must have been driving them away.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Nothing else that changed at that time accounts for the longer visits.",
+   "Customers told the staff they disliked the songs.",
+   "Longer visits bring higher profit.",
+   "All cafés with music have short visits."
+  ],
+  "why": "The causal claim needs no competing change."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “The apparent consensus was ___; in private, hardly two members agreed on what they had voted for.”",
+  "options": [
+   "illusory",
+   "hard-won",
+   "binding",
+   "unanimous"
+  ],
+  "why": "Private disagreement shows the consensus was only apparent."
+ },
+ {
+  "t": "para-summary",
+  "stem": "A collection is more than a heap of things. The collector decides what belongs, and each decision draws a boundary that says something about what the collector values. Two people gathering the same stones may therefore be building quite different collections.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "A collection is defined by the collector's choices, which express values, so similar objects can make different collections.",
+   "Collectors should gather only rare things.",
+   "Stones are a poor subject for collecting.",
+   "Two collections of the same objects are always identical."
+  ],
+  "why": "Selection and values are the core."
+ },
+ {
+  "t": "weaken",
+  "stem": "The museum's visitor numbers rose after it made entry free. People had been staying away because of the ticket price.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "A major new exhibition, which would have charged a separate high fee elsewhere, opened the same day and drew the entire increase.",
+   "Many visitors who enter free of charge now spend noticeably less time in the galleries than paying visitors used to spend there before.",
+   "Income from the museum shop has not risen.",
+   "Some regular visitors say the galleries now feel crowded."
+  ],
+  "why": "The exhibition explains the increase without price."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Bamboo is classed as a grass, not a tree.\nB. Bamboo furniture has become fashionable in many city homes.\nC. Like other grasses, it does not thicken year by year as a trunk does.\nD. A new shoot emerges already close to its final width.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Fashion does not belong in a botanical description."
+ },
+ {
+  "t": "main-idea",
+  "stem": "When two friends argue whether a tomato is a fruit, each is usually right by a different rule: one the botanist's, one the cook's. The quarrel survives only because neither says which rule is in use.\n\nWhich best states the main idea?",
+  "options": [
+   "Some disputes persist because the parties use different standards without saying so.",
+   "People trained as botanists and people trained as cooks are unlikely ever to reach agreement on any question about food.",
+   "Tomatoes cannot be classified.",
+   "Cooks' categories are more accurate than botanists'."
+  ],
+  "why": "The tomato illustrates unstated criteria."
+ },
+ {
+  "t": "strengthen",
+  "stem": "A longer lunch break improves afternoon accuracy.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Teams switched to longer breaks in different months, and each improved only after its own switch.",
+   "Accuracy rose across the firm in the month that longer breaks began.",
+   "Employees say that they feel noticeably more refreshed on the days when they have taken a longer lunch break.",
+   "Afternoon errors were especially common before the change."
+  ],
+  "why": "Staggered timing rules out a shared external cause."
+ },
+ {
+  "t": "inference",
+  "stem": "Of two equally accurate weather apps, users trusted the one that said “rain likely around 4 p.m.” more than the one that said “63% chance of rain at 4 p.m.”, until both had been wrong a few times. After that, the ratings reversed.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "How forecasts are worded can affect trust differently before and after visible errors.",
+   "The second app's forecasts grew more accurate than the first's once both had been in use for a number of weeks.",
+   "Users understand percentages better than words.",
+   "Forecasts in words are wrong more often."
+  ],
+  "why": "Accuracy was equal, yet trust depended on wording and then flipped after misses."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. One takes the number as a measure of what she is.\nB. Consider two students who each score sixty on a first test.\nC. The other reads it as a report of what she has not yet practised.\nD. Only the second has been handed something to do next.",
+  "options": [
+   "BACD",
+   "BADC",
+   "CDBA",
+   "BCAD"
+  ],
+  "why": "Setup, “one”, “the other”, then the judgement on the second."
+ },
+ {
+  "t": "assumption",
+  "stem": "A fine for returning rented cycles late will reduce late returns.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Enough late returns result from choices that a cost can influence.",
+   "The fine will be larger than the price of a cycle.",
+   "Riders never forget the time.",
+   "The company needs the money."
+  ],
+  "why": "A fine cannot deter lateness that riders have no say over."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “economy” most nearly mean here? “She admired the economy of his prose.”",
+  "options": [
+   "sparing use of words",
+   "financial subject matter",
+   "low price",
+   "lack of ideas"
+  ],
+  "why": "Economy of prose is saying much with little."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Silence in a discussion is easily read as agreement. It may instead be doubt, fatigue or the calculation that objecting is not worth the trouble. A chair who wants real consent must make disagreement cheap rather than wait for it to appear.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Since silence need not mean assent, those seeking consent should make it easy to disagree.",
+   "Silent members are usually tired and should leave.",
+   "A chair should treat every silence as an objection and reopen the matter until each person has spoken.",
+   "Discussions work best when no one disagrees."
+  ],
+  "why": "It covers the ambiguity of silence and the remedy."
+ },
+ {
+  "t": "weaken",
+  "stem": "Bees in city gardens produce more honey than bees in farmland, so city air must be better for bees.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "City gardens offer a far longer flowering season than the single-crop farmland around the city.",
+   "Some bees kept in city gardens fly out to forage on the surrounding farmland at times when the gardens become crowded.",
+   "City hives need to be inspected more often.",
+   "Honey from farmland is darker than honey from city gardens."
+  ],
+  "why": "Food supply, not air, may explain output."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. English has borrowed a large part of its vocabulary from other languages.\nB. A sentence in the passive can hide who did something.\nC. “Mistakes were made” names no one who made them.\nD. Writers who wish to avoid blame find the form convenient.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Borrowing is unrelated to the passive voice."
+ },
+ {
+  "t": "main-idea",
+  "stem": "New roads, apps and shortcuts promise to give us time. They usually do, and we promptly spend it on going farther, doing more or expecting faster replies. Whether we gain leisure depends less on the tool than on what we decide to do with what it saves.\n\nWhich best states the main idea?",
+  "options": [
+   "Time-saving tools do not by themselves create leisure; that depends on how saved time is used.",
+   "Shortcuts and new tools never actually save any time, although the people who use them are persuaded that they do.",
+   "Faster replies are harmful.",
+   "New roads should not be built."
+  ],
+  "why": "The tool saves time; our choices absorb it."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The unsigned poem is by Meher Irani, a scholar says, because it uses her favourite images.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "It also shares rare habits of spelling and rhythm found in her signed work and in no contemporary's.",
+   "The scholar has correctly identified authors of other unsigned poems.",
+   "Readers who admire Irani find the poem typical of her.",
+   "The poem was found in a collection that includes some of her letters."
+  ],
+  "why": "Distinctive features not shared by others narrow the authorship."
+ },
+ {
+  "t": "inference",
+  "stem": "A school dropped its prize for perfect attendance. Average attendance did not change, but the number of pupils with exactly zero absences fell, and so did the number with more than ten.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The spread of absences narrowed even though the average stayed put.",
+   "Offering a prize for perfect attendance had made no difference to the behaviour of any pupil in the school.",
+   "Pupils now attend school less willingly.",
+   "Fewer pupils miss any school than before."
+  ],
+  "why": "Both extremes shrank with the same average. Fewer perfect records rules out that fewer pupils miss school."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. The stepwell had been dry for as long as anyone in the lane could recall.\nB. After those were reopened, water stood in it at the end of the next monsoon.\nC. Residents began by clearing the rubbish that filled its lowest tiers.\nD. Beneath it they found the old channels that once carried rain into the well.",
+  "options": [
+   "ACDB",
+   "ADCB",
+   "ACBD",
+   "CDAB"
+  ],
+  "why": "Dry well, clearing, discovery under the rubbish, outcome."
+ },
+ {
+  "t": "assumption",
+  "stem": "The portrait must be a copy, since the painter was known to use only handmade pigments and this canvas contains a factory pigment.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The factory pigment was not added later, for instance during a repair.",
+   "All copies use factory pigments.",
+   "The painter never painted portraits of strangers.",
+   "Handmade pigments last longer."
+  ],
+  "why": "A later retouching would explain the pigment in a genuine work."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “Far from ___ her doubts, the long explanation multiplied them.”",
+  "options": [
+   "allaying",
+   "voicing",
+   "feeding",
+   "sharing"
+  ],
+  "why": "“Far from” requires the opposite of multiplying."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Restoring an old building raises an awkward question: to which moment should it be returned? A fort altered over four centuries has no single true state. Stripping it to its first form would erase real history in the name of history.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Restoring a much-altered building to one original state may destroy genuine history, as no single moment is its true one.",
+   "Buildings that have been altered over several centuries should be left unrepaired, so that no period is favoured over another.",
+   "The first form of a building is the only authentic one.",
+   "Restoration is impossible after four centuries."
+  ],
+  "why": "The doubt is about privileging one moment, not about repair."
+ },
+ {
+  "t": "weaken",
+  "stem": "Our typing course works: trainees typed much faster at the end than at the start.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "A similar group who merely did their usual office typing for the same period improved just as much.",
+   "Trainees made somewhat more typing errors during the first week of the course than they did in any of the weeks that followed.",
+   "Some trainees improved far more than others did.",
+   "Trainees say the course was harder than they had expected."
+  ],
+  "why": "Improvement would have happened without the course."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Many moons of other planets are covered in ice.\nB. Tides are raised mainly by the pull of the moon.\nC. The sun also plays a part, though a smaller one.\nD. When the two pull along one line, the range between high and low water grows.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Icy moons do not bear on Earth's tides."
+ },
+ {
+  "t": "main-idea",
+  "stem": "A museum label that says “maker unknown” often means only that no one recorded the name. The potter was known well enough to neighbours who bought the pots. Anonymity is frequently something done to makers, not a property they had.\n\nWhich best states the main idea?",
+  "options": [
+   "The anonymity of many craft makers reflects gaps in recording rather than their obscurity in life.",
+   "Museums deliberately hide potters' names.",
+   "Potters preferred not to be known.",
+   "Labels in museums are mostly wrong."
+  ],
+  "why": "The makers were known; records failed."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Our drip system, not the weather, explains this season's higher yield.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Plots without the system on the same farm, sharing soil and weather, yielded no more than last year.",
+   "The total rainfall during this season was close to the average recorded on the farm over the previous several years of cultivation.",
+   "The yield on this farm is now higher than a neighbour's on different soil.",
+   "The system delivers water closer to the roots than channels do."
+  ],
+  "why": "Comparable plots control for weather."
+ },
+ {
+  "t": "inference",
+  "stem": "A tailor who measures customers twice makes fewer errors than one who measures once. Yet in a test where the second measurement was taken while the first was still written in view, the gain almost vanished.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The benefit of a second measurement depends partly on its being independent of the first.",
+   "A tailor who takes a second measurement is spending time that brings no benefit to either the tailor or the customer.",
+   "Tailors copy the first figure out of laziness.",
+   "Writing measurements down causes errors."
+  ],
+  "why": "Seeing the first figure removes the gain, so independence matters. Motive is not given."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. Hence we can find one proverb urging haste and another counselling delay.\nB. That brevity comes at a price, for it strips away the occasion that made it true.\nC. A proverb survives by being short enough to carry.\nD. Neither is wrong; what is missing is the instruction on when to use which.",
+  "options": [
+   "CBAD",
+   "ADCB",
+   "BCAD",
+   "CABD"
+  ],
+  "why": "Brevity, its cost, the example of clashing proverbs, the resolution."
+ },
+ {
+  "t": "assumption",
+  "stem": "Seat cushions will not be needed in the new hall, as no one complained about hard chairs at last year's event.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "People who found the chairs uncomfortable would have said so.",
+   "Cushions are expensive to clean.",
+   "Last year's event was shorter than usual.",
+   "The new hall is larger."
+  ],
+  "why": "Silence counts as comfort only if the uncomfortable would have spoken."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “partial” most nearly mean here? “Judges should not be partial to their own students.”",
+  "options": [
+   "biased in favour",
+   "incomplete",
+   "related",
+   "strict"
+  ],
+  "why": "“Partial to” here means favouring."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Numbers lend an air of certainty. A rating of 8.7 looks more exact than the word “good”, though it may come from a handful of hasty votes. The decimal reports the arithmetic faithfully and the quality hardly at all.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "A precise-looking figure can convey false certainty when the judgements behind it are weak.",
+   "Ratings should be reported in words alone, because any figure that carries a decimal point is bound to mislead its readers.",
+   "Words are always more accurate than numbers.",
+   "Arithmetic in ratings is usually wrong."
+  ],
+  "why": "The problem is precision outrunning the basis."
+ },
+ {
+  "t": "weaken",
+  "stem": "A grocery placed fruit at the entrance and fruit sales rose, showing that placement, not price, drives purchases.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "The fruit's price was cut by a third when it was moved.",
+   "Shoppers who buy fruit at the entrance also buy more vegetables.",
+   "Some regular shoppers disliked the new arrangement.",
+   "Fruit sales also tend to rise a little before weekends."
+  ],
+  "why": "Price changed along with placement."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Negotiations are frequently held in hotel conference rooms.\nB. Negotiators often treat a deal as a fixed pie to be divided.\nC. But the parties may value the items on the table differently.\nD. Trading what one prizes less for what one prizes more can leave both better off.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Venue adds nothing to the argument."
+ },
+ {
+  "t": "main-idea",
+  "stem": "It is said that a good explanation should make a thing seem simple. Some things are not simple, and an account that makes them feel so has left something out. The better aim is to make the difficulty visible and manageable.\n\nWhich best states the main idea?",
+  "options": [
+   "Explanations should clarify complexity rather than disguise it as simplicity.",
+   "Good explanations are impossible.",
+   "Simple things need long explanations.",
+   "Readers enjoy difficulty."
+  ],
+  "why": "The stated aim is the main idea."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Showing calorie counts on the menu leads diners to order lighter meals.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Branches that added counts saw lighter orders, while matched branches without them did not.",
+   "Most diners who were asked say that they would like to see calorie counts printed beside every dish on the menu.",
+   "Lighter dishes have become more popular at the chain over five years.",
+   "Branches with counts on the menu also report satisfied customers."
+  ],
+  "why": "A matched comparison of actual orders beats stated opinions."
+ },
+ {
+  "t": "inference",
+  "stem": "Historians of one trading town have many records of disputes over cloth and almost none of disputes over salt. Salt was nevertheless the town's largest item of trade.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The number of surviving dispute records need not reflect the volume of trade in a good.",
+   "People who traded in salt were on such good terms that disputes among them never arose in the town at all.",
+   "Cloth was traded more than historians think.",
+   "Records about salt were deliberately destroyed."
+  ],
+  "why": "Salt was the largest trade but left few records. Why is not known."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. By arranging these snapshots in order, they reconstruct a life none of them has watched.\nB. Astronomers cannot rerun the birth of a star.\nC. What they can do is look at thousands of stars of different ages.\nD. The method resembles guessing how a person ages from a single crowded street.",
+  "options": [
+   "BCAD",
+   "BACD",
+   "BCDA",
+   "CABD"
+  ],
+  "why": "Limit, alternative, reconstruction, analogy for the method."
+ },
+ {
+  "t": "assumption",
+  "stem": "Since most of our best salespeople are talkative, we should hire only talkative applicants.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Talkativeness is more common among good salespeople than among applicants in general.",
+   "Quiet applicants do not apply.",
+   "People who are talkative are on the whole more honest than others, and buyers are quick to sense this.",
+   "Every talkative person can sell."
+  ],
+  "why": "If most people in the pool are talkative anyway, the fact about the best tells us nothing."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “The theory is ___ rather than proven: it fits the facts, but so do three others.”",
+  "options": [
+   "plausible",
+   "refuted",
+   "axiomatic",
+   "incoherent"
+  ],
+  "why": "Fitting the facts without excluding rivals makes it plausible only."
+ },
+ {
+  "t": "para-summary",
+  "stem": "The generalist is often told to pick one field. Yet many problems sit where fields meet, and someone who knows a little of each may see a link that experts on either side miss. The risk is that a little of each becomes too little to test the link.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Generalists can spot links across fields, though shallow knowledge may leave them unable to test those links.",
+   "Problems that lie where two fields meet are beyond experts from either side and can be solved only by a generalist.",
+   "Everyone should study many fields and master none.",
+   "Generalists are always wrong about links."
+  ],
+  "why": "Both strength and risk are stated."
+ },
+ {
+  "t": "weaken",
+  "stem": "Students who sit in the front rows get higher marks. Moving weak students forward will raise their marks.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Seats are free to choose, and keen students consistently choose the front.",
+   "Some of the pupils who regularly sit in the front rows receive marks that are no better than the class average.",
+   "Students in the front rows also ask more questions.",
+   "Teachers find it hard to see the side seats."
+  ],
+  "why": "Keenness explains both seat and marks."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Crows have been seen dropping hard nuts onto roads.\nB. Passing vehicles crack the shells for them.\nC. Road surfaces in hot regions soften during summer afternoons.\nD. Some birds wait at crossings and collect the pieces when traffic stops.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Softening tar is not part of the crows' behaviour."
+ },
+ {
+  "t": "main-idea",
+  "stem": "We like to think our tastes are our own. Yet the songs we love are often those we heard repeatedly, chosen first by a station, a shop or a friend. This does not make the liking false, only less solitary than we suppose.\n\nWhich best states the main idea?",
+  "options": [
+   "Personal tastes are genuine yet shaped by what others expose us to.",
+   "Our tastes are entirely manufactured and therefore false.",
+   "Radio stations should stop repeating songs.",
+   "Friends have no influence on taste."
+  ],
+  "why": "Both genuineness and influence are kept."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Reading aloud to a dog helps shy children grow confident readers.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Shy children randomly assigned to read to dogs gained more than those assigned to read alone for equal time.",
+   "Children who take part in the reading sessions say that they look forward to seeing the dogs each week.",
+   "The children's reading improved over the term in which they read to dogs.",
+   "Shy children often speak more freely around animals than adults."
+  ],
+  "why": "Random assignment with equal time isolates the dog."
+ },
+ {
+  "t": "inference",
+  "stem": "Bees in the study visited blue feeders more than yellow ones on the first day. By the fifth day, after yellow feeders had consistently held more nectar, they visited yellow more, and did so even when the feeders were moved.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The bees' choice came to be guided by colour and reward, not merely by position.",
+   "Bees arrive with an inborn preference for yellow, which simply takes a few days of feeding to show itself.",
+   "The bees could not see blue by the fifth day.",
+   "Position never influences where bees feed."
+  ],
+  "why": "Preference shifted with reward and followed colour after the move. “Never” is too strong."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. For a few weeks it did exactly that.\nB. Then managers, finding reports cheap to produce, began asking for more of them.\nC. The company promised that the new software would free staff from paperwork.\nD. By the end of the year, the hours saved had been spent on the reports.",
+  "options": [
+   "CABD",
+   "BDCA",
+   "ACBD",
+   "CBAD"
+  ],
+  "why": "Promise, early success, the reaction, the final effect."
+ },
+ {
+  "t": "assumption",
+  "stem": "Planting these shrubs on the slope will stop the soil from washing away, because their roots are dense.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The shrubs will survive on the slope long enough for those roots to form.",
+   "No other plant has dense roots.",
+   "The slope receives so little rain that the soil is unlikely to be washed away by water at any season.",
+   "The shrubs flower every year."
+  ],
+  "why": "Dense roots help only if the plant establishes there."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “temper” most nearly mean here? “Experience had tempered her ambition without weakening it.”",
+  "options": [
+   "moderated and made steadier",
+   "angered",
+   "abandoned",
+   "doubled"
+  ],
+  "why": "To temper is to moderate, often strengthening."
+ },
+ {
+  "t": "para-summary",
+  "stem": "When a language borrows a word, it rarely takes the whole of it. Sound is reshaped to suit local tongues and meaning narrows or drifts. The borrowed word soon belongs to its new home, and its speakers owe the original usage no loyalty.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Borrowed words are reshaped in sound and sense and become the property of the borrowing language.",
+   "A language that lends out a word is harmed by the loss, since the word's original meaning gradually weakens there.",
+   "Speakers should pronounce borrowed words as the original does.",
+   "Only meaning changes when words are borrowed."
+  ],
+  "why": "It includes adaptation and new ownership."
+ },
+ {
+  "t": "weaken",
+  "stem": "An app's users who enabled reminders practised far more days, so reminders create consistency.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Only users who had already resolved to practise daily tended to switch reminders on.",
+   "Some users who enabled reminders occasionally ignore them.",
+   "Users with reminders practise for slightly less time in each sitting.",
+   "A few users without reminders also practise every day."
+  ],
+  "why": "Prior resolve explains the practice."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Concert tickets are often sold months in advance.\nB. Encoding a song as a file throws some information away.\nC. The method chooses sounds that human ears are unlikely to miss.\nD. A much smaller file can thus sound nearly the same.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Ticketing is unrelated to compression."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Rules written after a single spectacular failure tend to guard against that failure exactly. The next trouble arrives by a different door, while everyone is busy checking the old one.\n\nWhich best states the main idea?",
+  "options": [
+   "Rules shaped narrowly by one incident may distract from other risks.",
+   "Rules written after a failure are of no use, because the trouble that follows is always of an entirely different kind.",
+   "Doors should be checked more often.",
+   "Failures are usually spectacular."
+  ],
+  "why": "The door is a metaphor for other risks."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The flickering in the hall comes from the old wiring rather than the bulbs.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "New bulbs fitted there flickered, while the removed bulbs work steadily in another room.",
+   "The wiring in the hall was installed many years before that in any other room of the building and has not been inspected.",
+   "The flickering is worse in the evenings, when more appliances run.",
+   "An electrician says old wiring can sometimes cause flickering."
+  ],
+  "why": "Swapping both ways implicates the wiring."
+ },
+ {
+  "t": "inference",
+  "stem": "A firm found that teams which held meetings standing up finished them faster. It then removed chairs from all meeting rooms. Meeting length fell for decision meetings but rose for planning meetings, which now broke up and reconvened several times.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "A measure that shortens one kind of meeting may not shorten another.",
+   "Planning meetings are less important than decision meetings.",
+   "Standing causes people to think poorly.",
+   "The earlier finding was fabricated."
+  ],
+  "why": "The effect differed by meeting type. Importance and quality of thought are not discussed."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. In fact it shows that the child has discovered a rule and is applying it boldly.\nB. To a worried listener this looks like going backwards.\nC. Children learning to speak often say “goed” after months of saying “went”.\nD. The exception will return once the child learns where the rule stops.",
+  "options": [
+   "CBAD",
+   "BACD",
+   "BCAD",
+   "CBDA"
+  ],
+  "why": "Observation, appearance, reality, what happens next."
+ },
+ {
+  "t": "assumption",
+  "stem": "The historian's diary is a reliable guide to the festival, for she attended it herself.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Being present put her in a position to observe and she reported what she observed faithfully.",
+   "No other person who was present at the festival left behind any written account that could be compared with hers.",
+   "The festival has not changed since.",
+   "Historians make no errors."
+  ],
+  "why": "Attendance alone does not give reliability without faithful observation."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “He is ___ in small matters and reckless in large ones, counting coins and ignoring contracts.”",
+  "options": [
+   "punctilious",
+   "cavalier",
+   "magnanimous",
+   "impulsive"
+  ],
+  "why": "Counting coins shows fussy exactness."
+ },
+ {
+  "t": "para-summary",
+  "stem": "A checklist seems to insult a skilled worker. But skill is no guard against the lapse of forgetting a simple step on a busy day. The list does not replace judgement; it clears the simple things out of the way so that judgement can work.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Checklists protect even skilled people from simple lapses and leave their judgement free for harder matters.",
+   "Checklists are useful mainly to workers who have not yet acquired the skill to remember every step for themselves.",
+   "Judgement is unnecessary when a list is followed.",
+   "Busy days make skill useless."
+  ],
+  "why": "It answers the objection without overstating."
+ },
+ {
+  "t": "weaken",
+  "stem": "The new irrigation schedule saved water: the farm used less this year than last.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "This year's rainfall during the growing season was twice last year's.",
+   "The new schedule takes the workers longer to carry out.",
+   "The farm's yield was a little lower this year.",
+   "Neighbouring farms say they would not adopt the schedule."
+  ],
+  "why": "Rain can account for the lower use."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Urban trees are usually planted as saplings.\nB. For the first few summers they need regular watering.\nC. Some trees are mentioned in classical poetry.\nD. Campaigns that count plantings but not survivors can therefore overstate their success.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Poetry does not bear on survival of saplings."
+ },
+ {
+  "t": "main-idea",
+  "stem": "A child who asks why the sky is blue does not want a finished lecture. They want to be taken seriously enough that the adult will say, “What do you think?” or even “I don't know, let us find out.”\n\nWhich best states the main idea?",
+  "options": [
+   "Responding to curiosity by engaging the child matters more than delivering a complete answer.",
+   "Adults should make a habit of claiming not to know, even when they do, so that children are forced to work alone.",
+   "Children dislike lectures about the sky.",
+   "Only experts should answer children."
+  ],
+  "why": "Being taken seriously is the point."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Insects are the main pollinators of this crop.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Flowers covered with fine netting that admits wind but not insects set very little fruit.",
+   "Insects are seen visiting the crop's flowers far more often during the day than birds or other animals are.",
+   "Fields with more flowers attract more insects.",
+   "Wind in this region is light during the flowering season."
+  ],
+  "why": "Excluding insects alone removes the fruit."
+ },
+ {
+  "t": "inference",
+  "stem": "Among amateur gardeners surveyed, those who owned the most gardening books did not have the healthiest plants. Those who kept a notebook of what they had done and what followed did, whatever the number of books they owned.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "A record of one's own results was linked with healthier plants more than book ownership was.",
+   "Gardening books contain wrong advice.",
+   "Buying fewer books makes plants healthier.",
+   "Notebook keepers never read gardening books."
+  ],
+  "why": "The survey shows a link with notes, not that books mislead or that note keepers do not read."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. What it cannot easily do is notice that a page discusses patience without ever naming it.\nB. A computer can produce such a list in seconds.\nC. A good index is not a list of the words in a book.\nD. That act of noticing is what readers pay an indexer for.",
+  "options": [
+   "CBAD",
+   "BCAD",
+   "CABD",
+   "CBDA"
+  ],
+  "why": "Claim, what a machine does, what it misses, why that matters."
+ },
+ {
+  "t": "assumption",
+  "stem": "Our tutors are excellent: nine in ten of our students pass.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The pass rate would not be nearly as high for these students without the tutoring.",
+   "The exam is the hardest in the country.",
+   "The remaining students did not attend.",
+   "Tutors are paid according to results."
+  ],
+  "why": "If strong students would pass anyway, the rate says little about tutors."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “precipitate” most nearly mean here? “His precipitate resignation surprised even his critics.”",
+  "options": [
+   "hasty",
+   "inevitable",
+   "gradual",
+   "rainy"
+  ],
+  "why": "Precipitate means done too suddenly."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Gardeners speak of “controlling” nature, but a garden left for one season shows how partial the control is. It is better understood as a long negotiation in which the gardener proposes and soil, weather and insects reply.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Gardening is less a matter of control than a continuing give-and-take with natural conditions.",
+   "A garden yields its best results when the gardener leaves it entirely to itself for at least one full season.",
+   "Insects decide what a gardener may plant.",
+   "Weather makes gardening pointless."
+  ],
+  "why": "The negotiation image is the point."
+ },
+ {
+  "t": "weaken",
+  "stem": "Fewer books were reported damaged after the library began stamping a warning inside each cover, so the warning makes readers careful.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Staff stopped checking returned books for damage at about the same time.",
+   "A few readers say the stamp spoils the look of the page.",
+   "The most popular books are still damaged more than others.",
+   "Damage had been rising slowly for some years before the stamp."
+  ],
+  "why": "Fewer reports may reflect less checking."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A hypothesis is more than a guess.\nB. Laboratories usually have strict rules about footwear.\nC. It commits its author to what should be seen if it is right.\nD. Observation can then count for or against it.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Footwear rules do not concern hypotheses."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Saving a recipe, a language or a craft in an archive keeps a description of it. The thing itself lives in hands and mouths that can vary it. An archive can help a revival, but it cannot stand in for one.\n\nWhich best states the main idea?",
+  "options": [
+   "Documentation can aid but cannot replace the living practice of a tradition.",
+   "Archives do harm to living traditions, because people stop practising whatever they know has been safely recorded.",
+   "Crafts cannot be described.",
+   "Revivals do not need archives."
+  ],
+  "why": "Help versus substitute."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The drop in errors came from the new form's layout, not from staff experience.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Newly hired clerks using the new form made fewer errors than newly hired clerks had made with the old one.",
+   "The clerks who use the new form say that its layout is easier on the eye and less tiring than that of the old one.",
+   "Errors fell most among the clerks who had served longest.",
+   "Training on the new form took less time than expected."
+  ],
+  "why": "Comparing novices holds experience constant."
+ },
+ {
+  "t": "inference",
+  "stem": "A museum's audio guide is downloaded by most visitors, but the median listener stops after the fourth of forty entries. The fourth entry is in the last room of the entrance wing, just before a long corridor with no exhibits.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The break in the exhibits is a plausible point at which listeners drop the guide.",
+   "The later entries are poorly recorded.",
+   "Visitors leave the museum after the fourth entry.",
+   "Most visitors dislike audio guides."
+  ],
+  "why": "Dropping off coincides with the corridor. Nothing shows visitors leave or that later audio is bad."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. Whole walls of it now face the afternoon sun.\nB. Keeping the rooms behind those walls cool has become a costly problem of its own.\nC. Glass was for centuries too precious for ordinary windows.\nD. When it did become cheap, builders used it in quantities earlier ages could not have imagined.",
+  "options": [
+   "CDAB",
+   "DACB",
+   "CDBA",
+   "CADB"
+  ],
+  "why": "Scarcity, abundance, the present form, its consequence."
+ },
+ {
+  "t": "assumption",
+  "stem": "If we label bins by picture rather than by word, visitors from anywhere will sort their waste correctly.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Failure to sort correctly is largely a matter of not understanding the labels.",
+   "Visitors cannot read any language.",
+   "Pictures are cheaper to print.",
+   "Bins are emptied daily."
+  ],
+  "why": "Clearer labels help only if confusion, not indifference, is the problem."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “The new evidence does not refute the old account; it merely ___ it, adding detail where there was outline.”",
+  "options": [
+   "fleshes out",
+   "overturns",
+   "obscures",
+   "parodies"
+  ],
+  "why": "Adding detail to outline is fleshing out."
+ },
+ {
+  "t": "para-summary",
+  "stem": "A guidebook tells visitors what to look at, and they are grateful. It also tells them, by silence, what to walk past. A traveller who consults it at every corner may see a great deal and discover nothing.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "A guidebook helps visitors but, relied on too closely, can narrow what they notice for themselves.",
+   "Guidebooks deliberately hide the best sights from visitors.",
+   "A traveller will see more of a place by never reading anything about it, either before or during a visit.",
+   "Visitors should be grateful for guidebooks at every corner."
+  ],
+  "why": "It grants the help and warns against over-reliance."
+ },
+ {
+  "t": "weaken",
+  "stem": "The consultant's clients grow faster than average firms. Her advice causes growth.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "She takes on only firms that have already shown rapid growth for three years.",
+   "Some of her client firms choose not to follow every part of the advice that she gives them during the engagement.",
+   "A few client firms grew more slowly in their second year with her.",
+   "Other consultants also claim that their clients grow quickly."
+  ],
+  "why": "Selection explains the difference."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Handlooms allow a weaver to change a pattern midway.\nB. Cotton is sown after the first good rains in many places.\nC. Power looms are faster but are set up for long identical runs.\nD. Small, varied orders therefore often suit the handloom better.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Sowing time is not about the choice of loom."
+ },
+ {
+  "t": "main-idea",
+  "stem": "A team that never disagrees may be harmonious, or may simply have learnt that disagreeing is unwise. From outside the two look alike. One finds out only by watching what happens to the first person who objects.\n\nWhich best states the main idea?",
+  "options": [
+   "Apparent harmony is ambiguous and can be tested by how dissent is treated.",
+   "Teams in which nobody disagrees are teams whose members are afraid to speak, however friendly they may appear.",
+   "Objectors should be watched closely for faults.",
+   "Disagreement improves all teams."
+  ],
+  "why": "Two readings and a test."
+ },
+ {
+  "t": "strengthen",
+  "stem": "A regular bedtime, not merely longer sleep, sharpens memory.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Among people sleeping the same number of hours, those with regular bedtimes recalled more.",
+   "People with regular bedtimes sleep longer on average and recall more.",
+   "Many people say they think more clearly after a fixed bedtime.",
+   "Memory scores are higher in the morning than at night."
+  ],
+  "why": "Equal hours isolates regularity."
+ },
+ {
+  "t": "inference",
+  "stem": "In a proofreading trial, readers caught more errors in text set in an unfamiliar typeface than in a familiar one, but took longer. When both groups were given the same fixed time, the two groups caught about the same number.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The unfamiliar typeface's advantage appeared to depend on the extra time readers spent.",
+   "Familiar typefaces contain more errors.",
+   "Unfamiliar typefaces make reading faster.",
+   "Time has no bearing on how many errors are caught."
+  ],
+  "why": "Equalising time removed the difference."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. The framing assumes that their effects can be added up like two columns of figures.\nB. Asking which matters more is then like asking whether length or breadth matters more to an area.\nC. But what practice achieves may depend on the person doing it.\nD. The debate about whether talent or practice matters more is usually framed as a contest.",
+  "options": [
+   "DACB",
+   "ADCB",
+   "CBDA",
+   "ACDB"
+  ],
+  "why": "Framing, its assumption, the objection, the analogy that follows."
+ },
+ {
+  "t": "assumption",
+  "stem": "The bridge has stood for sixty years, so it can safely carry today's traffic.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The loads and condition of the bridge have not changed in ways that matter.",
+   "The builders of sixty years ago worked to higher standards of skill and care than builders usually do today.",
+   "No bridge older than sixty has ever failed.",
+   "Traffic will not use other routes."
+  ],
+  "why": "Past safety carries over only if conditions are comparable."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “cursory” most nearly mean here? “Even a cursory glance shows the totals do not match.”",
+  "options": [
+   "quick and not thorough",
+   "angry",
+   "expert",
+   "careful"
+  ],
+  "why": "A cursory look is hasty."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Children shown how to open a puzzle box copy every step demonstrated, including useless ones. This can look foolish. In a world full of tools whose workings are hidden, however, copying first and asking later is often a sensible way to learn.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Copying even seemingly useless steps can be a reasonable learning strategy when how things work is not visible.",
+   "Young children are not yet able to tell which of the demonstrated steps are useful and which are useless.",
+   "Demonstrations should never include useless steps.",
+   "Puzzle boxes make children foolish."
+  ],
+  "why": "The writer reframes over-imitation as sensible."
+ },
+ {
+  "t": "weaken",
+  "stem": "Towns with more bookshops have higher literacy, so opening bookshops will raise literacy.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Bookshops open chiefly where there are already many readers to sustain them.",
+   "Several towns that have very few bookshops nevertheless have public libraries which are busy throughout the year.",
+   "Literacy rose in many towns last decade, though at different rates.",
+   "Many bookshop customers buy gifts rather than books for themselves."
+  ],
+  "why": "Causation may run from literacy to shops."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. People tend to overestimate how much others notice about them.\nB. Modern washing powders work well in cold water.\nC. A stain on one's shirt feels as if it were under a lamp.\nD. In fact most onlookers are busy worrying about their own appearance.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Detergents do not continue the point about self-consciousness."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Good design often goes unpraised because it gives no trouble. We remember the door we pushed when we should have pulled, not the thousand that opened without a thought.\n\nWhich best states the main idea?",
+  "options": [
+   "Successful design tends to be invisible because it causes no friction.",
+   "Doors are usually badly designed.",
+   "People have poor memories for doors.",
+   "Designers seek praise too little."
+  ],
+  "why": "Smooth things go unnoticed."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The painting was made after 1900.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "A pigment first manufactured after 1900 is found in the lowest paint layer.",
+   "The painting shows a style of dress that was worn both before and after 1900.",
+   "The painter is known to have been active after 1900 as well as before.",
+   "A label on the back of the frame is dated 1912."
+  ],
+  "why": "A late pigment in the bottom layer fixes the earliest date."
+ },
+ {
+  "t": "inference",
+  "stem": "A farmer's market allowed stalls to accept digital payments. Average spending per buyer rose, but the number of buyers who bought from only one stall also rose, and total takings for the market were unchanged.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The higher spending per buyer was offset elsewhere, for instance by fewer buyers.",
+   "Accepting digital payments raised the total takings of the market, mainly by encouraging each buyer to spend more.",
+   "Every stall earned less than before.",
+   "Buyers who pay digitally never visit a second stall."
+  ],
+  "why": "Same total with more spending per buyer means the number of buyers fell."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. Railways changed that, for a timetable cannot serve a hundred different noons.\nB. It was they, more than any astronomer, that pushed towns to share a clock.\nC. This caused little trouble while travel was slow.\nD. Before standard time, each town set its clocks by its own noon.",
+  "options": [
+   "DCAB",
+   "ABDC",
+   "DACB",
+   "CADB"
+  ],
+  "why": "Local time, why it worked, what changed, who drove the change."
+ },
+ {
+  "t": "assumption",
+  "stem": "Reading fiction makes people better at understanding others, because fiction readers do better on tests of reading emotions in faces.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Skill on the face test reflects understanding of others in ordinary life.",
+   "Non-fiction readers never meet new people.",
+   "Fiction is more popular than non-fiction.",
+   "The test takes less than an hour."
+  ],
+  "why": "The conclusion concerns understanding people, while the evidence is a face test."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “So ___ was the change that those who lived through it hardly noticed until old photographs reminded them.”",
+  "options": [
+   "incremental",
+   "cataclysmic",
+   "conspicuous",
+   "abrupt"
+  ],
+  "why": "Unnoticed change is gradual."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Deadlines are blamed for hurried work. Yet without them many projects would never be finished at all; they would simply drift.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Deadlines usefully prevent drift; the harm comes mainly from fixing them before the task is understood.",
+   "Deadlines should be abolished to end hurried work.",
+   "Projects are finished faster when the people working on them do not yet understand what the task involves.",
+   "Hurried work is better than unfinished work."
+  ],
+  "why": "It locates the fault in premature dates."
+ },
+ {
+  "t": "weaken",
+  "stem": "The herbal spray must keep mosquitoes off the terrace: none were seen the evening it was used.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "No mosquitoes were seen that evening on nearby terraces without the spray, owing to a strong wind.",
+   "People sitting on the terrace say that the smell of the spray is strong enough to be noticed for the whole evening.",
+   "The spray has to be applied again the next day.",
+   "A few mosquitoes were seen indoors that evening."
+  ],
+  "why": "Wind explains the absence."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Glaciers move under their own weight.\nB. Ice near the middle usually travels faster than ice at the sides.\nC. Friction against the valley walls holds the edges back.\nD. Many mountain villages earn money from summer visitors.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Tourism is outside the explanation of flow."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Saying that a habit is natural is often offered as if it settled whether the habit is good. Weeds are natural, and so is forgetting an umbrella. Where something comes from leaves open what we ought to make of it.\n\nWhich best states the main idea?",
+  "options": [
+   "That something is natural does not show that it is desirable.",
+   "Natural habits are usually bad.",
+   "Weeds should be removed.",
+   "Habits cannot be judged."
+  ],
+  "why": "The examples break the inference from natural to good."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Street vendors nearby raise, rather than lower, the takings of fixed shops.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "When vendors were moved from one lane for repairs, shop sales there fell while other lanes held steady.",
+   "Lanes with more vendors also have more shops.",
+   "Shopkeepers say that vendors bring people to the lane.",
+   "Shop takings in the area rose in the year more vendors arrived everywhere."
+  ],
+  "why": "Removing vendors and seeing a fall supports the claim."
+ },
+ {
+  "t": "inference",
+  "stem": "A choir director notes that singers who practise with a recording learn a piece quickly, but falter when the recording is withdrawn; those who learn from the score are slower at first and steadier later.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Speed of initial learning is not a sure guide to how well a piece is held without support.",
+   "Rehearsal recordings should be withdrawn altogether, since singers who hear them cannot afterwards learn from a score.",
+   "Score readers are more gifted singers.",
+   "Singers using recordings never learn to read music."
+  ],
+  "why": "Quick learners faltered later. The other options go beyond the observation."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. An apology can be phrased so that nothing is admitted.\nB. The word “if” leaves open whether there was any offence at all.\nC. “I am sorry if anyone was offended” is the classic case.\nD. It also shifts attention from what was done to how it was received.",
+  "options": [
+   "ACBD",
+   "ACDB",
+   "BDAC",
+   "CBAD"
+  ],
+  "why": "General claim, example, first effect of the example, second effect."
+ },
+ {
+  "t": "assumption",
+  "stem": "A four-day week will not reduce output, since our pilot team produced as much in four days as before in five.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The pilot team's performance is representative of how other teams would respond over time.",
+   "Employees dislike Fridays.",
+   "The pilot team worked on Sundays.",
+   "Output is impossible to measure in other teams."
+  ],
+  "why": "Generalising from a pilot needs representativeness and durability."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “exhaustive” most nearly mean here? “The list of examples is illustrative, not exhaustive.”",
+  "options": [
+   "covering every case",
+   "tiring to read",
+   "accurate",
+   "recent"
+  ],
+  "why": "Exhaustive means leaving nothing out."
+ },
+ {
+  "t": "para-summary",
+  "stem": "An encyclopaedia once aimed to hold all knowledge between covers. The aim failed, not because editors were idle, but because knowledge grows while the pages are being printed. Its successors do better by being never quite finished.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Because knowledge keeps growing, reference works serve better when open to continual revision than when meant to be complete.",
+   "Printed encyclopaedias fell short of their aim chiefly because their editors worked too slowly and with too little care.",
+   "A reference work that is never finished cannot be trusted, because any of its entries may soon be altered.",
+   "All knowledge can now be held in one place."
+  ],
+  "why": "Reason for failure and why successors do better."
+ },
+ {
+  "t": "weaken",
+  "stem": "A factory added background music and errors fell, so music improves accuracy.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "At the same time the factory halved the speed of its assembly line.",
+   "Several workers say that they stop noticing the background music once the first hour of their shift has passed.",
+   "Output per hour did not rise after the music was added.",
+   "A few workers made more errors than before."
+  ],
+  "why": "The slower line is a rival cause."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A library catalogue decides where a book will be found.\nB. By grouping some subjects together, it also suggests which belong together.\nC. Readers browsing a shelf inherit those judgements without noticing.\nD. Old books should be kept away from damp.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Preservation is not about classification."
+ },
+ {
+  "t": "main-idea",
+  "stem": "An amateur has no reputation to lose by asking a plain question. That is why outsiders sometimes puncture assumptions that insiders have stopped seeing. It is also why most of their questions were answered long ago.\n\nWhich best states the main idea?",
+  "options": [
+   "Outsiders' freedom to ask basic questions can be fruitful, though it often revisits settled ground.",
+   "Amateurs know more than insiders.",
+   "People who work inside a field should decline to answer plain questions that were settled long ago.",
+   "Reputation prevents all discovery."
+  ],
+  "why": "Both halves of the balance."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Our revision schedule with spaced sessions beats cramming.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "With total study time held equal, those who spaced sessions scored higher a month later.",
+   "Students who space their revision sessions report that they feel calmer and better prepared than those who cram.",
+   "The students who chose spacing had scored higher before the trial began.",
+   "Crammers forget some of what they learn within a week."
+  ],
+  "why": "Equal time isolates spacing."
+ },
+ {
+  "t": "inference",
+  "stem": "Two neighbouring villages received the same drought-resistant seed. In one, where farmers had themselves chosen it after a trial plot, most still sow it five years later. In the other, where it was distributed free without a trial, few do.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "How the seed was introduced may have affected whether farmers kept using it.",
+   "Free goods are always abandoned.",
+   "The seed is less well suited to the soil of the second village than it is to the soil of the first.",
+   "Farmers in the second village are resistant to change."
+  ],
+  "why": "The known difference is the manner of introduction; soil and temperament are speculation."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. By then the people who could have taught it were mostly gone.\nB. Fishermen on the coast once read the colour of the water to find a shoal.\nC. Nobody missed it until the fuel for running the equipment grew dear.\nD. Sonar made the skill unnecessary, and within a generation few possessed it.",
+  "options": [
+   "BDCA",
+   "DBCA",
+   "BDAC",
+   "BCDA"
+  ],
+  "why": "Skill, its loss, the moment of need, why it is too late."
+ },
+ {
+  "t": "assumption",
+  "stem": "The parrot says “good morning” only at dawn. It has understood what the phrase means.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The timing is not explained simply by people saying the phrase to it, or some other cue, at dawn.",
+   "Parrots live longer than most pets.",
+   "The parrot knows no other phrase.",
+   "Understanding requires a long sentence."
+  ],
+  "why": "Mimicry on a cue would explain the timing without meaning."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “The manager's praise was so ___ that no one could tell which piece of work had earned it.”",
+  "options": [
+   "indiscriminate",
+   "pointed",
+   "grudging",
+   "measured"
+  ],
+  "why": "Praise that cannot be traced to any work is given without distinction."
+ },
+ {
+  "t": "para-summary",
+  "stem": "We are urged to follow our passion, as though it waited fully formed to be found. For many people interest grows out of competence: the work becomes absorbing after they have become reasonably good at it.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Passion is often the product of gaining skill rather than something that must precede it.",
+   "People are wiser to choose work that they do not enjoy, since competence comes more readily without attachment.",
+   "Skill matters more than happiness.",
+   "Passion is found by trying many jobs quickly."
+  ],
+  "why": "Interest follows competence for many."
+ },
+ {
+  "t": "weaken",
+  "stem": "Readers rate our long articles higher than short ones, so we should lengthen every article.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Only subjects with unusually rich material are currently given long treatment.",
+   "Some readers finish only part of a long article.",
+   "Long articles take considerably more time to write.",
+   "A few short articles have received very high ratings."
+  ],
+  "why": "Ratings may reflect the material, and padding others would not help."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Fermentation lets microbes transform food before we eat it.\nB. Refrigerators are now common in urban kitchens.\nC. Curd, idli batter and pickles all depend on it.\nD. The process changes flavour and often helps the food to keep.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Appliance ownership does not describe fermentation."
+ },
+ {
+  "t": "main-idea",
+  "stem": "We speak of “saving” daylight as if the clock made more of it. The sun is indifferent to the dial. What the change moves is us, nudging waking hours towards the light.\n\nWhich best states the main idea?",
+  "options": [
+   "Clock changes do not add daylight; they shift when people are active.",
+   "Clocks should follow the sun exactly.",
+   "Daylight saving wastes energy.",
+   "The sun's behaviour changes with seasons."
+  ],
+  "why": "The correction of the phrase is the main idea."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The old canal once carried boats, not only irrigation water.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Stone mooring posts worn by ropes have been found along its banks.",
+   "The old canal is considerably wider and deeper than most channels that were dug only to carry water to fields.",
+   "A nearby town was known as a centre of trade in the same period.",
+   "Present-day villagers believe that boats once used it."
+  ],
+  "why": "Worn moorings are direct traces of boats."
+ },
+ {
+  "t": "inference",
+  "stem": "An editor finds that authors accept suggestions phrased as questions more often than those phrased as instructions, although the suggested changes are the same. The acceptance gap is widest among first-time authors and nearly absent among those who have published several books.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The effect of phrasing seems to weaken with an author's experience.",
+   "Experienced authors reject most suggestions.",
+   "Questions produce better books than instructions.",
+   "First-time authors dislike being edited."
+  ],
+  "why": "Only the size of the phrasing gap varies with experience."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. A single stepped entrance for a public building does just that.\nB. Yet it shuts out anyone who uses a wheelchair.\nC. It is tempting to think that a fair rule is one that treats everyone identically.\nD. Fairness, then, sometimes asks for different provisions to give the same access.",
+  "options": [
+   "CABD",
+   "CADB",
+   "BDCA",
+   "CBAD"
+  ],
+  "why": "Tempting view, illustration, its failure, conclusion."
+ },
+ {
+  "t": "assumption",
+  "stem": "This year fewer readers wrote to point out errors in our magazine. Our proofreading has improved.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Readers are as likely as before to notice errors and write about them.",
+   "The magazine has never had many errors.",
+   "Proofreaders were given a raise.",
+   "Every error is eventually reported."
+  ],
+  "why": "Fewer letters could mean fewer or less attentive readers."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “credulous” most nearly mean here? “The advertisement targets the credulous.”",
+  "options": [
+   "too ready to believe",
+   "worthy of belief",
+   "very well informed",
+   "suspicious"
+  ],
+  "why": "Credulous means easily persuaded; credible means believable."
+ },
+ {
+  "t": "para-summary",
+  "stem": "A rule of thumb is a shortcut that works often enough to be worth keeping. Its danger is not that it sometimes fails, which was always expected, but that long success makes us forget the conditions under which it was learnt.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "The main risk of a useful shortcut is forgetting the conditions that made it reliable.",
+   "Rules of thumb should be dropped once they fail.",
+   "A shortcut that has worked for a long time can be relied on under any conditions in which it is tried.",
+   "Long success proves that a rule needs no checking."
+  ],
+  "why": "Occasional failure is expected; forgetting its conditions is the danger."
+ },
+ {
+  "t": "weaken",
+  "stem": "Since our team adopted daily stand-up meetings, projects finish sooner. The meetings speed up work.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "The projects taken on since then have been much smaller than earlier ones.",
+   "The meetings often run a few minutes over their limit.",
+   "Some members say they learn little from others' updates.",
+   "Projects also differ in the number of people assigned to them."
+  ],
+  "why": "Smaller projects would finish sooner anyway."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. The eye has a blind spot where the optic nerve leaves it.\nB. Spectacle frames come in a wide range of materials.\nC. We do not notice a hole in what we see.\nD. The brain fills the gap from the surroundings and from the other eye.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Frames are unrelated to the blind spot."
+ },
+ {
+  "t": "main-idea",
+  "stem": "A translation that reads as though it had been written in English is usually praised. Yet a reader who meets nothing strange may also learn nothing of how another people put things. Some friction is a form of honesty.\n\nWhich best states the main idea?",
+  "options": [
+   "A translation may rightly keep some foreignness instead of reading with complete ease.",
+   "Translations into English are usually weaker than their originals, whatever approach the translator chooses to take.",
+   "Readers prefer strange sentences.",
+   "Smooth translations are dishonest in every case."
+  ],
+  "why": "“Some friction” is defended, moderately."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Giving volunteers a choice of tasks keeps them longer.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Volunteers randomly offered a choice stayed longer than those assigned the same mix of tasks.",
+   "Volunteers who choose their tasks say they enjoy them more.",
+   "Organisations that offer choice tend to keep volunteers longer than others.",
+   "Many who left said the tasks had grown dull."
+  ],
+  "why": "Random offer with the same tasks isolates choice."
+ },
+ {
+  "t": "inference",
+  "stem": "A company's help page was rewritten in shorter sentences. Calls to the helpline about the topics it covered fell, but calls that did come in lasted longer.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The remaining calls may have involved harder cases than the average call before.",
+   "The new page confused most readers.",
+   "Helpline staff began to speak more slowly.",
+   "The total time spent on calls definitely rose."
+  ],
+  "why": "If easy queries are now solved online, harder ones remain. Total time cannot be determined."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. When it asked what they had read the previous day, far fewer could name anything.\nB. The gap need not mean that anyone lied.\nC. People may simply have answered the first question about the person they take themselves to be.\nD. When the survey asked people whether they read every day, most said yes.",
+  "options": [
+   "DABC",
+   "ADBC",
+   "DBAC",
+   "DACB"
+  ],
+  "why": "Two findings, then the interpretation of the gap."
+ },
+ {
+  "t": "assumption",
+  "stem": "To cut food waste, the canteen should serve smaller plates.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Diners would not simply take enough extra helpings to waste as much as before.",
+   "Large plates are more expensive.",
+   "All of the diners who use the canteen leave some part of each meal uneaten, whatever they are served.",
+   "Waste cannot be composted."
+  ],
+  "why": "Smaller plates help only if behaviour does not cancel the change."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “Her account was ___: it gave the date, the price and the colour of the shopkeeper's scarf.”",
+  "options": [
+   "circumstantial",
+   "sketchy",
+   "allegorical",
+   "speculative"
+  ],
+  "why": "Circumstantial can mean full of particular detail."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Nature writing often describes a forest as untouched. Many such forests were gathered from, burnt and replanted by people for generations. Calling them untouched praises the forest by erasing those who helped to shape it.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Describing long-managed forests as untouched ignores the people who helped shape them.",
+   "Forests that people have gathered from and replanted no longer have enough natural value to be worth preserving.",
+   "Nature writers dislike forest dwellers.",
+   "Burning is the best way to manage a forest."
+  ],
+  "why": "The complaint is about erasure, without attributing motive."
+ },
+ {
+  "t": "weaken",
+  "stem": "The coaching centre's students topped the city exam, which shows the quality of its teaching.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "The centre admits only those who have already ranked at the top in its entrance test.",
+   "Several students of the coaching centre also spend many hours studying on their own at home in the evenings.",
+   "The centre's fees have risen every year.",
+   "A few students of the centre scored only moderately."
+  ],
+  "why": "Intake quality explains results."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Economies of scale lower the cost of each item as output grows.\nB. A large oven uses less fuel per loaf than several small ones.\nC. Beyond a point, however, managing the size itself becomes costly.\nD. Bread was once sold by weight in many towns.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "The old sales method adds nothing about cost and scale."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Averages are handy and treacherous. A river of average depth one metre may still be far too deep for a walker, and a month of average rain may hold a flood and three weeks of drought. The figure answers a question about totals, not about any particular moment.\n\nWhich best states the main idea?",
+  "options": [
+   "Averages can hide variation that matters for particular situations.",
+   "Averages are usually calculated wrongly.",
+   "Rainfall cannot be measured.",
+   "Rivers are too irregular to be measured."
+  ],
+  "why": "Both examples show hidden variation."
+ },
+ {
+  "t": "strengthen",
+  "stem": "White roofs lower indoor temperatures in summer.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Of two identical buildings, the one with a white roof stayed cooler, and did so again after the colours were exchanged.",
+   "A building with a white roof in one lane is usually cooler than a different building with a dark roof in another lane nearby.",
+   "White surfaces reflect more sunlight than dark ones in laboratory tests.",
+   "Residents under white roofs report sleeping better."
+  ],
+  "why": "Exchanging colours rules out building differences."
+ },
+ {
+  "t": "inference",
+  "stem": "In a chess club, members who solve puzzles daily improve at puzzles much faster than at match play. Members who review their own lost games improve more slowly at puzzles but faster in matches.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Gains in one form of practice did not carry over equally to match play.",
+   "Solving puzzles does nothing for a chess player's strength and is best treated purely as a pastime.",
+   "Reviewing lost games is more enjoyable.",
+   "Match results cannot be improved by puzzles at all."
+  ],
+  "why": "Puzzle practice helped puzzles more than matches. It is not shown to be useless."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. Over many floods this sorting raises the banks above the land around them.\nB. A river raised in this way is poised, sooner or later, to change its course.\nC. Finer silt travels further and settles on the distant fields.\nD. A river in flood deposits its coarsest load first, close to the banks.",
+  "options": [
+   "DCAB",
+   "CDAB",
+   "ABDC",
+   "DACB"
+  ],
+  "why": "Coarse first, fine later, the cumulative result, the risk."
+ },
+ {
+  "t": "assumption",
+  "stem": "The two manuscripts share the same unusual spelling mistake, so one scribe copied from the other.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The mistake is unlikely to have arisen independently or from a shared third source in this way.",
+   "Both scribes were careless in general.",
+   "The manuscripts are the same length.",
+   "Spelling was fixed at that time."
+  ],
+  "why": "Shared error shows direct copying only if other routes to it are ruled out."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “enervating” most nearly mean here? “The humid afternoon was enervating.”",
+  "options": [
+   "draining of energy",
+   "exciting",
+   "nerve-racking",
+   "refreshing"
+  ],
+  "why": "Enervate means to weaken, despite how it sounds."
+ },
+ {
+  "t": "para-summary",
+  "stem": "A teacher's good question does not merely check what pupils know. It sets them a difficulty they can just about handle and leaves a silence long enough for them to struggle with it. Filling that silence too soon returns the work to the teacher.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Good questions pose a manageable difficulty and give pupils time to work at it themselves.",
+   "Teachers should say as little as possible during a lesson, leaving pupils to discover every idea without help.",
+   "Questions are mainly a test of memory.",
+   "Pupils should be asked questions far beyond their reach."
+  ],
+  "why": "Manageable difficulty and waiting."
+ },
+ {
+  "t": "weaken",
+  "stem": "Sales of umbrellas rose after our advertisement ran, so the advertisement worked.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "The advertisement ran in the week the monsoon arrived, and unadvertised shops saw an equal rise.",
+   "Some people who saw the advertisement did not buy an umbrella.",
+   "Umbrellas with our brand cost a little more than others.",
+   "The advertisement was shown mostly in the evenings."
+  ],
+  "why": "Rain raised sales everywhere."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. An echo is sound returning from a distant surface.\nB. If the surface is very near, the return merges with the original.\nC. Some singers drink warm water before performing.\nD. We then hear a fuller sound rather than a repeat.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Vocal care is not part of how echoes are heard."
+ },
+ {
+  "t": "main-idea",
+  "stem": "It is easy to admire the person who works late every night. The one who finishes by six may have done the harder thing: deciding early what did not need doing.\n\nWhich best states the main idea?",
+  "options": [
+   "Good prioritising can be more admirable than long hours.",
+   "Working late is always a sign of poor skill.",
+   "Everyone should leave at six.",
+   "Decisions take more time than work."
+  ],
+  "why": "The contrast favours deciding what to drop."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Our tomatoes ripen faster because of the red sheets spread beneath them.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Alternating rows with red and brown sheets showed faster ripening only over red, across the whole field.",
+   "The tomatoes grown over the red sheets this season ripened somewhat earlier than last year's crop on the same field did.",
+   "Some research suggests that plants respond to the colour of reflected light.",
+   "The red-sheet rows at the sunny end of the field ripened first."
+  ],
+  "why": "Interleaved rows control for position."
+ },
+ {
+  "t": "inference",
+  "stem": "The owner of a tea stall noticed that on days when she displayed two cup sizes, most bought the small one. When she added a very large third size that hardly anyone bought, sales of the middle-priced former large rose.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Adding a rarely chosen option changed how buyers chose among the others.",
+   "Buyers prefer the largest cup when it is offered.",
+   "The very large cup was priced below cost.",
+   "Customers drank more tea at home afterwards."
+  ],
+  "why": "The third size shifted choice though few bought it."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. A later study found traces of cooked lentils inside it.\nB. The new label says, with some modesty, that it was used for food.\nC. The museum had labelled the bowl as a ceremonial object.\nD. The label rested on little more than the bowl's unusual shape.",
+  "options": [
+   "CDAB",
+   "DACB",
+   "CDBA",
+   "CADB"
+  ],
+  "why": "Label, its weak basis, new evidence, revision."
+ },
+ {
+  "t": "assumption",
+  "stem": "Since the plant grew faster near the window, it needed more light.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The window spot differed in no other way that would speed growth, such as warmth.",
+   "The plant had never been watered before.",
+   "All plants grow towards windows.",
+   "The other spot was completely dark."
+  ],
+  "why": "Warmth or air near the window could otherwise explain it."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “Everyone praised the rule, yet its ___ was so common that nobody remarked on it.”",
+  "options": [
+   "breach",
+   "spirit",
+   "promise",
+   "letter"
+  ],
+  "why": "A breach is the breaking of a rule. A common event draws no remark."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Money saved by buying cheaply can be lost many times over in replacement. Yet the advice to buy the best assumes a buyer who can pay more today to spend less later, which many cannot. Thrift of that sort is partly a privilege.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Buying durable goods may save money over time, but not everyone can afford the higher initial cost.",
+   "Goods sold at a low price are always the poorer choice, whatever the buyer's circumstances may be at the time.",
+   "The rich are more thrifty by nature.",
+   "Replacement costs are usually too small to matter."
+  ],
+  "why": "It keeps both the saving and the barrier."
+ },
+ {
+  "t": "weaken",
+  "stem": "Users who read the manual report fewer faults, so faults mostly arise from misuse.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Those whose appliances developed faults early usually stopped before bothering to read the manual.",
+   "A few users report faults despite reading the manual twice.",
+   "The manual does not cover every possible fault.",
+   "Most users say the appliance is easy to operate."
+  ],
+  "why": "The link may run from faults to not reading."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Seeds travel by many means.\nB. Some have wings that catch the wind, and others have hooks that cling to fur.\nC. Gardeners label seed packets with the sowing month.\nD. Distance from the parent gives a seedling room and light of its own.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Labelling is not about natural dispersal."
+ },
+ {
+  "t": "main-idea",
+  "stem": "The first draft is often mistaken for the writer's thought set down. More often it is the means by which the writer finds out what that thought is. Revision then is not tidying but thinking.\n\nWhich best states the main idea?",
+  "options": [
+   "Writing and revising are ways of working out ideas, not just recording them.",
+   "First drafts should be discarded.",
+   "Writers should think fully before writing.",
+   "Tidying is the main part of revision."
+  ],
+  "why": "Writing as discovery."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Shorter videos hold learners' attention better than long ones on the same topic.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "When one lecture was cut into segments without changing content, completion rose sharply.",
+   "Short videos on popular topics are watched to the end more often than long ones on hard topics.",
+   "Learners say that long videos feel tiring.",
+   "Completion rates on the platform have risen as videos have grown shorter on average."
+  ],
+  "why": "Same content, different length."
+ },
+ {
+  "t": "inference",
+  "stem": "A study of handwritten recipes found that those passed through three or more households usually omit quantities for salt and spices but keep exact quantities for raising agents.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Copyists may treat quantities as necessary mainly where taste cannot correct an error later.",
+   "Households in earlier generations cooked without salt, which is why their recipes give no quantity for it.",
+   "Recipes with raising agents are the oldest.",
+   "Cooks could not measure spices."
+  ],
+  "why": "Seasoning can be adjusted by taste; raising cannot, which plausibly explains what is kept."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. That it has not occurred to them should make us suspect it is not one.\nB. The solution therefore looks obvious to us.\nC. From that distance, the obstacles that fill their days are invisible.\nD. Advice is easiest to give to those whose lives we see only in outline.",
+  "options": [
+   "DCBA",
+   "DCAB",
+   "DBCA",
+   "BADC"
+  ],
+  "why": "Distance, what it hides, the illusion, the caution."
+ },
+ {
+  "t": "assumption",
+  "stem": "Give the award to the team with the fewest complaints; it must serve customers best.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Teams handle comparable numbers and kinds of customers, who complain with similar readiness.",
+   "Complaints are always justified.",
+   "Customers never praise any team.",
+   "The award will improve service."
+  ],
+  "why": "A team serving few or easy customers would get few complaints."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “nominal” most nearly mean here? “The museum charges a nominal fee.”",
+  "options": [
+   "very small",
+   "fixed by name",
+   "compulsory",
+   "yearly"
+  ],
+  "why": "A nominal fee is token in size."
+ },
+ {
+  "t": "para-summary",
+  "stem": "An eyewitness who tells a story smoothly persuades us more than one who hesitates. Smoothness, however, often comes from retelling, and retelling can polish away uncertainty along with the rough edges.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "A fluent account may be persuasive yet reflect rehearsal more than accuracy.",
+   "Hesitant witnesses are always more truthful.",
+   "Stories should be told only once.",
+   "Retelling improves memory of details."
+  ],
+  "why": "Fluency is not a sign of accuracy."
+ },
+ {
+  "t": "weaken",
+  "stem": "A park installed brighter lamps and now more people walk there at night; light is what they wanted.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "The park's closing time was also moved from 7 p.m. to 11 p.m.",
+   "Some walkers say the new lamps are too glaring.",
+   "Daytime visits to the park have not changed.",
+   "A few dim corners remain near the gate."
+  ],
+  "why": "Longer opening explains night walkers."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A good referee report separates flaws in a study from the reviewer's preferences.\nB. A missing comparison is a flaw.\nC. Journals are increasingly read on screens.\nD. Wishing the author had asked a different question is usually a preference.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Reading format is irrelevant to reviewing."
+ },
+ {
+  "t": "main-idea",
+  "stem": "A forest fire set deliberately in small patches can look like vandalism. In landscapes that evolved with frequent burning, it clears fuel that would otherwise feed a far larger blaze. Excluding all fire only postpones it and raises the price.\n\nWhich best states the main idea?",
+  "options": [
+   "In fire-adapted landscapes, controlled burning can prevent worse fires that total suppression invites.",
+   "All forests should be burnt regularly.",
+   "Putting out every fire as soon as it starts is a form of vandalism against the landscape concerned.",
+   "Large blazes are natural and harmless."
+  ],
+  "why": "The claim is limited to landscapes adapted to fire."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The decline in sparrows here is linked to the loss of nesting gaps in new buildings.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "In lanes where nest boxes were added, sparrow numbers recovered while similar lanes without boxes did not.",
+   "Sparrow numbers in the city have fallen during the very years in which a large number of new buildings were put up.",
+   "Older neighbourhoods tend to have more sparrows and more gardens.",
+   "Sparrows are often seen carrying twigs into gaps in walls."
+  ],
+  "why": "Restoring nest sites restores numbers."
+ },
+ {
+  "t": "inference",
+  "stem": "A railway announced delays with reasons on one line and without reasons on another. Complaints were fewer on the first line, except when the reason given was one that passengers believed the railway could easily have prevented.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "Giving a reason did not reduce complaints when the reason suggested avoidable fault.",
+   "Passengers raise complaints only when they believe that the railway could have prevented the delay without much effort.",
+   "Delays were shorter on the first line.",
+   "Reasons given on the first line were false."
+  ],
+  "why": "The exception concerns reasons that looked preventable."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. With the fear gone, buildings could rise far above the height people were willing to climb.\nB. An inventor answered the fear with a catch that gripped the rails if the rope failed.\nC. Early lifts frightened passengers, since a broken rope meant a fall.\nD. He demonstrated it by having the rope cut while he stood on the platform.",
+  "options": [
+   "CBDA",
+   "BDCA",
+   "DACB",
+   "BCDA"
+  ],
+  "why": "Fear, invention, demonstration, consequence."
+ },
+ {
+  "t": "assumption",
+  "stem": "A clear summary at the top of each report will save managers time.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Managers will often be able to act on the summary without reading the whole report.",
+   "Reports are currently full of errors.",
+   "Writing summaries takes no time.",
+   "Managers read slowly."
+  ],
+  "why": "Time is saved only if the summary replaces some reading."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “A good referee is ___: you leave the match unable to recall anything they did.”",
+  "options": [
+   "unobtrusive",
+   "officious",
+   "flamboyant",
+   "dilatory"
+  ],
+  "why": "Not being remembered means not drawing attention."
+ },
+ {
+  "t": "para-summary",
+  "stem": "Zoos defend themselves as arks for rare animals. Some do breed species that would otherwise vanish. But most of their residents are common, and the ark argument covers only a small corner of what zoos actually hold.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "The conservation defence of zoos is valid for some species but applies to only a small part of their collections.",
+   "Zoos contribute nothing to the survival of rare animals, and their breeding programmes exist mainly for display.",
+   "Zoos should limit themselves to common animals, which are cheaper and easier to look after well.",
+   "Breeding programmes justify everything zoos do."
+  ],
+  "why": "Concession plus limit."
+ },
+ {
+  "t": "weaken",
+  "stem": "Our plants treated with the new feed grew taller than those not treated, so the feed works.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "The treated pots were all placed on the sunnier side of the terrace.",
+   "Some treated plants grew less than the tallest untreated one.",
+   "The feed changed the colour of some leaves.",
+   "The untreated plants had slightly more leaves."
+  ],
+  "why": "Sunlight confounds the comparison."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Lightning is seen before thunder is heard.\nB. Tall buildings are fitted with conductors for protection.\nC. Light reaches us almost at once, while sound takes about three seconds for each kilometre.\nD. Counting the gap thus gives a rough idea of the distance.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Protection is a different matter from judging distance."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Gratitude lists are sometimes dismissed as forced cheer. Noticing what went right, however, does not require denying what went wrong. It only corrects a mind that records complaints more readily than favours.\n\nWhich best states the main idea?",
+  "options": [
+   "Noting good things can balance attention without denying difficulties.",
+   "Complaints should not be recorded.",
+   "Gratitude lists are a form of forced cheer.",
+   "Favours are more common than troubles."
+  ],
+  "why": "Balance, not denial."
+ },
+ {
+  "t": "strengthen",
+  "stem": "The translator, not the editor, made the changes to the second edition.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Drafts in the translator's handwriting, dated before the editor joined, contain those changes.",
+   "The changes made in the second edition resemble the style that the translator adopted in several later pieces of work.",
+   "The editor usually made only light corrections to other books.",
+   "The translator said in an interview that the book had needed improvement."
+  ],
+  "why": "Dated drafts precede the editor's involvement."
+ },
+ {
+  "t": "inference",
+  "stem": "Volunteers cleaning a lake counted less plastic each month for a year. Over the same year, the number of volunteers fell by half and they began to cover only the shore nearest the road.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The falling counts alone cannot show that the lake has become cleaner.",
+   "The lake has certainly become dirtier.",
+   "Volunteers left because there was little plastic.",
+   "Most plastic collects near the road."
+  ],
+  "why": "Less effort and a smaller area could explain the fall, so no firm verdict follows."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. A committee that wants a bold report should not write it together.\nB. What remains is a document that no one opposes and no one remembers.\nC. As these are removed one by one, so is nearly everything worth saying.\nD. Each member arrives with a sentence they will not accept.",
+  "options": [
+   "ADCB",
+   "ADBC",
+   "DCAB",
+   "CBAD"
+  ],
+  "why": "Advice, reason, process, result."
+ },
+ {
+  "t": "assumption",
+  "stem": "Traditional houses here stay cool, so building new houses with the same mud walls will keep them cool too.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The coolness is due substantially to the walls rather than to other features of the old houses.",
+   "Mud walls cost less to build and repair than brick walls do in every region where the two can be compared.",
+   "New owners prefer old designs.",
+   "Traditional houses have no windows."
+  ],
+  "why": "Shade, layout or courtyards could be the real cause."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “equanimity” most nearly mean here? “She received both the prize and the criticism with equanimity.”",
+  "options": [
+   "calm composure",
+   "equal joy",
+   "open gratitude",
+   "indifference to fairness"
+  ],
+  "why": "Equanimity is even temper."
+ },
+ {
+  "t": "para-summary",
+  "stem": "We think of boredom as a fault in our surroundings to be cured at once. It is better seen as a signal that attention wants somewhere to go. Silencing it instantly with a screen may spare discomfort and also the search it was meant to start.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Boredom signals a need to redirect attention, and instantly suppressing it may cut off a useful search.",
+   "Boredom is caused mainly by the habit of looking at screens and would largely vanish if that habit were dropped.",
+   "Boredom should be endured as a virtue in itself.",
+   "Our surroundings should be made more exciting."
+  ],
+  "why": "Signal and the cost of silencing it."
+ },
+ {
+  "t": "weaken",
+  "stem": "Average marks rose this year, so pupils have learnt more.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "This year's paper was considerably easier than last year's.",
+   "Marks rose more in some subjects than in others.",
+   "Pupils report spending less time on homework.",
+   "A few schools recorded a slight fall in average marks."
+  ],
+  "why": "An easier paper raises marks without more learning."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Many organisations print calendars at the start of the year.\nB. Volunteers who are thanked promptly are more likely to return.\nC. The thanks need not be grand.\nD. What matters is that it names what the person actually did.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Calendars are unrelated to thanking volunteers."
+ },
+ {
+  "t": "main-idea",
+  "stem": "We assume that a clever objection defeats an idea. Any idea worth holding attracts clever objections. The question is whether the rival, put under the same pressure, fares any better.\n\nWhich best states the main idea?",
+  "options": [
+   "Ideas should be judged against their alternatives, not merely by whether objections exist.",
+   "Clever objections are usually false.",
+   "No idea that is worth holding can ever be shown to be wrong, however strong the objections raised to it.",
+   "Rival ideas are always weaker."
+  ],
+  "why": "Comparative assessment."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Soft background noise, unlike speech, does not disturb proofreading.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "The same readers found as many errors with steady noise as in silence, but fewer with speech.",
+   "Proofreaders who work in noisy rooms commonly say that they cease to hear the noise after a short while.",
+   "One group working amid noise did as well as another group working in silence.",
+   "Readers find speech harder to ignore than a steady hum."
+  ],
+  "why": "Within-reader comparison of all three conditions."
+ },
+ {
+  "t": "inference",
+  "stem": "A language teacher gave half a class the meanings of new words and asked the other half to guess before being told. The guessers, though mostly wrong at first, remembered more of the words a week later.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "A wrong guess followed by correction need not harm, and may aid, later recall.",
+   "Students should never be told meanings.",
+   "The pupils who were asked to guess were stronger students than those who were simply told the meanings.",
+   "Wrong guesses are remembered better than correct meanings."
+  ],
+  "why": "Guessers recalled the correct words more. Nothing says their wrong guesses stuck."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. The story we have told most often may thus be the one that has drifted furthest.\nB. A file, once opened and closed, is the same as before.\nC. We speak of memories as if they were stored like files.\nD. A memory that is recalled may be saved again with small changes.",
+  "options": [
+   "CBDA",
+   "CBAD",
+   "BCDA",
+   "DACB"
+  ],
+  "why": "Metaphor, property of files, how memory differs, implication."
+ },
+ {
+  "t": "assumption",
+  "stem": "Because our survey was answered by five thousand people, its findings describe the whole city.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "Those who answered do not differ systematically from those who did not, on the matters asked.",
+   "The city has five thousand residents at most.",
+   "Online surveys are quicker than door visits.",
+   "Everyone answered every question."
+  ],
+  "why": "Size does not cure a skewed sample."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "Which word best completes the sentence? “The findings are interesting but ___: a sample of nine cannot settle anything.”",
+  "options": [
+   "provisional",
+   "conclusive",
+   "spurious",
+   "definitive"
+  ],
+  "why": "Too little data makes results tentative, not necessarily false."
+ },
+ {
+  "t": "para-summary",
+  "stem": "A scientific model is often criticised for leaving things out. Leaving things out is its purpose. The fair complaint is not that a model is simpler than the world but that it has dropped something the question depends on.\n\nWhich option best summarises the paragraph?",
+  "options": [
+   "Models must simplify; they are at fault only when they omit what matters to the question at hand.",
+   "Models should include every feature of the world.",
+   "A model that leaves out any feature of the world, however minor, cannot be relied on for any purpose.",
+   "Simple models are always more accurate than complex ones."
+  ],
+  "why": "The fair criterion is relevance of the omission."
+ },
+ {
+  "t": "weaken",
+  "stem": "Callers who wait with music hang up less often than those who wait in silence, so music makes waiting pleasant enough to endure.\n\nWhich, if true, would most weaken the argument?",
+  "options": [
+   "Callers in silence often assume the line has dropped and hang up to redial.",
+   "Some callers say that they would much prefer to be offered a call back than to be kept waiting on the line.",
+   "Callers who wait with music still complain about long waits.",
+   "Hang-ups are more frequent on busy days under both arrangements."
+  ],
+  "why": "Silence may cause hang-ups for a different reason; music merely signals connection."
+ },
+ {
+  "t": "odd-sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Rice is grown in flooded fields in many regions.\nB. A kolam drawn with rice flour does not last the day.\nC. Feet, wind and ants soon wear it away.\nD. Its makers draw it afresh the next morning, and the impermanence is part of the practice.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Cultivation does not concern the art's impermanence."
+ },
+ {
+  "t": "main-idea",
+  "stem": "Handmade things carry small irregularities that a machine would reject. Buyers who once sought perfection now pay for the wobble. What they are buying, perhaps, is evidence that a person was there.\n\nWhich best states the main idea?",
+  "options": [
+   "Irregularities in handmade goods may be valued as signs of human making.",
+   "Machines cannot make anything perfect.",
+   "Handmade things are of lower quality.",
+   "Buyers no longer care about usefulness."
+  ],
+  "why": "The final sentence offers the interpretation."
+ },
+ {
+  "t": "strengthen",
+  "stem": "Earthworms in this field are responsible for its improved drainage.\n\nWhich, if true, would most strengthen the claim?",
+  "options": [
+   "Plots to which worms were added drained better than otherwise identical plots without them.",
+   "The field drains better than neighbouring fields that have fewer worms.",
+   "Worm numbers rose in the same years that drainage improved.",
+   "Worm burrows are known to let water pass through some soils."
+  ],
+  "why": "Controlled addition shows their effect."
+ },
+ {
+  "t": "inference",
+  "stem": "A bakery began labelling loaves with the hour they were baked. Sales of the morning's loaves rose, and loaves baked the previous evening, which had earlier sold steadily, were left over.\n\nWhich of the following can be most reasonably inferred?",
+  "options": [
+   "The labels made a difference between loaves visible that buyers then acted upon.",
+   "The evening loaves had become worse.",
+   "Buyers had not previously eaten fresh bread.",
+   "The bakery baked more loaves in the morning."
+  ],
+  "why": "Nothing about the bread changed except that age became visible."
+ },
+ {
+  "t": "para-jumble",
+  "stem": "Put the sentences in order.\nA. Her first thought was that the original maker had slipped.\nB. The weaver had been asked to copy an old shawl exactly.\nC. Only when she unfolded the shawl fully did she see that the odd border completed a larger design.\nD. On examining it, she found one border that broke the pattern of the other three.",
+  "options": [
+   "BDAC",
+   "ACBD",
+   "DABC",
+   "BDCA"
+  ],
+  "why": "Task, anomaly, first explanation, correction."
+ },
+ {
+  "t": "assumption",
+  "stem": "The new dictionary is better because it has twenty thousand more entries.\n\nWhich assumption does the argument depend on?",
+  "options": [
+   "The added entries are ones its users have reason to look up, without loss in the quality of others.",
+   "Users count the entries before buying.",
+   "The old dictionary had wrong spellings.",
+   "Bigger books are easier to carry."
+  ],
+  "why": "More entries help only if useful and not bought at the cost of quality."
+ }
+]

@@ -1,0 +1,4032 @@
+[
+ {
+  "t": "venn counts",
+  "context": "161 people at a café were surveyed about three things. 88 like tea, 80 like coffee and 73 like lassi. Exactly 77 do only one of the three, and 7 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "10",
+     "8",
+     "13",
+     "12"
+    ],
+    "why": "154 do at least one, so two + three = 77, and 2×two + 3×three = 164. So three = 164 − 2 × 77 = 10."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "67",
+     "73",
+     "61",
+     "79"
+    ],
+    "why": "154 do at least one and 77 do only one, leaving 77. Solving with the total of 241 gives 10 in all three, so exactly two = 67."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 singers must be selected for a choir group: Chetan, Chitra, Vidya, Ananya, Dev, Isha, Pranav, Jay and Priya.\n1. Exactly two of Chetan, Priya and Vidya are selected.\n2. Exactly two of Pranav, Ananya and Dev are selected.\n3. If both Priya and Vidya are selected, Ananya is not selected.\n4. Exactly two of Isha, Priya and Jay are selected.\n5. If Vidya is selected, Jay must also be selected.\n6. Chetan and Priya cannot both be selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely left out?",
+    "options": [
+     "Isha",
+     "Priya",
+     "Jay",
+     "Dev"
+    ],
+    "why": "Clues 1 and 6 together show that Vidya is selected. The only valid group is Vidya, Dev, Pranav, Jay and Priya."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Vidya, Dev, Pranav, Jay, Priya",
+     "Chetan, Ananya, Dev, Pranav, Priya",
+     "Chitra, Dev, Isha, Jay, Priya",
+     "Chetan, Chitra, Vidya, Dev, Pranav"
+    ],
+    "why": "Clues 1 and 6 together show that Vidya is selected. The only valid group is Vidya, Dev, Pranav, Jay and Priya."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Om, Esha, Vikram, Kabir, Isha, Pranav and Nikhil took part in a quiz. Rank 1 is the best and there were no ties.\n1. Exactly one person ranked between Pranav and Esha.\n2. Exactly two people ranked between Isha and Kabir.\n3. Om ranked higher than Nikhil.\n4. The rank of Esha is somewhere between the ranks of Vikram and Isha.\n5. Rank 2 went to either Vikram or Esha.\n6. Nikhil ranked higher than Pranav.",
+  "questions": [
+   {
+    "stem": "How many people ranked between Pranav and Nikhil?",
+    "options": [
+     "2",
+     "5",
+     "1",
+     "0"
+    ],
+    "why": "Clues 1 and 5 together show that Vikram cannot have rank 4. From rank 1 downwards: Om, Vikram, Kabir, Nikhil, Esha, Isha, Pranav."
+   },
+   {
+    "stem": "Who ranked just one place below Om?",
+    "options": [
+     "Vikram",
+     "Kabir",
+     "Pranav",
+     "Esha"
+    ],
+    "why": "Clues 1 and 5 together show that Vikram cannot have rank 4. From rank 1 downwards: Om, Vikram, Kabir, Nikhil, Esha, Isha, Pranav."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Sparrows, Comets, Meteors, Kites and Dolphins played a kabaddi league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Dolphins lost exactly 3 matches.\n2. Kites did not draw any match.\n3. Comets drew exactly 2 matches.\n4. Comets did not lose any match.\n5. Sparrows finished with 7 points.\n6. Dolphins beat Meteors.\n7. Meteors lost exactly 1 match.",
+  "questions": [
+   {
+    "stem": "How many matches did Meteors win?",
+    "options": [
+     "2",
+     "1",
+     "4",
+     "3"
+    ],
+    "why": "Clues 1 and 6 together show that Sparrows beat Dolphins. Full results: Sparrows–Comets draw; Meteors beat Sparrows; Sparrows beat Kites; Sparrows beat Dolphins; Comets–Meteors draw; Comets beat Kites; Comets beat Dolphins; Meteors beat Kites; Dolphins beat Meteors; Kites beat Dolphins."
+   },
+   {
+    "stem": "How many points did Kites finish with?",
+    "options": [
+     "3",
+     "5",
+     "0",
+     "2"
+    ],
+    "why": "Clues 1 and 6 together show that Sparrows beat Dolphins. Full results: Sparrows–Comets draw; Meteors beat Sparrows; Sparrows beat Kites; Sparrows beat Dolphins; Comets–Meteors draw; Comets beat Kites; Comets beat Dolphins; Meteors beat Kites; Dolphins beat Meteors; Kites beat Dolphins."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Books issued by each library branch: number of books and price of each, last year → this year\nSalt Lake: 410 → 615 books; price ₹20 → ₹25\nKothrud: 740 → 666 books; price ₹15 → ₹16.5\nAdyar: 760 → 988 books; price ₹55 → ₹60.5\nIndiranagar: 670 → 804 books; price ₹40 → ₹48\nVaishali: 460 → 368 books; price ₹40 → ₹36",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Salt Lake",
+     "Indiranagar",
+     "Adyar",
+     "Vaishali"
+    ],
+    "why": "Changes in value: Salt Lake +87.5%, Kothrud -1.0%, Adyar +43.0%, Indiranagar +44.0%, Vaishali -28.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "30%",
+     "34%",
+     "41%",
+     "26%"
+    ],
+    "why": "The total went from ₹106300 to ₹137978, a rise of about 29.8%."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Kavya starts at a water tank and walks 15 m north, turns right and walks 3 m, turns right and walks 4 m, turns right and walks 3 m, turns right and walks 3 m. Kabir starts from a point 6 m east and 8 m north of Kavya's starting point and walks 6 m north, turns left and walks 9 m, turns right and walks 16 m, turns right and walks 15 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Kavya and Kabir at the end, in a straight line?",
+    "options": [
+     "20 m",
+     "23 m",
+     "21 m",
+     "19 m"
+    ],
+    "why": "Measured from Kavya's start, Kavya is at 14 m north and Kabir at 12 m east and 30 m north. Distance = √(12² + 16²) = 20 m."
+   },
+   {
+    "stem": "In which direction is Kabir from Kavya at the end?",
+    "options": [
+     "North-east",
+     "South-west",
+     "North-west",
+     "South-east"
+    ],
+    "why": "Measured from Kavya's start, Kavya is at 14 m north and Kabir at 12 m east and 30 m north."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for an office's learning week has finance, cooking, public speaking, Excel, writing, photography and design, one on each day from Monday to Sunday of the same week.\n1. Excel is on the day just before photography.\n2. Thursday has either cooking or public speaking.\n3. Wednesday has either writing or finance.\n4. Cooking is on the day just before finance.\n5. Exactly one day falls between design and cooking.\n6. Finance and design are not on back-to-back days.",
+  "questions": [
+   {
+    "stem": "How many days fall between Excel and writing?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "Clues 1 and 2 together show that Excel cannot be on Wednesday. From Monday to Sunday: public speaking, design, writing, cooking, finance, Excel, photography."
+   },
+   {
+    "stem": "Which activity is on Thursday?",
+    "options": [
+     "cooking",
+     "photography",
+     "design",
+     "public speaking"
+    ],
+    "why": "Clues 1 and 2 together show that Excel cannot be on Wednesday. From Monday to Sunday: public speaking, design, writing, cooking, finance, Excel, photography."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Uma, Vikram, Zoya, Naina, Yash, Mohan and Dev live on different floors of Marigold Towers, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Dev lives on the floor just below Yash.\n2. Uma lives on a lower floor than Zoya.\n3. Mohan does not live on floor 5.\n4. Floor 2 is home to either Dev or Vikram.\n5. Vikram lives on the floor just below Naina.\n6. There are as many floors below Mohan as there are above Naina.",
+  "questions": [
+   {
+    "stem": "How many floors lie between Uma and Dev?",
+    "options": [
+     "1",
+     "5",
+     "2",
+     "3"
+    ],
+    "why": "Clues 1 and 4 together show that Vikram cannot be on floor 3. From floor 1 upwards: Mohan, Dev, Yash, Uma, Zoya, Vikram, Naina."
+   },
+   {
+    "stem": "Who lives on floor 6?",
+    "options": [
+     "Vikram",
+     "Zoya",
+     "Naina",
+     "Mohan"
+    ],
+    "why": "Clues 1 and 4 together show that Vikram cannot be on floor 3. From floor 1 upwards: Mohan, Dev, Yash, Uma, Zoya, Vikram, Naina."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Aarav, Kabir, Yash, Hari, Nisha, Imran, Bina and Vikram sit around a round table in a library, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Kabir and Imran are not neighbours.\n2. Vikram is a neighbour of exactly one of Aarav and Hari.\n3. Nisha does not sit directly opposite Vikram.\n4. Aarav is a neighbour of exactly one of Imran and Bina.\n5. Nisha and Imran are not neighbours.\n6. Yash does not sit directly opposite Hari.\n7. Aarav is a neighbour of exactly one of Yash and Hari.\n8. Aarav is a neighbour of exactly one of Hari and Vikram.\n9. Kabir is a neighbour of exactly one of Yash and Hari.\n10. Bina sits second to the left of Hari.",
+  "questions": [
+   {
+    "stem": "Who sits second to the right of Yash?",
+    "options": [
+     "Nisha",
+     "Hari",
+     "Bina",
+     "Imran"
+    ],
+    "why": "Clues 4 and 7 together show that Nisha cannot be immediately to the left of Aarav. Clockwise from Aarav: Aarav, Hari, Vikram, Bina, Nisha, Kabir, Yash, Imran."
+   },
+   {
+    "stem": "Who sits immediately to the left of Nisha?",
+    "options": [
+     "Kabir",
+     "Imran",
+     "Hari",
+     "Bina"
+    ],
+    "why": "Clues 4 and 7 together show that Nisha cannot be immediately to the left of Aarav. Clockwise from Aarav: Aarav, Hari, Vikram, Bina, Nisha, Kabir, Yash, Imran."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Varun, Uma, Uday, Shreya and Manish are in a weekend club. Each is matched with a different plant: curry leaf, tulsi, marigold, jasmine and mint. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday, Thursday and Friday.\n1. The person who has the Thursday slot is either Uday or Manish.\n2. Uday's slot is on the day just before Manish's.\n3. Varun's slot is on the day just before Shreya's.\n4. Varun is not growing mint.\n5. Manish's slot is earlier than that of the person who is growing curry leaf.\n6. The person who is growing marigold also has the Wednesday slot.\n7. The person who is growing jasmine is either Uday or Shreya.",
+  "questions": [
+   {
+    "stem": "Who is growing curry leaf?",
+    "options": [
+     "Uma",
+     "Manish",
+     "Uday",
+     "Varun"
+    ],
+    "why": "Clues 1, 2 and 5 together show that Uday has the Wednesday slot. Final grid: Varun – tulsi, Monday; Uma – curry leaf, Friday; Uday – marigold, Wednesday; Shreya – jasmine, Tuesday; Manish – mint, Thursday."
+   },
+   {
+    "stem": "Who has the Tuesday slot?",
+    "options": [
+     "Shreya",
+     "Uma",
+     "Uday",
+     "Varun"
+    ],
+    "why": "Clues 1, 2 and 5 together show that Uday has the Wednesday slot. Final grid: Varun – tulsi, Monday; Uma – curry leaf, Friday; Uday – marigold, Wednesday; Shreya – jasmine, Tuesday; Manish – mint, Thursday."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Chitra, Asha, Jatin, Bhavna, Anil, Gauri and Pooja sit in a row of chairs at a library, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Seat 1 is taken by either Pooja or Jatin.\n2. Anil sits somewhere between Jatin and Bhavna (in seat order), not necessarily next to either.\n3. Seat 4 is taken by either Pooja or Gauri.\n4. Exactly one person sits between Gauri and Asha.\n5. Jatin is not in seat 3.\n6. Exactly two people sit between Jatin and Asha.",
+  "questions": [
+   {
+    "stem": "How many people sit between Gauri and Pooja?",
+    "options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "why": "Clues 1, 3 and 6 together show that Pooja is in seat 1. Seats 1 onwards: Pooja, Asha, Chitra, Gauri, Jatin, Anil, Bhavna."
+   },
+   {
+    "stem": "In which seat does Asha sit?",
+    "options": [
+     "Seat 2",
+     "Seat 6",
+     "Seat 4",
+     "Seat 3"
+    ],
+    "why": "Clues 1, 3 and 6 together show that Pooja is in seat 1. Seats 1 onwards: Pooja, Asha, Chitra, Gauri, Jatin, Anil, Bhavna."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A trust's grant for a year: share last year → share this year\nBooks: 35% → 15%\nGardens: 10% → 10%\nFurniture: 10% → 10%\nTraining: 40% → 35%\nComputers: 5% → 30%\nLast year gardens got ₹12600. This year gardens got ₹17640.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for books fall?",
+    "options": [
+     "40%",
+     "51%",
+     "31%",
+     "37%"
+    ],
+    "why": "Totals are ₹126000 and ₹176400 (scale up from gardens). Books went from ₹44100 to ₹26460."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Up ₹50400",
+     "Down ₹50400",
+     "Up ₹56700",
+     "Up ₹69300"
+    ],
+    "why": "Last year: ₹12600 ÷ 10% = ₹126000. This year: ₹17640 ÷ 10% = ₹176400."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Naina, Meera, Divya, Anjali, Tara, Ravi and Bina took part in a reading challenge. Rank 1 is the best and there were no ties.\n1. Exactly two people ranked between Divya and Ravi.\n2. Naina ranked just one place above Anjali.\n3. Divya ranked higher than Tara.\n4. Meera did not get rank 4.\n5. Tara ranked just one place above Meera.\n6. Exactly one person ranked between Ravi and Anjali.\n7. Exactly one person ranked between Tara and Ravi.",
+  "questions": [
+   {
+    "stem": "Who got rank 4?",
+    "options": [
+     "Ravi",
+     "Tara",
+     "Naina",
+     "Anjali"
+    ],
+    "why": "Clues 3 and 5 together show that Meera cannot have rank 2. From rank 1 downwards: Divya, Tara, Meera, Ravi, Naina, Anjali, Bina."
+   },
+   {
+    "stem": "Which rank did Meera get?",
+    "options": [
+     "Rank 3",
+     "Rank 7",
+     "Rank 1",
+     "Rank 2"
+    ],
+    "why": "Clues 3 and 5 together show that Meera cannot have rank 2. From rank 1 downwards: Divya, Tara, Meera, Ravi, Naina, Anjali, Bina."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Pranav, Deepa, Sana, Zoya, Isha, Lata, Pooja and Rohan sit around a round table, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Deepa is a neighbour of exactly one of Isha and Lata.\n2. Zoya sits second to the left of Deepa.\n3. Isha is a neighbour of exactly one of Pranav and Sana.\n4. Lata and Pooja are neighbours.\n5. Isha is a neighbour of exactly one of Pranav and Deepa.\n6. Lata sits third to the left of Rohan.\n7. Pranav is a neighbour of exactly one of Sana and Pooja.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Sana to Pranav, how many people sit between them?",
+    "options": [
+     "6",
+     "3",
+     "5",
+     "0"
+    ],
+    "why": "Clues 2 and 3 together show that Zoya cannot be immediately to the left of Isha. Clockwise from Pranav: Pranav, Sana, Isha, Deepa, Rohan, Zoya, Pooja, Lata."
+   },
+   {
+    "stem": "Who sits immediately to the left of Isha?",
+    "options": [
+     "Deepa",
+     "Pranav",
+     "Pooja",
+     "Rohan"
+    ],
+    "why": "Clues 2 and 3 together show that Zoya cannot be immediately to the left of Isha. Clockwise from Pranav: Pranav, Sana, Isha, Deepa, Rohan, Zoya, Pooja, Lata."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 4 of these 9 painters must be selected for a wall mural: Sameer, Chetan, Kavya, Uday, Mohan, Vikram, Naina, Esha and Jatin.\n1. Exactly one of Chetan and Jatin is selected.\n2. Exactly two of Mohan, Jatin and Vikram are selected.\n3. Exactly two of Mohan, Naina and Vikram are selected.\n4. Exactly one of Sameer and Kavya is selected.\n5. Exactly two of Uday, Sameer and Chetan are selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely left out?",
+    "options": [
+     "Esha",
+     "Sameer",
+     "Mohan",
+     "Chetan"
+    ],
+    "why": "Clues 2 and 5 together show that Naina is left out. The only valid group is Sameer, Chetan, Mohan and Vikram."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Sameer, Chetan, Mohan, Vikram",
+     "Chetan, Kavya, Vikram, Esha",
+     "Chetan, Kavya, Mohan, Naina",
+     "Sameer, Kavya, Vikram, Esha"
+    ],
+    "why": "Clues 2 and 5 together show that Naina is left out. The only valid group is Sameer, Chetan, Mohan and Vikram."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Comets, Mynas, Otters, Dolphins and Pandas played a football league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Pandas lost exactly 1 match.\n2. Comets beat Mynas.\n3. Dolphins finished with 8 points.\n4. Comets finished with 5 points.\n5. Mynas and Otters drew.\n6. Otters drew exactly 1 match.\n7. Pandas drew exactly 1 match.",
+  "questions": [
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Pandas beat Otters",
+     "Comets beat Pandas",
+     "Comets beat Otters",
+     "Otters beat Mynas"
+    ],
+    "why": "Clues 3, 5 and 6 together show that Dolphins beat Otters. Full results: Comets beat Mynas; Otters beat Comets; Comets–Dolphins draw; Comets–Pandas draw; Mynas–Otters draw; Mynas–Dolphins draw; Pandas beat Mynas; Dolphins beat Otters; Pandas beat Otters; Dolphins beat Pandas."
+   },
+   {
+    "stem": "How many points did Mynas finish with?",
+    "options": [
+     "2",
+     "0",
+     "5",
+     "1"
+    ],
+    "why": "Clues 3, 5 and 6 together show that Dolphins beat Otters. Full results: Comets beat Mynas; Otters beat Comets; Comets–Dolphins draw; Comets–Pandas draw; Mynas–Otters draw; Mynas–Dolphins draw; Pandas beat Mynas; Dolphins beat Otters; Pandas beat Otters; Dolphins beat Pandas."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Leela, Priya, Pranav and Sneha are in a weekend club. Each is matched with a different city: Pune, Mysuru, Indore and Jaipur. Each is matched with a different hobby: chess, sketching, gardening and reading. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday and Thursday.\n1. The person who enjoys sketching does not have the Thursday slot.\n2. Pranav's slot is on an earlier day than Sneha's.\n3. Priya does not have the Monday slot.\n4. The person who enjoys gardening is either Pranav or Sneha.\n5. The person who enjoys chess does not have the Wednesday slot.\n6. The person who comes from Indore does not enjoy gardening.\n7. Leela's slot is earlier than that of the person who comes from Indore.\n8. Priya's slot is on the day just before Leela's.\n9. The person who enjoys chess is either Leela or Priya.\n10. The person who comes from Pune does not enjoy gardening.\n11. Priya's slot is earlier than that of the person who comes from Mysuru.",
+  "questions": [
+   {
+    "stem": "Which hobby does Leela enjoy?",
+    "options": [
+     "sketching",
+     "gardening",
+     "chess",
+     "reading"
+    ],
+    "why": "Clues 2, 3 and 8 together show that Pranav has the Monday slot. Final grid: Leela – Mysuru, sketching, Wednesday; Priya – Pune, chess, Tuesday; Pranav – Jaipur, gardening, Monday; Sneha – Indore, reading, Thursday."
+   },
+   {
+    "stem": "Which city does Leela come from?",
+    "options": [
+     "Mysuru",
+     "Pune",
+     "Jaipur",
+     "Indore"
+    ],
+    "why": "Clues 2, 3 and 8 together show that Pranav has the Monday slot. Final grid: Leela – Mysuru, sketching, Wednesday; Priya – Pune, chess, Tuesday; Pranav – Jaipur, gardening, Monday; Sneha – Indore, reading, Thursday."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "191 gardeners were surveyed about three things. 84 grow roses, 76 grow jasmine and 105 grow marigold. Exactly 95 do only one of the three, and 13 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "4",
+     "2",
+     "8",
+     "7"
+    ],
+    "why": "178 do at least one, so two + three = 83, and 2×two + 3×three = 170. So three = 170 − 2 × 83 = 4."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "79",
+     "82",
+     "76",
+     "91"
+    ],
+    "why": "178 do at least one and 95 do only one, leaving 83. Solving with the total of 265 gives 4 in all three, so exactly two = 79."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A trust's grant for a year: share last year → share this year\nSports: 25% → 25%\nGardens: 30% → 20%\nTraining: 25% → 10%\nComputers: 10% → 35%\nBooks: 10% → 10%\nLast year training got ₹44500. This year training got ₹14240.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for gardens fall?",
+    "options": [
+     "47%",
+     "44%",
+     "38%",
+     "51%"
+    ],
+    "why": "Totals are ₹178000 and ₹142400 (scale up from training). Gardens went from ₹53400 to ₹28480."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Down ₹35600",
+     "Up ₹35600",
+     "Down ₹62300",
+     "Down ₹26700"
+    ],
+    "why": "Last year: ₹44500 ÷ 25% = ₹178000. This year: ₹14240 ÷ 10% = ₹142400."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Reema starts at the park gate and walks 4 m north, turns right and walks 12 m, turns right and walks 4 m, turns right and walks 9 m, turns right and walks 4 m. Imran starts from a point 9 m west of Reema's starting point and walks 8 m east, turns right and walks 12 m, turns right and walks 6 m, turns left and walks 8 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Reema and Imran at the end, in a straight line?",
+    "options": [
+     "26 m",
+     "27 m",
+     "23 m",
+     "24 m"
+    ],
+    "why": "Measured from Reema's start, Reema is at 3 m east and 4 m north and Imran at 7 m west and 20 m south. Distance = √(10² + 24²) = 26 m."
+   },
+   {
+    "stem": "In which direction is Imran from Reema at the end?",
+    "options": [
+     "South-west",
+     "South-east",
+     "North-east",
+     "North-west"
+    ],
+    "why": "Measured from Reema's start, Reema is at 3 m east and 4 m north and Imran at 7 m west and 20 m south."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Jars sold by each self-help group: number of jars and price of each, last year → this year\nUjjwala: 620 → 682 jars; price ₹15 → ₹13.5\nNirmal: 420 → 546 jars; price ₹30 → ₹36\nUdaan: 780 → 1092 jars; price ₹20 → ₹16\nPrerna: 290 → 406 jars; price ₹30 → ₹36\nAsmita: 780 → 936 jars; price ₹40 → ₹32",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Prerna",
+     "Ujjwala",
+     "Nirmal",
+     "Udaan"
+    ],
+    "why": "Changes in value: Ujjwala -1.0%, Nirmal +56.0%, Udaan +12.0%, Prerna +68.0%, Asmita -4.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "17%",
+     "23%",
+     "8%",
+     "28%"
+    ],
+    "why": "The total went from ₹77400 to ₹90903, a rise of about 17.4%."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Shreya, Tanvi, Tara, Isha, Farhan, Priya and Gauri live on different floors of Banyan Court, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Exactly one floor lies between Tanvi and Priya.\n2. Exactly two floors lie between Shreya and Farhan.\n3. Tara and Priya do not live on neighbouring floors.\n4. Gauri lives on the floor just below Farhan.\n5. Isha lives on a lower floor than Tanvi.\n6. Tanvi and Shreya do not live on neighbouring floors.",
+  "questions": [
+   {
+    "stem": "On which floor does Farhan live?",
+    "options": [
+     "Floor 4",
+     "Floor 7",
+     "Floor 1",
+     "Floor 3"
+    ],
+    "why": "Clues 1, 2 and 4 together show that Shreya cannot be on floor 7. From floor 1 upwards: Shreya, Tara, Gauri, Farhan, Priya, Isha, Tanvi."
+   },
+   {
+    "stem": "How many floors lie between Shreya and Tanvi?",
+    "options": [
+     "5",
+     "2",
+     "0",
+     "3"
+    ],
+    "why": "Clues 1, 2 and 4 together show that Shreya cannot be on floor 7. From floor 1 upwards: Shreya, Tara, Gauri, Farhan, Priya, Isha, Tanvi."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a community centre has baking, salsa, chess, pottery, painting, yoga and gardening, one on each day from Monday to Sunday of the same week.\n1. Baking and pottery are not on back-to-back days.\n2. Saturday has either painting or pottery.\n3. Exactly one day falls between painting and salsa.\n4. Pottery is not on Friday.\n5. Salsa is on an earlier day than painting.\n6. Pottery is on an earlier day than gardening.\n7. Yoga is not on Wednesday.\n8. Exactly two days fall between salsa and gardening.\n9. Exactly one day falls between chess and yoga.",
+  "questions": [
+   {
+    "stem": "How many days fall between salsa and chess?",
+    "options": [
+     "0",
+     "2",
+     "5",
+     "4"
+    ],
+    "why": "Clues 2 and 3 together show that pottery cannot be on Thursday. From Monday to Sunday: yoga, pottery, chess, salsa, baking, painting, gardening."
+   },
+   {
+    "stem": "Which activity is on Sunday?",
+    "options": [
+     "gardening",
+     "yoga",
+     "salsa",
+     "pottery"
+    ],
+    "why": "Clues 2 and 3 together show that pottery cannot be on Thursday. From Monday to Sunday: yoga, pottery, chess, salsa, baking, painting, gardening."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Rohan, Jaya, Arjun, Isha, Chetan, Harsh and Chitra sit in a row at a music recital, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Arjun and Chetan do not sit next to each other.\n2. Jaya sits immediately to the left of Harsh.\n3. Seat 7 is taken by either Chetan or Chitra.\n4. Seat 6 is taken by either Rohan or Harsh.\n5. Exactly one person sits between Harsh and Rohan.\n6. Seat 1 is taken by either Arjun or Isha.\n7. Exactly one person sits between Chitra and Isha.",
+  "questions": [
+   {
+    "stem": "How many people sit between Jaya and Chetan?",
+    "options": [
+     "1",
+     "0",
+     "5",
+     "2"
+    ],
+    "why": "Clues 2 and 3 together show that Jaya cannot be in seat 6. Seats 1 onwards: Isha, Arjun, Chitra, Rohan, Jaya, Harsh, Chetan."
+   },
+   {
+    "stem": "In which seat does Arjun sit?",
+    "options": [
+     "Seat 2",
+     "Seat 5",
+     "Seat 1",
+     "Seat 4"
+    ],
+    "why": "Clues 2 and 3 together show that Jaya cannot be in seat 6. Seats 1 onwards: Isha, Arjun, Chitra, Rohan, Jaya, Harsh, Chetan."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "103 readers at a library were surveyed about three things. 54 read fiction, 40 read history and 57 read science. Exactly 52 do only one of the three, and 6 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "9",
+     "12",
+     "13",
+     "7"
+    ],
+    "why": "97 do at least one, so two + three = 45, and 2×two + 3×three = 99. So three = 99 − 2 × 45 = 9."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "36",
+     "38",
+     "37",
+     "33"
+    ],
+    "why": "97 do at least one and 52 do only one, leaving 45. Solving with the total of 151 gives 9 in all three, so exactly two = 36."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Om, Pranav, Shreya, Nisha, Esha, Imran, Hari and Nikhil sit around a round table, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Nisha is a neighbour of exactly one of Pranav and Shreya.\n2. Hari is a neighbour of exactly one of Nisha and Imran.\n3. Nikhil is a neighbour of exactly one of Esha and Hari.\n4. Shreya is a neighbour of exactly one of Nisha and Hari.\n5. Nisha sits second to the left of Nikhil.\n6. Esha sits second to the left of Shreya.\n7. Esha is a neighbour of exactly one of Om and Nisha.\n8. Esha and Imran are not neighbours.\n9. Imran is a neighbour of exactly one of Pranav and Esha.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Pranav to Imran, how many people sit between them?",
+    "options": [
+     "0",
+     "1",
+     "5",
+     "4"
+    ],
+    "why": "Clues 2 and 6 together show that Hari cannot be immediately to the left of Shreya. Clockwise from Om: Om, Esha, Pranav, Imran, Nikhil, Hari, Nisha, Shreya."
+   },
+   {
+    "stem": "Who sits immediately to the right of Hari?",
+    "options": [
+     "Nikhil",
+     "Om",
+     "Esha",
+     "Imran"
+    ],
+    "why": "Clues 2 and 6 together show that Hari cannot be immediately to the left of Shreya. Clockwise from Om: Om, Esha, Pranav, Imran, Nikhil, Hari, Nisha, Shreya."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Reema, Akash, Neel, Chitra and Aditi are in a weekend club. Each is matched with a different fruit: apple, banana, guava, mango and litchi. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday, Thursday and Friday.\n1. Neel's slot is on an earlier day than Reema's.\n2. The person who likes guava best is either Neel or Aditi.\n3. Akash's slot is on the day just before Aditi's.\n4. The person who likes guava best does not have the Tuesday slot.\n5. The person who has the Thursday slot is either Akash or Chitra.\n6. The person who likes apple best does not have the Wednesday slot.\n7. The person who likes litchi best is either Reema or Chitra.\n8. Reema's slot is earlier than that of the person who likes banana best.\n9. The person who likes guava best does not have the Monday slot.\n10. Neel's slot is earlier than that of the person who likes apple best.\n11. The person who likes litchi best is either Akash or Chitra.",
+  "questions": [
+   {
+    "stem": "Who has the Monday slot?",
+    "options": [
+     "Neel",
+     "Akash",
+     "Chitra",
+     "Reema"
+    ],
+    "why": "Clues 7 and 11 together show that Chitra likes litchi best. Final grid: Reema – apple, Tuesday; Akash – banana, Thursday; Neel – mango, Monday; Chitra – litchi, Wednesday; Aditi – guava, Friday."
+   },
+   {
+    "stem": "Which day's slot does Akash have?",
+    "options": [
+     "Thursday",
+     "Friday",
+     "Monday",
+     "Wednesday"
+    ],
+    "why": "Clues 7 and 11 together show that Chitra likes litchi best. Final grid: Reema – apple, Tuesday; Akash – banana, Thursday; Neel – mango, Monday; Chitra – litchi, Wednesday; Aditi – guava, Friday."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Nisha, Lata, Reema, Esha, Hari, Leela and Jaya live on different floors of Lotus Apartments, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Lata and Nisha do not live on neighbouring floors.\n2. The floor of Reema is somewhere between the floors of Lata and Hari.\n3. Reema lives on the floor just below Nisha.\n4. The floor of Esha is somewhere between the floors of Leela and Nisha.\n5. Lata lives on the floor just below Jaya.\n6. Nisha lives on a lower floor than Jaya.\n7. Leela and Lata do not live on neighbouring floors.",
+  "questions": [
+   {
+    "stem": "Who lives on floor 4?",
+    "options": [
+     "Esha",
+     "Reema",
+     "Jaya",
+     "Nisha"
+    ],
+    "why": "Clues 2 and 3 together show that Nisha cannot be on floor 7. From floor 1 upwards: Hari, Reema, Nisha, Esha, Lata, Jaya, Leela."
+   },
+   {
+    "stem": "How many floors lie between Nisha and Lata?",
+    "options": [
+     "1",
+     "4",
+     "0",
+     "2"
+    ],
+    "why": "Clues 2 and 3 together show that Nisha cannot be on floor 7. From floor 1 upwards: Hari, Reema, Nisha, Esha, Lata, Jaya, Leela."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 volunteers must be selected for a tree-planting drive: Uday, Varun, Ananya, Reema, Jatin, Dev, Aditi, Jaya and Anil.\n1. Exactly one of Uday and Aditi is selected.\n2. Exactly one of Varun and Aditi is selected.\n3. Exactly one of Ananya and Anil is selected.\n4. If both Dev and Anil are selected, Uday is not selected.\n5. Either both Varun and Dev are selected or neither is.\n6. Exactly two of Uday, Anil and Aditi are selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Aditi",
+     "Varun",
+     "Ananya",
+     "Uday"
+    ],
+    "why": "Clues 1 and 6 together show that Anil is selected. The only valid group is Reema, Jatin, Aditi, Jaya and Anil."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Reema, Jatin, Aditi, Jaya, Anil",
+     "Uday, Varun, Reema, Jatin, Anil",
+     "Reema, Jatin, Dev, Aditi, Anil",
+     "Uday, Reema, Jatin, Dev, Anil"
+    ],
+    "why": "Clues 1 and 6 together show that Anil is selected. The only valid group is Reema, Jatin, Aditi, Jaya and Anil."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A society's annual maintenance fund: share last year → share this year\nPainting: 15% → 30%\nSecurity: 15% → 20%\nLifts: 20% → 10%\nRepairs: 10% → 15%\nGarden: 40% → 25%\nLast year garden got ₹57600. This year garden got ₹50400.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for security rise?",
+    "options": [
+     "87%",
+     "91%",
+     "84%",
+     "94%"
+    ],
+    "why": "Totals are ₹144000 and ₹201600 (scale up from garden). Security went from ₹21600 to ₹40320."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Up ₹57600",
+     "Down ₹57600",
+     "Up ₹50400",
+     "Up ₹79200"
+    ],
+    "why": "Last year: ₹57600 ÷ 40% = ₹144000. This year: ₹50400 ÷ 25% = ₹201600."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Mynas, Cheetahs, Meteors, Kites and Otters played a chess league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Meteors lost exactly 2 matches.\n2. Mynas finished with 8 points.\n3. Otters finished with 2 points.\n4. Meteors beat Kites.\n5. Kites lost exactly 1 match.\n6. Cheetahs lost exactly 1 match.\n7. Kites won exactly 2 matches.",
+  "questions": [
+   {
+    "stem": "How many points did Cheetahs finish with?",
+    "options": [
+     "5",
+     "8",
+     "3",
+     "4"
+    ],
+    "why": "Clues 1, 3 and 4 together show that Cheetahs beat Meteors. Full results: Mynas–Cheetahs draw; Mynas beat Meteors; Mynas–Kites draw; Mynas beat Otters; Cheetahs beat Meteors; Kites beat Cheetahs; Cheetahs–Otters draw; Meteors beat Kites; Meteors–Otters draw; Kites beat Otters."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Kites beat Otters",
+     "Cheetahs beat Kites",
+     "Mynas beat Kites",
+     "Otters beat Cheetahs"
+    ],
+    "why": "Clues 1, 3 and 4 together show that Cheetahs beat Meteors. Full results: Mynas–Cheetahs draw; Mynas beat Meteors; Mynas–Kites draw; Mynas beat Otters; Cheetahs beat Meteors; Kites beat Cheetahs; Cheetahs–Otters draw; Meteors beat Kites; Meteors–Otters draw; Kites beat Otters."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Cycles rented at each station: number of cycles and price of each, last year → this year\nLake: 540 → 702 cycles; price ₹50 → ₹45\nFort: 780 → 858 cycles; price ₹10 → ₹11\nCollege: 790 → 948 cycles; price ₹50 → ₹40\nStation Road: 510 → 612 cycles; price ₹25 → ₹22.5\nGarden: 740 → 962 cycles; price ₹25 → ₹27.5",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Garden",
+     "Lake",
+     "College",
+     "Fort"
+    ],
+    "why": "Changes in value: Lake +17.0%, Fort +21.0%, College -4.0%, Station Road +8.0%, Garden +43.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "13%",
+     "7%",
+     "4%",
+     "19%"
+    ],
+    "why": "The total went from ₹105550 to ₹119173, a rise of about 12.9%."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Jay, Reema, Arjun, Pooja, Varun, Chitra and Esha sit in a row of chairs at a library, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Reema and Pooja do not sit next to each other.\n2. Seat 1 is taken by either Varun or Chitra.\n3. Chitra sits somewhere between Jay and Reema (in seat order), not necessarily next to either.\n4. Seat 2 is taken by either Arjun or Esha.\n5. Chitra sits somewhere between Pooja and Arjun (in seat order), not necessarily next to either.\n6. Exactly two people sit between Varun and Chitra.\n7. Seat 5 is taken by either Chitra or Reema.",
+  "questions": [
+   {
+    "stem": "In which seat does Reema sit?",
+    "options": [
+     "Seat 5",
+     "Seat 3",
+     "Seat 2",
+     "Seat 4"
+    ],
+    "why": "Clues 2 and 3 together show that Varun is in seat 1. Seats 1 onwards: Varun, Arjun, Jay, Chitra, Reema, Esha, Pooja."
+   },
+   {
+    "stem": "Who sits immediately to the right of Esha?",
+    "options": [
+     "Pooja",
+     "Varun",
+     "Jay",
+     "Reema"
+    ],
+    "why": "Clues 2 and 3 together show that Varun is in seat 1. Seats 1 onwards: Varun, Arjun, Jay, Chitra, Reema, Esha, Pooja."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Rohan, Lata, Nikhil, Chitra, Bina, Om and Mohan took part in a cooking contest. Rank 1 is the best and there were no ties.\n1. Rank 3 went to either Om or Chitra.\n2. Exactly one person ranked between Om and Nikhil.\n3. Lata ranked higher than Chitra.\n4. Exactly two people ranked between Rohan and Om.\n5. Rank 7 went to either Om or Mohan.\n6. The ranks of Nikhil and Rohan are not consecutive.\n7. Exactly two people ranked between Nikhil and Lata.",
+  "questions": [
+   {
+    "stem": "Who got rank 1?",
+    "options": [
+     "Nikhil",
+     "Mohan",
+     "Bina",
+     "Lata"
+    ],
+    "why": "Clues 1 and 2 together show that Om cannot have rank 1. From rank 1 downwards: Nikhil, Bina, Om, Lata, Chitra, Rohan, Mohan."
+   },
+   {
+    "stem": "How many people ranked between Chitra and Om?",
+    "options": [
+     "1",
+     "2",
+     "5",
+     "3"
+    ],
+    "why": "Clues 1 and 2 together show that Om cannot have rank 1. From rank 1 downwards: Nikhil, Bina, Om, Lata, Chitra, Rohan, Mohan."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a home cook has paratha, appam, dosa, poha, idli, upma and thepla, one on each day from Monday to Sunday of the same week.\n1. Exactly one day falls between paratha and upma.\n2. Idli is on an earlier day than appam.\n3. Exactly two days fall between upma and thepla.\n4. Sunday has either paratha or poha.\n5. Exactly two days fall between dosa and appam.\n6. Paratha is on an earlier day than upma.\n7. Paratha is on an earlier day than thepla.",
+  "questions": [
+   {
+    "stem": "Which dish is on Monday?",
+    "options": [
+     "paratha",
+     "idli",
+     "appam",
+     "thepla"
+    ],
+    "why": "Clues 4 and 6 together show that poha is on Sunday. From Monday to Sunday: paratha, dosa, upma, idli, appam, thepla, poha."
+   },
+   {
+    "stem": "On which day is paratha?",
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Sunday",
+     "Saturday"
+    ],
+    "why": "Clues 4 and 6 together show that poha is on Sunday. From Monday to Sunday: paratha, dosa, upma, idli, appam, thepla, poha."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Suraj starts at the school gate and walks 4 m north, turns left and walks 5 m, turns left and walks 4 m, turns right and walks 3 m, turns left and walks 15 m. Uma starts from a point 8 m south of Suraj's starting point and walks 16 m west, turns right and walks 6 m, turns left and walks 12 m, turns right and walks 8 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Suraj and Uma at the end, in a straight line?",
+    "options": [
+     "29 m",
+     "32 m",
+     "27 m",
+     "31 m"
+    ],
+    "why": "Measured from Suraj's start, Suraj is at 8 m west and 15 m south and Uma at 28 m west and 6 m north. Distance = √(20² + 21²) = 29 m."
+   },
+   {
+    "stem": "In which direction is Uma from Suraj at the end?",
+    "options": [
+     "North-west",
+     "South-west",
+     "North-east",
+     "South-east"
+    ],
+    "why": "Measured from Suraj's start, Suraj is at 8 m west and 15 m south and Uma at 28 m west and 6 m north."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Gopal, Nikhil, Isha, Rohan, Sameer, Naina and Mohan sit in a row at a pottery class, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Isha sits somewhere to the left of Nikhil, not necessarily next to Nikhil.\n2. Exactly one person sits between Naina and Nikhil.\n3. Mohan sits immediately to the left of Naina.\n4. Seat 7 is taken by either Rohan or Naina.\n5. Exactly two people sit between Gopal and Nikhil.\n6. Seat 3 is taken by either Gopal or Mohan.",
+  "questions": [
+   {
+    "stem": "Who sits in seat 3?",
+    "options": [
+     "Mohan",
+     "Rohan",
+     "Nikhil",
+     "Isha"
+    ],
+    "why": "Clues 1 and 4 together show that Isha cannot be in seat 6. Seats 1 onwards: Isha, Nikhil, Mohan, Naina, Gopal, Sameer, Rohan."
+   },
+   {
+    "stem": "How many people sit between Gopal and Rohan?",
+    "options": [
+     "1",
+     "5",
+     "4",
+     "2"
+    ],
+    "why": "Clues 1 and 4 together show that Isha cannot be in seat 6. Seats 1 onwards: Isha, Nikhil, Mohan, Naina, Gopal, Sameer, Rohan."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Harsh, Gauri, Manish and Farhan are in a weekend club. Each carries a bag of a different colour: purple, yellow, white and blue. Each is matched with a different drink: juice, buttermilk, lassi and chai. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday and Thursday.\n1. Manish does not drink juice.\n2. The person who drinks chai is either Manish or Farhan.\n3. The person who carries a blue bag does not drink juice.\n4. The person who carries a white bag does not drink juice.\n5. The person who has the Wednesday slot is either Harsh or Gauri.\n6. The person who carries a white bag does not have the Wednesday slot.\n7. The person who carries a yellow bag does not have the Wednesday slot.\n8. Harsh does not drink lassi.\n9. Manish's slot is earlier than that of the person who carries a blue bag.\n10. Farhan's slot is on the day just before Harsh's.\n11. The person who carries a yellow bag does not have the Monday slot.\n12. Farhan's slot is earlier than that of the person who carries a white bag.",
+  "questions": [
+   {
+    "stem": "Who carries a purple bag?",
+    "options": [
+     "Manish",
+     "Gauri",
+     "Harsh",
+     "Farhan"
+    ],
+    "why": "Clues 5, 9 and 10 together show that Gauri has the Thursday slot. Final grid: Harsh – blue, buttermilk, Wednesday; Gauri – white, lassi, Thursday; Manish – purple, chai, Monday; Farhan – yellow, juice, Tuesday."
+   },
+   {
+    "stem": "Who has the Monday slot?",
+    "options": [
+     "Manish",
+     "Farhan",
+     "Gauri",
+     "Harsh"
+    ],
+    "why": "Clues 5, 9 and 10 together show that Gauri has the Thursday slot. Final grid: Harsh – blue, buttermilk, Wednesday; Gauri – white, lassi, Thursday; Manish – purple, chai, Monday; Farhan – yellow, juice, Tuesday."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a fitness studio has walking, pilates, swimming, breathing, dance, stretching and cycling, one on each day from Monday to Sunday of the same week.\n1. Cycling and dance are not on back-to-back days.\n2. Thursday has either dance or swimming.\n3. There are as many days before pilates as there are after dance.\n4. Breathing is on an earlier day than cycling.\n5. Stretching and dance are not on back-to-back days.\n6. Walking and dance are not on back-to-back days.\n7. Saturday has either dance or walking.\n8. Stretching and swimming are not on back-to-back days.",
+  "questions": [
+   {
+    "stem": "How many days fall between breathing and dance?",
+    "options": [
+     "0",
+     "3",
+     "4",
+     "2"
+    ],
+    "why": "Clues 2 and 3 together show that swimming is on Thursday. From Monday to Sunday: stretching, breathing, dance, swimming, pilates, walking, cycling."
+   },
+   {
+    "stem": "Which activity is on Monday?",
+    "options": [
+     "stretching",
+     "walking",
+     "cycling",
+     "dance"
+    ],
+    "why": "Clues 2 and 3 together show that swimming is on Thursday. From Monday to Sunday: stretching, breathing, dance, swimming, pilates, walking, cycling."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "174 students of a hobby class were surveyed about three things. 67 learn dance, 54 learn music and 73 learn art. Exactly 130 do only one of the three, and 17 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "10",
+     "11",
+     "14",
+     "13"
+    ],
+    "why": "157 do at least one, so two + three = 27, and 2×two + 3×three = 64. So three = 64 − 2 × 27 = 10."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "17",
+     "15",
+     "18",
+     "14"
+    ],
+    "why": "157 do at least one and 130 do only one, leaving 27. Solving with the total of 194 gives 10 in all three, so exactly two = 17."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Anjali starts at a bakery and walks 12 m east, turns right and walks 5 m, turns right and walks 8 m, turns right and walks 5 m, turns left and walks 16 m. Jatin starts from a point 10 m east of Anjali's starting point and walks 5 m south, turns right and walks 8 m, turns left and walks 3 m, turns right and walks 8 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Anjali and Jatin at the end, in a straight line?",
+    "options": [
+     "10 m",
+     "9 m",
+     "12 m",
+     "8 m"
+    ],
+    "why": "Measured from Anjali's start, Anjali is at 12 m west and Jatin at 6 m west and 8 m south. Distance = √(6² + 8²) = 10 m."
+   },
+   {
+    "stem": "In which direction is Jatin from Anjali at the end?",
+    "options": [
+     "South-east",
+     "North-east",
+     "North-west",
+     "South-west"
+    ],
+    "why": "Measured from Anjali's start, Anjali is at 12 m west and Jatin at 6 m west and 8 m south."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Vidya, Gopal, Om, Vikram, Manish, Chetan, Akash and Reema sit around a round table in a library, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Vidya is a neighbour of exactly one of Om and Vikram.\n2. Akash is a neighbour of exactly one of Vikram and Reema.\n3. Reema sits third to the left of Chetan.\n4. Gopal is a neighbour of exactly one of Om and Vikram.\n5. Gopal is a neighbour of exactly one of Manish and Chetan.\n6. Vikram is a neighbour of exactly one of Om and Akash.\n7. Chetan is a neighbour of exactly one of Om and Manish.\n8. Om is a neighbour of exactly one of Akash and Reema.",
+  "questions": [
+   {
+    "stem": "Who sits second to the right of Manish?",
+    "options": [
+     "Vikram",
+     "Reema",
+     "Chetan",
+     "Akash"
+    ],
+    "why": "Clues 4 and 5 together show that Vidya cannot be immediately to the left of Gopal. Clockwise from Vidya: Vidya, Vikram, Akash, Manish, Chetan, Gopal, Om, Reema."
+   },
+   {
+    "stem": "Who sits directly opposite Gopal?",
+    "options": [
+     "Vikram",
+     "Chetan",
+     "Reema",
+     "Akash"
+    ],
+    "why": "Clues 4 and 5 together show that Vidya cannot be immediately to the left of Gopal. Clockwise from Vidya: Vidya, Vikram, Akash, Manish, Chetan, Gopal, Om, Reema."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Tara, Chitra, Pooja, Hari, Rahul, Ananya and Manish took part in a chess puzzle challenge. Rank 1 is the best and there were no ties.\n1. Rank 7 went to either Rahul or Manish.\n2. The ranks of Hari and Tara are not consecutive.\n3. The ranks of Pooja and Hari are not consecutive.\n4. Rank 2 went to either Rahul or Tara.\n5. The rank of Rahul is somewhere between the ranks of Chitra and Manish.\n6. Exactly two people ranked between Tara and Manish.",
+  "questions": [
+   {
+    "stem": "Who got rank 4?",
+    "options": [
+     "Tara",
+     "Manish",
+     "Chitra",
+     "Ananya"
+    ],
+    "why": "Clues 1 and 5 together show that Manish has rank 7. From rank 1 downwards: Chitra, Rahul, Pooja, Tara, Ananya, Hari, Manish."
+   },
+   {
+    "stem": "How many people ranked between Tara and Chitra?",
+    "options": [
+     "2",
+     "0",
+     "4",
+     "1"
+    ],
+    "why": "Clues 1 and 5 together show that Manish has rank 7. From rank 1 downwards: Chitra, Rahul, Pooja, Tara, Ananya, Hari, Manish."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Peacocks, Cheetahs, Koels, Mynas and Sparrows played a kho-kho league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Peacocks lost exactly 3 matches.\n2. Koels did not win any match.\n3. Cheetahs lost exactly 1 match.\n4. Cheetahs won exactly 3 matches.\n5. Mynas won exactly 1 match.\n6. Peacocks did not draw any match.\n7. Sparrows won exactly 2 matches.",
+  "questions": [
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Mynas beat Peacocks",
+     "Sparrows beat Koels",
+     "Koels beat Mynas",
+     "Koels beat Peacocks"
+    ],
+    "why": "Clues 1 and 2 together show that Cheetahs beat Peacocks. Full results: Cheetahs beat Peacocks; Peacocks beat Koels; Mynas beat Peacocks; Sparrows beat Peacocks; Cheetahs beat Koels; Cheetahs beat Mynas; Sparrows beat Cheetahs; Koels–Mynas draw; Koels–Sparrows draw; Mynas–Sparrows draw."
+   },
+   {
+    "stem": "How many points did Cheetahs finish with?",
+    "options": [
+     "9",
+     "12",
+     "11",
+     "10"
+    ],
+    "why": "Clues 1 and 2 together show that Cheetahs beat Peacocks. Full results: Cheetahs beat Peacocks; Peacocks beat Koels; Mynas beat Peacocks; Sparrows beat Peacocks; Cheetahs beat Koels; Cheetahs beat Mynas; Sparrows beat Cheetahs; Koels–Mynas draw; Koels–Sparrows draw; Mynas–Sparrows draw."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A society's annual maintenance fund: share last year → share this year\nGarden: 15% → 20%\nLifts: 20% → 20%\nPainting: 15% → 35%\nSecurity: 25% → 10%\nRepairs: 25% → 15%\nLast year garden got ₹12300. This year garden got ₹19680.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for lifts rise?",
+    "options": [
+     "20%",
+     "17%",
+     "11%",
+     "27%"
+    ],
+    "why": "Totals are ₹82000 and ₹98400 (scale up from garden). Lifts went from ₹16400 to ₹19680."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Up ₹16400",
+     "Down ₹16400",
+     "Up ₹20500",
+     "Up ₹28700"
+    ],
+    "why": "Last year: ₹12300 ÷ 15% = ₹82000. This year: ₹19680 ÷ 20% = ₹98400."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Asha, Reema, Meera, Sana, Isha, Kiran and Divya live on different floors of Gulmohar House, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Reema does not live on floor 4.\n2. The floor of Sana is somewhere between the floors of Divya and Kiran.\n3. Reema lives on the floor just below Isha.\n4. The floor of Divya is somewhere between the floors of Sana and Isha.\n5. Exactly two floors lie between Reema and Kiran.\n6. Exactly one floor lies between Reema and Meera.",
+  "questions": [
+   {
+    "stem": "Who lives on floor 3?",
+    "options": [
+     "Sana",
+     "Asha",
+     "Divya",
+     "Kiran"
+    ],
+    "why": "Clues 1 and 3 together show that Isha cannot be on floor 5. From floor 1 upwards: Asha, Kiran, Sana, Divya, Reema, Isha, Meera."
+   },
+   {
+    "stem": "How many floors lie between Kiran and Divya?",
+    "options": [
+     "1",
+     "5",
+     "2",
+     "4"
+    ],
+    "why": "Clues 1 and 3 together show that Isha cannot be on floor 5. From floor 1 upwards: Asha, Kiran, Sana, Divya, Reema, Isha, Meera."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 cooks must be selected for a food stall: Shreya, Dev, Seema, Gopal, Anjali, Pooja, Nikhil, Sana and Suraj.\n1. If Gopal is not selected, then Dev or Sana (or both) must be selected.\n2. Either both Seema and Pooja are selected or neither is.\n3. Exactly two of Seema, Gopal and Shreya are selected.\n4. If Shreya is selected, Nikhil must also be selected.\n5. Exactly one of Dev and Nikhil is selected.\n6. Exactly two of Dev, Suraj and Nikhil are selected.\n7. If Anjali is selected, Dev must also be selected.\n8. Seema and Gopal cannot both be selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Shreya",
+     "Seema",
+     "Dev",
+     "Anjali"
+    ],
+    "why": "Clues 3 and 8 together show that Shreya is selected. The only valid group is Shreya, Gopal, Nikhil, Sana and Suraj."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Shreya, Gopal, Nikhil, Sana, Suraj",
+     "Shreya, Gopal, Anjali, Sana, Suraj",
+     "Dev, Gopal, Anjali, Sana, Suraj",
+     "Dev, Seema, Nikhil, Sana, Suraj"
+    ],
+    "why": "Clues 3 and 8 together show that Shreya is selected. The only valid group is Shreya, Gopal, Nikhil, Sana and Suraj."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Jars sold by each self-help group: number of jars and price of each, last year → this year\nNirmal: 800 → 1040 jars; price ₹40 → ₹36\nPrerna: 360 → 504 jars; price ₹20 → ₹25\nUjjwala: 790 → 711 jars; price ₹35 → ₹42\nAsmita: 610 → 732 jars; price ₹60 → ₹54\nUdaan: 530 → 424 jars; price ₹25 → ₹20",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Prerna",
+     "Ujjwala",
+     "Asmita",
+     "Udaan"
+    ],
+    "why": "Changes in value: Nirmal +17.0%, Prerna +75.0%, Ujjwala +8.0%, Asmita +8.0%, Udaan -36.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "10%",
+     "4%",
+     "14%",
+     "21%"
+    ],
+    "why": "The total went from ₹116700 to ₹127910, a rise of about 9.6%."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 members must be selected for a quiz team: Kavya, Nikhil, Nisha, Ananya, Seema, Tara, Kiran, Ravi and Vidya.\n1. Exactly two of Nikhil, Vidya and Seema are selected.\n2. If Ravi is selected, Vidya must also be selected.\n3. If both Tara and Nikhil are selected, Kiran is not selected.\n4. At least one of Seema and Kiran is selected.\n5. If Seema is selected, Nisha must also be selected.\n6. If Nikhil is selected, Tara must also be selected.\n7. Either both Nikhil and Nisha are selected or neither is.\n8. Exactly one of Ananya and Tara is selected.",
+  "questions": [
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Kavya, Nikhil, Nisha, Seema, Tara",
+     "Kavya, Ananya, Seema, Tara, Vidya",
+     "Kavya, Nikhil, Ananya, Seema, Tara",
+     "Kavya, Nikhil, Tara, Kiran, Vidya"
+    ],
+    "why": "Clues 1, 5 and 7 together show that Nikhil is selected. The only valid group is Kavya, Nikhil, Nisha, Seema and Tara."
+   },
+   {
+    "stem": "Which of these people is definitely left out?",
+    "options": [
+     "Vidya",
+     "Seema",
+     "Tara",
+     "Nisha"
+    ],
+    "why": "Clues 1, 5 and 7 together show that Nikhil is selected. The only valid group is Kavya, Nikhil, Nisha, Seema and Tara."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A trust's grant for a year: share last year → share this year\nSports: 25% → 20%\nFurniture: 20% → 10%\nComputers: 40% → 20%\nTraining: 10% → 10%\nBooks: 5% → 40%\nLast year computers got ₹56800. This year computers got ₹22720.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for books rise?",
+    "options": [
+     "540%",
+     "537%",
+     "531%",
+     "551%"
+    ],
+    "why": "Totals are ₹142000 and ₹113600 (scale up from computers). Books went from ₹7100 to ₹45440."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Down ₹28400",
+     "Up ₹28400",
+     "Down ₹42600",
+     "Down ₹49700"
+    ],
+    "why": "Last year: ₹56800 ÷ 40% = ₹142000. This year: ₹22720 ÷ 20% = ₹113600."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Dev starts at a water tank and walks 4 m east, turns left and walks 15 m, turns right and walks 8 m, turns left and walks 8 m, turns left and walks 12 m. Shreya starts from a point 12 m north of Dev's starting point and walks 15 m east, turns left and walks 15 m, turns left and walks 9 m, turns left and walks 12 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Dev and Shreya at the end, in a straight line?",
+    "options": [
+     "10 m",
+     "7 m",
+     "14 m",
+     "11 m"
+    ],
+    "why": "Measured from Dev's start, Dev is at 23 m north and Shreya at 6 m east and 15 m north. Distance = √(6² + 8²) = 10 m."
+   },
+   {
+    "stem": "In which direction is Shreya from Dev at the end?",
+    "options": [
+     "South-east",
+     "North-west",
+     "North-east",
+     "South-west"
+    ],
+    "why": "Measured from Dev's start, Dev is at 23 m north and Shreya at 6 m east and 15 m north."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Kavya, Ananya, Anil, Zoya, Sana, Sneha and Akash took part in a spelling contest. Rank 1 is the best and there were no ties.\n1. Rank 6 went to either Zoya or Kavya.\n2. The ranks of Akash and Sneha are not consecutive.\n3. Rank 6 went to either Ananya or Kavya.\n4. Exactly two people ranked between Ananya and Sana.\n5. Akash ranked just one place above Ananya.\n6. The ranks of Kavya and Anil are not consecutive.\n7. Sneha ranked higher than Ananya.\n8. The ranks of Sana and Kavya are not consecutive.",
+  "questions": [
+   {
+    "stem": "Who got rank 3?",
+    "options": [
+     "Anil",
+     "Kavya",
+     "Ananya",
+     "Sneha"
+    ],
+    "why": "Clues 1 and 3 together show that Kavya has rank 6. From rank 1 downwards: Sneha, Sana, Anil, Akash, Ananya, Kavya, Zoya."
+   },
+   {
+    "stem": "How many people ranked between Kavya and Sneha?",
+    "options": [
+     "4",
+     "0",
+     "2",
+     "5"
+    ],
+    "why": "Clues 1 and 3 together show that Kavya has rank 6. From rank 1 downwards: Sneha, Sana, Anil, Akash, Ananya, Kavya, Zoya."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Anjali, Diya, Bhavna, Asha, Vidya, Deepa, Rohan and Meera sit around a round table at a café, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Rohan sits second to the right of Bhavna.\n2. Deepa is a neighbour of exactly one of Anjali and Meera.\n3. Anjali and Vidya are neighbours.\n4. Deepa sits second to the left of Meera.\n5. Diya does not sit directly opposite Rohan.\n6. Rohan is a neighbour of exactly one of Anjali and Asha.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Diya to Bhavna, how many people sit between them?",
+    "options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "why": "Clues 2, 3 and 4 together show that Anjali is immediately to the left of Deepa. Clockwise from Anjali: Anjali, Vidya, Diya, Asha, Rohan, Meera, Bhavna, Deepa."
+   },
+   {
+    "stem": "Who sits directly opposite Bhavna?",
+    "options": [
+     "Diya",
+     "Asha",
+     "Vidya",
+     "Rohan"
+    ],
+    "why": "Clues 2, 3 and 4 together show that Anjali is immediately to the left of Deepa. Clockwise from Anjali: Anjali, Vidya, Diya, Asha, Rohan, Meera, Bhavna, Deepa."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "204 people at a café were surveyed about three things. 46 like tea, 118 like coffee and 93 like lassi. Exactly 123 do only one of the three, and 18 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "8",
+     "10",
+     "11",
+     "7"
+    ],
+    "why": "186 do at least one, so two + three = 63, and 2×two + 3×three = 134. So three = 134 − 2 × 63 = 8."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "55",
+     "51",
+     "53",
+     "59"
+    ],
+    "why": "186 do at least one and 123 do only one, leaving 63. Solving with the total of 257 gives 8 in all three, so exactly two = 55."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Manish, Kavya, Harsh, Seema and Anil are in a weekend club. Each is matched with a different city: Jaipur, Shimla, Indore, Mysuru and Kochi. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday, Thursday and Friday.\n1. Anil does not have the Thursday slot.\n2. The person who comes from Jaipur does not have the Tuesday slot.\n3. The person who comes from Kochi is either Kavya or Anil.\n4. The person who comes from Kochi does not have the Tuesday slot.\n5. Manish's slot is earlier than that of the person who comes from Indore.\n6. The person who comes from Kochi does not have the Friday slot.\n7. Seema's slot is earlier than that of the person who comes from Jaipur.\n8. The person who comes from Mysuru does not have the Tuesday slot.\n9. Manish does not come from Jaipur.\n10. Kavya's slot is earlier than that of the person who comes from Kochi.\n11. Kavya's slot is on an earlier day than Manish's.",
+  "questions": [
+   {
+    "stem": "Which day's slot does Harsh have?",
+    "options": [
+     "Friday",
+     "Tuesday",
+     "Monday",
+     "Thursday"
+    ],
+    "why": "Clues 3 and 10 together show that Anil comes from Kochi. Final grid: Manish – Shimla, Tuesday; Kavya – Mysuru, Monday; Harsh – Jaipur, Friday; Seema – Indore, Thursday; Anil – Kochi, Wednesday."
+   },
+   {
+    "stem": "Which city does Kavya come from?",
+    "options": [
+     "Mysuru",
+     "Shimla",
+     "Kochi",
+     "Jaipur"
+    ],
+    "why": "Clues 3 and 10 together show that Anil comes from Kochi. Final grid: Manish – Shimla, Tuesday; Kavya – Mysuru, Monday; Harsh – Jaipur, Friday; Seema – Indore, Thursday; Anil – Kochi, Wednesday."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Isha, Chitra, Leela, Kiran, Kabir, Bhavna and Dev sit on a bench in a park, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Exactly two people sit between Dev and Bhavna.\n2. Seat 5 is taken by either Chitra or Kabir.\n3. Leela sits somewhere between Chitra and Dev (in seat order), not necessarily next to either.\n4. Exactly one person sits between Isha and Dev.\n5. Seat 2 is taken by either Isha or Leela.\n6. Kabir is as far from the left end as Leela is from the right end.\n7. Leela is not in seat 2.",
+  "questions": [
+   {
+    "stem": "How many people sit between Isha and Kiran?",
+    "options": [
+     "3",
+     "5",
+     "0",
+     "1"
+    ],
+    "why": "Clues 5 and 7 together show that Isha is in seat 2. Seats 1 onwards: Chitra, Isha, Leela, Dev, Kabir, Kiran, Bhavna."
+   },
+   {
+    "stem": "In which seat does Isha sit?",
+    "options": [
+     "Seat 2",
+     "Seat 4",
+     "Seat 7",
+     "Seat 6"
+    ],
+    "why": "Clues 5 and 7 together show that Isha is in seat 2. Seats 1 onwards: Chitra, Isha, Leela, Dev, Kabir, Kiran, Bhavna."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a community centre has baking, pottery, salsa, painting, yoga, chess and gardening, one on each day from Monday to Sunday of the same week.\n1. Chess is on an earlier day than gardening.\n2. Exactly two days fall between salsa and gardening.\n3. Exactly one day falls between salsa and yoga.\n4. Painting is not on Saturday.\n5. The day of salsa falls somewhere between the days of gardening and yoga.\n6. Pottery is on an earlier day than painting.\n7. Wednesday has either baking or yoga.",
+  "questions": [
+   {
+    "stem": "How many days fall between salsa and chess?",
+    "options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "why": "Clues 2 and 5 together show that gardening cannot be on Thursday. From Monday to Sunday: pottery, yoga, baking, salsa, painting, chess, gardening."
+   },
+   {
+    "stem": "Which activity is on Thursday?",
+    "options": [
+     "salsa",
+     "gardening",
+     "chess",
+     "yoga"
+    ],
+    "why": "Clues 2 and 5 together show that gardening cannot be on Thursday. From Monday to Sunday: pottery, yoga, baking, salsa, painting, chess, gardening."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Jatin, Hari, Uma, Tara, Neel, Divya and Sana live on different floors of Sagar Heights, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Neel lives on the floor just below Sana.\n2. Jatin lives on a lower floor than Neel.\n3. Floor 3 is home to either Hari or Tara.\n4. Exactly two floors lie between Uma and Hari.\n5. Hari does not live on floor 5.\n6. Jatin and Uma do not live on neighbouring floors.\n7. Uma lives on a lower floor than Jatin.",
+  "questions": [
+   {
+    "stem": "On which floor does Sana live?",
+    "options": [
+     "Floor 7",
+     "Floor 3",
+     "Floor 4",
+     "Floor 1"
+    ],
+    "why": "Clues 1 and 2 together show that Sana cannot be on floor 2. From floor 1 upwards: Uma, Divya, Tara, Hari, Jatin, Neel, Sana."
+   },
+   {
+    "stem": "How many floors lie between Uma and Divya?",
+    "options": [
+     "0",
+     "2",
+     "4",
+     "1"
+    ],
+    "why": "Clues 1 and 2 together show that Sana cannot be on floor 2. From floor 1 upwards: Uma, Divya, Tara, Hari, Jatin, Neel, Sana."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Comets, Peacocks, Yaks, Cheetahs and Lotus played a volleyball league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Peacocks did not win any match.\n2. Lotus did not draw any match.\n3. Cheetahs did not draw any match.\n4. Yaks beat Comets.\n5. Comets won exactly 1 match.\n6. Yaks lost exactly 1 match.\n7. Lotus beat Cheetahs.\n8. Peacocks lost exactly 3 matches.\n9. Comets beat Peacocks.\n10. Cheetahs lost exactly 1 match.",
+  "questions": [
+   {
+    "stem": "How many matches in the league were drawn?",
+    "options": [
+     "1",
+     "0",
+     "2",
+     "4"
+    ],
+    "why": "Clues 1 and 2 together show that Lotus beat Peacocks. Full results: Comets beat Peacocks; Yaks beat Comets; Cheetahs beat Comets; Lotus beat Comets; Peacocks–Yaks draw; Cheetahs beat Peacocks; Lotus beat Peacocks; Cheetahs beat Yaks; Yaks beat Lotus; Lotus beat Cheetahs."
+   },
+   {
+    "stem": "How many points did Yaks finish with?",
+    "options": [
+     "7",
+     "4",
+     "9",
+     "6"
+    ],
+    "why": "Clues 1 and 2 together show that Lotus beat Peacocks. Full results: Comets beat Peacocks; Yaks beat Comets; Cheetahs beat Comets; Lotus beat Comets; Peacocks–Yaks draw; Cheetahs beat Peacocks; Lotus beat Peacocks; Cheetahs beat Yaks; Yaks beat Lotus; Lotus beat Cheetahs."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Units of solar power made by each rooftop: number of units and price of each, last year → this year\nRoof 6: 590 → 826 units; price ₹50 → ₹45\nRoof 4: 650 → 455 units; price ₹10 → ₹12.5\nRoof 1: 600 → 900 units; price ₹25 → ₹31.25\nRoof 2: 860 → 1118 units; price ₹35 → ₹38.5\nRoof 5: 270 → 297 units; price ₹45 → ₹49.5",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Roof 1",
+     "Roof 2",
+     "Roof 4",
+     "Roof 5"
+    ],
+    "why": "Changes in value: Roof 6 +26.0%, Roof 4 -12.5%, Roof 1 +87.5%, Roof 2 +43.0%, Roof 5 +21.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "38%",
+     "49%",
+     "46%",
+     "29%"
+    ],
+    "why": "The total went from ₹93250 to ₹128727, a rise of about 38.0%."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Divya, Akash, Sneha, Gopal and Kiran are in a weekend club. Each is matched with a different plant: curry leaf, jasmine, tulsi, marigold and aloe vera. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday, Thursday and Friday.\n1. Kiran's slot is on an earlier day than Divya's.\n2. Akash's slot is earlier than that of the person who is growing jasmine.\n3. Akash's slot is earlier than that of the person who is growing curry leaf.\n4. Sneha's slot is on the day just before Akash's.\n5. The person who is growing jasmine does not have the Wednesday slot.\n6. Divya does not have the Thursday slot.\n7. Kiran's slot is on an earlier day than Gopal's.\n8. Gopal is not growing jasmine.\n9. The person who is growing tulsi does not have the Tuesday slot.\n10. The person who is growing aloe vera is either Divya or Gopal.",
+  "questions": [
+   {
+    "stem": "Which plant is Divya growing?",
+    "options": [
+     "jasmine",
+     "tulsi",
+     "marigold",
+     "aloe vera"
+    ],
+    "why": "Clues 1 and 7 together show that Kiran does not have the Thursday slot. Final grid: Divya – jasmine, Friday; Akash – marigold, Tuesday; Sneha – tulsi, Monday; Gopal – aloe vera, Thursday; Kiran – curry leaf, Wednesday."
+   },
+   {
+    "stem": "Which day's slot does Divya have?",
+    "options": [
+     "Friday",
+     "Tuesday",
+     "Thursday",
+     "Monday"
+    ],
+    "why": "Clues 1 and 7 together show that Kiran does not have the Thursday slot. Final grid: Divya – jasmine, Friday; Akash – marigold, Tuesday; Sneha – tulsi, Monday; Gopal – aloe vera, Thursday; Kiran – curry leaf, Wednesday."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "214 households in a colony were surveyed about three things. 142 compost waste, 74 harvest rainwater and 83 use solar heaters. Exactly 113 do only one of the three, and 12 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "8",
+     "9",
+     "11",
+     "6"
+    ],
+    "why": "202 do at least one, so two + three = 89, and 2×two + 3×three = 186. So three = 186 − 2 × 89 = 8."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "81",
+     "93",
+     "72",
+     "87"
+    ],
+    "why": "202 do at least one and 113 do only one, leaving 89. Solving with the total of 299 gives 8 in all three, so exactly two = 81."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Leela, Ravi, Om, Akash, Reema, Anil and Arjun sit in a row on a garden wall, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Seat 3 is taken by either Reema or Leela.\n2. Akash and Anil do not sit next to each other.\n3. Seat 1 is taken by either Om or Reema.\n4. Seat 7 is taken by either Anil or Leela.\n5. Anil and Om do not sit next to each other.\n6. Seat 6 is taken by either Akash or Om.\n7. Arjun and Reema do not sit next to each other.",
+  "questions": [
+   {
+    "stem": "Who sits immediately to the right of Ravi?",
+    "options": [
+     "Reema",
+     "Anil",
+     "Leela",
+     "Om"
+    ],
+    "why": "Clues 2, 5 and 6 together show that Anil cannot be in seat 5. Seats 1 onwards: Om, Ravi, Reema, Anil, Arjun, Akash, Leela."
+   },
+   {
+    "stem": "Who sits in seat 6?",
+    "options": [
+     "Akash",
+     "Arjun",
+     "Ravi",
+     "Leela"
+    ],
+    "why": "Clues 2, 5 and 6 together show that Anil cannot be in seat 5. Seats 1 onwards: Om, Ravi, Reema, Anil, Arjun, Akash, Leela."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Diya, Naina, Akash, Nikhil, Mohan, Anil and Zoya live on different floors of Tulip Block, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Exactly one floor lies between Nikhil and Diya.\n2. Naina lives on a lower floor than Diya.\n3. Naina and Diya do not live on neighbouring floors.\n4. Floor 7 is home to either Mohan or Diya.\n5. The floor of Zoya is somewhere between the floors of Diya and Akash.\n6. Diya lives on a lower floor than Nikhil.\n7. The floor of Naina is somewhere between the floors of Mohan and Akash.",
+  "questions": [
+   {
+    "stem": "How many floors lie between Anil and Zoya?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "why": "Clues 4 and 6 together show that Mohan is on floor 7. From floor 1 upwards: Akash, Naina, Zoya, Diya, Anil, Nikhil, Mohan."
+   },
+   {
+    "stem": "Who lives on the floor just above Naina?",
+    "options": [
+     "Zoya",
+     "Nikhil",
+     "Diya",
+     "Akash"
+    ],
+    "why": "Clues 4 and 6 together show that Mohan is on floor 7. From floor 1 upwards: Akash, Naina, Zoya, Diya, Anil, Nikhil, Mohan."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A trust's grant for a year: share last year → share this year\nFurniture: 25% → 25%\nGardens: 10% → 20%\nComputers: 20% → 25%\nSports: 35% → 20%\nBooks: 10% → 10%\nLast year computers got ₹16800. This year computers got ₹18900.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for books fall?",
+    "options": [
+     "10%",
+     "1%",
+     "4%",
+     "17%"
+    ],
+    "why": "Totals are ₹84000 and ₹75600 (scale up from computers). Books went from ₹8400 to ₹7560."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Down ₹8400",
+     "Up ₹8400",
+     "Down ₹4200",
+     "Down ₹21000"
+    ],
+    "why": "Last year: ₹16800 ÷ 20% = ₹84000. This year: ₹18900 ÷ 25% = ₹75600."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Falcons, Meteors, Yaks, Lotus and Dolphins played a carrom league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Dolphins won exactly 2 matches.\n2. Falcons drew exactly 2 matches.\n3. Yaks won exactly 2 matches.\n4. Lotus drew exactly 2 matches.\n5. Lotus won exactly 1 match.\n6. Meteors and Yaks drew.\n7. Falcons and Dolphins drew.\n8. Yaks drew exactly 2 matches.\n9. Meteors won exactly 1 match.",
+  "questions": [
+   {
+    "stem": "How many matches in the league were drawn?",
+    "options": [
+     "4",
+     "6",
+     "7",
+     "3"
+    ],
+    "why": "Clues 3 and 8 together show that Lotus did not beat Yaks. Full results: Meteors beat Falcons; Yaks beat Falcons; Falcons–Lotus draw; Falcons–Dolphins draw; Meteors–Yaks draw; Lotus beat Meteors; Dolphins beat Meteors; Yaks–Lotus draw; Yaks beat Dolphins; Dolphins beat Lotus."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Dolphins beat Lotus",
+     "Falcons beat Lotus",
+     "Falcons beat Meteors",
+     "Dolphins beat Falcons"
+    ],
+    "why": "Clues 3 and 8 together show that Lotus did not beat Yaks. Full results: Meteors beat Falcons; Yaks beat Falcons; Falcons–Lotus draw; Falcons–Dolphins draw; Meteors–Yaks draw; Lotus beat Meteors; Dolphins beat Meteors; Yaks–Lotus draw; Yaks beat Dolphins; Dolphins beat Lotus."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 members must be selected for a quiz team: Deepa, Chitra, Harsh, Pooja, Tanvi, Ananya, Nisha, Bina and Neel.\n1. Either both Deepa and Tanvi are selected or neither is.\n2. Exactly two of Deepa, Bina and Harsh are selected.\n3. Exactly one of Tanvi and Bina is selected.\n4. Exactly two of Tanvi, Deepa and Neel are selected.\n5. If Neel is not selected, then Bina or Pooja (or both) must be selected.\n6. At least one of Nisha and Bina is selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Deepa",
+     "Chitra",
+     "Ananya",
+     "Bina"
+    ],
+    "why": "Clues 1 and 4 together show that Neel is left out. The only valid group is Deepa, Harsh, Pooja, Tanvi and Nisha."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Deepa, Harsh, Pooja, Tanvi, Nisha",
+     "Deepa, Chitra, Harsh, Pooja, Neel",
+     "Deepa, Harsh, Pooja, Nisha, Bina",
+     "Chitra, Pooja, Tanvi, Nisha, Bina"
+    ],
+    "why": "Clues 1 and 4 together show that Neel is left out. The only valid group is Deepa, Harsh, Pooja, Tanvi and Nisha."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Jars sold by each self-help group: number of jars and price of each, last year → this year\nSakhi: 380 → 532 jars; price ₹50 → ₹62.5\nUdaan: 290 → 261 jars; price ₹55 → ₹49.5\nPrerna: 710 → 852 jars; price ₹20 → ₹18\nNirmal: 230 → 161 jars; price ₹50 → ₹60\nUjjwala: 310 → 372 jars; price ₹30 → ₹36",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Sakhi",
+     "Nirmal",
+     "Prerna",
+     "Ujjwala"
+    ],
+    "why": "Changes in value: Sakhi +75.0%, Udaan -19.0%, Prerna +8.0%, Nirmal -16.0%, Ujjwala +44.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "21%",
+     "32%",
+     "12%",
+     "17%"
+    ],
+    "why": "The total went from ₹69950 to ₹84557.5, a rise of about 20.9%."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Lata starts at the park gate and walks 12 m west, turns left and walks 15 m, turns left and walks 4 m, turns left and walks 12 m, turns right and walks 4 m. Imran starts from a point 9 m west of Lata's starting point and walks 12 m south, turns right and walks 4 m, turns right and walks 16 m, turns left and walks 15 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Lata and Imran at the end, in a straight line?",
+    "options": [
+     "25 m",
+     "22 m",
+     "27 m",
+     "26 m"
+    ],
+    "why": "Measured from Lata's start, Lata is at 4 m west and 3 m south and Imran at 28 m west and 4 m north. Distance = √(24² + 7²) = 25 m."
+   },
+   {
+    "stem": "In which direction is Imran from Lata at the end?",
+    "options": [
+     "North-west",
+     "South-west",
+     "South-east",
+     "North-east"
+    ],
+    "why": "Measured from Lata's start, Lata is at 4 m west and 3 m south and Imran at 28 m west and 4 m north."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a community centre has yoga, baking, pottery, painting, gardening, chess and salsa, one on each day from Monday to Sunday of the same week.\n1. Exactly two days fall between salsa and yoga.\n2. Gardening and chess are not on back-to-back days.\n3. Sunday has either pottery or yoga.\n4. Gardening is on the day just before salsa.\n5. Exactly two days fall between chess and painting.\n6. Wednesday has either chess or baking.",
+  "questions": [
+   {
+    "stem": "Which activity is on the day just after painting?",
+    "options": [
+     "pottery",
+     "salsa",
+     "chess",
+     "yoga"
+    ],
+    "why": "Clues 1 and 3 together show that pottery cannot be on Thursday. From Monday to Sunday: gardening, salsa, chess, baking, yoga, painting, pottery."
+   },
+   {
+    "stem": "On which day is gardening?",
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "why": "Clues 1 and 3 together show that pottery cannot be on Thursday. From Monday to Sunday: gardening, salsa, chess, baking, yoga, painting, pottery."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Dev, Aditi, Bhavna, Mohan, Jaya, Diya and Anil took part in a cooking contest. Rank 1 is the best and there were no ties.\n1. Exactly two people ranked between Jaya and Anil.\n2. Rank 2 went to either Bhavna or Jaya.\n3. The rank of Bhavna is somewhere between the ranks of Jaya and Dev.\n4. Rank 6 went to either Bhavna or Aditi.\n5. Exactly one person ranked between Mohan and Anil.\n6. Rank 4 went to either Anil or Jaya.",
+  "questions": [
+   {
+    "stem": "Who ranked just one place below Bhavna?",
+    "options": [
+     "Diya",
+     "Mohan",
+     "Jaya",
+     "Dev"
+    ],
+    "why": "Clues 1, 2 and 6 together show that Bhavna has rank 2. From rank 1 downwards: Dev, Bhavna, Diya, Jaya, Mohan, Aditi, Anil."
+   },
+   {
+    "stem": "How many people ranked between Aditi and Bhavna?",
+    "options": [
+     "3",
+     "5",
+     "1",
+     "4"
+    ],
+    "why": "Clues 1, 2 and 6 together show that Bhavna has rank 2. From rank 1 downwards: Dev, Bhavna, Diya, Jaya, Mohan, Aditi, Anil."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Ravi, Dev, Pranav, Lata, Akash, Sana, Bina and Priya sit around a round table in a library, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Ravi is a neighbour of exactly one of Bina and Priya.\n2. Lata is a neighbour of exactly one of Akash and Priya.\n3. Ravi does not sit directly opposite Sana.\n4. Priya is a neighbour of exactly one of Dev and Lata.\n5. Ravi is a neighbour of exactly one of Lata and Priya.\n6. Sana sits third to the left of Pranav.\n7. Pranav sits second to the right of Lata.",
+  "questions": [
+   {
+    "stem": "Who sits directly opposite Bina?",
+    "options": [
+     "Sana",
+     "Pranav",
+     "Lata",
+     "Akash"
+    ],
+    "why": "Clues 6 and 7 together show that Sana is immediately to the left of Lata. Clockwise from Ravi: Ravi, Priya, Dev, Bina, Pranav, Akash, Lata, Sana."
+   },
+   {
+    "stem": "Who sits immediately to the right of Ravi?",
+    "options": [
+     "Sana",
+     "Lata",
+     "Akash",
+     "Bina"
+    ],
+    "why": "Clues 6 and 7 together show that Sana is immediately to the left of Lata. Clockwise from Ravi: Ravi, Priya, Dev, Bina, Pranav, Akash, Lata, Sana."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Chitra starts at the park gate and walks 8 m east, turns right and walks 8 m, turns right and walks 12 m, turns left and walks 8 m, turns right and walks 8 m. Esha starts from a point 12 m north of Chitra's starting point and walks 10 m south, turns right and walks 16 m, turns right and walks 6 m, turns left and walks 3 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Chitra and Esha at the end, in a straight line?",
+    "options": [
+     "25 m",
+     "28 m",
+     "24 m",
+     "22 m"
+    ],
+    "why": "Measured from Chitra's start, Chitra is at 12 m west and 16 m south and Esha at 19 m west and 8 m north. Distance = √(7² + 24²) = 25 m."
+   },
+   {
+    "stem": "In which direction is Esha from Chitra at the end?",
+    "options": [
+     "North-west",
+     "South-west",
+     "North-east",
+     "South-east"
+    ],
+    "why": "Measured from Chitra's start, Chitra is at 12 m west and 16 m south and Esha at 19 m west and 8 m north."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Cycles rented at each station: number of cycles and price of each, last year → this year\nGarden: 540 → 432 cycles; price ₹25 → ₹31.25\nLake: 630 → 693 cycles; price ₹20 → ₹22\nFort: 750 → 975 cycles; price ₹30 → ₹27\nMarket: 740 → 888 cycles; price ₹55 → ₹66\nStation Road: 710 → 852 cycles; price ₹10 → ₹8",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Market",
+     "Garden",
+     "Station Road",
+     "Lake"
+    ],
+    "why": "Changes in value: Garden +0.0%, Lake +21.0%, Fort +17.0%, Market +44.0%, Station Road -4.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "25%",
+     "31%",
+     "33%",
+     "21%"
+    ],
+    "why": "The total went from ₹96400 to ₹120495, a rise of about 25.0%."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Arjun, Harsh, Chetan, Uday, Gauri, Lata and Tanvi sit in a row for a group photo, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Uday is not in seat 4.\n2. Exactly two people sit between Tanvi and Uday.\n3. Tanvi sits somewhere to the left of Uday, not necessarily next to Uday.\n4. Uday sits immediately to the left of Chetan.\n5. Exactly one person sits between Chetan and Arjun.\n6. Chetan sits somewhere to the left of Harsh, not necessarily next to Harsh.\n7. Lata and Arjun do not sit next to each other.",
+  "questions": [
+   {
+    "stem": "How many people sit between Arjun and Tanvi?",
+    "options": [
+     "1",
+     "4",
+     "5",
+     "3"
+    ],
+    "why": "Clues 1 and 2 together show that Tanvi cannot be in seat 1. Seats 1 onwards: Lata, Tanvi, Gauri, Arjun, Uday, Chetan, Harsh."
+   },
+   {
+    "stem": "In which seat does Gauri sit?",
+    "options": [
+     "Seat 3",
+     "Seat 1",
+     "Seat 6",
+     "Seat 7"
+    ],
+    "why": "Clues 1 and 2 together show that Tanvi cannot be in seat 1. Seats 1 onwards: Lata, Tanvi, Gauri, Arjun, Uday, Chetan, Harsh."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Gopal, Ravi, Kiran, Leela, Isha, Rohan, Pranav and Jatin sit around a round dining table, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Leela sits directly opposite Jatin.\n2. Gopal is a neighbour of exactly one of Leela and Pranav.\n3. Gopal sits third to the left of Kiran.\n4. Leela is a neighbour of exactly one of Kiran and Pranav.\n5. Pranav is a neighbour of exactly one of Ravi and Leela.\n6. Ravi is a neighbour of exactly one of Kiran and Jatin.\n7. Ravi and Rohan are not neighbours.\n8. Ravi and Jatin are not neighbours.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Jatin to Kiran, how many people sit between them?",
+    "options": [
+     "6",
+     "2",
+     "1",
+     "3"
+    ],
+    "why": "Clues 1 and 3 together show that Kiran cannot be immediately to the left of Jatin. Clockwise from Gopal: Gopal, Pranav, Leela, Isha, Ravi, Kiran, Jatin, Rohan."
+   },
+   {
+    "stem": "Who sits immediately to the left of Kiran?",
+    "options": [
+     "Jatin",
+     "Leela",
+     "Rohan",
+     "Isha"
+    ],
+    "why": "Clues 1 and 3 together show that Kiran cannot be immediately to the left of Jatin. Clockwise from Gopal: Gopal, Pranav, Leela, Isha, Ravi, Kiran, Jatin, Rohan."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Shreya, Leela, Arjun, Esha, Isha, Nisha and Lata live on different floors of Gulmohar House, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Leela lives on a lower floor than Shreya.\n2. Esha and Arjun do not live on neighbouring floors.\n3. Esha lives on a lower floor than Arjun.\n4. Arjun lives on the floor just below Leela.\n5. Shreya lives on a lower floor than Isha.\n6. Floor 5 is home to either Nisha or Esha.",
+  "questions": [
+   {
+    "stem": "How many floors lie between Arjun and Nisha?",
+    "options": [
+     "1",
+     "3",
+     "4",
+     "0"
+    ],
+    "why": "Clues 1 and 4 together show that Arjun cannot be on floor 6. From floor 1 upwards: Esha, Lata, Arjun, Leela, Nisha, Shreya, Isha."
+   },
+   {
+    "stem": "Who lives on floor 4?",
+    "options": [
+     "Leela",
+     "Lata",
+     "Arjun",
+     "Esha"
+    ],
+    "why": "Clues 1 and 4 together show that Arjun cannot be on floor 6. From floor 1 upwards: Esha, Lata, Arjun, Leela, Nisha, Shreya, Isha."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Rockets, Comets, Sparrows, Dolphins and Cheetahs played a carrom league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Rockets lost exactly 1 match.\n2. Cheetahs beat Dolphins.\n3. Sparrows drew exactly 2 matches.\n4. Comets did not draw any match.\n5. Dolphins finished with 7 points.\n6. Cheetahs finished with 4 points.\n7. Sparrows did not lose any match.",
+  "questions": [
+   {
+    "stem": "How many points did Comets finish with?",
+    "options": [
+     "3",
+     "0",
+     "5",
+     "1"
+    ],
+    "why": "Clues 4 and 7 together show that Sparrows beat Comets. Full results: Rockets beat Comets; Rockets–Sparrows draw; Dolphins beat Rockets; Rockets–Cheetahs draw; Sparrows beat Comets; Dolphins beat Comets; Comets beat Cheetahs; Sparrows–Dolphins draw; Sparrows beat Cheetahs; Cheetahs beat Dolphins."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Sparrows beat Cheetahs",
+     "Sparrows beat Rockets",
+     "Comets and Sparrows drew",
+     "Comets beat Dolphins"
+    ],
+    "why": "Clues 4 and 7 together show that Sparrows beat Comets. Full results: Rockets beat Comets; Rockets–Sparrows draw; Dolphins beat Rockets; Rockets–Cheetahs draw; Sparrows beat Comets; Dolphins beat Comets; Comets beat Cheetahs; Sparrows–Dolphins draw; Sparrows beat Cheetahs; Cheetahs beat Dolphins."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Nisha, Pranav, Sana, Gopal, Chetan, Gauri and Vidya took part in a cycling time trial. Rank 1 is the best and there were no ties.\n1. Rank 4 went to either Pranav or Nisha.\n2. Exactly two people ranked between Pranav and Chetan.\n3. Exactly two people ranked between Sana and Gopal.\n4. Sana did not get rank 5.\n5. The ranks of Gauri and Sana are not consecutive.\n6. Pranav did not get rank 4.\n7. Rank 3 went to either Pranav or Vidya.",
+  "questions": [
+   {
+    "stem": "How many people ranked between Nisha and Vidya?",
+    "options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "why": "Clues 1 and 6 together show that Nisha has rank 4. From rank 1 downwards: Vidya, Sana, Pranav, Nisha, Gopal, Chetan, Gauri."
+   },
+   {
+    "stem": "Who ranked just one place below Vidya?",
+    "options": [
+     "Sana",
+     "Gopal",
+     "Gauri",
+     "Nisha"
+    ],
+    "why": "Clues 1 and 6 together show that Nisha has rank 4. From rank 1 downwards: Vidya, Sana, Pranav, Nisha, Gopal, Chetan, Gauri."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A society's annual maintenance fund: share last year → share this year\nPainting: 15% → 35%\nRepairs: 20% → 10%\nWater: 25% → 30%\nSecurity: 15% → 15%\nLifts: 25% → 10%\nLast year security got ₹23100. This year security got ₹25410.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for water rise?",
+    "options": [
+     "32%",
+     "29%",
+     "43%",
+     "23%"
+    ],
+    "why": "Totals are ₹154000 and ₹169400 (scale up from security). Water went from ₹38500 to ₹50820."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Up ₹15400",
+     "Down ₹15400",
+     "Up ₹23100",
+     "Up ₹30800"
+    ],
+    "why": "Last year: ₹23100 ÷ 15% = ₹154000. This year: ₹25410 ÷ 15% = ₹169400."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a fitness studio has stretching, pilates, swimming, walking, dance, cycling and breathing, one on each day from Monday to Sunday of the same week.\n1. Breathing is on an earlier day than stretching.\n2. Tuesday has either cycling or stretching.\n3. Monday has either swimming or walking.\n4. There are as many days before stretching as there are after pilates.\n5. Stretching and walking are not on back-to-back days.\n6. Cycling and walking are not on back-to-back days.",
+  "questions": [
+   {
+    "stem": "Which activity is on the day just after cycling?",
+    "options": [
+     "pilates",
+     "stretching",
+     "breathing",
+     "swimming"
+    ],
+    "why": "Clues 1, 2 and 3 together show that cycling is on Tuesday. From Monday to Sunday: swimming, cycling, pilates, breathing, stretching, dance, walking."
+   },
+   {
+    "stem": "On which day is stretching?",
+    "options": [
+     "Friday",
+     "Sunday",
+     "Thursday",
+     "Monday"
+    ],
+    "why": "Clues 1, 2 and 3 together show that cycling is on Tuesday. From Monday to Sunday: swimming, cycling, pilates, breathing, stretching, dance, walking."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 speakers must be selected for a book-club panel: Shreya, Sameer, Isha, Sneha, Kiran, Sana, Esha, Bina and Aditi.\n1. Exactly one of Sana and Aditi is selected.\n2. At least one of Sameer and Sana is selected.\n3. Exactly one of Shreya and Sana is selected.\n4. If Shreya is selected, Esha must also be selected.\n5. At least one of Shreya and Kiran is selected.\n6. Exactly one of Isha and Sneha is selected.\n7. If Kiran is selected, Shreya must also be selected.\n8. Either both Isha and Sana are selected or neither is.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Aditi",
+     "Sana",
+     "Isha",
+     "Kiran"
+    ],
+    "why": "Clues 5 and 7 together show that Shreya is selected. The only valid group is Shreya, Sameer, Sneha, Esha and Aditi."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Shreya, Sameer, Sneha, Esha, Aditi",
+     "Isha, Sneha, Esha, Bina, Aditi",
+     "Sameer, Isha, Sneha, Bina, Aditi",
+     "Shreya, Sameer, Sana, Esha, Aditi"
+    ],
+    "why": "Clues 5 and 7 together show that Shreya is selected. The only valid group is Shreya, Sameer, Sneha, Esha and Aditi."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Aarav, Shreya, Sneha and Neel are in a weekend club. Each is matched with a different hobby: knitting, gardening, chess and singing. Each is matched with a different fruit: banana, apple, mango and papaya. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday and Thursday.\n1. Aarav does not like apple best.\n2. The person who has the Tuesday slot is either Aarav or Shreya.\n3. The person who enjoys chess does not have the Monday slot.\n4. The person who enjoys gardening does not have the Wednesday slot.\n5. The person who enjoys singing also has the Thursday slot.\n6. The person who has the Monday slot is either Shreya or Sneha.\n7. Sneha does not like mango best.\n8. The person who enjoys knitting does not like banana best.\n9. The person who enjoys chess does not have the Wednesday slot.\n10. The person who enjoys singing does not like mango best.\n11. Sneha's slot is on the day just before Neel's.\n12. The person who likes apple best is either Aarav or Shreya.",
+  "questions": [
+   {
+    "stem": "Which day's slot does Sneha have?",
+    "options": [
+     "Wednesday",
+     "Monday",
+     "Thursday",
+     "Tuesday"
+    ],
+    "why": "Clues 1 and 12 together show that Shreya likes apple best. Final grid: Aarav – chess, mango, Tuesday; Shreya – gardening, apple, Monday; Sneha – knitting, papaya, Wednesday; Neel – singing, banana, Thursday."
+   },
+   {
+    "stem": "Who enjoys knitting?",
+    "options": [
+     "Sneha",
+     "Aarav",
+     "Shreya",
+     "Neel"
+    ],
+    "why": "Clues 1 and 12 together show that Shreya likes apple best. Final grid: Aarav – chess, mango, Tuesday; Shreya – gardening, apple, Monday; Sneha – knitting, papaya, Wednesday; Neel – singing, banana, Thursday."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "230 employees were surveyed about three things. 134 speak Hindi, 107 speak Tamil and 62 speak Bengali. Exactly 140 do only one of the three, and 13 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "9",
+     "7",
+     "13",
+     "10"
+    ],
+    "why": "217 do at least one, so two + three = 77, and 2×two + 3×three = 163. So three = 163 − 2 × 77 = 9."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "68",
+     "65",
+     "59",
+     "71"
+    ],
+    "why": "217 do at least one and 140 do only one, leaving 77. Solving with the total of 303 gives 9 in all three, so exactly two = 68."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Jatin, Asha, Akash and Harsh are in a weekend club. Each is matched with a different fruit: guava, litchi, apple and banana. Each is matched with a different plant: curry leaf, tulsi, jasmine and aloe vera. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday and Thursday.\n1. Jatin's slot is on the day just before Harsh's.\n2. Asha does not like banana best.\n3. The person who likes apple best does not have the Monday slot.\n4. The person who likes litchi best is not growing aloe vera.\n5. The person who is growing aloe vera is either Jatin or Akash.\n6. Asha's slot is earlier than that of the person who likes litchi best.\n7. Harsh is not growing curry leaf.\n8. Harsh's slot is earlier than that of the person who likes guava best.\n9. The person who is growing jasmine is either Jatin or Asha.",
+  "questions": [
+   {
+    "stem": "Which fruit does Asha like best?",
+    "options": [
+     "guava",
+     "apple",
+     "litchi",
+     "banana"
+    ],
+    "why": "Clues 1, 6 and 8 together show that Akash has the Thursday slot. Final grid: Jatin – banana, aloe vera, Monday; Asha – guava, jasmine, Wednesday; Akash – litchi, curry leaf, Thursday; Harsh – apple, tulsi, Tuesday."
+   },
+   {
+    "stem": "Who is growing aloe vera?",
+    "options": [
+     "Jatin",
+     "Asha",
+     "Harsh",
+     "Akash"
+    ],
+    "why": "Clues 1, 6 and 8 together show that Akash has the Thursday slot. Final grid: Jatin – banana, aloe vera, Monday; Asha – guava, jasmine, Wednesday; Akash – litchi, curry leaf, Thursday; Harsh – apple, tulsi, Tuesday."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Uma, Anjali, Isha, Divya, Neel, Chetan, Tara and Nisha sit around a circle of cushions, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Nisha sits second to the left of Uma.\n2. Neel is a neighbour of exactly one of Chetan and Nisha.\n3. Neel does not sit directly opposite Tara.\n4. Neel sits second to the left of Anjali.\n5. Chetan sits second to the left of Nisha.\n6. Isha is a neighbour of exactly one of Anjali and Divya.",
+  "questions": [
+   {
+    "stem": "Who sits immediately to the right of Neel?",
+    "options": [
+     "Uma",
+     "Nisha",
+     "Isha",
+     "Chetan"
+    ],
+    "why": "Clues 1 and 5 together show that Chetan cannot be immediately to the left of Uma. Clockwise from Uma: Uma, Neel, Nisha, Tara, Chetan, Isha, Divya, Anjali."
+   },
+   {
+    "stem": "Who sits directly opposite Nisha?",
+    "options": [
+     "Divya",
+     "Chetan",
+     "Tara",
+     "Neel"
+    ],
+    "why": "Clues 1 and 5 together show that Chetan cannot be immediately to the left of Uma. Clockwise from Uma: Uma, Neel, Nisha, Tara, Chetan, Isha, Divya, Anjali."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Naina starts at a bus stop and walks 8 m north, turns left and walks 9 m, turns left and walks 5 m, turns right and walks 3 m, turns left and walks 12 m. Sameer starts from a point 8 m south of Naina's starting point and walks 3 m east, turns right and walks 6 m, turns left and walks 9 m, turns right and walks 5 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Naina and Sameer at the end, in a straight line?",
+    "options": [
+     "26 m",
+     "28 m",
+     "25 m",
+     "27 m"
+    ],
+    "why": "Measured from Naina's start, Naina is at 12 m west and 9 m south and Sameer at 12 m east and 19 m south. Distance = √(24² + 10²) = 26 m."
+   },
+   {
+    "stem": "In which direction is Sameer from Naina at the end?",
+    "options": [
+     "South-east",
+     "South-west",
+     "North-east",
+     "North-west"
+    ],
+    "why": "Measured from Naina's start, Naina is at 12 m west and 9 m south and Sameer at 12 m east and 19 m south."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Shreya, Isha, Zoya, Sameer, Mohan, Tanvi and Naina took part in a quiz. Rank 1 is the best and there were no ties.\n1. The rank of Isha is somewhere between the ranks of Tanvi and Zoya.\n2. Naina ranked higher than Tanvi.\n3. Tanvi did not get rank 7.\n4. Zoya ranked higher than Shreya.\n5. Rank 5 went to either Zoya or Sameer.\n6. Exactly one person ranked between Tanvi and Sameer.\n7. The ranks of Naina and Tanvi are not consecutive.",
+  "questions": [
+   {
+    "stem": "Who got rank 5?",
+    "options": [
+     "Sameer",
+     "Naina",
+     "Shreya",
+     "Isha"
+    ],
+    "why": "Clues 2 and 3 together show that Naina cannot have rank 6. From rank 1 downwards: Naina, Mohan, Tanvi, Isha, Sameer, Zoya, Shreya."
+   },
+   {
+    "stem": "Which rank did Naina get?",
+    "options": [
+     "Rank 1",
+     "Rank 4",
+     "Rank 6",
+     "Rank 5"
+    ],
+    "why": "Clues 2 and 3 together show that Naina cannot have rank 6. From rank 1 downwards: Naina, Mohan, Tanvi, Isha, Sameer, Zoya, Shreya."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A family's monthly spending: share last year → share this year\nUtilities: 15% → 15%\nTravel: 25% → 10%\nSavings: 20% → 30%\nSchool fees: 10% → 10%\nFood: 30% → 35%\nLast year school fees got ₹13600. This year school fees got ₹14960.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for food rise?",
+    "options": [
+     "28%",
+     "19%",
+     "35%",
+     "39%"
+    ],
+    "why": "Totals are ₹136000 and ₹149600 (scale up from school fees). Food went from ₹40800 to ₹52360."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Up ₹13600",
+     "Down ₹13600",
+     "Up ₹6800",
+     "Up ₹34000"
+    ],
+    "why": "Last year: ₹13600 ÷ 10% = ₹136000. This year: ₹14960 ÷ 10% = ₹149600."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a fitness studio has pilates, dance, breathing, walking, cycling, stretching and swimming, one on each day from Monday to Sunday of the same week.\n1. The day of dance falls somewhere between the days of breathing and stretching.\n2. The day of cycling falls somewhere between the days of pilates and stretching.\n3. Breathing is on the day just before dance.\n4. Exactly one day falls between breathing and walking.\n5. Exactly two days fall between swimming and dance.\n6. Breathing is on an earlier day than walking.\n7. The day of cycling falls somewhere between the days of swimming and dance.\n8. Walking and stretching are not on back-to-back days.",
+  "questions": [
+   {
+    "stem": "Which activity is on Sunday?",
+    "options": [
+     "stretching",
+     "breathing",
+     "cycling",
+     "walking"
+    ],
+    "why": "Clues 1 and 3 together show that stretching cannot be on Monday. From Monday to Sunday: pilates, breathing, dance, walking, cycling, swimming, stretching."
+   },
+   {
+    "stem": "On which day is stretching?",
+    "options": [
+     "Sunday",
+     "Tuesday",
+     "Saturday",
+     "Monday"
+    ],
+    "why": "Clues 1 and 3 together show that stretching cannot be on Monday. From Monday to Sunday: pilates, breathing, dance, walking, cycling, swimming, stretching."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Otters, Kites, Comets, Meteors and Dolphins played a chess league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Meteors won exactly 2 matches.\n2. Dolphins lost exactly 1 match.\n3. Comets drew exactly 2 matches.\n4. Kites drew exactly 2 matches.\n5. Dolphins drew exactly 1 match.\n6. Otters lost exactly 1 match.\n7. Dolphins beat Kites.\n8. Kites lost exactly 1 match.\n9. Meteors and Dolphins drew.",
+  "questions": [
+   {
+    "stem": "How many points did Meteors finish with?",
+    "options": [
+     "7",
+     "6",
+     "5",
+     "4"
+    ],
+    "why": "Clues 7 and 8 together show that Meteors did not beat Kites. Full results: Otters–Kites draw; Otters–Comets draw; Meteors beat Otters; Otters beat Dolphins; Kites–Comets draw; Kites beat Meteors; Dolphins beat Kites; Meteors beat Comets; Dolphins beat Comets; Meteors–Dolphins draw."
+   },
+   {
+    "stem": "How many matches did Comets win?",
+    "options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "why": "Clues 7 and 8 together show that Meteors did not beat Kites. Full results: Otters–Kites draw; Otters–Comets draw; Meteors beat Otters; Otters beat Dolphins; Kites–Comets draw; Kites beat Meteors; Dolphins beat Kites; Meteors beat Comets; Dolphins beat Comets; Meteors–Dolphins draw."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Vikram, Zoya, Harsh, Isha, Kiran, Neel and Reema sit in a row at a music recital, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Isha sits somewhere to the left of Harsh, not necessarily next to Harsh.\n2. Reema sits immediately to the left of Neel.\n3. Exactly one person sits between Reema and Harsh.\n4. Seat 3 is taken by either Harsh or Isha.\n5. Vikram sits immediately to the left of Harsh.\n6. Harsh and Kiran do not sit next to each other.",
+  "questions": [
+   {
+    "stem": "In which seat does Zoya sit?",
+    "options": [
+     "Seat 4",
+     "Seat 7",
+     "Seat 1",
+     "Seat 5"
+    ],
+    "why": "Clues 1 and 4 together show that Isha cannot be in seat 5. Seats 1 onwards: Isha, Vikram, Harsh, Zoya, Reema, Neel, Kiran."
+   },
+   {
+    "stem": "Who sits in seat 6?",
+    "options": [
+     "Neel",
+     "Harsh",
+     "Isha",
+     "Vikram"
+    ],
+    "why": "Clues 1 and 4 together show that Isha cannot be in seat 5. Seats 1 onwards: Isha, Vikram, Harsh, Zoya, Reema, Neel, Kiran."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Harsh, Kabir, Jay, Rohan, Sameer, Varun and Tara live on different floors of Sagar Heights, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Tara and Harsh do not live on neighbouring floors.\n2. Jay lives on a lower floor than Harsh.\n3. Rohan does not live on floor 5.\n4. Exactly one floor lies between Sameer and Kabir.\n5. Tara does not live on floor 5.\n6. Floor 6 is home to either Varun or Jay.\n7. Varun and Jay do not live on neighbouring floors.\n8. Floor 7 is home to either Harsh or Sameer.\n9. There are as many floors below Harsh as there are above Kabir.",
+  "questions": [
+   {
+    "stem": "Who lives on the floor just above Tara?",
+    "options": [
+     "Jay",
+     "Rohan",
+     "Kabir",
+     "Harsh"
+    ],
+    "why": "Clues 2 and 6 together show that Varun cannot be on floor 7. From floor 1 upwards: Tara, Jay, Harsh, Rohan, Kabir, Varun, Sameer."
+   },
+   {
+    "stem": "How many floors lie between Kabir and Varun?",
+    "options": [
+     "0",
+     "3",
+     "1",
+     "4"
+    ],
+    "why": "Clues 2 and 6 together show that Varun cannot be on floor 7. From floor 1 upwards: Tara, Jay, Harsh, Rohan, Kabir, Varun, Sameer."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 speakers must be selected for a book-club panel: Rahul, Anil, Dev, Om, Kavya, Harsh, Ananya, Diya and Arjun.\n1. If Rahul is selected, Diya must also be selected.\n2. If Ananya is selected, Arjun must also be selected.\n3. If Arjun is selected, Ananya must also be selected.\n4. Exactly two of Diya, Ananya and Arjun are selected.\n5. Exactly one of Dev and Harsh is selected.\n6. Exactly one of Rahul and Harsh is selected.\n7. Anil and Ananya cannot both be selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Harsh",
+     "Anil",
+     "Rahul",
+     "Diya"
+    ],
+    "why": "Clues 2 and 4 together show that Arjun is selected. The only valid group is Om, Kavya, Harsh, Ananya and Arjun."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Om, Kavya, Harsh, Ananya, Arjun",
+     "Rahul, Dev, Om, Kavya, Harsh",
+     "Rahul, Om, Kavya, Harsh, Arjun",
+     "Anil, Om, Kavya, Harsh, Diya"
+    ],
+    "why": "Clues 2 and 4 together show that Arjun is selected. The only valid group is Om, Kavya, Harsh, Ananya and Arjun."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Units of solar power made by each rooftop: number of units and price of each, last year → this year\nRoof 6: 390 → 507 units; price ₹20 → ₹25\nRoof 4: 750 → 1125 units; price ₹60 → ₹75\nRoof 1: 330 → 264 units; price ₹20 → ₹22\nRoof 3: 780 → 1170 units; price ₹50 → ₹60\nRoof 2: 350 → 420 units; price ₹50 → ₹60",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Roof 4",
+     "Roof 6",
+     "Roof 3",
+     "Roof 1"
+    ],
+    "why": "Changes in value: Roof 6 +62.5%, Roof 4 +87.5%, Roof 1 -12.0%, Roof 3 +80.0%, Roof 2 +44.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "71%",
+     "62%",
+     "75%",
+     "77%"
+    ],
+    "why": "The total went from ₹115900 to ₹198258, a rise of about 71.1%."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "249 visitors to a food fair were surveyed about three things. 139 tried dosa, 86 tried chaat and 101 tried kulfi. Exactly 144 do only one of the three, and 19 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "10",
+     "8",
+     "13",
+     "11"
+    ],
+    "why": "230 do at least one, so two + three = 86, and 2×two + 3×three = 182. So three = 182 − 2 × 86 = 10."
+   },
+   {
+    "stem": "How many did exactly two of the three?",
+    "options": [
+     "76",
+     "85",
+     "79",
+     "70"
+    ],
+    "why": "230 do at least one and 144 do only one, leaving 86. Solving with the total of 326 gives 10 in all three, so exactly two = 76."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Esha, Om, Shreya, Vidya, Mohan, Chitra and Pranav sit on a bench in a park, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Pranav sits immediately to the left of Chitra.\n2. Vidya and Om do not sit next to each other.\n3. Shreya is as far from the left end as Vidya is from the right end.\n4. Exactly two people sit between Chitra and Mohan.\n5. Seat 1 is taken by either Vidya or Om.\n6. Mohan and Vidya do not sit next to each other.\n7. Om sits somewhere to the left of Chitra, not necessarily next to Chitra.",
+  "questions": [
+   {
+    "stem": "How many people sit between Shreya and Vidya?",
+    "options": [
+     "5",
+     "3",
+     "2",
+     "4"
+    ],
+    "why": "Clues 1 and 5 together show that Chitra cannot be in seat 2. Seats 1 onwards: Vidya, Esha, Mohan, Om, Pranav, Chitra, Shreya."
+   },
+   {
+    "stem": "Who sits in seat 4?",
+    "options": [
+     "Om",
+     "Shreya",
+     "Vidya",
+     "Mohan"
+    ],
+    "why": "Clues 1 and 5 together show that Chitra cannot be in seat 2. Seats 1 onwards: Vidya, Esha, Mohan, Om, Pranav, Chitra, Shreya."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Varun, Suraj, Jaya, Manish, Pooja, Leela, Meera and Tanvi sit around a round dining table, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Tanvi is a neighbour of exactly one of Jaya and Pooja.\n2. Jaya is a neighbour of exactly one of Suraj and Meera.\n3. Meera sits second to the right of Manish.\n4. Manish is a neighbour of exactly one of Leela and Meera.\n5. Jaya sits second to the right of Varun.\n6. Manish sits directly opposite Tanvi.\n7. Suraj is a neighbour of exactly one of Leela and Meera.",
+  "questions": [
+   {
+    "stem": "Who sits immediately to the right of Manish?",
+    "options": [
+     "Pooja",
+     "Meera",
+     "Leela",
+     "Tanvi"
+    ],
+    "why": "Clues 1 and 3 together show that Manish cannot be immediately to the left of Tanvi. Clockwise from Varun: Varun, Meera, Pooja, Manish, Leela, Suraj, Jaya, Tanvi."
+   },
+   {
+    "stem": "Who sits second to the left of Leela?",
+    "options": [
+     "Jaya",
+     "Manish",
+     "Suraj",
+     "Varun"
+    ],
+    "why": "Clues 1 and 3 together show that Manish cannot be immediately to the left of Tanvi. Clockwise from Varun: Varun, Meera, Pooja, Manish, Leela, Suraj, Jaya, Tanvi."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "139 members of a sports club were surveyed about three things. 67 play badminton, 44 play carrom and 55 play chess. Exactly 79 do only one of the three, and 18 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "3",
+     "7",
+     "2",
+     "1"
+    ],
+    "why": "121 do at least one, so two + three = 42, and 2×two + 3×three = 87. So three = 87 − 2 × 42 = 3."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "39",
+     "47",
+     "41",
+     "45"
+    ],
+    "why": "121 do at least one and 79 do only one, leaving 42. Solving with the total of 166 gives 3 in all three, so exactly two = 39."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Jars sold by each self-help group: number of jars and price of each, last year → this year\nNirmal: 890 → 1068 jars; price ₹45 → ₹49.5\nUjjwala: 210 → 147 jars; price ₹50 → ₹55\nAsmita: 620 → 682 jars; price ₹15 → ₹18\nSakhi: 780 → 1170 jars; price ₹35 → ₹38.5\nUdaan: 880 → 704 jars; price ₹45 → ₹56.25",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Sakhi",
+     "Ujjwala",
+     "Udaan",
+     "Nirmal"
+    ],
+    "why": "Changes in value: Nirmal +32.0%, Ujjwala -23.0%, Asmita +32.0%, Sakhi +65.0%, Udaan +0.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "25%",
+     "36%",
+     "31%",
+     "16%"
+    ],
+    "why": "The total went from ₹126750 to ₹157872, a rise of about 24.6%."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A café's monthly sales: share last year → share this year\nCoffee: 20% → 15%\nSandwiches: 15% → 10%\nSalads: 20% → 15%\nSoups: 40% → 25%\nCakes: 5% → 35%\nLast year cakes got ₹2900. This year cakes got ₹18270.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for sandwiches fall?",
+    "options": [
+     "40%",
+     "47%",
+     "51%",
+     "44%"
+    ],
+    "why": "Totals are ₹58000 and ₹52200 (scale up from cakes). Sandwiches went from ₹8700 to ₹5220."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Down ₹5800",
+     "Up ₹5800",
+     "Down ₹8700",
+     "Down ₹14500"
+    ],
+    "why": "Last year: ₹2900 ÷ 5% = ₹58000. This year: ₹18270 ÷ 35% = ₹52200."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Pranav, Vikram, Nisha, Suraj, Sameer, Om and Asha live on different floors of Marigold Towers, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Om lives on the floor just below Nisha.\n2. Exactly one floor lies between Om and Sameer.\n3. Exactly one floor lies between Suraj and Pranav.\n4. Floor 5 is home to either Sameer or Pranav.\n5. Exactly two floors lie between Nisha and Pranav.\n6. Exactly one floor lies between Vikram and Nisha.",
+  "questions": [
+   {
+    "stem": "On which floor does Sameer live?",
+    "options": [
+     "Floor 3",
+     "Floor 2",
+     "Floor 7",
+     "Floor 5"
+    ],
+    "why": "Clues 1 and 4 together show that Nisha cannot be on floor 6. From floor 1 upwards: Om, Nisha, Sameer, Vikram, Pranav, Asha, Suraj."
+   },
+   {
+    "stem": "How many floors lie between Om and Asha?",
+    "options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "why": "Clues 1 and 4 together show that Nisha cannot be on floor 6. From floor 1 upwards: Om, Nisha, Sameer, Vikram, Pranav, Asha, Suraj."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Esha, Hari, Ravi and Shreya are in a weekend club. Each is matched with a different city: Indore, Pune, Mysuru and Kochi. Each is matched with a different plant: jasmine, tulsi, mint and marigold. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday and Thursday.\n1. Ravi's slot is on an earlier day than Shreya's.\n2. The person who comes from Indore is either Esha or Shreya.\n3. Shreya is not growing mint.\n4. Shreya's slot is earlier than that of the person who comes from Pune.\n5. The person who comes from Kochi is not growing jasmine.\n6. Esha's slot is earlier than that of the person who comes from Kochi.\n7. Shreya is not growing tulsi.\n8. Hari is not growing mint.\n9. The person who has the Wednesday slot is either Esha or Hari.\n10. The person who is growing tulsi does not have the Thursday slot.\n11. Esha is not growing tulsi.",
+  "questions": [
+   {
+    "stem": "Which day's slot does Hari have?",
+    "options": [
+     "Thursday",
+     "Monday",
+     "Tuesday",
+     "Wednesday"
+    ],
+    "why": "Clues 1, 4 and 6 together show that Hari has the Thursday slot. Final grid: Esha – Pune, mint, Wednesday; Hari – Kochi, marigold, Thursday; Ravi – Mysuru, tulsi, Monday; Shreya – Indore, jasmine, Tuesday."
+   },
+   {
+    "stem": "Who has the Thursday slot?",
+    "options": [
+     "Hari",
+     "Ravi",
+     "Shreya",
+     "Esha"
+    ],
+    "why": "Clues 1, 4 and 6 together show that Hari has the Thursday slot. Final grid: Esha – Pune, mint, Wednesday; Hari – Kochi, marigold, Thursday; Ravi – Mysuru, tulsi, Monday; Shreya – Indore, jasmine, Tuesday."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a community centre has pottery, chess, salsa, yoga, painting, baking and gardening, one on each day from Monday to Sunday of the same week.\n1. Wednesday has either yoga or salsa.\n2. Chess is on an earlier day than pottery.\n3. Saturday has either pottery or yoga.\n4. Baking and pottery are not on back-to-back days.\n5. Gardening is on an earlier day than salsa.\n6. Tuesday has either yoga or pottery.",
+  "questions": [
+   {
+    "stem": "Which activity is on the day just after yoga?",
+    "options": [
+     "salsa",
+     "gardening",
+     "pottery",
+     "painting"
+    ],
+    "why": "Clues 1, 3 and 6 together show that salsa is on Wednesday. From Monday to Sunday: gardening, yoga, salsa, baking, chess, pottery, painting."
+   },
+   {
+    "stem": "How many days fall between pottery and yoga?",
+    "options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "why": "Clues 1, 3 and 6 together show that salsa is on Wednesday. From Monday to Sunday: gardening, yoga, salsa, baking, chess, pottery, painting."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 volunteers must be selected for a tree-planting drive: Sameer, Dev, Anil, Isha, Anjali, Vikram, Nisha, Arjun and Chitra.\n1. If both Arjun and Vikram are selected, Nisha is not selected.\n2. Isha and Arjun cannot both be selected.\n3. Exactly two of Arjun, Anil and Dev are selected.\n4. Sameer and Dev cannot both be selected.\n5. If Dev is selected, Sameer must also be selected.\n6. Either both Vikram and Nisha are selected or neither is.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Sameer",
+     "Nisha",
+     "Isha",
+     "Vikram"
+    ],
+    "why": "Clues 4 and 5 together show that Dev is left out. The only valid group is Sameer, Anil, Anjali, Arjun and Chitra."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Sameer, Anil, Anjali, Arjun, Chitra",
+     "Sameer, Anil, Isha, Nisha, Arjun",
+     "Sameer, Dev, Anjali, Arjun, Chitra",
+     "Sameer, Isha, Anjali, Arjun, Chitra"
+    ],
+    "why": "Clues 4 and 5 together show that Dev is left out. The only valid group is Sameer, Anil, Anjali, Arjun and Chitra."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Akash, Bhavna, Anjali, Uday, Gopal, Esha and Seema took part in a rangoli contest. Rank 1 is the best and there were no ties.\n1. Exactly two people ranked between Anjali and Seema.\n2. Rank 3 went to either Esha or Seema.\n3. Bhavna ranked just one place above Akash.\n4. Exactly two people ranked between Esha and Bhavna.\n5. Exactly two people ranked between Uday and Esha.",
+  "questions": [
+   {
+    "stem": "Which rank did Seema get?",
+    "options": [
+     "Rank 3",
+     "Rank 7",
+     "Rank 6",
+     "Rank 1"
+    ],
+    "why": "Clues 4 and 5 together show that Esha has rank 4. From rank 1 downwards: Bhavna, Akash, Seema, Esha, Gopal, Anjali, Uday."
+   },
+   {
+    "stem": "How many people ranked between Uday and Seema?",
+    "options": [
+     "3",
+     "0",
+     "5",
+     "2"
+    ],
+    "why": "Clues 4 and 5 together show that Esha has rank 4. From rank 1 downwards: Bhavna, Akash, Seema, Esha, Gopal, Anjali, Uday."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Koels, Yaks, Meteors, Neems and Rhinos played a badminton league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Koels drew exactly 3 matches.\n2. Yaks finished with 5 points.\n3. Rhinos finished with 5 points.\n4. Neems lost exactly 1 match.\n5. Meteors beat Neems.\n6. Meteors drew exactly 1 match.\n7. Yaks beat Koels.",
+  "questions": [
+   {
+    "stem": "How many points did Neems finish with?",
+    "options": [
+     "5",
+     "7",
+     "2",
+     "4"
+    ],
+    "why": "Clues 1 and 7 together show that Koels and Neems drew. Full results: Yaks beat Koels; Koels–Meteors draw; Koels–Neems draw; Koels–Rhinos draw; Meteors beat Yaks; Yaks–Neems draw; Yaks–Rhinos draw; Meteors beat Neems; Rhinos beat Meteors; Neems beat Rhinos."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Koels and Meteors drew",
+     "Koels and Yaks drew",
+     "Koels beat Neems",
+     "Neems and Rhinos drew"
+    ],
+    "why": "Clues 1 and 7 together show that Koels and Neems drew. Full results: Yaks beat Koels; Koels–Meteors draw; Koels–Neems draw; Koels–Rhinos draw; Meteors beat Yaks; Yaks–Neems draw; Yaks–Rhinos draw; Meteors beat Neems; Rhinos beat Meteors; Neems beat Rhinos."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Lata starts at a water tank and walks 5 m west, turns right and walks 15 m, turns right and walks 12 m, turns right and walks 15 m, turns right and walks 4 m. Suraj starts from a point 10 m east of Lata's starting point and walks 5 m east, turns right and walks 15 m, turns left and walks 16 m, turns right and walks 6 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Lata and Suraj at the end, in a straight line?",
+    "options": [
+     "35 m",
+     "33 m",
+     "34 m",
+     "36 m"
+    ],
+    "why": "Measured from Lata's start, Lata is at 3 m east and Suraj at 31 m east and 21 m south. Distance = √(28² + 21²) = 35 m."
+   },
+   {
+    "stem": "In which direction is Suraj from Lata at the end?",
+    "options": [
+     "South-east",
+     "North-east",
+     "North-west",
+     "South-west"
+    ],
+    "why": "Measured from Lata's start, Lata is at 3 m east and Suraj at 31 m east and 21 m south."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Isha, Om, Seema, Vikram, Shreya, Sneha and Ananya sit in a row of chairs at a library, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Seat 4 is taken by either Shreya or Isha.\n2. Seat 1 is taken by either Shreya or Isha.\n3. Seema and Ananya do not sit next to each other.\n4. Exactly one person sits between Isha and Om.\n5. Seema and Shreya do not sit next to each other.\n6. Seema and Om do not sit next to each other.\n7. Vikram sits immediately to the left of Ananya.",
+  "questions": [
+   {
+    "stem": "Who sits in seat 6?",
+    "options": [
+     "Vikram",
+     "Ananya",
+     "Seema",
+     "Isha"
+    ],
+    "why": "Clues 1 and 2 together show that Isha cannot be in seat 6. Seats 1 onwards: Shreya, Om, Sneha, Isha, Seema, Vikram, Ananya."
+   },
+   {
+    "stem": "Who sits immediately to the right of Seema?",
+    "options": [
+     "Vikram",
+     "Sneha",
+     "Ananya",
+     "Om"
+    ],
+    "why": "Clues 1 and 2 together show that Isha cannot be in seat 6. Seats 1 onwards: Shreya, Om, Sneha, Isha, Seema, Vikram, Ananya."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "189 households in a colony were surveyed about three things. 66 compost waste, 89 harvest rainwater and 82 use solar heaters. Exactly 131 do only one of the three, and 8 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "6",
+     "10",
+     "5",
+     "9"
+    ],
+    "why": "181 do at least one, so two + three = 50, and 2×two + 3×three = 106. So three = 106 − 2 × 50 = 6."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "44",
+     "46",
+     "52",
+     "38"
+    ],
+    "why": "181 do at least one and 131 do only one, leaving 50. Solving with the total of 237 gives 6 in all three, so exactly two = 44."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Cups sold by each tea stall: number of cups and price of each, last year → this year\nStall T: 440 → 352 cups; price ₹25 → ₹27.5\nStall R: 440 → 616 cups; price ₹50 → ₹45\nStall P: 790 → 553 cups; price ₹15 → ₹12\nStall U: 200 → 220 cups; price ₹25 → ₹22.5\nStall Q: 450 → 630 cups; price ₹60 → ₹48",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Stall R",
+     "Stall P",
+     "Stall Q",
+     "Stall U"
+    ],
+    "why": "Changes in value: Stall T -12.0%, Stall R +26.0%, Stall P -44.0%, Stall U -1.0%, Stall Q +12.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "3%",
+     "9%",
+     "7%",
+     "11%"
+    ],
+    "why": "The total went from ₹76850 to ₹79226, a rise of about 3.1%."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Jatin, Nisha, Kiran and Meera are in a weekend club. Each is matched with a different plant: tulsi, jasmine, mint and curry leaf. Each carries a bag of a different colour: blue, green, purple and yellow. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday and Thursday.\n1. The person who is growing jasmine also has the Tuesday slot.\n2. The person who carries a purple bag is either Nisha or Meera.\n3. The person who carries a blue bag is either Kiran or Meera.\n4. The person who is growing jasmine does not carry a green bag.\n5. Nisha is not growing curry leaf.\n6. Nisha's slot is earlier than that of the person who is growing tulsi.\n7. Meera's slot is earlier than that of the person who is growing curry leaf.\n8. The person who carries a green bag does not have the Monday slot.\n9. Jatin does not carry a green bag.\n10. Kiran's slot is on an earlier day than Nisha's.",
+  "questions": [
+   {
+    "stem": "Who has the Thursday slot?",
+    "options": [
+     "Jatin",
+     "Kiran",
+     "Nisha",
+     "Meera"
+    ],
+    "why": "Clues 2, 3 and 9 together show that Jatin carries a yellow bag. Final grid: Jatin – curry leaf, yellow, Thursday; Nisha – jasmine, purple, Tuesday; Kiran – mint, blue, Monday; Meera – tulsi, green, Wednesday."
+   },
+   {
+    "stem": "Who is growing jasmine?",
+    "options": [
+     "Nisha",
+     "Kiran",
+     "Meera",
+     "Jatin"
+    ],
+    "why": "Clues 2, 3 and 9 together show that Jatin carries a yellow bag. Final grid: Jatin – curry leaf, yellow, Thursday; Nisha – jasmine, purple, Tuesday; Kiran – mint, blue, Monday; Meera – tulsi, green, Wednesday."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Sana, Hari, Manish, Divya, Gauri, Harsh, Ravi and Akash sit around a round table in a library, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Sana is a neighbour of exactly one of Hari and Ravi.\n2. Harsh sits third to the left of Manish.\n3. Ravi is a neighbour of exactly one of Hari and Divya.\n4. Divya sits second to the right of Akash.\n5. Hari is a neighbour of exactly one of Sana and Divya.\n6. Manish is a neighbour of exactly one of Hari and Akash.\n7. Hari is a neighbour of exactly one of Divya and Harsh.\n8. Harsh and Ravi are not neighbours.\n9. Hari does not sit directly opposite Ravi.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Akash to Manish, how many people sit between them?",
+    "options": [
+     "6",
+     "0",
+     "3",
+     "2"
+    ],
+    "why": "Clues 1 and 4 together show that Akash cannot be immediately to the left of Sana. Clockwise from Sana: Sana, Ravi, Hari, Divya, Manish, Akash, Gauri, Harsh."
+   },
+   {
+    "stem": "Who sits directly opposite Divya?",
+    "options": [
+     "Harsh",
+     "Hari",
+     "Akash",
+     "Ravi"
+    ],
+    "why": "Clues 1 and 4 together show that Akash cannot be immediately to the left of Sana. Clockwise from Sana: Sana, Ravi, Hari, Divya, Manish, Akash, Gauri, Harsh."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Leela, Kabir, Jatin, Gauri, Tara, Kavya and Shreya took part in a reading challenge. Rank 1 is the best and there were no ties.\n1. Exactly two people ranked between Kavya and Leela.\n2. Exactly two people ranked between Shreya and Gauri.\n3. Leela did not get rank 4.\n4. The ranks of Tara and Kavya are not consecutive.\n5. Jatin ranked higher than Tara.\n6. Exactly one person ranked between Gauri and Kavya.\n7. The ranks of Leela and Tara are not consecutive.\n8. Rank 5 went to either Gauri or Jatin.",
+  "questions": [
+   {
+    "stem": "How many people ranked between Jatin and Gauri?",
+    "options": [
+     "0",
+     "5",
+     "1",
+     "3"
+    ],
+    "why": "Clues 1 and 3 together show that Kavya cannot have rank 1. From rank 1 downwards: Leela, Kabir, Shreya, Kavya, Jatin, Gauri, Tara."
+   },
+   {
+    "stem": "Who ranked just one place below Gauri?",
+    "options": [
+     "Tara",
+     "Kabir",
+     "Leela",
+     "Kavya"
+    ],
+    "why": "Clues 1 and 3 together show that Kavya cannot have rank 1. From rank 1 downwards: Leela, Kabir, Shreya, Kavya, Jatin, Gauri, Tara."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Imran, Isha, Tanvi, Asha, Esha, Harsh and Jay live on different floors of Neem Residency, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Exactly one floor lies between Tanvi and Asha.\n2. Harsh lives on a lower floor than Imran.\n3. Exactly two floors lie between Tanvi and Jay.\n4. The floor of Esha is somewhere between the floors of Isha and Asha.\n5. The floor of Harsh is somewhere between the floors of Tanvi and Asha.\n6. Floor 5 is home to either Asha or Jay.",
+  "questions": [
+   {
+    "stem": "Who lives on floor 1?",
+    "options": [
+     "Isha",
+     "Harsh",
+     "Asha",
+     "Jay"
+    ],
+    "why": "Clues 1 and 6 together show that Asha cannot be on floor 7. From floor 1 upwards: Isha, Esha, Tanvi, Harsh, Asha, Jay, Imran."
+   },
+   {
+    "stem": "How many floors lie between Asha and Harsh?",
+    "options": [
+     "0",
+     "4",
+     "3",
+     "5"
+    ],
+    "why": "Clues 1 and 6 together show that Asha cannot be on floor 7. From floor 1 upwards: Isha, Esha, Tanvi, Harsh, Asha, Jay, Imran."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a fitness studio has walking, pilates, breathing, cycling, stretching, swimming and dance, one on each day from Monday to Sunday of the same week.\n1. Cycling is on an earlier day than walking.\n2. Friday has either cycling or pilates.\n3. Breathing is on the day just before stretching.\n4. Exactly one day falls between pilates and dance.\n5. Thursday has either pilates or breathing.\n6. Exactly two days fall between stretching and cycling.",
+  "questions": [
+   {
+    "stem": "On which day is pilates?",
+    "options": [
+     "Thursday",
+     "Friday",
+     "Saturday",
+     "Tuesday"
+    ],
+    "why": "Clues 2, 3 and 5 together show that pilates is on Thursday. From Monday to Sunday: breathing, stretching, swimming, pilates, cycling, dance, walking."
+   },
+   {
+    "stem": "How many days fall between stretching and swimming?",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "why": "Clues 2, 3 and 5 together show that pilates is on Thursday. From Monday to Sunday: breathing, stretching, swimming, pilates, cycling, dance, walking."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A café's monthly sales: share last year → share this year\nSalads: 10% → 15%\nSandwiches: 25% → 20%\nSoups: 20% → 20%\nCakes: 10% → 40%\nJuices: 35% → 5%\nLast year sandwiches got ₹19500. This year sandwiches got ₹14040.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for juices fall?",
+    "options": [
+     "87%",
+     "81%",
+     "94%",
+     "98%"
+    ],
+    "why": "Totals are ₹78000 and ₹70200 (scale up from sandwiches). Juices went from ₹27300 to ₹3510."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Down ₹7800",
+     "Up ₹7800",
+     "Down ₹15600",
+     "Down ₹19500"
+    ],
+    "why": "Last year: ₹19500 ÷ 25% = ₹78000. This year: ₹14040 ÷ 20% = ₹70200."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Kiran starts at the metro exit and walks 9 m south, turns left and walks 15 m, turns right and walks 3 m, turns left and walks 8 m, turns left and walks 12 m. Neel starts from a point 10 m east of Kiran's starting point and walks 4 m south, turns left and walks 12 m, turns left and walks 16 m, turns left and walks 15 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Kiran and Neel at the end, in a straight line?",
+    "options": [
+     "20 m",
+     "19 m",
+     "22 m",
+     "18 m"
+    ],
+    "why": "Measured from Kiran's start, Kiran is at 23 m east and Neel at 7 m east and 12 m north. Distance = √(16² + 12²) = 20 m."
+   },
+   {
+    "stem": "In which direction is Neel from Kiran at the end?",
+    "options": [
+     "North-west",
+     "South-east",
+     "North-east",
+     "South-west"
+    ],
+    "why": "Measured from Kiran's start, Kiran is at 23 m east and Neel at 7 m east and 12 m north."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Mynas, Meteors, Pandas, Rhinos and Sparrows played a kho-kho league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Meteors finished with 5 points.\n2. Sparrows finished with 2 points.\n3. Pandas drew exactly 2 matches.\n4. Rhinos and Sparrows drew.\n5. Rhinos finished with 5 points.\n6. Pandas lost exactly 2 matches.",
+  "questions": [
+   {
+    "stem": "How many matches in the league were drawn?",
+    "options": [
+     "4",
+     "3",
+     "5",
+     "7"
+    ],
+    "why": "Clues 2, 3 and 6 together show that Pandas and Sparrows drew. Full results: Mynas beat Meteors; Mynas beat Pandas; Mynas beat Rhinos; Mynas beat Sparrows; Meteors–Pandas draw; Meteors–Rhinos draw; Meteors beat Sparrows; Rhinos beat Pandas; Pandas–Sparrows draw; Rhinos–Sparrows draw."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Mynas beat Meteors",
+     "Sparrows beat Rhinos",
+     "Mynas and Sparrows drew",
+     "Rhinos beat Meteors"
+    ],
+    "why": "Clues 2, 3 and 6 together show that Pandas and Sparrows drew. Full results: Mynas beat Meteors; Mynas beat Pandas; Mynas beat Rhinos; Mynas beat Sparrows; Meteors–Pandas draw; Meteors–Rhinos draw; Meteors beat Sparrows; Rhinos beat Pandas; Pandas–Sparrows draw; Rhinos–Sparrows draw."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 volunteers must be selected for a tree-planting drive: Anil, Vikram, Rahul, Chetan, Ravi, Kavya, Neel, Priya and Jaya.\n1. If both Kavya and Ravi are selected, Neel is not selected.\n2. If Neel is selected, Kavya must also be selected.\n3. At least one of Anil and Neel is selected.\n4. Either both Priya and Jaya are selected or neither is.\n5. Either both Ravi and Kavya are selected or neither is.\n6. Exactly two of Chetan, Neel and Jaya are selected.\n7. Exactly one of Rahul and Jaya is selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Chetan",
+     "Rahul",
+     "Ravi",
+     "Kavya"
+    ],
+    "why": "Clues 1, 2 and 5 together show that Neel is left out. The only valid group is Anil, Vikram, Chetan, Priya and Jaya."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Anil, Vikram, Chetan, Priya, Jaya",
+     "Vikram, Chetan, Ravi, Kavya, Priya",
+     "Anil, Chetan, Ravi, Kavya, Jaya",
+     "Anil, Rahul, Chetan, Ravi, Jaya"
+    ],
+    "why": "Clues 1, 2 and 5 together show that Neel is left out. The only valid group is Anil, Vikram, Chetan, Priya and Jaya."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Seema, Gopal, Harsh, Leela and Om are in a weekend club. Each carries a bag of a different colour: blue, purple, yellow, red and white. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday, Thursday and Friday.\n1. Om's slot is on the day just before Harsh's.\n2. Om does not have the Tuesday slot.\n3. Gopal does not carry a white bag.\n4. The person who carries a yellow bag is either Harsh or Leela.\n5. Seema's slot is on the day just before Leela's.\n6. The person who carries a purple bag is either Seema or Om.\n7. Harsh's slot is earlier than that of the person who carries a red bag.\n8. The person who carries a yellow bag does not have the Tuesday slot.\n9. Gopal's slot is earlier than that of the person who carries a red bag.",
+  "questions": [
+   {
+    "stem": "Which day's slot does Om have?",
+    "options": [
+     "Monday",
+     "Friday",
+     "Thursday",
+     "Tuesday"
+    ],
+    "why": "Clues 1 and 2 together show that Harsh does not have the Wednesday slot. Final grid: Seema – red, Thursday; Gopal – blue, Wednesday; Harsh – white, Tuesday; Leela – yellow, Friday; Om – purple, Monday."
+   },
+   {
+    "stem": "Who carries a yellow bag?",
+    "options": [
+     "Leela",
+     "Om",
+     "Harsh",
+     "Seema"
+    ],
+    "why": "Clues 1 and 2 together show that Harsh does not have the Wednesday slot. Final grid: Seema – red, Thursday; Gopal – blue, Wednesday; Harsh – white, Tuesday; Leela – yellow, Friday; Om – purple, Monday."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Chetan, Shreya, Harsh, Esha, Anil, Ananya, Farhan and Sameer sit around a round table, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Ananya and Farhan are not neighbours.\n2. Anil is a neighbour of exactly one of Chetan and Esha.\n3. Esha is a neighbour of exactly one of Harsh and Farhan.\n4. Farhan sits second to the right of Sameer.\n5. Shreya is a neighbour of exactly one of Chetan and Ananya.\n6. Anil is a neighbour of exactly one of Chetan and Farhan.\n7. Esha and Sameer are not neighbours.\n8. Ananya is a neighbour of exactly one of Chetan and Farhan.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Esha to Harsh, how many people sit between them?",
+    "options": [
+     "1",
+     "2",
+     "4",
+     "5"
+    ],
+    "why": "Clues 1 and 4 together show that Sameer cannot be immediately to the left of Ananya. Clockwise from Chetan: Chetan, Ananya, Shreya, Esha, Farhan, Harsh, Sameer, Anil."
+   },
+   {
+    "stem": "Who sits immediately to the right of Anil?",
+    "options": [
+     "Sameer",
+     "Shreya",
+     "Ananya",
+     "Harsh"
+    ],
+    "why": "Clues 1 and 4 together show that Sameer cannot be immediately to the left of Ananya. Clockwise from Chetan: Chetan, Ananya, Shreya, Esha, Farhan, Harsh, Sameer, Anil."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Units of solar power made by each rooftop: number of units and price of each, last year → this year\nRoof 4: 440 → 308 units; price ₹40 → ₹32\nRoof 6: 260 → 364 units; price ₹15 → ₹12\nRoof 5: 710 → 923 units; price ₹35 → ₹42\nRoof 1: 680 → 612 units; price ₹45 → ₹49.5\nRoof 3: 790 → 711 units; price ₹30 → ₹33",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Roof 5",
+     "Roof 6",
+     "Roof 3",
+     "Roof 1"
+    ],
+    "why": "Changes in value: Roof 4 -44.0%, Roof 6 +12.0%, Roof 5 +56.0%, Roof 1 -1.0%, Roof 3 -1.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "6%",
+     "10%",
+     "2%",
+     "17%"
+    ],
+    "why": "The total went from ₹100650 to ₹106747, a rise of about 6.1%."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Priya starts at the school gate and walks 8 m north, turns right and walks 3 m, turns right and walks 5 m, turns right and walks 3 m, turns left and walks 6 m. Kavya starts from a point 8 m south of Priya's starting point and walks 6 m west, turns left and walks 10 m, turns right and walks 12 m, turns left and walks 9 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Priya and Kavya at the end, in a straight line?",
+    "options": [
+     "30 m",
+     "31 m",
+     "33 m",
+     "32 m"
+    ],
+    "why": "Measured from Priya's start, Priya is at 3 m south and Kavya at 18 m west and 27 m south. Distance = √(18² + 24²) = 30 m."
+   },
+   {
+    "stem": "In which direction is Kavya from Priya at the end?",
+    "options": [
+     "South-west",
+     "North-west",
+     "South-east",
+     "North-east"
+    ],
+    "why": "Measured from Priya's start, Priya is at 3 m south and Kavya at 18 m west and 27 m south."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Akash, Rohan, Nisha, Suraj, Diya, Divya and Harsh live on different floors of Lotus Apartments, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Floor 1 is home to either Nisha or Divya.\n2. Floor 6 is home to either Suraj or Divya.\n3. Floor 7 is home to either Harsh or Suraj.\n4. Exactly one floor lies between Suraj and Harsh.\n5. Diya does not live on floor 3.\n6. Diya does not live on floor 4.\n7. Exactly two floors lie between Harsh and Akash.",
+  "questions": [
+   {
+    "stem": "Who lives on floor 4?",
+    "options": [
+     "Akash",
+     "Harsh",
+     "Rohan",
+     "Nisha"
+    ],
+    "why": "Clues 2, 3 and 4 together show that Divya is on floor 6. From floor 1 upwards: Nisha, Diya, Rohan, Akash, Suraj, Divya, Harsh."
+   },
+   {
+    "stem": "How many floors lie between Nisha and Diya?",
+    "options": [
+     "0",
+     "4",
+     "1",
+     "2"
+    ],
+    "why": "Clues 2, 3 and 4 together show that Divya is on floor 6. From floor 1 upwards: Nisha, Diya, Rohan, Akash, Suraj, Divya, Harsh."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Manish, Farhan, Kabir, Kavya, Tanvi, Gauri and Arjun took part in a chess puzzle challenge. Rank 1 is the best and there were no ties.\n1. Exactly two people ranked between Gauri and Arjun.\n2. Rank 2 went to either Arjun or Farhan.\n3. The ranks of Gauri and Farhan are not consecutive.\n4. Manish ranked just one place above Tanvi.\n5. Exactly two people ranked between Arjun and Kavya.",
+  "questions": [
+   {
+    "stem": "Who got rank 4?",
+    "options": [
+     "Arjun",
+     "Farhan",
+     "Kavya",
+     "Manish"
+    ],
+    "why": "Clues 1 and 5 together show that Arjun has rank 4. From rank 1 downwards: Kavya, Farhan, Kabir, Arjun, Manish, Tanvi, Gauri."
+   },
+   {
+    "stem": "How many people ranked between Manish and Gauri?",
+    "options": [
+     "1",
+     "4",
+     "0",
+     "5"
+    ],
+    "why": "Clues 1 and 5 together show that Arjun has rank 4. From rank 1 downwards: Kavya, Farhan, Kabir, Arjun, Manish, Tanvi, Gauri."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "151 gardeners were surveyed about three things. 75 grow roses, 34 grow jasmine and 57 grow marigold. Exactly 125 do only one of the three, and 7 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "why": "144 do at least one, so two + three = 19, and 2×two + 3×three = 41. So three = 41 − 2 × 19 = 3."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "16",
+     "14",
+     "20",
+     "17"
+    ],
+    "why": "144 do at least one and 125 do only one, leaving 19. Solving with the total of 166 gives 3 in all three, so exactly two = 16."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 players must be selected for a carrom team: Zoya, Priya, Chetan, Nisha, Neel, Rohan, Ananya, Uday and Meera.\n1. If Uday is selected, Priya must also be selected.\n2. At least one of Chetan and Nisha is selected.\n3. Exactly two of Neel, Zoya and Uday are selected.\n4. Exactly two of Ananya, Nisha and Rohan are selected.\n5. At least one of Chetan and Meera is selected.\n6. If Nisha is selected, Uday must also be selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Neel",
+     "Meera",
+     "Uday",
+     "Priya"
+    ],
+    "why": "Clues 3, 4 and 5 together show that Priya is left out. The only valid group is Zoya, Chetan, Neel, Rohan and Ananya."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Zoya, Chetan, Neel, Rohan, Ananya",
+     "Zoya, Nisha, Neel, Rohan, Ananya",
+     "Priya, Chetan, Neel, Rohan, Meera",
+     "Nisha, Neel, Rohan, Ananya, Uday"
+    ],
+    "why": "Clues 3, 4 and 5 together show that Priya is left out. The only valid group is Zoya, Chetan, Neel, Rohan and Ananya."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A family's monthly spending: share last year → share this year\nUtilities: 15% → 10%\nSchool fees: 30% → 15%\nSavings: 35% → 15%\nFood: 15% → 30%\nRent: 5% → 30%\nLast year savings got ₹30800. This year savings got ₹15840.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for utilities fall?",
+    "options": [
+     "20%",
+     "24%",
+     "31%",
+     "17%"
+    ],
+    "why": "Totals are ₹88000 and ₹105600 (scale up from savings). Utilities went from ₹13200 to ₹10560."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Up ₹17600",
+     "Down ₹17600",
+     "Up ₹30800",
+     "Up ₹22000"
+    ],
+    "why": "Last year: ₹30800 ÷ 35% = ₹88000. This year: ₹15840 ÷ 15% = ₹105600."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for an office's learning week has design, public speaking, cooking, finance, photography, writing and Excel, one on each day from Monday to Sunday of the same week.\n1. Wednesday has either Excel or photography.\n2. Exactly two days fall between design and photography.\n3. Writing is on an earlier day than finance.\n4. Thursday has either photography or public speaking.\n5. Tuesday has either writing or cooking.\n6. Public speaking and finance are not on back-to-back days.\n7. Exactly one day falls between finance and design.",
+  "questions": [
+   {
+    "stem": "How many days fall between public speaking and cooking?",
+    "options": [
+     "4",
+     "3",
+     "1",
+     "0"
+    ],
+    "why": "Clues 1 and 2 together show that Excel cannot be on Saturday. From Monday to Sunday: public speaking, writing, Excel, photography, finance, cooking, design."
+   },
+   {
+    "stem": "On which day is public speaking?",
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Thursday",
+     "Wednesday"
+    ],
+    "why": "Clues 1 and 2 together show that Excel cannot be on Saturday. From Monday to Sunday: public speaking, writing, Excel, photography, finance, cooking, design."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Yaks, Comets, Rhinos, Peacocks and Kites played a chess league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Rhinos drew exactly 1 match.\n2. Yaks beat Rhinos.\n3. Yaks drew exactly 1 match.\n4. Peacocks beat Kites.\n5. Kites did not draw any match.\n6. Kites finished with 3 points.\n7. Peacocks won exactly 1 match.\n8. Rhinos beat Peacocks.\n9. Comets finished with 4 points.",
+  "questions": [
+   {
+    "stem": "How many matches did Kites win?",
+    "options": [
+     "1",
+     "0",
+     "4",
+     "3"
+    ],
+    "why": "Clues 4 and 7 together show that Peacocks did not beat Comets. Full results: Yaks beat Comets; Yaks beat Rhinos; Yaks–Peacocks draw; Yaks beat Kites; Comets–Rhinos draw; Comets beat Peacocks; Kites beat Comets; Rhinos beat Peacocks; Rhinos beat Kites; Peacocks beat Kites."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Yaks beat Comets",
+     "Peacocks beat Rhinos",
+     "Kites beat Peacocks",
+     "Rhinos and Kites drew"
+    ],
+    "why": "Clues 4 and 7 together show that Peacocks did not beat Comets. Full results: Yaks beat Comets; Yaks beat Rhinos; Yaks–Peacocks draw; Yaks beat Kites; Comets–Rhinos draw; Comets beat Peacocks; Kites beat Comets; Rhinos beat Peacocks; Rhinos beat Kites; Peacocks beat Kites."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Sameer, Leela, Diya, Jatin, Nikhil, Lata and Zoya sit in a row of chairs at a library, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Diya sits immediately to the left of Jatin.\n2. Seat 6 is taken by either Zoya or Leela.\n3. Diya is not in seat 3.\n4. Seat 7 is taken by either Diya or Zoya.\n5. Diya sits somewhere to the left of Sameer, not necessarily next to Sameer.\n6. Seat 1 is taken by either Nikhil or Leela.\n7. Sameer is not in seat 4.",
+  "questions": [
+   {
+    "stem": "How many people sit between Nikhil and Lata?",
+    "options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "why": "Clues 1 and 4 together show that Zoya is in seat 7. Seats 1 onwards: Nikhil, Diya, Jatin, Lata, Sameer, Leela, Zoya."
+   },
+   {
+    "stem": "Who sits immediately to the right of Nikhil?",
+    "options": [
+     "Diya",
+     "Leela",
+     "Lata",
+     "Zoya"
+    ],
+    "why": "Clues 1 and 4 together show that Zoya is in seat 7. Seats 1 onwards: Nikhil, Diya, Jatin, Lata, Sameer, Leela, Zoya."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a study plan has grammar, logic, algebra, geometry, vocabulary, data practice and reading, one on each day from Monday to Sunday of the same week.\n1. Logic is on an earlier day than geometry.\n2. Friday has either grammar or geometry.\n3. Exactly two days fall between algebra and logic.\n4. There are as many days before data practice as there are after grammar.\n5. Exactly two days fall between reading and geometry.\n6. Data practice is on an earlier day than logic.",
+  "questions": [
+   {
+    "stem": "On which day is logic?",
+    "options": [
+     "Wednesday",
+     "Tuesday",
+     "Monday",
+     "Friday"
+    ],
+    "why": "Clues 3, 4 and 5 together show that vocabulary is on Thursday. From Monday to Sunday: data practice, reading, logic, vocabulary, geometry, algebra, grammar."
+   },
+   {
+    "stem": "How many days fall between logic and reading?",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "5"
+    ],
+    "why": "Clues 3, 4 and 5 together show that vocabulary is on Thursday. From Monday to Sunday: data practice, reading, logic, vocabulary, geometry, algebra, grammar."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A society's annual maintenance fund: share last year → share this year\nGarden: 25% → 10%\nSecurity: 30% → 35%\nWater: 20% → 20%\nRepairs: 10% → 10%\nPainting: 15% → 25%\nLast year water got ₹24400. This year water got ₹19520.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for garden fall?",
+    "options": [
+     "68%",
+     "75%",
+     "62%",
+     "65%"
+    ],
+    "why": "Totals are ₹122000 and ₹97600 (scale up from water). Garden went from ₹30500 to ₹9760."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Down ₹24400",
+     "Up ₹24400",
+     "Down ₹30500",
+     "Down ₹42700"
+    ],
+    "why": "Last year: ₹24400 ÷ 20% = ₹122000. This year: ₹19520 ÷ 20% = ₹97600."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Naina, Deepa, Anil, Dev and Manish are in a weekend club. Each carries a bag of a different colour: green, blue, red, white and purple. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday, Thursday and Friday.\n1. The person who has the Friday slot is either Deepa or Anil.\n2. The person who carries a white bag does not have the Monday slot.\n3. Anil's slot is on the day just before Deepa's.\n4. The person who carries a blue bag does not have the Thursday slot.\n5. Dev's slot is earlier than that of the person who carries a green bag.\n6. Dev's slot is earlier than that of the person who carries a blue bag.\n7. The person who carries a red bag also has the Wednesday slot.\n8. The person who carries a red bag is either Naina or Anil.\n9. Manish's slot is on an earlier day than Dev's.",
+  "questions": [
+   {
+    "stem": "Who has the Monday slot?",
+    "options": [
+     "Manish",
+     "Anil",
+     "Naina",
+     "Deepa"
+    ],
+    "why": "Clues 1 and 3 together show that Deepa has the Friday slot. Final grid: Naina – red, Wednesday; Deepa – blue, Friday; Anil – green, Thursday; Dev – white, Tuesday; Manish – purple, Monday."
+   },
+   {
+    "stem": "What colour is the bag Naina carries?",
+    "options": [
+     "red",
+     "white",
+     "blue",
+     "purple"
+    ],
+    "why": "Clues 1 and 3 together show that Deepa has the Friday slot. Final grid: Naina – red, Wednesday; Deepa – blue, Friday; Anil – green, Thursday; Dev – white, Tuesday; Manish – purple, Monday."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Nisha starts at a fountain and walks 3 m north, turns left and walks 12 m, turns left and walks 5 m, turns right and walks 3 m, turns right and walks 10 m. Om starts from a point 6 m east and 8 m north of Nisha's starting point and walks 8 m east, turns left and walks 10 m, turns left and walks 9 m, turns right and walks 5 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Nisha and Om at the end, in a straight line?",
+    "options": [
+     "25 m",
+     "27 m",
+     "24 m",
+     "26 m"
+    ],
+    "why": "Measured from Nisha's start, Nisha is at 15 m west and 8 m north and Om at 5 m east and 23 m north. Distance = √(20² + 15²) = 25 m."
+   },
+   {
+    "stem": "In which direction is Om from Nisha at the end?",
+    "options": [
+     "North-east",
+     "North-west",
+     "South-east",
+     "South-west"
+    ],
+    "why": "Measured from Nisha's start, Nisha is at 15 m west and 8 m north and Om at 5 m east and 23 m north."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Anjali, Imran, Isha, Jay, Leela, Manish, Gauri and Nisha sit around a circle of cushions, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Imran and Gauri are neighbours.\n2. Anjali is a neighbour of exactly one of Isha and Manish.\n3. Isha is a neighbour of exactly one of Imran and Nisha.\n4. Leela sits second to the right of Nisha.\n5. Jay and Nisha are not neighbours.\n6. Nisha is a neighbour of exactly one of Anjali and Leela.\n7. Leela is a neighbour of exactly one of Anjali and Gauri.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Imran to Isha, how many people sit between them?",
+    "options": [
+     "2",
+     "3",
+     "5",
+     "1"
+    ],
+    "why": "Clues 2, 4 and 6 together show that Anjali is immediately to the left of Nisha. Clockwise from Anjali: Anjali, Manish, Jay, Imran, Gauri, Leela, Isha, Nisha."
+   },
+   {
+    "stem": "Who sits second to the right of Anjali?",
+    "options": [
+     "Isha",
+     "Jay",
+     "Nisha",
+     "Manish"
+    ],
+    "why": "Clues 2, 4 and 6 together show that Anjali is immediately to the left of Nisha. Clockwise from Anjali: Anjali, Manish, Jay, Imran, Gauri, Leela, Isha, Nisha."
+   }
+  ]
+ },
+ {
+  "t": "row seating",
+  "context": "Meera, Bina, Dev, Anil, Ravi, Uday and Diya sit in a row for a group photo, all facing north. Seats are numbered 1 to 7 from their left (west) to their right (east).\n1. Seat 1 is taken by either Dev or Diya.\n2. Dev and Anil do not sit next to each other.\n3. Exactly one person sits between Ravi and Uday.\n4. Seat 6 is taken by either Diya or Meera.\n5. Anil sits somewhere to the left of Ravi, not necessarily next to Ravi.\n6. Diya is not in seat 7.\n7. Dev is not in seat 7.\n8. Bina sits somewhere between Anil and Diya (in seat order), not necessarily next to either.\n9. Uday sits somewhere to the left of Ravi, not necessarily next to Ravi.\n10. Uday is not in seat 5.",
+  "questions": [
+   {
+    "stem": "In which seat does Meera sit?",
+    "options": [
+     "Seat 7",
+     "Seat 4",
+     "Seat 2",
+     "Seat 3"
+    ],
+    "why": "Clues 1 and 5 together show that Ravi cannot be in seat 2. Seats 1 onwards: Dev, Uday, Anil, Ravi, Bina, Diya, Meera."
+   },
+   {
+    "stem": "Who sits in seat 7?",
+    "options": [
+     "Meera",
+     "Bina",
+     "Dev",
+     "Uday"
+    ],
+    "why": "Clues 1 and 5 together show that Ravi cannot be in seat 2. Seats 1 onwards: Dev, Uday, Anil, Ravi, Bina, Diya, Meera."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Lata, Harsh, Zoya, Vidya, Naina, Hari and Tanvi took part in a painting contest. Rank 1 is the best and there were no ties.\n1. The rank of Vidya is somewhere between the ranks of Lata and Naina.\n2. Harsh ranked just one place above Naina.\n3. Rank 6 went to either Tanvi or Zoya.\n4. Hari ranked higher than Zoya.\n5. Rank 4 went to either Harsh or Naina.\n6. Harsh did not get rank 4.\n7. Exactly two people ranked between Vidya and Tanvi.",
+  "questions": [
+   {
+    "stem": "How many people ranked between Harsh and Tanvi?",
+    "options": [
+     "0",
+     "3",
+     "2",
+     "5"
+    ],
+    "why": "Clues 5 and 6 together show that Naina has rank 4. From rank 1 downwards: Hari, Tanvi, Harsh, Naina, Vidya, Zoya, Lata."
+   },
+   {
+    "stem": "Which rank did Tanvi get?",
+    "options": [
+     "Rank 2",
+     "Rank 7",
+     "Rank 5",
+     "Rank 3"
+    ],
+    "why": "Clues 5 and 6 together show that Naina has rank 4. From rank 1 downwards: Hari, Tanvi, Harsh, Naina, Vidya, Zoya, Lata."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Kites, Rhinos, Pandas, Lotus and Peacocks played a table tennis league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Peacocks finished with 6 points.\n2. Lotus beat Rhinos.\n3. Pandas drew exactly 1 match.\n4. Lotus beat Peacocks.\n5. Rhinos finished with 7 points.\n6. Rhinos beat Pandas.\n7. Lotus lost exactly 2 matches.",
+  "questions": [
+   {
+    "stem": "How many points did Kites finish with?",
+    "options": [
+     "5",
+     "4",
+     "6",
+     "3"
+    ],
+    "why": "Clues 2, 4 and 7 together show that Kites beat Lotus. Full results: Kites–Rhinos draw; Kites–Pandas draw; Kites beat Lotus; Peacocks beat Kites; Rhinos beat Pandas; Lotus beat Rhinos; Rhinos beat Peacocks; Pandas beat Lotus; Peacocks beat Pandas; Lotus beat Peacocks."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Peacocks beat Kites",
+     "Rhinos and Peacocks drew",
+     "Pandas beat Kites",
+     "Kites beat Rhinos"
+    ],
+    "why": "Clues 2, 4 and 7 together show that Kites beat Lotus. Full results: Kites–Rhinos draw; Kites–Pandas draw; Kites beat Lotus; Peacocks beat Kites; Rhinos beat Pandas; Lotus beat Rhinos; Rhinos beat Peacocks; Pandas beat Lotus; Peacocks beat Pandas; Lotus beat Peacocks."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 4 of these 9 cooks must be selected for a food stall: Bhavna, Anjali, Neel, Om, Ananya, Dev, Naina, Lata and Kiran.\n1. Either both Neel and Lata are selected or neither is.\n2. Exactly two of Anjali, Naina and Lata are selected.\n3. If Naina is selected, Bhavna must also be selected.\n4. Exactly one of Ananya and Kiran is selected.\n5. Exactly one of Ananya and Naina is selected.\n6. If Neel is selected, Naina must also be selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely selected?",
+    "options": [
+     "Kiran",
+     "Neel",
+     "Lata",
+     "Dev"
+    ],
+    "why": "Clues 1, 2 and 6 together show that Naina is selected. The only valid group is Bhavna, Anjali, Naina and Kiran."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Bhavna, Anjali, Naina, Kiran",
+     "Bhavna, Dev, Naina, Kiran",
+     "Anjali, Ananya, Naina, Lata",
+     "Bhavna, Dev, Lata, Kiran"
+    ],
+    "why": "Clues 1, 2 and 6 together show that Naina is selected. The only valid group is Bhavna, Anjali, Naina and Kiran."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Anil, Jaya, Tara, Jatin, Mohan, Rahul and Diya live on different floors of Sagar Heights, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Exactly one floor lies between Jatin and Diya.\n2. The floor of Rahul is somewhere between the floors of Jatin and Mohan.\n3. The floor of Diya is somewhere between the floors of Jaya and Tara.\n4. Tara lives on a lower floor than Diya.\n5. Exactly one floor lies between Tara and Rahul.\n6. Exactly one floor lies between Mohan and Tara.",
+  "questions": [
+   {
+    "stem": "Who lives on the floor just above Diya?",
+    "options": [
+     "Rahul",
+     "Jaya",
+     "Mohan",
+     "Anil"
+    ],
+    "why": "Clues 3 and 4 together show that Tara cannot be on floor 6. From floor 1 upwards: Mohan, Anil, Tara, Diya, Rahul, Jatin, Jaya."
+   },
+   {
+    "stem": "On which floor does Rahul live?",
+    "options": [
+     "Floor 5",
+     "Floor 7",
+     "Floor 4",
+     "Floor 3"
+    ],
+    "why": "Clues 3 and 4 together show that Tara cannot be on floor 6. From floor 1 upwards: Mohan, Anil, Tara, Diya, Rahul, Jatin, Jaya."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Cycles rented at each station: number of cycles and price of each, last year → this year\nCollege: 680 → 952 cycles; price ₹30 → ₹24\nLake: 310 → 248 cycles; price ₹45 → ₹40.5\nFort: 860 → 1032 cycles; price ₹30 → ₹37.5\nMarket: 370 → 481 cycles; price ₹40 → ₹36\nStation Road: 380 → 456 cycles; price ₹10 → ₹11",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Fort",
+     "College",
+     "Lake",
+     "Market"
+    ],
+    "why": "Changes in value: College +12.0%, Lake -28.0%, Fort +50.0%, Market +17.0%, Station Road +32.0%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "19%",
+     "15%",
+     "13%",
+     "23%"
+    ],
+    "why": "The total went from ₹78750 to ₹93924, a rise of about 19.3%."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "216 visitors to a food fair were surveyed about three things. 99 tried dosa, 110 tried chaat and 92 tried kulfi. Exactly 123 do only one of the three, and 8 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "8",
+     "11",
+     "10",
+     "12"
+    ],
+    "why": "208 do at least one, so two + three = 85, and 2×two + 3×three = 178. So three = 178 − 2 × 85 = 8."
+   },
+   {
+    "stem": "How many did exactly two of the three?",
+    "options": [
+     "77",
+     "68",
+     "80",
+     "86"
+    ],
+    "why": "208 do at least one and 123 do only one, leaving 85. Solving with the total of 301 gives 8 in all three, so exactly two = 77."
+   }
+  ]
+ },
+ {
+  "t": "table",
+  "context": "Cups sold by each tea stall: number of cups and price of each, last year → this year\nStall R: 690 → 828 cups; price ₹30 → ₹27\nStall Q: 500 → 750 cups; price ₹40 → ₹32\nStall S: 200 → 280 cups; price ₹35 → ₹43.75\nStall U: 640 → 896 cups; price ₹35 → ₹28\nStall P: 620 → 558 cups; price ₹45 → ₹56.25",
+  "questions": [
+   {
+    "stem": "Which had the highest percentage rise in sales value (number × price)?",
+    "options": [
+     "Stall S",
+     "Stall R",
+     "Stall Q",
+     "Stall U"
+    ],
+    "why": "Changes in value: Stall R +8.0%, Stall Q +20.0%, Stall S +75.0%, Stall U +12.0%, Stall P +12.5%."
+   },
+   {
+    "stem": "By about what percentage did the total sales value of all five rise?",
+    "options": [
+     "17%",
+     "28%",
+     "25%",
+     "21%"
+    ],
+    "why": "The total went from ₹98000 to ₹115081.5, a rise of about 17.4%."
+   }
+  ]
+ },
+ {
+  "t": "floor puzzle",
+  "context": "Meera, Reema, Vidya, Yash, Zoya, Uma and Nisha live on different floors of Sagar Heights, which has floors 1 (lowest) to 7 (highest), one person per floor.\n1. Nisha lives on a lower floor than Yash.\n2. There are as many floors below Reema as there are above Nisha.\n3. Uma does not live on floor 4.\n4. Exactly two floors lie between Meera and Reema.\n5. Exactly two floors lie between Yash and Nisha.\n6. Nisha does not live on floor 2.\n7. Floor 7 is home to either Vidya or Nisha.",
+  "questions": [
+   {
+    "stem": "How many floors lie between Zoya and Uma?",
+    "options": [
+     "2",
+     "5",
+     "0",
+     "4"
+    ],
+    "why": "Clues 1 and 7 together show that Vidya is on floor 7. From floor 1 upwards: Uma, Meera, Nisha, Zoya, Reema, Yash, Vidya."
+   },
+   {
+    "stem": "Who lives on floor 7?",
+    "options": [
+     "Vidya",
+     "Uma",
+     "Zoya",
+     "Yash"
+    ],
+    "why": "Clues 1 and 7 together show that Vidya is on floor 7. From floor 1 upwards: Uma, Meera, Nisha, Zoya, Reema, Yash, Vidya."
+   }
+  ]
+ },
+ {
+  "t": "tournament points",
+  "context": "Kites, Tigers, Peacocks, Mynas and Comets played a badminton league in which each team met every other team once. A win gets 3 points, a draw 1 and a loss 0.\n1. Kites finished with 7 points.\n2. Comets lost exactly 4 matches.\n3. Peacocks drew exactly 2 matches.\n4. Mynas beat Tigers.\n5. Mynas finished with 6 points.",
+  "questions": [
+   {
+    "stem": "How many matches in the league were drawn?",
+    "options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "why": "Clues 2, 4 and 5 together show that Kites beat Mynas. Full results: Tigers beat Kites; Kites–Peacocks draw; Kites beat Mynas; Kites beat Comets; Tigers–Peacocks draw; Mynas beat Tigers; Tigers beat Comets; Peacocks beat Mynas; Peacocks beat Comets; Mynas beat Comets."
+   },
+   {
+    "stem": "Which of these results is correct?",
+    "options": [
+     "Tigers and Peacocks drew",
+     "Comets beat Tigers",
+     "Tigers and Mynas drew",
+     "Mynas beat Peacocks"
+    ],
+    "why": "Clues 2, 4 and 5 together show that Kites beat Mynas. Full results: Tigers beat Kites; Kites–Peacocks draw; Kites beat Mynas; Kites beat Comets; Tigers–Peacocks draw; Mynas beat Tigers; Tigers beat Comets; Peacocks beat Mynas; Peacocks beat Comets; Mynas beat Comets."
+   }
+  ]
+ },
+ {
+  "t": "ranking",
+  "context": "Uday, Rohan, Naina, Suraj, Ananya, Asha and Priya took part in a chess puzzle challenge. Rank 1 is the best and there were no ties.\n1. Uday ranked just one place above Suraj.\n2. Rohan ranked higher than Asha.\n3. Exactly one person ranked between Naina and Suraj.\n4. The rank of Naina is somewhere between the ranks of Uday and Rohan.\n5. Exactly two people ranked between Uday and Naina.\n6. Exactly two people ranked between Suraj and Ananya.",
+  "questions": [
+   {
+    "stem": "Who got rank 6?",
+    "options": [
+     "Rohan",
+     "Asha",
+     "Ananya",
+     "Suraj"
+    ],
+    "why": "Clues 4 and 5 together show that Uday cannot have rank 4. From rank 1 downwards: Uday, Suraj, Priya, Naina, Ananya, Rohan, Asha."
+   },
+   {
+    "stem": "How many people ranked between Ananya and Asha?",
+    "options": [
+     "1",
+     "4",
+     "0",
+     "5"
+    ],
+    "why": "Clues 4 and 5 together show that Uday cannot have rank 4. From rank 1 downwards: Uday, Suraj, Priya, Naina, Ananya, Rohan, Asha."
+   }
+  ]
+ },
+ {
+  "t": "matching grid",
+  "context": "Aditi, Yash, Meera and Tara are in a weekend club. Each is matched with a different drink: juice, lassi, buttermilk and coconut water. Each is matched with a different fruit: apple, mango, guava and papaya. Each has one presentation slot, on a different day: Monday, Tuesday, Wednesday and Thursday.\n1. The person who has the Monday slot is either Aditi or Tara.\n2. Aditi's slot is earlier than that of the person who drinks buttermilk.\n3. The person who drinks buttermilk is either Aditi or Tara.\n4. Aditi does not like mango best.\n5. The person who likes guava best is either Meera or Tara.\n6. The person who drinks juice does not have the Monday slot.\n7. The person who drinks juice does not like mango best.\n8. The person who drinks lassi does not like mango best.\n9. Tara's slot is on an earlier day than Meera's.\n10. Yash's slot is earlier than that of the person who drinks lassi.\n11. Tara does not have the Tuesday slot.\n12. The person who likes papaya best does not have the Monday slot.",
+  "questions": [
+   {
+    "stem": "Who drinks lassi?",
+    "options": [
+     "Meera",
+     "Tara",
+     "Yash",
+     "Aditi"
+    ],
+    "why": "Clues 2 and 3 together show that Tara drinks buttermilk. Final grid: Aditi – coconut water, apple, Monday; Yash – juice, papaya, Tuesday; Meera – lassi, guava, Thursday; Tara – buttermilk, mango, Wednesday."
+   },
+   {
+    "stem": "Who has the Wednesday slot?",
+    "options": [
+     "Tara",
+     "Meera",
+     "Aditi",
+     "Yash"
+    ],
+    "why": "Clues 2 and 3 together show that Tara drinks buttermilk. Final grid: Aditi – coconut water, apple, Monday; Yash – juice, papaya, Tuesday; Meera – lassi, guava, Thursday; Tara – buttermilk, mango, Wednesday."
+   }
+  ]
+ },
+ {
+  "t": "day scheduling",
+  "context": "The schedule for a study plan has logic, reading, algebra, geometry, data practice, vocabulary and grammar, one on each day from Monday to Sunday of the same week.\n1. Exactly one day falls between vocabulary and algebra.\n2. Exactly two days fall between data practice and algebra.\n3. Reading is on an earlier day than algebra.\n4. Thursday has either vocabulary or reading.\n5. Geometry is on the day just before reading.\n6. There are as many days before grammar as there are after data practice.\n7. Exactly one day falls between reading and data practice.",
+  "questions": [
+   {
+    "stem": "How many days fall between logic and reading?",
+    "options": [
+     "2",
+     "5",
+     "0",
+     "3"
+    ],
+    "why": "Clues 1 and 4 together show that vocabulary cannot be on Tuesday. From Monday to Sunday: logic, data practice, geometry, reading, algebra, grammar, vocabulary."
+   },
+   {
+    "stem": "Which activity is on Friday?",
+    "options": [
+     "algebra",
+     "data practice",
+     "logic",
+     "geometry"
+    ],
+    "why": "Clues 1 and 4 together show that vocabulary cannot be on Tuesday. From Monday to Sunday: logic, data practice, geometry, reading, algebra, grammar, vocabulary."
+   }
+  ]
+ },
+ {
+  "t": "percentage share",
+  "context": "A bakery's daily takings: share last year → share this year\nBiscuits: 15% → 10%\nBread: 10% → 30%\nPuffs: 30% → 20%\nRusks: 40% → 20%\nCakes: 5% → 20%\nLast year puffs got ₹41400. This year puffs got ₹30360.",
+  "questions": [
+   {
+    "stem": "By about what percentage did the amount for biscuits fall?",
+    "options": [
+     "27%",
+     "31%",
+     "21%",
+     "34%"
+    ],
+    "why": "Totals are ₹138000 and ₹151800 (scale up from puffs). Biscuits went from ₹20700 to ₹15180."
+   },
+   {
+    "stem": "What was the change in the total amount from last year to this year?",
+    "options": [
+     "Up ₹13800",
+     "Down ₹13800",
+     "Up ₹34500",
+     "Up ₹27600"
+    ],
+    "why": "Last year: ₹41400 ÷ 30% = ₹138000. This year: ₹30360 ÷ 20% = ₹151800."
+   }
+  ]
+ },
+ {
+  "t": "venn counts",
+  "context": "234 gardeners were surveyed about three things. 81 grow roses, 136 grow jasmine and 102 grow marigold. Exactly 144 do only one of the three, and 4 do none of them.",
+  "questions": [
+   {
+    "stem": "How many do all three?",
+    "options": [
+     "3",
+     "6",
+     "4",
+     "1"
+    ],
+    "why": "230 do at least one, so two + three = 86, and 2×two + 3×three = 175. So three = 175 − 2 × 86 = 3."
+   },
+   {
+    "stem": "How many do exactly two of the three?",
+    "options": [
+     "83",
+     "89",
+     "92",
+     "95"
+    ],
+    "why": "230 do at least one and 144 do only one, leaving 86. Solving with the total of 319 gives 3 in all three, so exactly two = 83."
+   }
+  ]
+ },
+ {
+  "t": "selection",
+  "context": "Exactly 5 of these 9 members must be selected for a quiz team: Sameer, Priya, Chetan, Yash, Jatin, Farhan, Sana, Pranav and Isha.\n1. Exactly two of Pranav, Sana and Isha are selected.\n2. If Priya is selected, Isha must also be selected.\n3. Exactly one of Chetan and Isha is selected.\n4. Either both Priya and Sana are selected or neither is.\n5. If Jatin is selected, Sameer must also be selected.\n6. If both Sameer and Isha are selected, Farhan is not selected.\n7. At least one of Chetan and Pranav is selected.",
+  "questions": [
+   {
+    "stem": "Which of these people is definitely left out?",
+    "options": [
+     "Farhan",
+     "Jatin",
+     "Isha",
+     "Sameer"
+    ],
+    "why": "Clues 1, 2 and 4 together show that Isha is selected. The only valid group is Sameer, Yash, Jatin, Pranav and Isha."
+   },
+   {
+    "stem": "Which group is selected?",
+    "options": [
+     "Sameer, Yash, Jatin, Pranav, Isha",
+     "Priya, Yash, Jatin, Farhan, Isha",
+     "Sameer, Priya, Chetan, Yash, Isha",
+     "Sameer, Chetan, Jatin, Farhan, Pranav"
+    ],
+    "why": "Clues 1, 2 and 4 together show that Isha is selected. The only valid group is Sameer, Yash, Jatin, Pranav and Isha."
+   }
+  ]
+ },
+ {
+  "t": "direction and distance",
+  "context": "Sneha starts at a water tank and walks 4 m south, turns right and walks 9 m, turns right and walks 16 m, turns left and walks 9 m, turns right and walks 12 m. Deepa starts from a point 12 m north of Sneha's starting point and walks 9 m south, turns left and walks 3 m, turns right and walks 3 m, turns right and walks 3 m. “Left” and “right” are the walker's own left and right.",
+  "questions": [
+   {
+    "stem": "How far apart are Sneha and Deepa at the end, in a straight line?",
+    "options": [
+     "30 m",
+     "29 m",
+     "27 m",
+     "33 m"
+    ],
+    "why": "Measured from Sneha's start, Sneha is at 18 m west and 24 m north and Deepa at the start. Distance = √(18² + 24²) = 30 m."
+   },
+   {
+    "stem": "In which direction is Deepa from Sneha at the end?",
+    "options": [
+     "South-east",
+     "North-west",
+     "North-east",
+     "South-west"
+    ],
+    "why": "Measured from Sneha's start, Sneha is at 18 m west and 24 m north and Deepa at the start."
+   }
+  ]
+ },
+ {
+  "t": "circular seating",
+  "context": "Sana, Chitra, Gopal, Gauri, Suraj, Aditi, Tanvi and Neel sit around a circle of cushions, equally spaced and all facing the centre. A person's left is the next seat going clockwise (seen from above); their right is anticlockwise.\n1. Gauri is a neighbour of exactly one of Suraj and Aditi.\n2. Aditi is a neighbour of exactly one of Chitra and Gopal.\n3. Suraj and Tanvi are neighbours.\n4. Suraj sits directly opposite Neel.\n5. Chitra sits second to the right of Neel.\n6. Aditi is a neighbour of exactly one of Gauri and Suraj.",
+  "questions": [
+   {
+    "stem": "Going clockwise from Chitra to Gopal, how many people sit between them?",
+    "options": [
+     "4",
+     "0",
+     "6",
+     "3"
+    ],
+    "why": "Clues 1 and 5 together show that Neel cannot be immediately to the left of Gauri. Clockwise from Sana: Sana, Neel, Gauri, Aditi, Gopal, Suraj, Tanvi, Chitra."
+   },
+   {
+    "stem": "Who sits immediately to the right of Tanvi?",
+    "options": [
+     "Suraj",
+     "Gauri",
+     "Chitra",
+     "Gopal"
+    ],
+    "why": "Clues 1 and 5 together show that Neel cannot be immediately to the left of Gauri. Clockwise from Sana: Sana, Neel, Gauri, Aditi, Gopal, Suraj, Tanvi, Chitra."
+   }
+  ]
+ }
+]

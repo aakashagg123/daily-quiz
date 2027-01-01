@@ -1,0 +1,2367 @@
+[
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Riya was born ___ 12 June.”",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "why": "Use “on” with a date."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “rapid” mean here? “The city has seen rapid growth.”",
+  "options": [
+   "very fast",
+   "very slow",
+   "unplanned",
+   "steady"
+  ],
+  "why": "Rapid means quick."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "He goes to work by bus.",
+   "He go to work by bus.",
+   "He going to work by bus.",
+   "He goes to work with bus."
+  ],
+  "why": "“He” takes “goes”, and we travel “by” bus."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “cheerful” here? “Lata has a cheerful voice.”",
+  "options": [
+   "happy",
+   "loud",
+   "soft",
+   "serious"
+  ],
+  "why": "Cheerful means happy."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “a piece of cake” mean? “The first question was a piece of cake.”",
+  "options": [
+   "very easy",
+   "very sweet",
+   "only partly done",
+   "a reward"
+  ],
+  "why": "It means a task that needs little effort."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. First, she squeezed three lemons into a jug.\nB. At last, she served the drink with ice.\nC. Gita wanted to make lemonade.\nD. Next, she added water and sugar to the juice.",
+  "options": [
+   "CADB",
+   "ACDB",
+   "CDAB",
+   "CABD"
+  ],
+  "why": "Aim, then “first”, “next” and “at last”."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A bicycle is a cheap way to travel.\nB. It needs no petrol.\nC. Rice is grown in wet fields.\nD. Riding it is also good exercise.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "The paragraph is about bicycles."
+ },
+ {
+  "t": "passage",
+  "stem": "Meenu packs her bag every night before bed. In the morning she has time for a calm breakfast.\n\nWhy are Meenu's mornings calm?",
+  "options": [
+   "Her bag is already packed.",
+   "She has nothing to do all day.",
+   "She wakes at noon.",
+   "Someone else eats her breakfast."
+  ],
+  "why": "Packing at night saves time in the morning."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “The class begins ___ nine o'clock.”",
+  "options": [
+   "at",
+   "on",
+   "in",
+   "of"
+  ],
+  "why": "Use “at” with a clock time."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “enormous” mean here? “An enormous banyan stands near the gate.”",
+  "options": [
+   "very large",
+   "very old",
+   "leafless",
+   "crooked"
+  ],
+  "why": "Enormous means huge."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "They were playing carrom.",
+   "They was playing carrom.",
+   "They were play carrom.",
+   "They been playing carrom."
+  ],
+  "why": "“They” takes “were” plus the -ing form."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “arrive” here? “The guests will arrive at noon.”",
+  "options": [
+   "depart",
+   "enter",
+   "gather",
+   "wait"
+  ],
+  "why": "To depart is to leave."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “once in a blue moon” mean? “We go to the cinema once in a blue moon.”",
+  "options": [
+   "very rarely",
+   "every night",
+   "only on full moons",
+   "on holidays only"
+  ],
+  "why": "It means something that hardly ever happens."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Then he remembered the shop he had visited.\nB. Ramesh lost his house key on Monday.\nC. Sure enough, the shopkeeper had kept the key safe there.\nD. He searched every pocket but could not find it.",
+  "options": [
+   "BDAC",
+   "DBAC",
+   "BADC",
+   "BDCA"
+  ],
+  "why": "Loss, search, memory and recovery."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Bus tickets are often printed on thin paper.\nB. Elephants use their trunks in many ways.\nC. They can pick up small objects with them.\nD. They also spray water over their backs.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three describe the elephant's trunk."
+ },
+ {
+  "t": "passage",
+  "stem": "The park was empty at two in the afternoon. By six, every bench was taken and children filled the swings.\n\nWhat is the most likely reason?",
+  "options": [
+   "The evening was more comfortable for going out.",
+   "The park opened for the first time at six.",
+   "The swings were built at five.",
+   "Children are not allowed in the afternoon."
+  ],
+  "why": "People usually come out when the day cools."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “My cousins visit us ___ December.”",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "why": "Use “in” with a month."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “timid” mean here? “The timid puppy hid under the chair.”",
+  "options": [
+   "easily frightened",
+   "very playful",
+   "fast asleep",
+   "hungry"
+  ],
+  "why": "A timid creature lacks courage."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "I did not see him there.",
+   "I did not saw him there.",
+   "I did not seen him there.",
+   "I not did see him there."
+  ],
+  "why": "After “did not”, use the base verb."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “begin” here? “Let us begin the lesson.”",
+  "options": [
+   "start",
+   "finish",
+   "repeat",
+   "skip"
+  ],
+  "why": "Begin and start mean the same."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “the icing on the cake” mean? “We won the match, and the free sweets were the icing on the cake.”",
+  "options": [
+   "an extra that made a good thing better",
+   "the main reason for winning",
+   "a costly mistake",
+   "a very rich dessert"
+  ],
+  "why": "It means one more nice thing added to something already good."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. A month later, she was cycling to the market.\nB. On the first day, she could not balance at all.\nC. By the end of the week, she could ride a few metres.\nD. Pooja decided to learn cycling.",
+  "options": [
+   "DBCA",
+   "BDCA",
+   "DCBA",
+   "DBAC"
+  ],
+  "why": "The time phrases give the order."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A kitchen garden can be very small.\nB. Cricket has eleven players on each side.\nC. A few pots can hold mint and coriander.\nD. Fresh leaves are then always at hand.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three are about growing herbs at home."
+ },
+ {
+  "t": "passage",
+  "stem": "Suresh's tea stall has no signboard. Yet people come from across the town, and most of them bring a friend the next time.\n\nWhat can we infer?",
+  "options": [
+   "Customers like the stall enough to recommend it.",
+   "The signboard was stolen.",
+   "The stall sells only to friends.",
+   "Suresh dislikes new customers."
+  ],
+  "why": "Bringing a friend shows they are pleased."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Sunil is taller ___ his brother.”",
+  "options": [
+   "than",
+   "then",
+   "that",
+   "to"
+  ],
+  "why": "A comparison with “taller” takes “than”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “generous” mean here? “Our neighbour is generous with her time.”",
+  "options": [
+   "willing to give",
+   "careless",
+   "strict",
+   "always late"
+  ],
+  "why": "Generous people give freely."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She can sing very well.",
+   "She can sings very well.",
+   "She can to sing very well.",
+   "She can singing very well."
+  ],
+  "why": "After “can”, use the base verb."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “generous” here? “He is generous with praise.”",
+  "options": [
+   "stingy",
+   "kind",
+   "open",
+   "cheerful"
+  ],
+  "why": "A stingy person gives very little."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “break the ice” mean? “A quick game helped to break the ice.”",
+  "options": [
+   "make people feel at ease",
+   "cool the drinks",
+   "end the meeting",
+   "start a quarrel"
+  ],
+  "why": "It means ease the awkwardness at a first meeting."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. When it is big enough, it forms a case around itself.\nB. A caterpillar hatches from a tiny egg.\nC. It eats many leaves and grows quickly.\nD. Finally, a butterfly comes out of that case.",
+  "options": [
+   "BCAD",
+   "CBAD",
+   "BACD",
+   "BCDA"
+  ],
+  "why": "The stages follow the life cycle."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. The post office does more than carry letters.\nB. People can open savings accounts there.\nC. It also delivers parcels.\nD. Tigers have striped coats.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three describe post office services."
+ },
+ {
+  "t": "passage",
+  "stem": "Before planting, Rekha tested the soil. It held very little water, so she chose plants that need to be watered only now and then.\n\nWhy did she choose those plants?",
+  "options": [
+   "They suit soil that holds little water.",
+   "They were the tallest.",
+   "They need water every hour.",
+   "They have no leaves."
+  ],
+  "why": "The choice followed the soil test."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “There isn't ___ milk left in the jug.”",
+  "options": [
+   "much",
+   "many",
+   "few",
+   "several"
+  ],
+  "why": "Milk cannot be counted, so use “much”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “vacant” mean here? “There is a vacant seat by the window.”",
+  "options": [
+   "empty",
+   "broken",
+   "reserved",
+   "comfortable"
+  ],
+  "why": "Vacant means not occupied."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "My father bought two loaves of bread.",
+   "My father bought two loafs of breads.",
+   "My father buyed two loaves of bread.",
+   "My father bought two loaf of bread."
+  ],
+  "why": "The plural of “loaf” is “loaves”."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “silent” here? “The hall was silent.”",
+  "options": [
+   "quiet",
+   "empty",
+   "dark",
+   "crowded"
+  ],
+  "why": "Silent means without sound."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “hit the books” mean? “With the test near, Isha had to hit the books.”",
+  "options": [
+   "study hard",
+   "throw the books",
+   "buy new books",
+   "return books"
+  ],
+  "why": "It means start studying seriously."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. We booked the train tickets a month ahead.\nB. On the day of travel, we boarded the train at dawn.\nC. Our family planned a trip to Mysuru.\nD. We reached there by lunch and went straight to the palace.",
+  "options": [
+   "CABD",
+   "ACBD",
+   "CBAD",
+   "CADB"
+  ],
+  "why": "Plan, booking, journey and arrival."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Good handwriting helps readers.\nB. Leaving space between words makes it clearer.\nC. Coconut trees grow near the coast.\nD. Writing slowly can help too.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about handwriting."
+ },
+ {
+  "t": "passage",
+  "stem": "Aman reads the last page of a mystery first. He says he then enjoys noticing how the clues were planted.\n\nWhat does Aman enjoy?",
+  "options": [
+   "Seeing how the story builds to its ending",
+   "Being surprised by the ending",
+   "Reading only one page",
+   "Writing his own mysteries"
+  ],
+  "why": "Knowing the end lets him spot the clues."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “How ___ eggs do we need?”",
+  "options": [
+   "many",
+   "much",
+   "little",
+   "every"
+  ],
+  "why": "Eggs can be counted, so use “many”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “ancient” mean here? “We saw an ancient coin at the museum.”",
+  "options": [
+   "very old",
+   "very small",
+   "shiny",
+   "foreign"
+  ],
+  "why": "Ancient means from long ago."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "There are three mice in the story.",
+   "There are three mouses in the story.",
+   "There is three mice in the story.",
+   "There are three mices in the story."
+  ],
+  "why": "The plural of “mouse” is “mice”."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “ancient” here? “The town has ancient walls.”",
+  "options": [
+   "modern",
+   "broken",
+   "huge",
+   "famous"
+  ],
+  "why": "Modern means of the present time."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “all ears” mean? “Tell me your plan; I am all ears.”",
+  "options": [
+   "listening eagerly",
+   "hard of hearing",
+   "easily annoyed",
+   "not interested"
+  ],
+  "why": "It means giving full attention."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Kavya found a wallet on the pavement.\nB. The grateful owner came to collect it within an hour.\nC. She dialled that number at once.\nD. Inside it was a card with a phone number.",
+  "options": [
+   "ADCB",
+   "DACB",
+   "ACDB",
+   "ADBC"
+  ],
+  "why": "Wallet, card, call and collection."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. The moon does not make its own light.\nB. Many shops give discounts in the festive season.\nC. It reflects light from the sun.\nD. That is why its shape seems to change as it circles us.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three explain how we see the moon."
+ },
+ {
+  "t": "passage",
+  "stem": "The bakery bakes fifty loaves each morning. Today, by nine o'clock, the shelf is bare and the owner is mixing more dough.\n\nWhat can we conclude?",
+  "options": [
+   "More bread is needed because the morning's loaves have gone.",
+   "The bakery is closing for good.",
+   "No bread was baked today.",
+   "The owner dislikes baking."
+  ],
+  "why": "A bare shelf and fresh dough show more bread is wanted."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Anjali ate ___ apple after lunch.”",
+  "options": [
+   "an",
+   "a",
+   "some of",
+   "many"
+  ],
+  "why": "“Apple” begins with a vowel sound."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “rarely” mean here? “Mohan rarely eats outside.”",
+  "options": [
+   "not often",
+   "every day",
+   "happily",
+   "secretly"
+  ],
+  "why": "Rarely means seldom."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Where did you keep the keys?",
+   "Where you did keep the keys?",
+   "Where did you kept the keys?",
+   "Where you kept did the keys?"
+  ],
+  "why": "In a question, “did” comes before the subject and the verb stays in base form."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “clever” here? “That was a clever move.”",
+  "options": [
+   "smart",
+   "lucky",
+   "slow",
+   "bold"
+  ],
+  "why": "Clever means smart."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “in the same boat” mean? “We all missed the notice, so we are in the same boat.”",
+  "options": [
+   "in the same situation",
+   "going on a trip",
+   "in one family",
+   "equally skilled"
+  ],
+  "why": "It means sharing the same difficulty."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Father lit a lamp so that we could see.\nB. The power went off during dinner.\nC. We were almost sorry when the bulbs came back on.\nD. By its light, we told stories.",
+  "options": [
+   "BADC",
+   "ABDC",
+   "BDAC",
+   "BACD"
+  ],
+  "why": "“Its” refers to the lamp, and the return of power ends it."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. My cousin collects old stamps.\nB. Clay pots keep water cool.\nC. Tiny holes let some water seep out.\nD. As that water evaporates, it takes heat away.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three explain how a clay pot cools water."
+ },
+ {
+  "t": "passage",
+  "stem": "A single stick breaks easily. A bundle of the same sticks is very hard to break.\n\nWhat lesson does this suggest?",
+  "options": [
+   "There is strength in unity.",
+   "Sticks are useless.",
+   "Break things one day at a time.",
+   "Big sticks are best."
+  ],
+  "why": "Things held together are stronger."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “We waited for ___ hour at the station.”",
+  "options": [
+   "an",
+   "a",
+   "few",
+   "some of"
+  ],
+  "why": "The “h” in “hour” is silent, so use “an”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “assist” mean here? “A volunteer will assist you.”",
+  "options": [
+   "help",
+   "stop",
+   "question",
+   "follow"
+  ],
+  "why": "To assist is to help."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She gave me some useful advice.",
+   "She gave me an useful advice.",
+   "She gave me some useful advices.",
+   "She gave me a useful advices."
+  ],
+  "why": "“Advice” cannot be counted."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “expand” here? “Metals expand when heated.”",
+  "options": [
+   "contract",
+   "stretch",
+   "melt",
+   "glow"
+  ],
+  "why": "To contract is to become smaller."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “call it a day” mean? “It is nearly eight, so let us call it a day.”",
+  "options": [
+   "stop work for now",
+   "name the day",
+   "start again",
+   "plan a holiday"
+  ],
+  "why": "It means finish for the day."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. He measured the empty corner.\nB. Once they were fixed, he arranged his books on them.\nC. Using those measurements, he cut the planks.\nD. Imran wanted a bookshelf for his room.",
+  "options": [
+   "DACB",
+   "ADCB",
+   "DCAB",
+   "DABC"
+  ],
+  "why": "Measure, cut, fix and fill."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Reading aloud helps young children learn words.\nB. Pictures help them guess what a word means.\nC. My watch strap is made of leather.\nD. They hear how each word sounds.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about children learning words."
+ },
+ {
+  "t": "passage",
+  "stem": "Farida waters her money plant every day, and its lower leaves have turned yellow. Her friend says roots need air as well as water.\n\nWhat is the friend suggesting?",
+  "options": [
+   "Farida may be watering too often.",
+   "The plant is not getting enough water.",
+   "Farida should water twice a day.",
+   "The plant should be kept in the dark."
+  ],
+  "why": "Constant water can leave roots without air."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “The sun ___ in the east.”",
+  "options": [
+   "rises",
+   "rise",
+   "rising",
+   "have risen"
+  ],
+  "why": "A general truth takes the simple present, and “sun” is singular."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “purchase” mean here? “Keep the bill for every purchase.”",
+  "options": [
+   "something bought",
+   "something lost",
+   "a promise",
+   "a journey"
+  ],
+  "why": "A purchase is a thing you buy."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "We have too much luggage.",
+   "We have too many luggages.",
+   "We have too much luggages.",
+   "We has too much luggage."
+  ],
+  "why": "“Luggage” cannot be counted."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “error” here? “There is an error in the total.”",
+  "options": [
+   "mistake",
+   "change",
+   "gap",
+   "sign"
+  ],
+  "why": "An error is a mistake."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “cost an arm and a leg” mean? “The new sofa cost an arm and a leg.”",
+  "options": [
+   "was very expensive",
+   "was hard to carry",
+   "was badly made",
+   "was a bargain"
+  ],
+  "why": "It means a very high price."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. To shorten it, the owner added a second counter.\nB. Its smell of fresh bread drew people in.\nC. A new bakery opened on our street.\nD. Soon there was a queue every morning.",
+  "options": [
+   "CBDA",
+   "BCDA",
+   "CDBA",
+   "CBAD"
+  ],
+  "why": "“It” in the last sentence is the queue."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Ants often walk in a line.\nB. The first ant leaves a scent trail.\nC. Others follow that smell to the food.\nD. A square has four equal sides.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three explain ant trails."
+ },
+ {
+  "t": "passage",
+  "stem": "Our clock shows quarter past eight, but the radio has just announced eight o'clock.\n\nAssuming the radio is right, what is true?",
+  "options": [
+   "The clock is fifteen minutes fast.",
+   "The clock is fifteen minutes slow.",
+   "The clock has stopped.",
+   "The radio is an hour late."
+  ],
+  "why": "The clock is ahead of the true time by a quarter hour."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Look! The kitten ___ up the curtain.”",
+  "options": [
+   "is climbing",
+   "climb",
+   "climbing",
+   "are climbing"
+  ],
+  "why": "An action happening now takes “is” plus the -ing form."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “glance” mean here? “She took a glance at the clock.”",
+  "options": [
+   "a quick look",
+   "a long stare",
+   "a photograph",
+   "a guess"
+  ],
+  "why": "A glance is brief."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "This sweet is tastier than that one.",
+   "This sweet is more tastier than that one.",
+   "This sweet is tastiest than that one.",
+   "This sweet is tastier then that one."
+  ],
+  "why": "Use “-er” with “than”, without “more”."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “victory” here? “The team celebrated its victory.”",
+  "options": [
+   "defeat",
+   "triumph",
+   "contest",
+   "effort"
+  ],
+  "why": "Defeat is the opposite of winning."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “on cloud nine” mean? “Priya was on cloud nine after the results.”",
+  "options": [
+   "extremely happy",
+   "very confused",
+   "lost in worry",
+   "travelling by air"
+  ],
+  "why": "It means very happy."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Sana made that change and then posted the story to the editor.\nB. Sana wrote a story for the school magazine.\nC. Her aunt suggested a better ending.\nD. Before sending it, she asked her aunt to read it.",
+  "options": [
+   "BDCA",
+   "DBCA",
+   "BCDA",
+   "BDAC"
+  ],
+  "why": "Writing, review, suggestion and sending."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Khadi is a hand-spun and hand-woven cloth.\nB. It lets air pass through easily.\nC. The museum closes at five.\nD. Many people therefore wear it in summer.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about khadi."
+ },
+ {
+  "t": "passage",
+  "stem": "Joseph practises one tune for ten minutes daily. His sister practises for two hours, but only once a month. After a few months, Joseph plays more smoothly.\n\nWhat does this example suggest?",
+  "options": [
+   "Regular short practice can beat rare long practice.",
+   "Long practice is always harmful.",
+   "Joseph's sister dislikes music.",
+   "Ten minutes is enough for any skill."
+  ],
+  "why": "The comparison favours regularity."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Yesterday we ___ a new bookshop.”",
+  "options": [
+   "visited",
+   "visit",
+   "visits",
+   "will visit"
+  ],
+  "why": "“Yesterday” needs the past tense."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “cautious” mean here? “Be cautious on the wet floor.”",
+  "options": [
+   "careful",
+   "quick",
+   "cheerful",
+   "silent"
+  ],
+  "why": "Cautious means taking care to avoid mistakes or mishaps."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Asha is the most careful of the three.",
+   "Asha is the more careful of the three.",
+   "Asha is the most carefullest of the three.",
+   "Asha is most careful than the three."
+  ],
+  "why": "With three or more, use the superlative."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “huge” here? “A huge crowd came to the fair.”",
+  "options": [
+   "very big",
+   "very noisy",
+   "cheerful",
+   "restless"
+  ],
+  "why": "Huge means very big."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “spill the beans” mean? “Don't spill the beans about the surprise party.”",
+  "options": [
+   "reveal the secret",
+   "waste the food",
+   "spoil the mood",
+   "cancel the plan"
+  ],
+  "why": "It means tell what was meant to be hidden."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. After the rains, tiny shoots appeared.\nB. Months later, he harvested a golden crop.\nC. The farmer ploughed the field in June.\nD. He then sowed the seeds in neat rows.",
+  "options": [
+   "CDAB",
+   "DCAB",
+   "CADB",
+   "CDBA"
+  ],
+  "why": "The farming steps follow one another."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Pineapples have a rough skin.\nB. A diary can help you remember your days.\nC. Writing a few lines each night is enough.\nD. Later, old pages bring back small moments.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three are about keeping a diary."
+ },
+ {
+  "t": "passage",
+  "stem": "The shopkeeper gives a cloth bag for five rupees and takes it back at the same price. Few customers now ask for plastic.\n\nWhat is the likely effect of this offer?",
+  "options": [
+   "It encourages people to reuse bags.",
+   "It makes plastic free.",
+   "It doubles the price of goods.",
+   "It stops people from shopping."
+  ],
+  "why": "Getting the money back rewards reuse."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “By the time we reached the hall, the show had already ___.”",
+  "options": [
+   "begun",
+   "began",
+   "begin",
+   "begins"
+  ],
+  "why": "After “had”, use the past participle “begun”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “humble” mean here? “Despite winning, he stayed humble.”",
+  "options": [
+   "not proud",
+   "very tired",
+   "unhappy",
+   "silent"
+  ],
+  "why": "A humble person does not boast."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "He has been waiting since morning.",
+   "He has been waiting from morning.",
+   "He has been wait since morning.",
+   "He have been waiting since morning."
+  ],
+  "why": "“Has been waiting since” shows an action that started earlier and continues."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “accept” here? “Will you accept the offer?”",
+  "options": [
+   "refuse",
+   "receive",
+   "consider",
+   "welcome"
+  ],
+  "why": "To refuse is to say no."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “the ball is in your court” mean? “I have made my offer; the ball is in your court.”",
+  "options": [
+   "it is your turn to act",
+   "you have won",
+   "you must play a sport",
+   "the matter is closed"
+  ],
+  "why": "It means the next decision is yours."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Vikram could not open the jam jar.\nB. When that failed, he held the lid under warm water.\nC. He tried twisting the lid with a cloth.\nD. The metal loosened, and the jar opened easily.",
+  "options": [
+   "ACBD",
+   "CABD",
+   "ABCD",
+   "ACDB"
+  ],
+  "why": "Problem, first try, second try and success."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Trains connect distant parts of India.\nB. They carry both people and goods.\nC. Many travellers enjoy the views from the window.\nD. Butter is made by churning cream.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three are about train travel."
+ },
+ {
+  "t": "passage",
+  "stem": "Kamala was the last to finish the quiz, but hers was the only paper with every answer right.\n\nWhat is true of Kamala?",
+  "options": [
+   "She was slower than the others and fully correct.",
+   "She was the fastest.",
+   "She left answers blank.",
+   "Everyone else scored full marks."
+  ],
+  "why": "Last to finish and all correct are both stated."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “She has ___ her homework.”",
+  "options": [
+   "done",
+   "did",
+   "do",
+   "doing"
+  ],
+  "why": "After “has”, use the past participle."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “brief” mean here? “Please keep your speech brief.”",
+  "options": [
+   "short",
+   "funny",
+   "formal",
+   "loud"
+  ],
+  "why": "Brief means not long."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Their house is near the park.",
+   "There house is near the park.",
+   "They're house is near the park.",
+   "Their house are near the park."
+  ],
+  "why": "“Their” shows that something belongs to them."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “choose” here? “You may choose any colour.”",
+  "options": [
+   "select",
+   "reject",
+   "mix",
+   "name"
+  ],
+  "why": "To select is to choose."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “see eye to eye” mean? “The two sisters do not see eye to eye on colours.”",
+  "options": [
+   "agree",
+   "look at each other",
+   "see clearly",
+   "compete"
+  ],
+  "why": "To see eye to eye is to agree."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. So she gave it a good drink of water.\nB. By evening, its leaves stood up again.\nC. She touched the soil and found it dry.\nD. Deepa noticed that her plant was drooping.",
+  "options": [
+   "DCAB",
+   "CDAB",
+   "DACB",
+   "DCBA"
+  ],
+  "why": "Sign, cause, action and result."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A compass needle points roughly north.\nB. Sailors have long used it to find their way.\nC. Hikers still carry one today.\nD. Jasmine flowers have a sweet smell.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three are about the compass."
+ },
+ {
+  "t": "passage",
+  "stem": "Bats sleep by day and look for food after sunset. Many find their way by making sounds and listening for the echoes.\n\nHow do many bats find their way at night?",
+  "options": [
+   "By using echoes",
+   "By following the sun",
+   "By reading signs",
+   "By waiting for daylight"
+  ],
+  "why": "The second sentence says so."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “This bag belongs ___ Farhan.”",
+  "options": [
+   "to",
+   "with",
+   "for",
+   "of"
+  ],
+  "why": "The fixed phrase is “belongs to”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “eager” mean here? “The children were eager to start the game.”",
+  "options": [
+   "keen",
+   "unwilling",
+   "nervous",
+   "slow"
+  ],
+  "why": "Eager means wanting very much to do something."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "You're going to love this film.",
+   "Your going to love this film.",
+   "You're go to love this film.",
+   "Yours going to love this film."
+  ],
+  "why": "“You're” means “you are”."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “shallow” here? “The pond is shallow here.”",
+  "options": [
+   "deep",
+   "narrow",
+   "muddy",
+   "wide"
+  ],
+  "why": "Deep is the opposite of shallow."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “burn the midnight oil” mean? “Varun burnt the midnight oil to finish the model.”",
+  "options": [
+   "worked late into the night",
+   "wasted fuel",
+   "cooked a late meal",
+   "gave up early"
+  ],
+  "why": "It means working late."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. He found a pot with only a little water at the bottom.\nB. There was once a crow who was very thirsty.\nC. Since he could not reach it, he dropped pebbles into the pot.\nD. The water rose, and he drank his fill.",
+  "options": [
+   "BACD",
+   "ABCD",
+   "BCAD",
+   "BADC"
+  ],
+  "why": "This is the order of cause and effect."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Brushing twice a day keeps teeth clean.\nB. A soft brush is gentle on the gums.\nC. Brushing for two minutes covers every tooth.\nD. Kites fill the sky during some festivals.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three are about brushing teeth."
+ },
+ {
+  "t": "passage",
+  "stem": "When Dinesh moved to Chennai, he knew no Tamil. He learnt five new words a day from the vegetable seller. Within a year he could chat with neighbours.\n\nWhat helped Dinesh most?",
+  "options": [
+   "Steady daily learning from a local person",
+   "A thick grammar book",
+   "Avoiding his neighbours",
+   "Moving to another city"
+  ],
+  "why": "He learnt a few words each day from the seller."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Please listen ___ the instructions.”",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "for"
+  ],
+  "why": "We listen “to” something."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “obvious” mean here? “The answer was obvious once we drew a table.”",
+  "options": [
+   "easy to see",
+   "impossible to find",
+   "surprising",
+   "wrong"
+  ],
+  "why": "Obvious means clear."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "The girl whose bicycle is red is my friend.",
+   "The girl who's bicycle is red is my friend.",
+   "The girl which bicycle is red is my friend.",
+   "The girl whom bicycle is red is my friend."
+  ],
+  "why": "“Whose” shows possession."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “simple” here? “The recipe is simple.”",
+  "options": [
+   "easy",
+   "tasty",
+   "costly",
+   "lengthy"
+  ],
+  "why": "Simple means easy."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “a blessing in disguise” mean? “Missing that bus was a blessing in disguise.”",
+  "options": [
+   "a good thing that first seemed bad",
+   "a lucky costume",
+   "a hidden cost",
+   "a bad thing that first seemed good"
+  ],
+  "why": "The setback turned out to help."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Now he can swim the whole length of the pool.\nB. At first, he only kicked while holding the edge.\nC. Harish enrolled in a swimming class.\nD. After that, he learnt to float without support.",
+  "options": [
+   "CBDA",
+   "BCDA",
+   "CDBA",
+   "CBAD"
+  ],
+  "why": "“At first”, “after that” and “now” show progress."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Rainwater can be collected from rooftops.\nB. Chess is played on a board of sixty-four squares.\nC. Pipes carry it into a tank.\nD. It can later be used for the garden.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three describe rainwater collection."
+ },
+ {
+  "t": "passage",
+  "stem": "The museum is free on the first Sunday of each month. On other days, adults pay twenty rupees.\n\nRitu, an adult, visits on a Wednesday. What must she pay?",
+  "options": [
+   "Twenty rupees",
+   "Nothing",
+   "Forty rupees",
+   "Ten rupees"
+  ],
+  "why": "Wednesday is not the free day."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “I am afraid ___ getting the spellings wrong.”",
+  "options": [
+   "of",
+   "from",
+   "with",
+   "by"
+  ],
+  "why": "The fixed phrase is “afraid of”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “borrow” mean here? “May I borrow your pen?”",
+  "options": [
+   "use it and give it back",
+   "buy it",
+   "give it away",
+   "repair it"
+  ],
+  "why": "Borrowing is taking for a while and returning."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "He speaks English fluently.",
+   "He speaks fluently English.",
+   "He speak English fluently.",
+   "He speaks English fluent."
+  ],
+  "why": "The adverb “fluently” follows the object."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “temporary” here? “This is a temporary arrangement.”",
+  "options": [
+   "permanent",
+   "brief",
+   "sudden",
+   "useful"
+  ],
+  "why": "Permanent means lasting."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “let the cat out of the bag” mean? “Little Anu let the cat out of the bag about the gift.”",
+  "options": [
+   "revealed a secret",
+   "freed a pet",
+   "lost the present",
+   "made a mess"
+  ],
+  "why": "It means gave away a secret."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Our school held a clean-up drive.\nB. The students collected the litter from their parts.\nC. All the bags were then weighed at the gate.\nD. Each class was given one part of the campus.",
+  "options": [
+   "ADBC",
+   "DABC",
+   "ABDC",
+   "ADCB"
+  ],
+  "why": "Event, division, work and count."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A good map has a key.\nB. The key explains what each symbol means.\nC. For example, a blue line may show a river.\nD. Warm socks are useful in winter.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three explain map keys."
+ },
+ {
+  "t": "passage",
+  "stem": "Honey stored in a closed jar stays good for a very long time. It has so little water that most germs cannot grow in it.\n\nWhy does honey keep well?",
+  "options": [
+   "Most germs cannot grow with so little water.",
+   "It is kept frozen.",
+   "It is very cheap.",
+   "Germs like it too much."
+  ],
+  "why": "The second sentence gives the reason."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “The success of the fair depends ___ the weather.”",
+  "options": [
+   "on",
+   "of",
+   "from",
+   "at"
+  ],
+  "why": "The fixed phrase is “depends on”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “postpone” mean here? “They had to postpone the picnic.”",
+  "options": [
+   "move it to a later time",
+   "cancel it for good",
+   "begin it early",
+   "enjoy it"
+  ],
+  "why": "To postpone is to put off."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "I am used to waking early.",
+   "I am used to wake early.",
+   "I am use to waking early.",
+   "I used to waking early."
+  ],
+  "why": "“Be used to” takes the -ing form."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “calm” here? “The sea was calm this morning.”",
+  "options": [
+   "peaceful",
+   "cold",
+   "rough",
+   "deep"
+  ],
+  "why": "Calm means still and peaceful."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “pull someone's leg” mean? “Relax, I was only pulling your leg.”",
+  "options": [
+   "teasing you playfully",
+   "helping you up",
+   "testing your strength",
+   "slowing you down"
+  ],
+  "why": "It means joking with someone."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. However, it turned out to be a size too big.\nB. It arrived three days later.\nC. She exchanged it for a smaller one.\nD. Mala ordered a kurta online.",
+  "options": [
+   "DBAC",
+   "BDAC",
+   "DABC",
+   "DBCA"
+  ],
+  "why": "Order, arrival, problem and remedy."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Our neighbour wakes up at six.\nB. Bamboo is one of the fastest growing plants.\nC. It is used to make baskets and furniture.\nD. Builders also use it for scaffolding.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three are about bamboo."
+ },
+ {
+  "t": "passage",
+  "stem": "Anita writes tomorrow's three most important tasks on a slip of paper. She does them before opening her phone.\n\nWhat is Anita trying to do?",
+  "options": [
+   "Finish key work before getting distracted",
+   "Save paper",
+   "Avoid doing tasks",
+   "Charge her phone"
+  ],
+  "why": "She puts important tasks ahead of the phone."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “He apologised ___ being late.”",
+  "options": [
+   "for",
+   "of",
+   "on",
+   "at"
+  ],
+  "why": "We apologise “for” something."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “gather” mean here? “Clouds began to gather.”",
+  "options": [
+   "come together",
+   "disappear",
+   "change colour",
+   "fall"
+  ],
+  "why": "To gather is to collect in one place."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "She asked me where I lived.",
+   "She asked me where did I live.",
+   "She asked me where do I live.",
+   "She asked to me where I lived."
+  ],
+  "why": "A reported question uses statement word order."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “increase” here? “Prices may increase next month.”",
+  "options": [
+   "decrease",
+   "rise",
+   "change",
+   "continue"
+  ],
+  "why": "To decrease is to go down."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “from scratch” mean? “She made the sauce from scratch.”",
+  "options": [
+   "from the basic ingredients",
+   "from an old packet",
+   "very quickly",
+   "by following a friend"
+  ],
+  "why": "It means starting from the very beginning."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Twenty minutes later, he proudly tasted his first meal.\nB. Nikhil had never cooked rice before.\nC. He washed a cup of it and added two cups of water.\nD. He then put the pot on the stove and waited.",
+  "options": [
+   "BCDA",
+   "CBDA",
+   "BDCA",
+   "BCAD"
+  ],
+  "why": "Wash, cook and taste."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Many birds build nests in spring.\nB. The nest gives their eggs a safe, warm place.\nC. Calculators run on batteries or sunlight.\nD. They gather twigs, grass and bits of thread.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about bird nests."
+ },
+ {
+  "t": "passage",
+  "stem": "The two brothers look alike, but one talks to every stranger while the other waits to be spoken to.\n\nHow do the brothers differ?",
+  "options": [
+   "In how readily they start a conversation",
+   "In how they look",
+   "In their ages",
+   "In where they live"
+  ],
+  "why": "One starts talking and the other waits."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “The cat jumped ___ the wall and landed in the next garden.”",
+  "options": [
+   "over",
+   "among",
+   "during",
+   "since"
+  ],
+  "why": "Going from one side of a wall to the other is going “over” it."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “sturdy” mean here? “Use a sturdy table for the sewing machine.”",
+  "options": [
+   "strong and firm",
+   "tall",
+   "round",
+   "new"
+  ],
+  "why": "Sturdy things do not break or wobble easily."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Let him try once more.",
+   "Let he try once more.",
+   "Let him to try once more.",
+   "Let him tries once more."
+  ],
+  "why": "“Let” takes an object and then the base verb."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “wealthy” here? “A wealthy trader built the hall.”",
+  "options": [
+   "rich",
+   "wise",
+   "famous",
+   "busy"
+  ],
+  "why": "Wealthy means rich."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “keep an eye on” mean? “Please keep an eye on the milk.”",
+  "options": [
+   "watch carefully",
+   "taste",
+   "cover tightly",
+   "throw away"
+  ],
+  "why": "It means watch so that nothing goes wrong."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Readers had one month to finish as many books as they could.\nB. The longest list won a dictionary.\nC. The library announced a reading contest.\nD. When the month ended, everyone submitted a list.",
+  "options": [
+   "CADB",
+   "ACDB",
+   "CDAB",
+   "CABD"
+  ],
+  "why": "Announcement, rule, submission and prize."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Saving a little each month adds up.\nB. A fixed date makes the habit easy to keep.\nC. Dolphins are playful swimmers.\nD. Even small sums grow over the years.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about saving money."
+ },
+ {
+  "t": "passage",
+  "stem": "Wet clothes dried within an hour on the terrace today, though yesterday they stayed damp till evening. There was a strong breeze today.\n\nWhat most likely dried them faster?",
+  "options": [
+   "The breeze",
+   "The colour of the clothes",
+   "The day of the week",
+   "The size of the terrace"
+  ],
+  "why": "The passage points to the breeze."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “The sweets were shared ___ the five friends.”",
+  "options": [
+   "among",
+   "between of",
+   "along",
+   "into"
+  ],
+  "why": "Use “among” for sharing within a group."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “delighted” mean here? “Grandfather was delighted with the drawing.”",
+  "options": [
+   "very pleased",
+   "puzzled",
+   "a little annoyed",
+   "surprised and upset"
+  ],
+  "why": "Delighted means very happy."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "My mother made me tidy my room.",
+   "My mother made me to tidy my room.",
+   "My mother made I tidy my room.",
+   "My mother made me tidied my room."
+  ],
+  "why": "“Make someone” takes the base verb without “to”."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “polite” here? “The shopkeeper gave a polite reply.”",
+  "options": [
+   "rude",
+   "gentle",
+   "honest",
+   "short"
+  ],
+  "why": "Rude is the opposite of polite."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “in hot water” mean? “He will be in hot water if he forgets the anniversary.”",
+  "options": [
+   "in trouble",
+   "having a bath",
+   "very warm",
+   "in a hurry"
+  ],
+  "why": "It means facing trouble."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Unfortunately, Tina had left her umbrella at home.\nB. It began to rain just as school ended.\nC. Under it, the two walked home together.\nD. Her friend offered to share one.",
+  "options": [
+   "BADC",
+   "ABDC",
+   "BDAC",
+   "BACD"
+  ],
+  "why": "“One” refers to an umbrella, and “it” follows the offer."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Potatoes grow under the soil.\nB. Puppets have entertained people for centuries.\nC. Some are moved by strings.\nD. Others are worn on the hand like gloves.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three are about puppets."
+ },
+ {
+  "t": "passage",
+  "stem": "A good friend does not agree with everything you say. Sometimes the kindest thing is an honest “I think you can do better.”\n\nWhat is the main idea?",
+  "options": [
+   "Honesty can be a form of kindness.",
+   "Friends should always disagree.",
+   "Praise is never useful.",
+   "Kind people stay silent."
+  ],
+  "why": "The writer calls honest feedback kind."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Neha and I ___ going to the market.”",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "was"
+  ],
+  "why": "Two people joined by “and” take a plural verb."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “frequent” mean here? “Buses on this route are frequent.”",
+  "options": [
+   "coming often",
+   "crowded",
+   "cheap",
+   "punctual"
+  ],
+  "why": "Frequent means happening many times."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "We enjoy solving riddles.",
+   "We enjoy to solve riddles.",
+   "We enjoy solve riddles.",
+   "We enjoys solving riddles."
+  ],
+  "why": "“Enjoy” is followed by the -ing form."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “permit” here? “The rules permit one guest each.”",
+  "options": [
+   "allow",
+   "forbid",
+   "require",
+   "count"
+  ],
+  "why": "To permit is to allow."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “a rule of thumb” mean? “As a rule of thumb, add one cup of water for each person.”",
+  "options": [
+   "a rough practical guide",
+   "a strict law",
+   "a way of measuring fingers",
+   "a secret recipe"
+  ],
+  "why": "It is a simple working guide, not an exact rule."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Fold the sheet and slip it into an envelope.\nB. Lastly, stick a stamp and drop it in the post box.\nC. Seal the envelope and write the address on it.\nD. To post a letter, first write your message on a sheet.",
+  "options": [
+   "DACB",
+   "ADCB",
+   "DCAB",
+   "DABC"
+  ],
+  "why": "The steps must happen in this order."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Yoga mats stop the feet from slipping.\nB. They are light enough to roll up and carry.\nC. Some also cushion the knees.\nD. The Ganga flows through many towns.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three are about yoga mats."
+ },
+ {
+  "t": "passage",
+  "stem": "The school bus leaves at seven sharp. Tarun reached the stop at five past seven and found it empty.\n\nWhat most likely happened?",
+  "options": [
+   "The bus had already left.",
+   "The bus does not run at all.",
+   "Tarun was very early.",
+   "The stop had moved at night."
+  ],
+  "why": "He arrived after the departure time."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Everyone in the room ___ smiling.”",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "have been"
+  ],
+  "why": "“Everyone” takes a singular verb."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “observe” mean here? “Observe how the dough rises.”",
+  "options": [
+   "watch closely",
+   "stop",
+   "measure by weight",
+   "forget"
+  ],
+  "why": "To observe is to look with attention."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Rahul is senior to me.",
+   "Rahul is senior than me.",
+   "Rahul is more senior than I am to.",
+   "Rahul is senior from me."
+  ],
+  "why": "“Senior” takes “to”."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “rough” here? “The table has a rough surface.”",
+  "options": [
+   "smooth",
+   "hard",
+   "flat",
+   "uneven"
+  ],
+  "why": "Smooth is the opposite of rough."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “get cold feet” mean? “Just before going on stage, Om got cold feet.”",
+  "options": [
+   "became too nervous to go ahead",
+   "needed warm socks",
+   "became calm",
+   "forgot the time"
+  ],
+  "why": "It means sudden nervousness."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. Arun wanted to save for a guitar.\nB. After a year, he had enough to buy the instrument.\nC. He began putting fifty rupees in a tin every week.\nD. The tin slowly grew heavy.",
+  "options": [
+   "ACDB",
+   "CADB",
+   "ADCB",
+   "ACBD"
+  ],
+  "why": "Goal, habit, growth and purchase."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A thermometer measures temperature.\nB. Many homes have a digital one.\nC. It shows the reading on a small screen.\nD. Wooden spoons are handy for stirring.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three are about a thermometer."
+ },
+ {
+  "t": "passage",
+  "stem": "Shalini wanted a sweater for her nephew. She bought one a size larger than he wears now.\n\nWhy did she probably do this?",
+  "options": [
+   "So that it would still fit as he grows",
+   "So that she could wear it herself",
+   "Because small sweaters cost more",
+   "Because he asked for a smaller one"
+  ],
+  "why": "Children grow, so a bigger size lasts longer."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “You may borrow my umbrella, ___ please return it tomorrow.”",
+  "options": [
+   "but",
+   "because",
+   "unless",
+   "whether"
+  ],
+  "why": "“But” adds a condition that contrasts with the permission."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “complicated” mean here? “The map looked complicated.”",
+  "options": [
+   "hard to understand",
+   "very colourful",
+   "out of date",
+   "torn"
+  ],
+  "why": "Complicated things have many confusing parts."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "One of the windows is open.",
+   "One of the windows are open.",
+   "One of the window is open.",
+   "One of windows are open."
+  ],
+  "why": "“One of” takes a plural noun and a singular verb."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “odd” here? “I heard an odd noise from the kitchen.”",
+  "options": [
+   "strange",
+   "loud",
+   "pleasant",
+   "familiar"
+  ],
+  "why": "Here odd means strange."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “make ends meet” mean? “With careful budgeting they make ends meet.”",
+  "options": [
+   "manage on the money they have",
+   "finish every task",
+   "join two ropes",
+   "save a large fortune"
+  ],
+  "why": "It means have just enough money for needs."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. It has stayed with us ever since.\nB. Having drunk it, the little visitor curled up on the mat.\nC. A stray kitten appeared at our door.\nD. We offered it a saucer of milk.",
+  "options": [
+   "CDBA",
+   "DCBA",
+   "CBDA",
+   "CDAB"
+  ],
+  "why": "Arrival, food, rest and staying."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Spiders spin webs from silk.\nB. Most offices are closed on Sunday.\nC. The silk is thin but strong.\nD. Sticky threads catch small insects.",
+  "options": [
+   "Sentence B",
+   "Sentence A",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three are about spider webs."
+ },
+ {
+  "t": "passage",
+  "stem": "Every evening the old banyan fills with parrots. Their chatter is so loud that people under it must raise their voices.\n\nWhy do people raise their voices?",
+  "options": [
+   "The parrots are noisy.",
+   "The tree is tall.",
+   "It is morning.",
+   "They are angry with one another."
+  ],
+  "why": "The loud chatter makes talk hard to hear."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “We stayed indoors ___ it was too hot.”",
+  "options": [
+   "because",
+   "although",
+   "unless",
+   "or"
+  ],
+  "why": "The heat is the reason."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “annual” mean here? “The school holds an annual sports day.”",
+  "options": [
+   "once a year",
+   "every month",
+   "twice a week",
+   "only once ever"
+  ],
+  "why": "Annual means yearly."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Please explain this sum to me.",
+   "Please explain me this sum.",
+   "Please explain to this sum me.",
+   "Please explains this sum to me."
+  ],
+  "why": "We explain something “to” someone."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “borrow” here? “I may need to borrow a ladder.”",
+  "options": [
+   "lend",
+   "buy",
+   "take",
+   "keep"
+  ],
+  "why": "One person borrows and the other lends."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “at the eleventh hour” mean? “The tickets arrived at the eleventh hour.”",
+  "options": [
+   "at the last moment",
+   "at eleven o'clock",
+   "far too early",
+   "after the event"
+  ],
+  "why": "It means just before it is too late."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. She joined the border pieces first.\nB. Leela bought a jigsaw puzzle of a peacock.\nC. Then she filled in the middle until the bird was complete.\nD. She spread all the pieces on the table.",
+  "options": [
+   "BDAC",
+   "DBAC",
+   "BADC",
+   "BDCA"
+  ],
+  "why": "Buy, spread, border and middle."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Newspapers have many sections.\nB. One section reports sports.\nC. Another often carries puzzles.\nD. Lotus plants grow in ponds.",
+  "options": [
+   "Sentence D",
+   "Sentence A",
+   "Sentence B",
+   "Sentence C"
+  ],
+  "why": "Three are about the parts of a newspaper."
+ },
+ {
+  "t": "passage",
+  "stem": "Gopal measured twice and cut once. His neighbour cut first and then had to buy more wood.\n\nWhat does the passage praise?",
+  "options": [
+   "Checking before acting",
+   "Buying extra wood",
+   "Working very fast",
+   "Cutting without measuring"
+  ],
+  "why": "Gopal's care avoided waste."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “___ he was very tired, he still managed to finish the puzzle.”",
+  "options": [
+   "Although",
+   "Because",
+   "Unless",
+   "Or"
+  ],
+  "why": "Finishing despite tiredness is a contrast."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “locate” mean here? “Can you locate Jaipur on the map?”",
+  "options": [
+   "find the position of",
+   "draw again",
+   "describe the history of",
+   "spell"
+  ],
+  "why": "To locate is to find where something is."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "It has been raining since Monday.",
+   "It is raining since Monday.",
+   "It has raining since Monday.",
+   "It have been raining since Monday."
+  ],
+  "why": "Use “has been raining” for something that started earlier and continues."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “answer” here? “She will answer your letter soon.”",
+  "options": [
+   "reply to",
+   "post",
+   "read",
+   "keep"
+  ],
+  "why": "To answer a letter is to reply to it."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “add fuel to the fire” mean? “His remark only added fuel to the fire.”",
+  "options": [
+   "made an argument worse",
+   "warmed the room",
+   "calmed everyone",
+   "changed the topic"
+  ],
+  "why": "It means made a bad situation more heated."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. An hour later, the battery was full.\nB. Jai looked for his charger.\nC. He found it under a cushion and plugged the phone in.\nD. The phone battery was nearly empty.",
+  "options": [
+   "DBCA",
+   "BDCA",
+   "DCBA",
+   "DBAC"
+  ],
+  "why": "Need, search, charging and result."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Her favourite dessert is kheer.\nB. Solar lamps charge during the day.\nC. A small panel turns sunlight into electricity.\nD. At night, the stored power lights the bulb.",
+  "options": [
+   "Sentence A",
+   "Sentence B",
+   "Sentence C",
+   "Sentence D"
+  ],
+  "why": "Three explain how a solar lamp works."
+ },
+ {
+  "t": "passage",
+  "stem": "The recipe said to cook for ten minutes, but Nasreen's small flame took fifteen. Now she checks the food itself, not only the clock.\n\nWhat has Nasreen learnt?",
+  "options": [
+   "Timings can vary with conditions.",
+   "Clocks are always wrong.",
+   "Recipes should be thrown away.",
+   "Small flames cook faster."
+  ],
+  "why": "Her slower flame changed the time needed."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “Carry a bottle of water ___ you get thirsty.”",
+  "options": [
+   "in case",
+   "unless",
+   "although",
+   "whereas"
+  ],
+  "why": "“In case” means “to be ready if”."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “imitate” mean here? “Parrots can imitate sounds.”",
+  "options": [
+   "copy",
+   "dislike",
+   "invent",
+   "ignore"
+  ],
+  "why": "To imitate is to copy."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "Both the players are ready.",
+   "Both the players is ready.",
+   "Both the player are ready.",
+   "The both players are ready."
+  ],
+  "why": "“Both” takes a plural noun and verb."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is opposite in meaning to “minimum” here? “The minimum marks needed are forty.”",
+  "options": [
+   "maximum",
+   "average",
+   "total",
+   "least"
+  ],
+  "why": "Maximum is the greatest amount."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “actions speak louder than words” mean? “Don't just promise to help; actions speak louder than words.”",
+  "options": [
+   "what you do matters more than what you say",
+   "you should speak softly",
+   "noisy work is best",
+   "promises are enough"
+  ],
+  "why": "Deeds show intention better than talk."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. She shopped for them before noon.\nB. In the morning, she made a list of things to buy.\nC. Madhu invited friends over for tea.\nD. By four o'clock, the snacks were ready and the bell rang.",
+  "options": [
+   "CBAD",
+   "BCAD",
+   "CABD",
+   "CBDA"
+  ],
+  "why": "The time phrases run from morning to four o'clock."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. A queue keeps things fair.\nB. People also wait more calmly when the order is clear.\nC. The price of onions changes often.\nD. Whoever comes first is served first.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about queues."
+ },
+ {
+  "t": "passage",
+  "stem": "Rohit's team lost the first match. They watched the recording, fixed two mistakes and won the next one.\n\nWhat helped the team improve?",
+  "options": [
+   "Studying what had gone wrong",
+   "Changing the team's name",
+   "Skipping practice",
+   "Forgetting the first match"
+  ],
+  "why": "They reviewed the recording and fixed errors."
+ },
+ {
+  "t": "fill_blank",
+  "stem": "Fill the blank: “The woman ___ lives next door teaches music.”",
+  "options": [
+   "who",
+   "which",
+   "whom",
+   "whose"
+  ],
+  "why": "“Who” refers to a person who does the action."
+ },
+ {
+  "t": "word_meaning",
+  "stem": "What does “neglect” mean here? “Do not neglect your revision.”",
+  "options": [
+   "fail to give attention to",
+   "finish quickly",
+   "enjoy",
+   "repeat"
+  ],
+  "why": "To neglect is to leave uncared for."
+ },
+ {
+  "t": "correct_sentence",
+  "stem": "Which sentence is correct?",
+  "options": [
+   "What a beautiful garden this is!",
+   "What beautiful garden is this is!",
+   "How a beautiful garden this is!",
+   "What a beautiful garden is this are!"
+  ],
+  "why": "The pattern is “What a” plus adjective, noun, subject and verb."
+ },
+ {
+  "t": "synonym_antonym",
+  "stem": "Which word is closest in meaning to “famous” here? “The city is famous for its sweets.”",
+  "options": [
+   "well known",
+   "crowded",
+   "fond",
+   "strict"
+  ],
+  "why": "Famous means known by many."
+ },
+ {
+  "t": "idiom",
+  "stem": "What does the phrase “go the extra mile” mean? “Our teacher always goes the extra mile.”",
+  "options": [
+   "does more than is expected",
+   "lives far away",
+   "walks for exercise",
+   "arrives before others"
+  ],
+  "why": "It means makes an additional effort."
+ },
+ {
+  "t": "sentence_order",
+  "stem": "Put the sentences in order.\nA. The class wanted to know how fast beans grow.\nB. At the end of two weeks, they drew a chart from those notes.\nC. Every day they measured its height and noted it.\nD. They planted one bean in a glass of damp cotton.",
+  "options": [
+   "ADCB",
+   "DACB",
+   "ACDB",
+   "ADBC"
+  ],
+  "why": "Question, planting, measuring and charting."
+ },
+ {
+  "t": "odd_sentence",
+  "stem": "Which sentence does not belong in the paragraph?\nA. Salt has many uses in the kitchen.\nB. It brings out the taste of food.\nC. Giraffes have very long necks.\nD. It is also used to preserve pickles.",
+  "options": [
+   "Sentence C",
+   "Sentence A",
+   "Sentence B",
+   "Sentence D"
+  ],
+  "why": "Three are about salt."
+ }
+]

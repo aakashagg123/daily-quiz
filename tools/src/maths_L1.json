@@ -1,0 +1,4567 @@
+[
+ {
+  "t": "rect_area",
+  "stem": "A rectangular rug is 23 m long and 10 m wide. What is its area?",
+  "options": [
+   "230 m²",
+   "220 m²",
+   "66 m²",
+   "253 m²"
+  ],
+  "why": "Area = length × width = 23 × 10 = 230 m²."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "Vikram ate 1/9 of a cake and a friend ate 1/7 of it. What fraction of the cake was eaten in all?",
+  "options": [
+   "16/63",
+   "1/63",
+   "1/2",
+   "2/63"
+  ],
+  "why": "Use the common denominator 63: 7/63 + 9/63 = 16/63."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many multiples of 10 are there from 1 to 240?",
+  "options": [
+   "24",
+   "23",
+   "26",
+   "25"
+  ],
+  "why": "240 ÷ 10 gives a whole-number part of 24. So there are 24 multiples."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 6 kurtas and 3 dupattas. Choosing one of each, how many different outfits are possible?",
+  "options": [
+   "18",
+   "12",
+   "21",
+   "9"
+  ],
+  "why": "Each of the 6 kurtas can go with any of the 3 dupattas: 6 × 3 = 18."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 5, 15, 45, 135, …?",
+  "options": [
+   "405",
+   "406",
+   "495",
+   "407"
+  ],
+  "why": "Each term is 3 times the one before. So the next term is 405."
+ },
+ {
+  "t": "what_percent",
+  "stem": "160 is what percent of 200?",
+  "options": [
+   "80%",
+   "75%",
+   "85%",
+   "90%"
+  ],
+  "why": "160 ÷ 200 × 100 = 80%."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square hall has 169 equal tiles. How many tiles run along one side?",
+  "options": [
+   "13",
+   "15",
+   "84",
+   "14"
+  ],
+  "why": "13 × 13 = 169, so the answer is 13."
+ },
+ {
+  "t": "discount",
+  "stem": "Sameer buys a kurta with a price tag of ₹1500 and gets a 15% discount. How much is paid?",
+  "options": [
+   "₹1275",
+   "₹1225",
+   "₹1725",
+   "₹1485"
+  ],
+  "why": "The discount is 15% of ₹1500 = ₹225. ₹1500 − ₹225 = ₹1275."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A storage crate is 14 cm long, 6 cm wide and 4 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "336 cm³",
+   "420 cm³",
+   "88 cm³",
+   "84 cm³"
+  ],
+  "why": "Volume = 14 × 6 × 4 = 336 cm³."
+ },
+ {
+  "t": "unit_price",
+  "stem": "6 soap bars cost ₹108. What do 5 soap bars cost at the same rate?",
+  "options": [
+   "₹90",
+   "₹107",
+   "₹100",
+   "₹72"
+  ],
+  "why": "Each one costs ₹108 ÷ 6 = ₹18. So 5 cost 5 × ₹18 = ₹90."
+ },
+ {
+  "t": "end_time",
+  "stem": "A story session starts at 9:20 a.m. and lasts 2 hr 20 min. When does it end?",
+  "options": [
+   "11:40 a.m.",
+   "11:50 a.m.",
+   "11:55 a.m.",
+   "11:35 a.m."
+  ],
+  "why": "Adding 2 hr 20 min to 9:20 a.m. gives an end time of 11:40 a.m."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "Sameer walks once around the edge of a rectangular park measuring 45 m by 16 m. How far is that?",
+  "options": [
+   "122 m",
+   "106 m",
+   "154 m",
+   "61 m"
+  ],
+  "why": "Perimeter = 2 × (45 + 16) = 122 m."
+ },
+ {
+  "t": "percent_of",
+  "stem": "A school has 280 students and 50% of them walk to school. How many students walk?",
+  "options": [
+   "140",
+   "280",
+   "70",
+   "168"
+  ],
+  "why": "50% of 280 = 280 × 50 ÷ 100 = 140."
+ },
+ {
+  "t": "price_rise",
+  "stem": "Last year a milk bill cost ₹1600. This year it costs 20% more. What does it cost now?",
+  "options": [
+   "₹1920",
+   "₹2240",
+   "₹1620",
+   "₹1280"
+  ],
+  "why": "20% of ₹1600 is ₹320. Add it to ₹1600 to get ₹1920."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "Tara deposits ₹6500 at 12% simple interest a year. How much interest is earned in 3 years?",
+  "options": [
+   "₹2340",
+   "₹2405",
+   "₹780",
+   "₹8840"
+  ],
+  "why": "Simple interest = 6500 × 12 × 3 ÷ 100 = ₹2340."
+ },
+ {
+  "t": "speed",
+  "stem": "An auto covers 180 km in 4 hours at a steady speed. What is the speed?",
+  "options": [
+   "45 km/h",
+   "50 km/h",
+   "40 km/h",
+   "55 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 180 ÷ 4 = 45 km/h."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 5/6 of 162 flowers?",
+  "options": [
+   "135",
+   "162",
+   "141",
+   "130"
+  ],
+  "why": "1/6 of 162 is 27. Take 5 of these: 5 × 27 = 135."
+ },
+ {
+  "t": "bells",
+  "stem": "Two lights blink every 14 and 12 seconds. They blink together now. After how many seconds will they next blink together?",
+  "options": [
+   "84",
+   "26",
+   "42",
+   "168"
+  ],
+  "why": "The next shared time is the lowest common multiple of 14 and 12, which is 84."
+ },
+ {
+  "t": "savings",
+  "stem": "Kabir already has ₹450 and saves ₹195 every week for a study table. How much will there be after 20 weeks?",
+  "options": [
+   "₹4350",
+   "₹4155",
+   "₹4800",
+   "₹3900"
+  ],
+  "why": "Savings add 195 × 20 = ₹3900. With the ₹450 already there, the total is ₹4350."
+ },
+ {
+  "t": "profit",
+  "stem": "A shopkeeper buys a painting for ₹470 and sells it for ₹610. What is the profit?",
+  "options": [
+   "₹140",
+   "₹130",
+   "₹150",
+   "₹240"
+  ],
+  "why": "Profit = selling price − cost price = ₹610 − ₹470 = ₹140."
+ },
+ {
+  "t": "linear",
+  "stem": "Find the value of n when 8n − 36 = 124.",
+  "options": [
+   "20",
+   "21",
+   "11",
+   "22"
+  ],
+  "why": "Add 36 to both sides: 8 times the unknown is 160. Divide by 8 to get 20."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "₹1840 is divided between Priya and Zoya in the ratio 3:5. How much goes to Zoya?",
+  "options": [
+   "₹1150",
+   "₹690",
+   "₹920",
+   "₹1610"
+  ],
+  "why": "There are 8 equal parts of ₹230 each. Zoya gets 5 parts, which is ₹1150."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Priya is 28 years old. Nisha is 11 years older than Priya. How old will Nisha be after 10 years?",
+  "options": [
+   "49",
+   "39",
+   "38",
+   "60"
+  ],
+  "why": "Nisha is 28 + 11 = 39 now. After 10 years the age is 49."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 94° and 40° at two corners. What is the angle at the third corner?",
+  "options": [
+   "46°",
+   "134°",
+   "36°",
+   "86°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 94 − 40 = 46°."
+ },
+ {
+  "t": "think_number",
+  "stem": "Asha thinks of a number, multiplies it by 7 and adds 12. The result is 131. What was the number?",
+  "options": [
+   "17",
+   "16",
+   "18",
+   "19"
+  ],
+  "why": "Work backwards: 131 − 12 = 119, and 119 ÷ 7 = 17."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "From 5 kg 950 g of flour, 850 g is taken away. How many grams remain?",
+  "options": [
+   "5100 g",
+   "5200 g",
+   "6800 g",
+   "5000 g"
+  ],
+  "why": "5 kg 950 g = 5950 g. 5950 − 850 = 5100 g."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a bus take to cover 340 km at 85 km/h?",
+  "options": [
+   "4 hours",
+   "6 hours",
+   "3 hours",
+   "7 hours"
+  ],
+  "why": "Time = distance ÷ speed = 340 ÷ 85 = 4 hours."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 4 yellow, 5 white and 6 green tokens. One is picked at random. What is the probability that it is yellow?",
+  "options": [
+   "4/15",
+   "4/11",
+   "2/5",
+   "1/3"
+  ],
+  "why": "There are 15 tokens in all and 4 are yellow. The probability is 4/15."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 20 + 45 ÷ 9 × 8?",
+  "options": [
+   "60",
+   "33",
+   "63",
+   "57"
+  ],
+  "why": "Divide and multiply from left to right: 45 ÷ 9 × 8 = 40. Then add 20 to get 60."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A machine makes 36 buttons in 4 minutes. At the same rate, how many buttons are made in 15 minutes?",
+  "options": [
+   "135",
+   "126",
+   "139",
+   "144"
+  ],
+  "why": "The rate is 36 ÷ 4 = 9 a minute. In 15 minutes that is 9 × 15 = 135."
+ },
+ {
+  "t": "packing",
+  "stem": "Nisha has 28 roses and 16 lilies. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "4",
+   "12",
+   "5",
+   "11"
+  ],
+  "why": "The answer is the highest common factor of 28 and 16, which is 4."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A journey is 230 km long. A bus has covered 9/10 of it. How many kilometres remain?",
+  "options": [
+   "23",
+   "33",
+   "13",
+   "17"
+  ],
+  "why": "9/10 of 230 is 207. 230 − 207 = 23."
+ },
+ {
+  "t": "change_back",
+  "stem": "Vikram buys 5 bus tickets at ₹34 each and pays with a ₹200 note. How much change comes back?",
+  "options": [
+   "₹30",
+   "₹40",
+   "₹20",
+   "₹64"
+  ],
+  "why": "The cost is 5 × ₹34 = ₹170. The change is ₹200 − ₹170 = ₹30."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A film lasts 5 hours 31 minutes. How many minutes is that in all?",
+  "options": [
+   "331 minutes",
+   "391 minutes",
+   "269 minutes",
+   "155 minutes"
+  ],
+  "why": "5 × 60 = 300 minutes. Add 31 to get 331 minutes."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square handkerchief has a perimeter of 52 cm. What is its area?",
+  "options": [
+   "169 cm²",
+   "195 cm²",
+   "52 cm²",
+   "196 cm²"
+  ],
+  "why": "Each side is 52 ÷ 4 = 13 cm. The area is 13 × 13 = 169 cm²."
+ },
+ {
+  "t": "distance",
+  "stem": "A car moves at 50 km/h for 5 hours. What distance is covered?",
+  "options": [
+   "250 km",
+   "300 km",
+   "200 km",
+   "260 km"
+  ],
+  "why": "Distance = speed × time = 50 × 5 = 250 km."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "Two angles together make a straight line. One of them is 46°. What is the other?",
+  "options": [
+   "134°",
+   "144°",
+   "44°",
+   "124°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 46 = 134°."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a library corner, the ratio of novels to comics is 4:5. There are 20 novels. How many comics are there?",
+  "options": [
+   "25",
+   "45",
+   "29",
+   "20"
+  ],
+  "why": "4 parts make 20, so one part is 5. 5 parts make 25."
+ },
+ {
+  "t": "average_list",
+  "stem": "What is the mean of the numbers 29, 21, 67, 56, 37?",
+  "options": [
+   "42",
+   "41",
+   "46",
+   "45"
+  ],
+  "why": "The total is 210. Divide by 5 to get 42."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, coffees cost ₹35 each and juices cost ₹40 each. What is the bill for 3 coffees and 2 juices?",
+  "options": [
+   "₹185",
+   "₹190",
+   "₹145",
+   "₹205"
+  ],
+  "why": "3 × ₹35 = ₹105 and 2 × ₹40 = ₹80. Together that is ₹185."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 14 trays, with an average of 23 cups on each tray. What is the total number of cups?",
+  "options": [
+   "322",
+   "299",
+   "336",
+   "345"
+  ],
+  "why": "Total = average × count = 23 × 14 = 322."
+ },
+ {
+  "t": "leftover",
+  "stem": "66 marigolds are shared equally among 7 garlands, giving each as many whole ones as possible. How many marigolds are left over?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "2"
+  ],
+  "why": "7 × 9 = 63. 66 − 63 = 3 left over."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a necklace, the ratio of blue beads to green beads is 3:5. There are 30 blue beads. How many green beads are there?",
+  "options": [
+   "50",
+   "53",
+   "45",
+   "32"
+  ],
+  "why": "3 parts make 30, so one part is 10. 5 parts make 50."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A typist types 301 words in 7 minutes. At the same rate, how many words in 3 minutes?",
+  "options": [
+   "129",
+   "86",
+   "297",
+   "136"
+  ],
+  "why": "The rate is 301 ÷ 7 = 43 a minute. In 3 minutes that is 43 × 3 = 129."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 3 orange, 4 yellow and 1 green marbles. One is picked at random. What is the probability that it is orange?",
+  "options": [
+   "3/8",
+   "1/2",
+   "5/8",
+   "1/8"
+  ],
+  "why": "There are 8 marbles in all and 3 are orange. The probability is 3/8."
+ },
+ {
+  "t": "profit",
+  "stem": "A shopkeeper buys a lamp for ₹210 and sells it for ₹320. What is the profit?",
+  "options": [
+   "₹110",
+   "₹320",
+   "₹100",
+   "₹120"
+  ],
+  "why": "Profit = selling price − cost price = ₹320 − ₹210 = ₹110."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular room is 15 m long and 6 m wide. What is its area?",
+  "options": [
+   "90 m²",
+   "105 m²",
+   "42 m²",
+   "84 m²"
+  ],
+  "why": "Area = length × width = 15 × 6 = 90 m²."
+ },
+ {
+  "t": "end_time",
+  "stem": "A train ride starts at 8:50 a.m. and lasts 2 hr 30 min. When does it end?",
+  "options": [
+   "11:20 a.m.",
+   "11:10 a.m.",
+   "10:20 a.m.",
+   "11:35 a.m."
+  ],
+  "why": "Adding 2 hr 30 min to 8:50 a.m. gives an end time of 11:20 a.m."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many whole numbers from 1 to 45 can be divided by 15 with no remainder?",
+  "options": [
+   "3",
+   "42",
+   "4",
+   "5"
+  ],
+  "why": "45 ÷ 15 gives a whole-number part of 3. So there are 3 multiples."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a cyclist take to cover 108 km at 18 km/h?",
+  "options": [
+   "6 hours",
+   "7 hours",
+   "8 hours",
+   "5 hours"
+  ],
+  "why": "Time = distance ÷ speed = 108 ÷ 18 = 6 hours."
+ },
+ {
+  "t": "change_back",
+  "stem": "Manoj buys 4 guavas at ₹34 each and pays with a ₹200 note. How much change comes back?",
+  "options": [
+   "₹64",
+   "₹54",
+   "₹136",
+   "₹98"
+  ],
+  "why": "The cost is 4 × ₹34 = ₹136. The change is ₹200 − ₹136 = ₹64."
+ },
+ {
+  "t": "bells",
+  "stem": "Two bells chime every 10 and 12 minutes. They chime together now. After how many minutes will they next chime together?",
+  "options": [
+   "60",
+   "22",
+   "120",
+   "70"
+  ],
+  "why": "The next shared time is the lowest common multiple of 10 and 12, which is 60."
+ },
+ {
+  "t": "packing",
+  "stem": "Manoj has 56 toffees and 40 biscuits. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "8",
+   "12",
+   "9",
+   "4"
+  ],
+  "why": "The answer is the highest common factor of 56 and 40, which is 8."
+ },
+ {
+  "t": "linear",
+  "stem": "If 6x − 9 = 111, what is x?",
+  "options": [
+   "20",
+   "17",
+   "21",
+   "19"
+  ],
+  "why": "Add 9 to both sides: 6 times the unknown is 120. Divide by 6 to get 20."
+ },
+ {
+  "t": "average_list",
+  "stem": "Find the average of 62, 56, 59, 54, 44.",
+  "options": [
+   "55",
+   "56",
+   "58",
+   "54"
+  ],
+  "why": "The total is 275. Divide by 5 to get 55."
+ },
+ {
+  "t": "think_number",
+  "stem": "Manoj thinks of a number, multiplies it by 7 and adds 8. The result is 176. What was the number?",
+  "options": [
+   "24",
+   "25",
+   "26",
+   "23"
+  ],
+  "why": "Work backwards: 176 − 8 = 168, and 168 ÷ 7 = 24."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 2/3 of 15 pages?",
+  "options": [
+   "10",
+   "13",
+   "15",
+   "5"
+  ],
+  "why": "1/3 of 15 is 5. Take 2 of these: 2 × 5 = 10."
+ },
+ {
+  "t": "savings",
+  "stem": "Asha already has ₹150 and saves ₹180 every week for a camera. How much will there be after 21 weeks?",
+  "options": [
+   "₹3930",
+   "₹3780",
+   "₹3750",
+   "₹4080"
+  ],
+  "why": "Savings add 180 × 21 = ₹3780. With the ₹150 already there, the total is ₹3930."
+ },
+ {
+  "t": "price_rise",
+  "stem": "Last year a gym locker fee cost ₹520. This year it costs 15% more. What does it cost now?",
+  "options": [
+   "₹598",
+   "₹676",
+   "₹442",
+   "₹535"
+  ],
+  "why": "15% of ₹520 is ₹78. Add it to ₹520 to get ₹598."
+ },
+ {
+  "t": "discount",
+  "stem": "The list price of a lamp is ₹700. After a discount of 20%, what does it cost?",
+  "options": [
+   "₹560",
+   "₹510",
+   "₹680",
+   "₹840"
+  ],
+  "why": "The discount is 20% of ₹700 = ₹140. ₹700 − ₹140 = ₹560."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 17 + 5 × 8?",
+  "options": [
+   "57",
+   "176",
+   "30",
+   "93"
+  ],
+  "why": "Multiply first: 5 × 8 = 40. Then 17 + 40 = 57."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "Dev deposits ₹9500 at 10% simple interest a year. How much interest is earned in 2 years?",
+  "options": [
+   "₹1900",
+   "₹1995",
+   "₹3800",
+   "₹950"
+  ],
+  "why": "Simple interest = 9500 × 10 × 2 ÷ 100 = ₹1900."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square hall has 361 equal tiles. How many tiles run along one side?",
+  "options": [
+   "19",
+   "180",
+   "20",
+   "21"
+  ],
+  "why": "19 × 19 = 361, so the answer is 19."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A book has 234 pages. Tara has read 8/9 of it. How many pages are left?",
+  "options": [
+   "26",
+   "17",
+   "35",
+   "20"
+  ],
+  "why": "8/9 of 234 is 208. 234 − 208 = 26."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 92° and 65° at two corners. What is the angle at the third corner?",
+  "options": [
+   "23°",
+   "33°",
+   "88°",
+   "13°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 92 − 65 = 23°."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "A rectangular parking bay is 29 m by 8 m. What length of fencing goes once around it?",
+  "options": [
+   "74 m",
+   "66 m",
+   "232 m",
+   "90 m"
+  ],
+  "why": "Perimeter = 2 × (29 + 8) = 74 m."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 9 breads and 6 fillings. Choosing one of each, how many different sandwiches are possible?",
+  "options": [
+   "54",
+   "108",
+   "60",
+   "15"
+  ],
+  "why": "Each of the 9 breads can go with any of the 6 fillings: 9 × 6 = 54."
+ },
+ {
+  "t": "speed",
+  "stem": "A car takes 2 hours to travel 150 km without stopping. What is its average speed?",
+  "options": [
+   "75 km/h",
+   "85 km/h",
+   "148 km/h",
+   "70 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 150 ÷ 2 = 75 km/h."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A baking class lasts 1 hour 41 minutes. How many minutes is that in all?",
+  "options": [
+   "101 minutes",
+   "41 minutes",
+   "111 minutes",
+   "161 minutes"
+  ],
+  "why": "1 × 60 = 60 minutes. Add 41 to get 101 minutes."
+ },
+ {
+  "t": "percent_of",
+  "stem": "Find 5% of 1780.",
+  "options": [
+   "89",
+   "178",
+   "356",
+   "267"
+  ],
+  "why": "5% of 1780 = 1780 × 5 ÷ 100 = 89."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "₹700 is divided between Nisha and Dev in the ratio 2:3. How much goes to Dev?",
+  "options": [
+   "₹420",
+   "₹140",
+   "₹280",
+   "₹560"
+  ],
+  "why": "There are 5 equal parts of ₹140 each. Dev gets 3 parts, which is ₹420."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "What is 1/5 − 1/7?",
+  "options": [
+   "2/35",
+   "1/6",
+   "1/35",
+   "3/35"
+  ],
+  "why": "Use the common denominator 35: 7/35 − 5/35 = 2/35."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 75, 70, 65, 60, …?",
+  "options": [
+   "55",
+   "57",
+   "56",
+   "60"
+  ],
+  "why": "Each term is 5 less than the one before. So the next term is 55."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Ananya is 25 years old. Kabir is 10 years older than Ananya. How old will Kabir be after 8 years?",
+  "options": [
+   "43",
+   "23",
+   "53",
+   "33"
+  ],
+  "why": "Kabir is 25 + 10 = 35 now. After 8 years the age is 43."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "From 3 litres 200 ml of juice, 550 ml is taken away. How many millilitres remain?",
+  "options": [
+   "2650 ml",
+   "2550 ml",
+   "3750 ml",
+   "2750 ml"
+  ],
+  "why": "3 litres 200 ml = 3200 ml. 3200 − 550 = 2650 ml."
+ },
+ {
+  "t": "unit_price",
+  "stem": "12 candles cost ₹96. What do 15 candles cost at the same rate?",
+  "options": [
+   "₹120",
+   "₹99",
+   "₹128",
+   "₹130"
+  ],
+  "why": "Each one costs ₹96 ÷ 12 = ₹8. So 15 cost 15 × ₹8 = ₹120."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 4 classes, with an average of 33 students in each class. What is the total number of students?",
+  "options": [
+   "132",
+   "37",
+   "165",
+   "99"
+  ],
+  "why": "Total = average × count = 33 × 4 = 132."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square handkerchief has a perimeter of 104 cm. What is its area?",
+  "options": [
+   "676 cm²",
+   "2704 cm²",
+   "728 cm²",
+   "729 cm²"
+  ],
+  "why": "Each side is 104 ÷ 4 = 26 cm. The area is 26 × 26 = 676 cm²."
+ },
+ {
+  "t": "distance",
+  "stem": "A train moves at 86 km/h for 3 hours. What distance is covered?",
+  "options": [
+   "258 km",
+   "172 km",
+   "268 km",
+   "344 km"
+  ],
+  "why": "Distance = speed × time = 86 × 3 = 258 km."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "A stick meets a straight rod and makes an angle of 156° on one side. What is the angle on the other side?",
+  "options": [
+   "24°",
+   "34°",
+   "14°",
+   "66°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 156 = 24°."
+ },
+ {
+  "t": "leftover",
+  "stem": "71 cookies are shared equally among 9 boxes, giving each as many whole ones as possible. How many cookies are left over?",
+  "options": [
+   "8",
+   "10",
+   "1",
+   "7"
+  ],
+  "why": "9 × 7 = 63. 71 − 63 = 8 left over."
+ },
+ {
+  "t": "what_percent",
+  "stem": "A team won 20 of its 25 matches. What percent of its matches did it win?",
+  "options": [
+   "80%",
+   "85%",
+   "75%",
+   "20%"
+  ],
+  "why": "20 ÷ 25 × 100 = 80%."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A lunch box is 10 cm long, 7 cm wide and 6 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "420 cm³",
+   "490 cm³",
+   "344 cm³",
+   "462 cm³"
+  ],
+  "why": "Volume = 10 × 7 × 6 = 420 cm³."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, pastries cost ₹65 each and ice creams cost ₹40 each. What is the bill for 5 pastries and 5 ice creams?",
+  "options": [
+   "₹525",
+   "₹485",
+   "₹650",
+   "₹545"
+  ],
+  "why": "5 × ₹65 = ₹325 and 5 × ₹40 = ₹200. Together that is ₹525."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 34 + 10 ÷ 5 × 8?",
+  "options": [
+   "50",
+   "44",
+   "48",
+   "52"
+  ],
+  "why": "Divide and multiply from left to right: 10 ÷ 5 × 8 = 16. Then add 34 to get 50."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "From 6 kg 650 g of rice, 900 g is taken away. How many grams remain?",
+  "options": [
+   "5750 g",
+   "7550 g",
+   "5850 g",
+   "5650 g"
+  ],
+  "why": "6 kg 650 g = 6650 g. 6650 − 900 = 5750 g."
+ },
+ {
+  "t": "bells",
+  "stem": "Two bells chime every 8 and 30 minutes. They chime together now. After how many minutes will they next chime together?",
+  "options": [
+   "120",
+   "240",
+   "128",
+   "38"
+  ],
+  "why": "The next shared time is the lowest common multiple of 8 and 30, which is 120."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "A rectangular pond is 23 m by 10 m. What length of fencing goes once around it?",
+  "options": [
+   "66 m",
+   "33 m",
+   "56 m",
+   "86 m"
+  ],
+  "why": "Perimeter = 2 × (23 + 10) = 66 m."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square garden has a perimeter of 100 m. What is its area?",
+  "options": [
+   "625 m²",
+   "2500 m²",
+   "676 m²",
+   "675 m²"
+  ],
+  "why": "Each side is 100 ÷ 4 = 25 m. The area is 25 × 25 = 625 m²."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 3 red, 7 white and 6 blue tokens. One is picked at random. What is the probability that it is red?",
+  "options": [
+   "3/16",
+   "7/16",
+   "1/16",
+   "3/8"
+  ],
+  "why": "There are 16 tokens in all and 3 are red. The probability is 3/16."
+ },
+ {
+  "t": "average_list",
+  "stem": "What is the mean of the numbers 13, 60, 68, 62, 38, 17?",
+  "options": [
+   "43",
+   "44",
+   "60",
+   "55"
+  ],
+  "why": "The total is 258. Divide by 6 to get 43."
+ },
+ {
+  "t": "price_rise",
+  "stem": "Last year a gym locker fee cost ₹340. This year it costs 5% more. What does it cost now?",
+  "options": [
+   "₹357",
+   "₹323",
+   "₹345",
+   "₹374"
+  ],
+  "why": "5% of ₹340 is ₹17. Add it to ₹340 to get ₹357."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A jewellery case is 13 cm long, 3 cm wide and 3 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "117 cm³",
+   "174 cm³",
+   "39 cm³",
+   "42 cm³"
+  ],
+  "why": "Volume = 13 × 3 × 3 = 117 cm³."
+ },
+ {
+  "t": "profit",
+  "stem": "A shopkeeper buys a shawl for ₹570 and sells it for ₹595. What is the profit?",
+  "options": [
+   "₹25",
+   "₹15",
+   "₹35",
+   "₹10"
+  ],
+  "why": "Profit = selling price − cost price = ₹595 − ₹570 = ₹25."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 7 starters and 9 main dishes. Choosing one of each, how many different two-course meals are possible?",
+  "options": [
+   "63",
+   "16",
+   "72",
+   "56"
+  ],
+  "why": "Each of the 7 starters can go with any of the 9 main dishes: 7 × 9 = 63."
+ },
+ {
+  "t": "what_percent",
+  "stem": "A basket holds 80 fruits and 48 of them are oranges. What percent are oranges?",
+  "options": [
+   "60%",
+   "48%",
+   "55%",
+   "70%"
+  ],
+  "why": "48 ÷ 80 × 100 = 60%."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 56° and 48° at two corners. What is the angle at the third corner?",
+  "options": [
+   "76°",
+   "104°",
+   "86°",
+   "124°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 56 − 48 = 76°."
+ },
+ {
+  "t": "speed",
+  "stem": "A car takes 2 hours to travel 50 km without stopping. What is its average speed?",
+  "options": [
+   "25 km/h",
+   "48 km/h",
+   "30 km/h",
+   "20 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 50 ÷ 2 = 25 km/h."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a cyclist take to cover 96 km at 12 km/h?",
+  "options": [
+   "8 hours",
+   "7 hours",
+   "10 hours",
+   "9 hours"
+  ],
+  "why": "Time = distance ÷ speed = 96 ÷ 12 = 8 hours."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Priya is 27 years old. Manoj is 11 years older than Priya. How old will Manoj be after 4 years?",
+  "options": [
+   "42",
+   "38",
+   "53",
+   "20"
+  ],
+  "why": "Manoj is 27 + 11 = 38 now. After 4 years the age is 42."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a box, the ratio of pens to pencils is 3:7. There are 39 pens. How many pencils are there?",
+  "options": [
+   "91",
+   "43",
+   "94",
+   "84"
+  ],
+  "why": "3 parts make 39, so one part is 13. 7 parts make 91."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 5/6 of 102 seats?",
+  "options": [
+   "85",
+   "91",
+   "102",
+   "95"
+  ],
+  "why": "1/6 of 102 is 17. Take 5 of these: 5 × 17 = 85."
+ },
+ {
+  "t": "leftover",
+  "stem": "99 sweets are shared equally among 8 children, giving each as many whole ones as possible. How many sweets are left over?",
+  "options": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "why": "8 × 12 = 96. 99 − 96 = 3 left over."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A music concert lasts 4 hours 43 minutes. How many minutes is that in all?",
+  "options": [
+   "283 minutes",
+   "172 minutes",
+   "293 minutes",
+   "197 minutes"
+  ],
+  "why": "4 × 60 = 240 minutes. Add 43 to get 283 minutes."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, juices cost ₹40 each and ice creams cost ₹50 each. What is the bill for 2 juices and 3 ice creams?",
+  "options": [
+   "₹230",
+   "₹200",
+   "₹90",
+   "₹180"
+  ],
+  "why": "2 × ₹40 = ₹80 and 3 × ₹50 = ₹150. Together that is ₹230."
+ },
+ {
+  "t": "think_number",
+  "stem": "Dev thinks of a number, multiplies it by 4 and adds 29. The result is 97. What was the number?",
+  "options": [
+   "17",
+   "16",
+   "18",
+   "19"
+  ],
+  "why": "Work backwards: 97 − 29 = 68, and 68 ÷ 4 = 17."
+ },
+ {
+  "t": "unit_price",
+  "stem": "4 flower pots cost ₹180. What do 5 flower pots cost at the same rate?",
+  "options": [
+   "₹225",
+   "₹270",
+   "₹180",
+   "₹181"
+  ],
+  "why": "Each one costs ₹180 ÷ 4 = ₹45. So 5 cost 5 × ₹45 = ₹225."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "Two angles together make a straight line. One of them is 144°. What is the other?",
+  "options": [
+   "36°",
+   "46°",
+   "54°",
+   "26°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 144 = 36°."
+ },
+ {
+  "t": "savings",
+  "stem": "Ira already has ₹300 and saves ₹55 every week for a holiday. How much will there be after 27 weeks?",
+  "options": [
+   "₹1785",
+   "₹1485",
+   "₹2085",
+   "₹1730"
+  ],
+  "why": "Savings add 55 × 27 = ₹1485. With the ₹300 already there, the total is ₹1785."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 30, 31, 33, 36, …?",
+  "options": [
+   "40",
+   "41",
+   "39",
+   "42"
+  ],
+  "why": "The gaps are 1, 2, 3 and then 4. So the next term is 40."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A full tank holds 100 litres of water. 1/4 of the water has been used. How many litres remain?",
+  "options": [
+   "75",
+   "79",
+   "71",
+   "25"
+  ],
+  "why": "1/4 of 100 is 25. 100 − 25 = 75."
+ },
+ {
+  "t": "percent_of",
+  "stem": "A school has 1600 students and 15% of them walk to school. How many students walk?",
+  "options": [
+   "240",
+   "120",
+   "400",
+   "480"
+  ],
+  "why": "15% of 1600 = 1600 × 15 ÷ 100 = 240."
+ },
+ {
+  "t": "end_time",
+  "stem": "A bus trip starts at 9:30 a.m. and lasts 3 hr 15 min. When does it end?",
+  "options": [
+   "12:45 p.m.",
+   "12:35 p.m.",
+   "11:45 a.m.",
+   "12:40 p.m."
+  ],
+  "why": "Adding 3 hr 15 min to 9:30 a.m. gives an end time of 12:45 p.m."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular terrace is 21 m long and 11 m wide. What is its area?",
+  "options": [
+   "231 m²",
+   "220 m²",
+   "252 m²",
+   "64 m²"
+  ],
+  "why": "Area = length × width = 21 × 11 = 231 m²."
+ },
+ {
+  "t": "discount",
+  "stem": "Priya buys a kurta with a price tag of ₹2900 and gets a 10% discount. How much is paid?",
+  "options": [
+   "₹2610",
+   "₹2890",
+   "₹3190",
+   "₹2560"
+  ],
+  "why": "The discount is 10% of ₹2900 = ₹290. ₹2900 − ₹290 = ₹2610."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A machine makes 24 lamps in 4 minutes. At the same rate, how many lamps are made in 13 minutes?",
+  "options": [
+   "78",
+   "72",
+   "33",
+   "82"
+  ],
+  "why": "The rate is 24 ÷ 4 = 6 a minute. In 13 minutes that is 6 × 13 = 78."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many multiples of 15 are there from 1 to 100?",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "7"
+  ],
+  "why": "100 ÷ 15 gives a whole-number part of 6. So there are 6 multiples."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "₹1150 is divided between Arjun and Vikram in the ratio 2:3. How much goes to Vikram?",
+  "options": [
+   "₹690",
+   "₹920",
+   "₹460",
+   "₹575"
+  ],
+  "why": "There are 5 equal parts of ₹230 each. Vikram gets 3 parts, which is ₹690."
+ },
+ {
+  "t": "packing",
+  "stem": "Ravi has 135 pencils and 75 erasers. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "15",
+   "60",
+   "16",
+   "30"
+  ],
+  "why": "The answer is the highest common factor of 135 and 75, which is 15."
+ },
+ {
+  "t": "change_back",
+  "stem": "Manoj buys 8 pens at ₹9 each and pays with a ₹100 note. How much change comes back?",
+  "options": [
+   "₹28",
+   "₹37",
+   "₹38",
+   "₹72"
+  ],
+  "why": "The cost is 8 × ₹9 = ₹72. The change is ₹100 − ₹72 = ₹28."
+ },
+ {
+  "t": "distance",
+  "stem": "A bus moves at 40 km/h for 1.5 hours. What distance is covered?",
+  "options": [
+   "60 km",
+   "20 km",
+   "70 km",
+   "100 km"
+  ],
+  "why": "Distance = speed × time = 40 × 1.5 = 60 km."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "What is 1/7 − 1/9?",
+  "options": [
+   "2/63",
+   "1/8",
+   "1/21",
+   "1/2"
+  ],
+  "why": "Use the common denominator 63: 9/63 − 7/63 = 2/63."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "Vikram deposits ₹10000 at 9% simple interest a year. How much interest is earned in 5 years?",
+  "options": [
+   "₹4500",
+   "₹9000",
+   "₹4600",
+   "₹14500"
+  ],
+  "why": "Simple interest = 10000 × 9 × 5 ÷ 100 = ₹4500."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square patch has 14 plants in each of 14 rows. How many plants are there?",
+  "options": [
+   "196",
+   "210",
+   "169",
+   "206"
+  ],
+  "why": "14 × 14 = 196."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 13 classes, with an average of 22 students in each class. What is the total number of students?",
+  "options": [
+   "286",
+   "264",
+   "308",
+   "299"
+  ],
+  "why": "Total = average × count = 22 × 13 = 286."
+ },
+ {
+  "t": "linear",
+  "stem": "Solve for y: 8y + 8 = 160.",
+  "options": [
+   "19",
+   "18",
+   "152",
+   "20"
+  ],
+  "why": "Subtract 8 from both sides: 8 times the unknown is 152. Divide by 8 to get 19."
+ },
+ {
+  "t": "savings",
+  "stem": "Arjun already has ₹500 and saves ₹70 every week for a holiday. How much will there be after 12 weeks?",
+  "options": [
+   "₹1340",
+   "₹1840",
+   "₹840",
+   "₹1270"
+  ],
+  "why": "Savings add 70 × 12 = ₹840. With the ₹500 already there, the total is ₹1340."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "A rectangular farm plot is 32 m by 12 m. What length of fencing goes once around it?",
+  "options": [
+   "88 m",
+   "76 m",
+   "44 m",
+   "112 m"
+  ],
+  "why": "Perimeter = 2 × (32 + 12) = 88 m."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 92, 83, 74, 65, …?",
+  "options": [
+   "56",
+   "55",
+   "65",
+   "57"
+  ],
+  "why": "Each term is 9 less than the one before. So the next term is 56."
+ },
+ {
+  "t": "what_percent",
+  "stem": "A team won 42 of its 60 matches. What percent of its matches did it win?",
+  "options": [
+   "70%",
+   "65%",
+   "42%",
+   "75%"
+  ],
+  "why": "42 ÷ 60 × 100 = 70%."
+ },
+ {
+  "t": "linear",
+  "stem": "Solve for y: 3y + 35 = 86.",
+  "options": [
+   "17",
+   "16",
+   "51",
+   "19"
+  ],
+  "why": "Subtract 35 from both sides: 3 times the unknown is 51. Divide by 3 to get 17."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, dosas cost ₹75 each and ice creams cost ₹45 each. What is the bill for 2 dosas and 2 ice creams?",
+  "options": [
+   "₹240",
+   "₹120",
+   "₹260",
+   "₹300"
+  ],
+  "why": "2 × ₹75 = ₹150 and 2 × ₹45 = ₹90. Together that is ₹240."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular room is 18 m long and 5 m wide. What is its area?",
+  "options": [
+   "90 m²",
+   "46 m²",
+   "108 m²",
+   "23 m²"
+  ],
+  "why": "Area = length × width = 18 × 5 = 90 m²."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A lunch box is 4 cm long, 3 cm wide and 5 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "60 cm³",
+   "94 cm³",
+   "72 cm³",
+   "17 cm³"
+  ],
+  "why": "Volume = 4 × 3 × 5 = 60 cm³."
+ },
+ {
+  "t": "percent_of",
+  "stem": "A school has 1560 students and 40% of them walk to school. How many students walk?",
+  "options": [
+   "624",
+   "1248",
+   "780",
+   "312"
+  ],
+  "why": "40% of 1560 = 1560 × 40 ÷ 100 = 624."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 9 flavours and 5 toppings. Choosing one of each, how many different ice cream cups are possible?",
+  "options": [
+   "45",
+   "36",
+   "50",
+   "14"
+  ],
+  "why": "Each of the 9 flavours can go with any of the 5 toppings: 9 × 5 = 45."
+ },
+ {
+  "t": "discount",
+  "stem": "Leela buys a cushion set with a price tag of ₹1600 and gets a 15% discount. How much is paid?",
+  "options": [
+   "₹1360",
+   "₹1460",
+   "₹1840",
+   "₹1310"
+  ],
+  "why": "The discount is 15% of ₹1600 = ₹240. ₹1600 − ₹240 = ₹1360."
+ },
+ {
+  "t": "unit_price",
+  "stem": "6 soap bars cost ₹120. What do 5 soap bars cost at the same rate?",
+  "options": [
+   "₹100",
+   "₹80",
+   "₹119",
+   "₹110"
+  ],
+  "why": "Each one costs ₹120 ÷ 6 = ₹20. So 5 cost 5 × ₹20 = ₹100."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 7 orange, 8 red and 1 green buttons. One is picked at random. What is the probability that it is orange?",
+  "options": [
+   "7/16",
+   "9/16",
+   "7/9",
+   "1/3"
+  ],
+  "why": "There are 16 buttons in all and 7 are orange. The probability is 7/16."
+ },
+ {
+  "t": "price_rise",
+  "stem": "A gas refill costs ₹840. The price goes up by 25%. What is the new price?",
+  "options": [
+   "₹1050",
+   "₹630",
+   "₹865",
+   "₹1260"
+  ],
+  "why": "25% of ₹840 is ₹210. Add it to ₹840 to get ₹1050."
+ },
+ {
+  "t": "speed",
+  "stem": "A train covers 150 km in 5 hours at a steady speed. What is the speed?",
+  "options": [
+   "30 km/h",
+   "40 km/h",
+   "35 km/h",
+   "25 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 150 ÷ 5 = 30 km/h."
+ },
+ {
+  "t": "profit",
+  "stem": "Harish made a profit of ₹70 by selling a lamp for ₹590. What did the lamp cost?",
+  "options": [
+   "₹520",
+   "₹510",
+   "₹530",
+   "₹620"
+  ],
+  "why": "Cost = selling price − profit = ₹590 − ₹70 = ₹520."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 10 classes, with an average of 47 students in each class. What is the total number of students?",
+  "options": [
+   "470",
+   "480",
+   "517",
+   "423"
+  ],
+  "why": "Total = average × count = 47 × 10 = 470."
+ },
+ {
+  "t": "average_list",
+  "stem": "Find the average of 66, 34, 36, 14, 60.",
+  "options": [
+   "42",
+   "45",
+   "52",
+   "36"
+  ],
+  "why": "The total is 210. Divide by 5 to get 42."
+ },
+ {
+  "t": "packing",
+  "stem": "Manoj has 99 red pens and 44 blue pens. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "11",
+   "12",
+   "55",
+   "5"
+  ],
+  "why": "The answer is the highest common factor of 99 and 44, which is 11."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 7/9 of 126 seats?",
+  "options": [
+   "98",
+   "107",
+   "112",
+   "28"
+  ],
+  "why": "1/9 of 126 is 14. Take 7 of these: 7 × 14 = 98."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a necklace, the ratio of blue beads to green beads is 2:3. There are 8 blue beads. How many green beads are there?",
+  "options": [
+   "12",
+   "20",
+   "9",
+   "14"
+  ],
+  "why": "2 parts make 8, so one part is 4. 3 parts make 12."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A baking class lasts 2 hours 54 minutes. How many minutes is that in all?",
+  "options": [
+   "174 minutes",
+   "184 minutes",
+   "254 minutes",
+   "66 minutes"
+  ],
+  "why": "2 × 60 = 120 minutes. Add 54 to get 174 minutes."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "Two angles together make a straight line. One of them is 55°. What is the other?",
+  "options": [
+   "125°",
+   "35°",
+   "135°",
+   "115°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 55 = 125°."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a bus take to cover 280 km at 35 km/h?",
+  "options": [
+   "8 hours",
+   "9 hours",
+   "7 hours",
+   "10 hours"
+  ],
+  "why": "Time = distance ÷ speed = 280 ÷ 35 = 8 hours."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many whole numbers from 1 to 295 can be divided by 10 with no remainder?",
+  "options": [
+   "29",
+   "31",
+   "28",
+   "30"
+  ],
+  "why": "295 ÷ 10 gives a whole-number part of 29. So there are 29 multiples."
+ },
+ {
+  "t": "bells",
+  "stem": "Two bells chime every 14 and 21 minutes. They chime together now. After how many minutes will they next chime together?",
+  "options": [
+   "42",
+   "21",
+   "56",
+   "84"
+  ],
+  "why": "The next shared time is the lowest common multiple of 14 and 21, which is 42."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "A road project covers 2 km 250 m. So far 150 m is done. How many metres remain?",
+  "options": [
+   "2100 m",
+   "2200 m",
+   "2400 m",
+   "2000 m"
+  ],
+  "why": "2 km 250 m = 2250 m. 2250 − 150 = 2100 m."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square patch has 43 plants in each of 43 rows. How many plants are there?",
+  "options": [
+   "1849",
+   "1859",
+   "1892",
+   "1806"
+  ],
+  "why": "43 × 43 = 1849."
+ },
+ {
+  "t": "leftover",
+  "stem": "124 beads are shared equally among 8 bracelets, giving each as many whole ones as possible. How many beads are left over?",
+  "options": [
+   "4",
+   "6",
+   "3",
+   "5"
+  ],
+  "why": "8 × 15 = 120. 124 − 120 = 4 left over."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "Ananya ate 1/6 of a cake and a friend ate 1/7 of it. What fraction of the cake was eaten in all?",
+  "options": [
+   "13/42",
+   "1/13",
+   "1/42",
+   "13/43"
+  ],
+  "why": "Use the common denominator 42: 7/42 + 6/42 = 13/42."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A baker makes 117 cookies in 13 minutes. At the same rate, how many cookies are made in 9 minutes?",
+  "options": [
+   "81",
+   "113",
+   "90",
+   "72"
+  ],
+  "why": "The rate is 117 ÷ 13 = 9 a minute. In 9 minutes that is 9 × 9 = 81."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square plot has a perimeter of 96 m. What is its area?",
+  "options": [
+   "576 m²",
+   "625 m²",
+   "2304 m²",
+   "624 m²"
+  ],
+  "why": "Each side is 96 ÷ 4 = 24 m. The area is 24 × 24 = 576 m²."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "Tara and Zoya share ₹800 in the ratio 3:7. What is Zoya's share?",
+  "options": [
+   "₹560",
+   "₹400",
+   "₹720",
+   "₹240"
+  ],
+  "why": "There are 10 equal parts of ₹80 each. Zoya gets 7 parts, which is ₹560."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Imran is 28 years old. Harish is 12 years older than Imran. How old will Harish be after 4 years?",
+  "options": [
+   "44",
+   "40",
+   "20",
+   "56"
+  ],
+  "why": "Harish is 28 + 12 = 40 now. After 4 years the age is 44."
+ },
+ {
+  "t": "change_back",
+  "stem": "Leela buys 7 bus tickets at ₹7 each and pays with a ₹100 note. How much change comes back?",
+  "options": [
+   "₹51",
+   "₹49",
+   "₹58",
+   "₹93"
+  ],
+  "why": "The cost is 7 × ₹7 = ₹49. The change is ₹100 − ₹49 = ₹51."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 29 + 8 × 6?",
+  "options": [
+   "77",
+   "222",
+   "238",
+   "43"
+  ],
+  "why": "Multiply first: 8 × 6 = 48. Then 29 + 48 = 77."
+ },
+ {
+  "t": "end_time",
+  "stem": "A cooking show starts at 2:50 p.m. and lasts 1 hr 40 min. When does it end?",
+  "options": [
+   "4:30 p.m.",
+   "4:20 p.m.",
+   "4:25 p.m.",
+   "4:45 p.m."
+  ],
+  "why": "Adding 1 hr 40 min to 2:50 p.m. gives an end time of 4:30 p.m."
+ },
+ {
+  "t": "think_number",
+  "stem": "Priya thinks of a number, multiplies it by 5 and adds 4. The result is 94. What was the number?",
+  "options": [
+   "18",
+   "17",
+   "90",
+   "20"
+  ],
+  "why": "Work backwards: 94 − 4 = 90, and 90 ÷ 5 = 18."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "What is the simple interest on ₹6500 at 10% a year for 3 years?",
+  "options": [
+   "₹1950",
+   "₹650",
+   "₹3900",
+   "₹2015"
+  ],
+  "why": "Simple interest = 6500 × 10 × 3 ÷ 100 = ₹1950."
+ },
+ {
+  "t": "distance",
+  "stem": "A cyclist moves at 20 km/h for 6 hours. What distance is covered?",
+  "options": [
+   "120 km",
+   "140 km",
+   "130 km",
+   "100 km"
+  ],
+  "why": "Distance = speed × time = 20 × 6 = 120 km."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 73° and 41° at two corners. What is the angle at the third corner?",
+  "options": [
+   "66°",
+   "107°",
+   "56°",
+   "114°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 73 − 41 = 66°."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A book has 234 pages. Meera has read 7/9 of it. How many pages are left?",
+  "options": [
+   "52",
+   "43",
+   "208",
+   "182"
+  ],
+  "why": "7/9 of 234 is 182. 234 − 182 = 52."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many multiples of 5 are there from 1 to 135?",
+  "options": [
+   "27",
+   "108",
+   "28",
+   "29"
+  ],
+  "why": "135 ÷ 5 gives a whole-number part of 27. So there are 27 multiples."
+ },
+ {
+  "t": "discount",
+  "stem": "The list price of a cotton saree is ₹3700. After a discount of 25%, what does it cost?",
+  "options": [
+   "₹2775",
+   "₹2725",
+   "₹2875",
+   "₹4625"
+  ],
+  "why": "The discount is 25% of ₹3700 = ₹925. ₹3700 − ₹925 = ₹2775."
+ },
+ {
+  "t": "profit",
+  "stem": "Leela made a profit of ₹105 by selling a toy for ₹855. What did the toy cost?",
+  "options": [
+   "₹750",
+   "₹850",
+   "₹960",
+   "₹740"
+  ],
+  "why": "Cost = selling price − profit = ₹855 − ₹105 = ₹750."
+ },
+ {
+  "t": "percent_of",
+  "stem": "A library has 1140 books and 5% of them are story books. How many story books are there?",
+  "options": [
+   "57",
+   "228",
+   "114",
+   "171"
+  ],
+  "why": "5% of 1140 = 1140 × 5 ÷ 100 = 57."
+ },
+ {
+  "t": "think_number",
+  "stem": "Ira thinks of a number, doubles it and adds 11. The result is 61. What was the number?",
+  "options": [
+   "25",
+   "50",
+   "36",
+   "27"
+  ],
+  "why": "Work backwards: 61 − 11 = 50, and 50 ÷ 2 = 25."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A full tank holds 126 litres of water. 2/9 of the water has been used. How many litres remain?",
+  "options": [
+   "98",
+   "107",
+   "28",
+   "112"
+  ],
+  "why": "2/9 of 126 is 28. 126 − 28 = 98."
+ },
+ {
+  "t": "savings",
+  "stem": "Manoj already has ₹100 and saves ₹155 every week for a camera. How much will there be after 27 weeks?",
+  "options": [
+   "₹4285",
+   "₹4185",
+   "₹4130",
+   "₹4385"
+  ],
+  "why": "Savings add 155 × 27 = ₹4185. With the ₹100 already there, the total is ₹4285."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 58, 52, 46, 40, …?",
+  "options": [
+   "34",
+   "40",
+   "35",
+   "33"
+  ],
+  "why": "Each term is 6 less than the one before. So the next term is 34."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Zoya is 25 years old. Vikram is 6 years older than Zoya. How old will Vikram be after 5 years?",
+  "options": [
+   "36",
+   "30",
+   "42",
+   "24"
+  ],
+  "why": "Vikram is 25 + 6 = 31 now. After 5 years the age is 36."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "What is the simple interest on ₹14000 at 10% a year for 4 years?",
+  "options": [
+   "₹5600",
+   "₹19600",
+   "₹1400",
+   "₹5740"
+  ],
+  "why": "Simple interest = 14000 × 10 × 4 ÷ 100 = ₹5600."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "₹4200 is divided between Imran and Ravi in the ratio 5:7. How much goes to Ravi?",
+  "options": [
+   "₹2450",
+   "₹3850",
+   "₹1750",
+   "₹2100"
+  ],
+  "why": "There are 12 equal parts of ₹350 each. Ravi gets 7 parts, which is ₹2450."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 51° and 32° at two corners. What is the angle at the third corner?",
+  "options": [
+   "97°",
+   "83°",
+   "107°",
+   "129°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 51 − 32 = 97°."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "Priya ate 1/3 of a cake and a friend ate 1/5 of it. What fraction of the cake was eaten in all?",
+  "options": [
+   "8/15",
+   "1/4",
+   "1/15",
+   "3/5"
+  ],
+  "why": "Use the common denominator 15: 5/15 + 3/15 = 8/15."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 6 white, 2 yellow and 3 red buttons. One is picked at random. What is the probability that it is white?",
+  "options": [
+   "6/11",
+   "1/3",
+   "2/11",
+   "1/11"
+  ],
+  "why": "There are 11 buttons in all and 6 are white. The probability is 6/11."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular garden is 15 m long and 9 m wide. What is its area?",
+  "options": [
+   "135 m²",
+   "150 m²",
+   "48 m²",
+   "126 m²"
+  ],
+  "why": "Area = length × width = 15 × 9 = 135 m²."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "Two angles together make a straight line. One of them is 109°. What is the other?",
+  "options": [
+   "71°",
+   "19°",
+   "61°",
+   "81°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 109 = 71°."
+ },
+ {
+  "t": "packing",
+  "stem": "Sameer has 48 pencils and 80 erasers. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "16",
+   "32",
+   "8",
+   "17"
+  ],
+  "why": "The answer is the highest common factor of 48 and 80, which is 16."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 7/9 of 234 rupees?",
+  "options": [
+   "182",
+   "52",
+   "191",
+   "208"
+  ],
+  "why": "1/9 of 234 is 26. Take 7 of these: 7 × 26 = 182."
+ },
+ {
+  "t": "average_list",
+  "stem": "Find the average of 28, 24, 61, 34, 43, 20.",
+  "options": [
+   "35",
+   "36",
+   "34",
+   "38"
+  ],
+  "why": "The total is 210. Divide by 6 to get 35."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square hall has 529 equal tiles. How many tiles run along one side?",
+  "options": [
+   "23",
+   "22",
+   "25",
+   "24"
+  ],
+  "why": "23 × 23 = 529, so the answer is 23."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 7 rows, with an average of 42 plants in each row. What is the total number of plants?",
+  "options": [
+   "294",
+   "301",
+   "252",
+   "336"
+  ],
+  "why": "Total = average × count = 42 × 7 = 294."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 45 − 6 × 4 + 8?",
+  "options": [
+   "29",
+   "13",
+   "32",
+   "27"
+  ],
+  "why": "Multiply first: 6 × 4 = 24. Then 45 − 24 + 8 = 29."
+ },
+ {
+  "t": "linear",
+  "stem": "Solve for y: 4y − 8 = 16.",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "24"
+  ],
+  "why": "Add 8 to both sides: 4 times the unknown is 24. Divide by 4 to get 6."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A lunch box is 11 cm long, 9 cm wide and 7 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "693 cm³",
+   "792 cm³",
+   "478 cm³",
+   "761 cm³"
+  ],
+  "why": "Volume = 11 × 9 × 7 = 693 cm³."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "How many grams are there in 3 kg 50 g of rice?",
+  "options": [
+   "3050 g",
+   "2150 g",
+   "3150 g",
+   "4050 g"
+  ],
+  "why": "3 kg = 3000 g. Add 50 to get 3050 g."
+ },
+ {
+  "t": "bells",
+  "stem": "Two buses leave the stand every 21 and 30 minutes. They leave the stand together now. After how many minutes will they next leave the stand together?",
+  "options": [
+   "210",
+   "420",
+   "630",
+   "105"
+  ],
+  "why": "The next shared time is the lowest common multiple of 21 and 30, which is 210."
+ },
+ {
+  "t": "unit_price",
+  "stem": "4 soap bars cost ₹140. What do 8 soap bars cost at the same rate?",
+  "options": [
+   "₹280",
+   "₹245",
+   "₹144",
+   "₹315"
+  ],
+  "why": "Each one costs ₹140 ÷ 4 = ₹35. So 8 cost 8 × ₹35 = ₹280."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A machine makes 377 bottles in 13 minutes. At the same rate, how many bottles are made in 10 minutes?",
+  "options": [
+   "290",
+   "261",
+   "303",
+   "319"
+  ],
+  "why": "The rate is 377 ÷ 13 = 29 a minute. In 10 minutes that is 29 × 10 = 290."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square plot has a perimeter of 36 m. What is its area?",
+  "options": [
+   "81 m²",
+   "324 m²",
+   "100 m²",
+   "99 m²"
+  ],
+  "why": "Each side is 36 ÷ 4 = 9 m. The area is 9 × 9 = 81 m²."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 4 starters and 3 main dishes. Choosing one of each, how many different two-course meals are possible?",
+  "options": [
+   "12",
+   "7",
+   "24",
+   "8"
+  ],
+  "why": "Each of the 4 starters can go with any of the 3 main dishes: 4 × 3 = 12."
+ },
+ {
+  "t": "speed",
+  "stem": "A car takes 2 hours to travel 170 km without stopping. What is its average speed?",
+  "options": [
+   "85 km/h",
+   "168 km/h",
+   "80 km/h",
+   "90 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 170 ÷ 2 = 85 km/h."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "Harish walks once around the edge of a rectangular lawn measuring 22 m by 7 m. How far is that?",
+  "options": [
+   "58 m",
+   "51 m",
+   "154 m",
+   "72 m"
+  ],
+  "why": "Perimeter = 2 × (22 + 7) = 58 m."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a garden, the ratio of red roses to white roses is 3:7. There are 15 red roses. How many white roses are there?",
+  "options": [
+   "35",
+   "28",
+   "38",
+   "19"
+  ],
+  "why": "3 parts make 15, so one part is 5. 7 parts make 35."
+ },
+ {
+  "t": "what_percent",
+  "stem": "A basket holds 40 fruits and 26 of them are oranges. What percent are oranges?",
+  "options": [
+   "65%",
+   "75%",
+   "35%",
+   "26%"
+  ],
+  "why": "26 ÷ 40 × 100 = 65%."
+ },
+ {
+  "t": "leftover",
+  "stem": "88 cookies are shared equally among 10 boxes, giving each as many whole ones as possible. How many cookies are left over?",
+  "options": [
+   "8",
+   "10",
+   "9",
+   "7"
+  ],
+  "why": "10 × 8 = 80. 88 − 80 = 8 left over."
+ },
+ {
+  "t": "end_time",
+  "stem": "A film starts at 8:35 a.m. and lasts 3 hr 10 min. When does it end?",
+  "options": [
+   "11:45 a.m.",
+   "12:45 p.m.",
+   "11:35 a.m.",
+   "11:55 a.m."
+  ],
+  "why": "Adding 3 hr 10 min to 8:35 a.m. gives an end time of 11:45 a.m."
+ },
+ {
+  "t": "distance",
+  "stem": "A cyclist moves at 19 km/h for 2.5 hours. What distance is covered?",
+  "options": [
+   "47.5 km",
+   "66.5 km",
+   "21.5 km",
+   "57.5 km"
+  ],
+  "why": "Distance = speed × time = 19 × 2.5 = 47.5 km."
+ },
+ {
+  "t": "price_rise",
+  "stem": "Last year a gas refill cost ₹1020. This year it costs 25% more. What does it cost now?",
+  "options": [
+   "₹1275",
+   "₹1045",
+   "₹765",
+   "₹1530"
+  ],
+  "why": "25% of ₹1020 is ₹255. Add it to ₹1020 to get ₹1275."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, muffins cost ₹55 each and dosas cost ₹65 each. What is the bill for 2 muffins and 3 dosas?",
+  "options": [
+   "₹305",
+   "₹325",
+   "₹295",
+   "₹120"
+  ],
+  "why": "2 × ₹55 = ₹110 and 3 × ₹65 = ₹195. Together that is ₹305."
+ },
+ {
+  "t": "change_back",
+  "stem": "Manoj buys 8 bus tickets at ₹40 each and pays with a ₹500 note. How much change comes back?",
+  "options": [
+   "₹180",
+   "₹320",
+   "₹220",
+   "₹460"
+  ],
+  "why": "The cost is 8 × ₹40 = ₹320. The change is ₹500 − ₹320 = ₹180."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a lorry take to cover 245 km at 35 km/h?",
+  "options": [
+   "7 hours",
+   "8 hours",
+   "6 hours",
+   "10 hours"
+  ],
+  "why": "Time = distance ÷ speed = 245 ÷ 35 = 7 hours."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A baking class lasts 6 hours 29 minutes. How many minutes is that in all?",
+  "options": [
+   "389 minutes",
+   "449 minutes",
+   "629 minutes",
+   "331 minutes"
+  ],
+  "why": "6 × 60 = 360 minutes. Add 29 to get 389 minutes."
+ },
+ {
+  "t": "linear",
+  "stem": "If 9x + 35 = 116, what is x?",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "11"
+  ],
+  "why": "Subtract 35 from both sides: 9 times the unknown is 81. Divide by 9 to get 9."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular garden is 13 m long and 5 m wide. What is its area?",
+  "options": [
+   "65 m²",
+   "36 m²",
+   "78 m²",
+   "18 m²"
+  ],
+  "why": "Area = length × width = 13 × 5 = 65 m²."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A baker made 135 buns and sold 1/5 of them. How many buns are left?",
+  "options": [
+   "108",
+   "27",
+   "103",
+   "113"
+  ],
+  "why": "1/5 of 135 is 27. 135 − 27 = 108."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 7/9 of 252 pages?",
+  "options": [
+   "196",
+   "224",
+   "56",
+   "205"
+  ],
+  "why": "1/9 of 252 is 28. Take 7 of these: 7 × 28 = 196."
+ },
+ {
+  "t": "end_time",
+  "stem": "A yoga class starts at 4:55 p.m. and lasts 2 hr 40 min. When does it end?",
+  "options": [
+   "7:35 p.m.",
+   "7:45 p.m.",
+   "7:25 p.m.",
+   "7:50 p.m."
+  ],
+  "why": "Adding 2 hr 40 min to 4:55 p.m. gives an end time of 7:35 p.m."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Imran is 15 years old. Asha is 3 years older than Imran. How old will Asha be after 4 years?",
+  "options": [
+   "22",
+   "18",
+   "25",
+   "16"
+  ],
+  "why": "Asha is 15 + 3 = 18 now. After 4 years the age is 22."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 4 orange, 8 red and 6 white balls. One is picked at random. What is the probability that it is orange?",
+  "options": [
+   "2/9",
+   "4/9",
+   "7/9",
+   "1/18"
+  ],
+  "why": "There are 18 balls in all and 4 are orange. The probability is 4/18 = 2/9."
+ },
+ {
+  "t": "speed",
+  "stem": "A bus covers 275 km in 5 hours at a steady speed. What is the speed?",
+  "options": [
+   "55 km/h",
+   "50 km/h",
+   "60 km/h",
+   "65 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 275 ÷ 5 = 55 km/h."
+ },
+ {
+  "t": "percent_of",
+  "stem": "What is 30% of 1000?",
+  "options": [
+   "300",
+   "700",
+   "600",
+   "150"
+  ],
+  "why": "30% of 1000 = 1000 × 30 ÷ 100 = 300."
+ },
+ {
+  "t": "savings",
+  "stem": "Zoya already has ₹100 and saves ₹140 every week for a study table. How much will there be after 15 weeks?",
+  "options": [
+   "₹2200",
+   "₹2060",
+   "₹2300",
+   "₹2100"
+  ],
+  "why": "Savings add 140 × 15 = ₹2100. With the ₹100 already there, the total is ₹2200."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, coffees cost ₹40 each and ice creams cost ₹50 each. What is the bill for 4 coffees and 2 ice creams?",
+  "options": [
+   "₹260",
+   "₹280",
+   "₹90",
+   "₹240"
+  ],
+  "why": "4 × ₹40 = ₹160 and 2 × ₹50 = ₹100. Together that is ₹260."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A carton is 14 cm long, 4 cm wide and 8 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "448 cm³",
+   "504 cm³",
+   "400 cm³",
+   "470 cm³"
+  ],
+  "why": "Volume = 14 × 4 × 8 = 448 cm³."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 39 + 16 ÷ 4 × 6?",
+  "options": [
+   "63",
+   "49",
+   "60",
+   "65"
+  ],
+  "why": "Divide and multiply from left to right: 16 ÷ 4 × 6 = 24. Then add 39 to get 63."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a walker take to cover 10 km at 5 km/h?",
+  "options": [
+   "2 hours",
+   "4 hours",
+   "1 hour",
+   "3 hours"
+  ],
+  "why": "Time = distance ÷ speed = 10 ÷ 5 = 2 hours."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square tile has a perimeter of 108 cm. What is its area?",
+  "options": [
+   "729 cm²",
+   "784 cm²",
+   "2916 cm²",
+   "783 cm²"
+  ],
+  "why": "Each side is 108 ÷ 4 = 27 cm. The area is 27 × 27 = 729 cm²."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 31° and 52° at two corners. What is the angle at the third corner?",
+  "options": [
+   "97°",
+   "107°",
+   "149°",
+   "83°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 31 − 52 = 97°."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "A rectangular park is 21 m by 10 m. What length of fencing goes once around it?",
+  "options": [
+   "62 m",
+   "31 m",
+   "82 m",
+   "52 m"
+  ],
+  "why": "Perimeter = 2 × (21 + 10) = 62 m."
+ },
+ {
+  "t": "packing",
+  "stem": "Tara has 99 roses and 88 lilies. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "11",
+   "22",
+   "12",
+   "17"
+  ],
+  "why": "The answer is the highest common factor of 99 and 88, which is 11."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A machine makes 96 lamps in 12 minutes. At the same rate, how many lamps are made in 13 minutes?",
+  "options": [
+   "104",
+   "116",
+   "112",
+   "96"
+  ],
+  "why": "The rate is 96 ÷ 12 = 8 a minute. In 13 minutes that is 8 × 13 = 104."
+ },
+ {
+  "t": "change_back",
+  "stem": "Meera buys 7 packets of seeds at ₹19 each and pays with a ₹200 note. How much change comes back?",
+  "options": [
+   "₹67",
+   "₹181",
+   "₹57",
+   "₹86"
+  ],
+  "why": "The cost is 7 × ₹19 = ₹133. The change is ₹200 − ₹133 = ₹67."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a garden, the ratio of red roses to white roses is 2:5. There are 12 red roses. How many white roses are there?",
+  "options": [
+   "30",
+   "32",
+   "15",
+   "25"
+  ],
+  "why": "2 parts make 12, so one part is 6. 5 parts make 30."
+ },
+ {
+  "t": "think_number",
+  "stem": "Sameer thinks of a number, triples it and adds 16. The result is 52. What was the number?",
+  "options": [
+   "12",
+   "13",
+   "11",
+   "36"
+  ],
+  "why": "Work backwards: 52 − 16 = 36, and 36 ÷ 3 = 12."
+ },
+ {
+  "t": "what_percent",
+  "stem": "Meera scored 150 marks out of 250. What percentage is that?",
+  "options": [
+   "60%",
+   "55%",
+   "40%",
+   "70%"
+  ],
+  "why": "150 ÷ 250 × 100 = 60%."
+ },
+ {
+  "t": "unit_price",
+  "stem": "Tara paid ₹160 for 8 coconuts. How much would 12 coconuts cost at this rate?",
+  "options": [
+   "₹240",
+   "₹250",
+   "₹164",
+   "₹220"
+  ],
+  "why": "Each one costs ₹160 ÷ 8 = ₹20. So 12 cost 12 × ₹20 = ₹240."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 13 boxes, with an average of 23 sweets in each box. What is the total number of sweets?",
+  "options": [
+   "299",
+   "322",
+   "312",
+   "276"
+  ],
+  "why": "Total = average × count = 23 × 13 = 299."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A road trip lasts 4 hours 22 minutes. How many minutes is that in all?",
+  "options": [
+   "262 minutes",
+   "218 minutes",
+   "272 minutes",
+   "422 minutes"
+  ],
+  "why": "4 × 60 = 240 minutes. Add 22 to get 262 minutes."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "Rohan and Meera share ₹200 in the ratio 1:4. What is Meera's share?",
+  "options": [
+   "₹160",
+   "₹100",
+   "₹40",
+   "₹280"
+  ],
+  "why": "There are 5 equal parts of ₹40 each. Meera gets 4 parts, which is ₹160."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "Dev deposits ₹9000 at 5% simple interest a year. How much interest is earned in 3 years?",
+  "options": [
+   "₹1350",
+   "₹450",
+   "₹1440",
+   "₹2700"
+  ],
+  "why": "Simple interest = 9000 × 5 × 3 ÷ 100 = ₹1350."
+ },
+ {
+  "t": "price_rise",
+  "stem": "Last year a bag of rice cost ₹500. This year it costs 20% more. What does it cost now?",
+  "options": [
+   "₹600",
+   "₹700",
+   "₹520",
+   "₹400"
+  ],
+  "why": "20% of ₹500 is ₹100. Add it to ₹500 to get ₹600."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square hall has 400 equal tiles. How many tiles run along one side?",
+  "options": [
+   "20",
+   "19",
+   "21",
+   "22"
+  ],
+  "why": "20 × 20 = 400, so the answer is 20."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "How many grams are there in 8 kg 200 g of rice?",
+  "options": [
+   "8200 g",
+   "7300 g",
+   "8300 g",
+   "9200 g"
+  ],
+  "why": "8 kg = 8000 g. Add 200 to get 8200 g."
+ },
+ {
+  "t": "distance",
+  "stem": "A bus moves at 45 km/h for 3 hours. What distance is covered?",
+  "options": [
+   "135 km",
+   "90 km",
+   "145 km",
+   "180 km"
+  ],
+  "why": "Distance = speed × time = 45 × 3 = 135 km."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "A stick meets a straight rod and makes an angle of 70° on one side. What is the angle on the other side?",
+  "options": [
+   "110°",
+   "120°",
+   "100°",
+   "95°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 70 = 110°."
+ },
+ {
+  "t": "profit",
+  "stem": "Kabir made a profit of ₹50 by selling a shawl for ₹1160. What did the shawl cost?",
+  "options": [
+   "₹1110",
+   "₹1100",
+   "₹1120",
+   "₹1210"
+  ],
+  "why": "Cost = selling price − profit = ₹1160 − ₹50 = ₹1110."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 6 flavours and 5 toppings. Choosing one of each, how many different ice cream cups are possible?",
+  "options": [
+   "30",
+   "24",
+   "35",
+   "11"
+  ],
+  "why": "Each of the 6 flavours can go with any of the 5 toppings: 6 × 5 = 30."
+ },
+ {
+  "t": "discount",
+  "stem": "A shop sells a lamp marked ₹3300 at 15% off. What is the sale price?",
+  "options": [
+   "₹2805",
+   "₹3795",
+   "₹3285",
+   "₹2755"
+  ],
+  "why": "The discount is 15% of ₹3300 = ₹495. ₹3300 − ₹495 = ₹2805."
+ },
+ {
+  "t": "bells",
+  "stem": "Two lights blink every 12 and 18 seconds. They blink together now. After how many seconds will they next blink together?",
+  "options": [
+   "36",
+   "18",
+   "48",
+   "30"
+  ],
+  "why": "The next shared time is the lowest common multiple of 12 and 18, which is 36."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 24, 27, 31, 36, …?",
+  "options": [
+   "42",
+   "43",
+   "44",
+   "47"
+  ],
+  "why": "The gaps are 3, 4, 5 and then 6. So the next term is 42."
+ },
+ {
+  "t": "leftover",
+  "stem": "149 cookies are shared equally among 15 boxes, giving each as many whole ones as possible. How many cookies are left over?",
+  "options": [
+   "14",
+   "9",
+   "13",
+   "1"
+  ],
+  "why": "15 × 9 = 135. 149 − 135 = 14 left over."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "Priya ate 1/4 of a cake and a friend ate 1/5 of it. What fraction of the cake was eaten in all?",
+  "options": [
+   "9/20",
+   "1/20",
+   "1/2",
+   "3/7"
+  ],
+  "why": "Use the common denominator 20: 5/20 + 4/20 = 9/20."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many whole numbers from 1 to 120 can be divided by 13 with no remainder?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "3"
+  ],
+  "why": "120 ÷ 13 gives a whole-number part of 9. So there are 9 multiples."
+ },
+ {
+  "t": "average_list",
+  "stem": "Dev walked these many minutes on 4 days: 16, 40, 33, 11. What is the daily average?",
+  "options": [
+   "25",
+   "28",
+   "33",
+   "24"
+  ],
+  "why": "The total is 100. Divide by 4 to get 25."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 2, 6, 18, 54, …?",
+  "options": [
+   "162",
+   "90",
+   "198",
+   "164"
+  ],
+  "why": "Each term is 3 times the one before. So the next term is 162."
+ },
+ {
+  "t": "average_list",
+  "stem": "A shop sold these many notebooks over 4 days: 47, 17, 23, 49. What is the average per day?",
+  "options": [
+   "34",
+   "32",
+   "47",
+   "35"
+  ],
+  "why": "The total is 136. Divide by 4 to get 34."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many whole numbers from 1 to 200 can be divided by 15 with no remainder?",
+  "options": [
+   "13",
+   "15",
+   "14",
+   "12"
+  ],
+  "why": "200 ÷ 15 gives a whole-number part of 13. So there are 13 multiples."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 6 bags and 7 scarves. Choosing one of each, how many different pairs are possible?",
+  "options": [
+   "42",
+   "84",
+   "36",
+   "13"
+  ],
+  "why": "Each of the 6 bags can go with any of the 7 scarves: 6 × 7 = 42."
+ },
+ {
+  "t": "packing",
+  "stem": "Priya has 16 pencils and 40 erasers. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "8",
+   "24",
+   "7",
+   "16"
+  ],
+  "why": "The answer is the highest common factor of 16 and 40, which is 8."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 47° and 28° at two corners. What is the angle at the third corner?",
+  "options": [
+   "105°",
+   "133°",
+   "115°",
+   "95°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 47 − 28 = 105°."
+ },
+ {
+  "t": "linear",
+  "stem": "If 3x − 35 = 4, what is x?",
+  "options": [
+   "13",
+   "14",
+   "12",
+   "39"
+  ],
+  "why": "Add 35 to both sides: 3 times the unknown is 39. Divide by 3 to get 13."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 8 trays, with an average of 44 cups on each tray. What is the total number of cups?",
+  "options": [
+   "352",
+   "360",
+   "396",
+   "308"
+  ],
+  "why": "Total = average × count = 44 × 8 = 352."
+ },
+ {
+  "t": "distance",
+  "stem": "A scooter moves at 30 km/h for 6 hours. What distance is covered?",
+  "options": [
+   "180 km",
+   "190 km",
+   "150 km",
+   "210 km"
+  ],
+  "why": "Distance = speed × time = 30 × 6 = 180 km."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A machine makes 250 bottles in 10 minutes. At the same rate, how many bottles are made in 8 minutes?",
+  "options": [
+   "200",
+   "175",
+   "248",
+   "225"
+  ],
+  "why": "The rate is 250 ÷ 10 = 25 a minute. In 8 minutes that is 25 × 8 = 200."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "From 6 litres 500 ml of juice, 500 ml is taken away. How many millilitres remain?",
+  "options": [
+   "6000 ml",
+   "6100 ml",
+   "7000 ml",
+   "5900 ml"
+  ],
+  "why": "6 litres 500 ml = 6500 ml. 6500 − 500 = 6000 ml."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A journey is 210 km long. A bus has covered 3/10 of it. How many kilometres remain?",
+  "options": [
+   "147",
+   "63",
+   "137",
+   "157"
+  ],
+  "why": "3/10 of 210 is 63. 210 − 63 = 147."
+ },
+ {
+  "t": "change_back",
+  "stem": "Meera buys 5 notebooks at ₹9 each and pays with a ₹100 note. How much change comes back?",
+  "options": [
+   "₹55",
+   "₹45",
+   "₹65",
+   "₹91"
+  ],
+  "why": "The cost is 5 × ₹9 = ₹45. The change is ₹100 − ₹45 = ₹55."
+ },
+ {
+  "t": "price_rise",
+  "stem": "A gym locker fee costs ₹380. The price goes up by 15%. What is the new price?",
+  "options": [
+   "₹437",
+   "₹323",
+   "₹395",
+   "₹494"
+  ],
+  "why": "15% of ₹380 is ₹57. Add it to ₹380 to get ₹437."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, sandwiches cost ₹45 each and coffees cost ₹40 each. What is the bill for 4 sandwiches and 5 coffees?",
+  "options": [
+   "₹380",
+   "₹405",
+   "₹400",
+   "₹340"
+  ],
+  "why": "4 × ₹45 = ₹180 and 5 × ₹40 = ₹200. Together that is ₹380."
+ },
+ {
+  "t": "bells",
+  "stem": "Two alarms ring every 20 and 24 minutes. They ring together now. After how many minutes will they next ring together?",
+  "options": [
+   "120",
+   "480",
+   "44",
+   "240"
+  ],
+  "why": "The next shared time is the lowest common multiple of 20 and 24, which is 120."
+ },
+ {
+  "t": "end_time",
+  "stem": "A cooking show starts at 5:55 p.m. and lasts 2 hr 45 min. When does it end?",
+  "options": [
+   "8:40 p.m.",
+   "8:30 p.m.",
+   "8:50 p.m.",
+   "8:35 p.m."
+  ],
+  "why": "Adding 2 hr 45 min to 5:55 p.m. gives an end time of 8:40 p.m."
+ },
+ {
+  "t": "what_percent",
+  "stem": "Ira scored 30 marks out of 120. What percentage is that?",
+  "options": [
+   "25%",
+   "35%",
+   "75%",
+   "20%"
+  ],
+  "why": "30 ÷ 120 × 100 = 25%."
+ },
+ {
+  "t": "speed",
+  "stem": "A train covers 400 km in 5 hours at a steady speed. What is the speed?",
+  "options": [
+   "80 km/h",
+   "90 km/h",
+   "75 km/h",
+   "85 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 400 ÷ 5 = 80 km/h."
+ },
+ {
+  "t": "discount",
+  "stem": "A shop sells a pair of sandals marked ₹3800 at 30% off. What is the sale price?",
+  "options": [
+   "₹2660",
+   "₹3770",
+   "₹4940",
+   "₹1140"
+  ],
+  "why": "The discount is 30% of ₹3800 = ₹1140. ₹3800 − ₹1140 = ₹2660."
+ },
+ {
+  "t": "percent_of",
+  "stem": "Find 20% of 1560.",
+  "options": [
+   "312",
+   "78",
+   "624",
+   "1248"
+  ],
+  "why": "20% of 1560 = 1560 × 20 ÷ 100 = 312."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Farah is 9 years old. Tara is 11 years older than Farah. How old will Tara be after 3 years?",
+  "options": [
+   "23",
+   "12",
+   "20",
+   "34"
+  ],
+  "why": "Tara is 9 + 11 = 20 now. After 3 years the age is 23."
+ },
+ {
+  "t": "unit_price",
+  "stem": "9 sketch pens cost ₹162. What do 8 sketch pens cost at the same rate?",
+  "options": [
+   "₹144",
+   "₹126",
+   "₹161",
+   "₹154"
+  ],
+  "why": "Each one costs ₹162 ÷ 9 = ₹18. So 8 cost 8 × ₹18 = ₹144."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 4 orange, 2 white and 2 blue beads. One is picked at random. What is the probability that it is orange?",
+  "options": [
+   "1/2",
+   "1/4",
+   "1/3",
+   "1/8"
+  ],
+  "why": "There are 8 beads in all and 4 are orange. The probability is 4/8 = 1/2."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 41 − 5 × 5 + 4?",
+  "options": [
+   "20",
+   "12",
+   "17",
+   "22"
+  ],
+  "why": "Multiply first: 5 × 5 = 25. Then 41 − 25 + 4 = 20."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a box, the ratio of pens to pencils is 3:4. There are 27 pens. How many pencils are there?",
+  "options": [
+   "36",
+   "28",
+   "63",
+   "39"
+  ],
+  "why": "3 parts make 27, so one part is 9. 4 parts make 36."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "What is 1/4 + 1/10?",
+  "options": [
+   "7/20",
+   "3/8",
+   "14/41",
+   "3/20"
+  ],
+  "why": "Use the common denominator 40: 10/40 + 4/40 = 7/20."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square hall has 1936 equal tiles. How many tiles run along one side?",
+  "options": [
+   "44",
+   "45",
+   "46",
+   "43"
+  ],
+  "why": "44 × 44 = 1936, so the answer is 44."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "Priya deposits ₹12000 at 6% simple interest a year. How much interest is earned in 2 years?",
+  "options": [
+   "₹1440",
+   "₹2880",
+   "₹1560",
+   "₹720"
+  ],
+  "why": "Simple interest = 12000 × 6 × 2 ÷ 100 = ₹1440."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a train take to cover 150 km at 75 km/h?",
+  "options": [
+   "2 hours",
+   "1 hour",
+   "4 hours",
+   "5 hours"
+  ],
+  "why": "Time = distance ÷ speed = 150 ÷ 75 = 2 hours."
+ },
+ {
+  "t": "think_number",
+  "stem": "Ravi thinks of a number, triples it and adds 8. The result is 23. What was the number?",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "4"
+  ],
+  "why": "Work backwards: 23 − 8 = 15, and 15 ÷ 3 = 5."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular photo frame is 42 cm long and 30 cm wide. What is its area?",
+  "options": [
+   "1260 cm²",
+   "1230 cm²",
+   "1302 cm²",
+   "1449 cm²"
+  ],
+  "why": "Area = length × width = 42 × 30 = 1260 cm²."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 3/4 of 80 beads?",
+  "options": [
+   "60",
+   "80",
+   "64",
+   "20"
+  ],
+  "why": "1/4 of 80 is 20. Take 3 of these: 3 × 20 = 60."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "Two angles together make a straight line. One of them is 125°. What is the other?",
+  "options": [
+   "55°",
+   "65°",
+   "35°",
+   "45°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 125 = 55°."
+ },
+ {
+  "t": "leftover",
+  "stem": "248 stickers are shared equally among 10 students, giving each as many whole ones as possible. How many stickers are left over?",
+  "options": [
+   "8",
+   "7",
+   "9",
+   "2"
+  ],
+  "why": "10 × 24 = 240. 248 − 240 = 8 left over."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A music concert lasts 6 hours 27 minutes. How many minutes is that in all?",
+  "options": [
+   "387 minutes",
+   "333 minutes",
+   "627 minutes",
+   "162 minutes"
+  ],
+  "why": "6 × 60 = 360 minutes. Add 27 to get 387 minutes."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square board has a perimeter of 76 cm. What is its area?",
+  "options": [
+   "361 cm²",
+   "399 cm²",
+   "400 cm²",
+   "1444 cm²"
+  ],
+  "why": "Each side is 76 ÷ 4 = 19 cm. The area is 19 × 19 = 361 cm²."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "Farah walks once around the edge of a rectangular courtyard measuring 36 m by 28 m. How far is that?",
+  "options": [
+   "128 m",
+   "184 m",
+   "100 m",
+   "64 m"
+  ],
+  "why": "Perimeter = 2 × (36 + 28) = 128 m."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "Asha and Nisha share ₹3080 in the ratio 5:6. What is Nisha's share?",
+  "options": [
+   "₹1680",
+   "₹1400",
+   "₹1540",
+   "₹2800"
+  ],
+  "why": "There are 11 equal parts of ₹280 each. Nisha gets 6 parts, which is ₹1680."
+ },
+ {
+  "t": "savings",
+  "stem": "Sameer already has ₹450 and saves ₹30 every week for a camera. How much will there be after 28 weeks?",
+  "options": [
+   "₹1290",
+   "₹480",
+   "₹1260",
+   "₹1740"
+  ],
+  "why": "Savings add 30 × 28 = ₹840. With the ₹450 already there, the total is ₹1290."
+ },
+ {
+  "t": "profit",
+  "stem": "Kabir made a profit of ₹115 by selling a chair for ₹1255. What did the chair cost?",
+  "options": [
+   "₹1140",
+   "₹1370",
+   "₹1240",
+   "₹1150"
+  ],
+  "why": "Cost = selling price − profit = ₹1255 − ₹115 = ₹1140."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A jewellery case is 6 cm long, 7 cm wide and 2 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "84 cm³",
+   "136 cm³",
+   "44 cm³",
+   "126 cm³"
+  ],
+  "why": "Volume = 6 × 7 × 2 = 84 cm³."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "Two angles of a triangle are 54° and 71°. What is the third angle?",
+  "options": [
+   "55°",
+   "126°",
+   "45°",
+   "125°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 54 − 71 = 55°."
+ },
+ {
+  "t": "average_list",
+  "stem": "What is the mean of the numbers 54, 60, 28, 22?",
+  "options": [
+   "41",
+   "44",
+   "38",
+   "54"
+  ],
+  "why": "The total is 164. Divide by 4 to get 41."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 2/3 of 75 marbles?",
+  "options": [
+   "50",
+   "75",
+   "53",
+   "25"
+  ],
+  "why": "1/3 of 75 is 25. Take 2 of these: 2 × 25 = 50."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "How many millilitres are there in 4 litres 550 ml of juice?",
+  "options": [
+   "4550 ml",
+   "5550 ml",
+   "3650 ml",
+   "4650 ml"
+  ],
+  "why": "4 litres = 4000 ml. Add 550 to get 4550 ml."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, pastries cost ₹55 each and lassis cost ₹35 each. What is the bill for 2 pastries and 2 lassis?",
+  "options": [
+   "₹180",
+   "₹145",
+   "₹90",
+   "₹220"
+  ],
+  "why": "2 × ₹55 = ₹110 and 2 × ₹35 = ₹70. Together that is ₹180."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A full tank holds 140 litres of water. 4/5 of the water has been used. How many litres remain?",
+  "options": [
+   "28",
+   "33",
+   "23",
+   "112"
+  ],
+  "why": "4/5 of 140 is 112. 140 − 112 = 28."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a play school, the ratio of teachers to helpers is 3:4. There are 18 teachers. How many helpers are there?",
+  "options": [
+   "24",
+   "42",
+   "27",
+   "20"
+  ],
+  "why": "3 parts make 18, so one part is 6. 4 parts make 24."
+ },
+ {
+  "t": "change_back",
+  "stem": "Leela buys 7 samosas at ₹20 each and pays with a ₹200 note. How much change comes back?",
+  "options": [
+   "₹60",
+   "₹50",
+   "₹140",
+   "₹80"
+  ],
+  "why": "The cost is 7 × ₹20 = ₹140. The change is ₹200 − ₹140 = ₹60."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A music concert lasts 5 hours 37 minutes. How many minutes is that in all?",
+  "options": [
+   "337 minutes",
+   "347 minutes",
+   "185 minutes",
+   "263 minutes"
+  ],
+  "why": "5 × 60 = 300 minutes. Add 37 to get 337 minutes."
+ },
+ {
+  "t": "think_number",
+  "stem": "Nisha thinks of a number, triples it and adds 6. The result is 48. What was the number?",
+  "options": [
+   "14",
+   "13",
+   "42",
+   "18"
+  ],
+  "why": "Work backwards: 48 − 6 = 42, and 42 ÷ 3 = 14."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a bus take to cover 255 km at 85 km/h?",
+  "options": [
+   "3 hours",
+   "4 hours",
+   "6 hours",
+   "5 hours"
+  ],
+  "why": "Time = distance ÷ speed = 255 ÷ 85 = 3 hours."
+ },
+ {
+  "t": "profit",
+  "stem": "Meera made a profit of ₹30 by selling a chair for ₹750. What did the chair cost?",
+  "options": [
+   "₹720",
+   "₹710",
+   "₹780",
+   "₹820"
+  ],
+  "why": "Cost = selling price − profit = ₹750 − ₹30 = ₹720."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square patch has 44 plants in each of 44 rows. How many plants are there?",
+  "options": [
+   "1936",
+   "1980",
+   "1946",
+   "1892"
+  ],
+  "why": "44 × 44 = 1936."
+ },
+ {
+  "t": "what_percent",
+  "stem": "Arjun scored 20 marks out of 200. What percentage is that?",
+  "options": [
+   "10%",
+   "90%",
+   "15%",
+   "5%"
+  ],
+  "why": "20 ÷ 200 × 100 = 10%."
+ },
+ {
+  "t": "linear",
+  "stem": "Find the value of n when 6n − 16 = 32.",
+  "options": [
+   "8",
+   "48",
+   "10",
+   "9"
+  ],
+  "why": "Add 16 to both sides: 6 times the unknown is 48. Divide by 6 to get 8."
+ },
+ {
+  "t": "packing",
+  "stem": "Manoj has 84 apples and 98 oranges. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "14",
+   "15",
+   "7",
+   "28"
+  ],
+  "why": "The answer is the highest common factor of 84 and 98, which is 14."
+ },
+ {
+  "t": "speed",
+  "stem": "A bus covers 300 km in 6 hours at a steady speed. What is the speed?",
+  "options": [
+   "50 km/h",
+   "60 km/h",
+   "45 km/h",
+   "55 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 300 ÷ 6 = 50 km/h."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A storage crate is 14 cm long, 9 cm wide and 3 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "378 cm³",
+   "129 cm³",
+   "390 cm³",
+   "504 cm³"
+  ],
+  "why": "Volume = 14 × 9 × 3 = 378 cm³."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "What is the simple interest on ₹3000 at 8% a year for 3 years?",
+  "options": [
+   "₹720",
+   "₹240",
+   "₹1440",
+   "₹750"
+  ],
+  "why": "Simple interest = 3000 × 8 × 3 ÷ 100 = ₹720."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "Two angles together make a straight line. One of them is 86°. What is the other?",
+  "options": [
+   "94°",
+   "104°",
+   "84°",
+   "79°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 86 = 94°."
+ },
+ {
+  "t": "end_time",
+  "stem": "A cooking show starts at 1:30 p.m. and lasts 2 hr 15 min. When does it end?",
+  "options": [
+   "3:45 p.m.",
+   "3:40 p.m.",
+   "2:45 p.m.",
+   "3:55 p.m."
+  ],
+  "why": "Adding 2 hr 15 min to 1:30 p.m. gives an end time of 3:45 p.m."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A machine makes 200 bottles in 8 minutes. At the same rate, how many bottles are made in 6 minutes?",
+  "options": [
+   "150",
+   "175",
+   "125",
+   "158"
+  ],
+  "why": "The rate is 200 ÷ 8 = 25 a minute. In 6 minutes that is 25 × 6 = 150."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular rug is 16 m long and 9 m wide. What is its area?",
+  "options": [
+   "144 m²",
+   "135 m²",
+   "160 m²",
+   "50 m²"
+  ],
+  "why": "Area = length × width = 16 × 9 = 144 m²."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 2 red, 3 yellow and 5 white beads. One is picked at random. What is the probability that it is red?",
+  "options": [
+   "1/5",
+   "1/10",
+   "1/4",
+   "1/2"
+  ],
+  "why": "There are 10 beads in all and 2 are red. The probability is 2/10 = 1/5."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "A rectangular pond is 35 m by 20 m. What length of fencing goes once around it?",
+  "options": [
+   "110 m",
+   "55 m",
+   "90 m",
+   "150 m"
+  ],
+  "why": "Perimeter = 2 × (35 + 20) = 110 m."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Dev is 22 years old. Asha is 9 years older than Dev. How old will Asha be after 9 years?",
+  "options": [
+   "40",
+   "49",
+   "31",
+   "22"
+  ],
+  "why": "Asha is 22 + 9 = 31 now. After 9 years the age is 40."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 6, 12, 18, 24, …?",
+  "options": [
+   "30",
+   "36",
+   "32",
+   "31"
+  ],
+  "why": "Each term is 6 more than the one before. So the next term is 30."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "Ravi ate 1/3 of a cake and a friend ate 1/10 of it. What fraction of the cake was eaten in all?",
+  "options": [
+   "13/30",
+   "7/30",
+   "13/31",
+   "7/15"
+  ],
+  "why": "Use the common denominator 30: 10/30 + 3/30 = 13/30."
+ },
+ {
+  "t": "price_rise",
+  "stem": "Last year a monthly bus pass cost ₹660. This year it costs 25% more. What does it cost now?",
+  "options": [
+   "₹825",
+   "₹990",
+   "₹685",
+   "₹495"
+  ],
+  "why": "25% of ₹660 is ₹165. Add it to ₹660 to get ₹825."
+ },
+ {
+  "t": "percent_of",
+  "stem": "What is 30% of 1740?",
+  "options": [
+   "522",
+   "261",
+   "1044",
+   "696"
+  ],
+  "why": "30% of 1740 = 1740 × 30 ÷ 100 = 522."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 11 trays, with an average of 37 cups on each tray. What is the total number of cups?",
+  "options": [
+   "407",
+   "444",
+   "370",
+   "418"
+  ],
+  "why": "Total = average × count = 37 × 11 = 407."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many multiples of 13 are there from 1 to 110?",
+  "options": [
+   "8",
+   "7",
+   "102",
+   "10"
+  ],
+  "why": "110 ÷ 13 gives a whole-number part of 8. So there are 8 multiples."
+ },
+ {
+  "t": "bells",
+  "stem": "Two bells chime every 8 and 18 minutes. They chime together now. After how many minutes will they next chime together?",
+  "options": [
+   "72",
+   "80",
+   "144",
+   "36"
+  ],
+  "why": "The next shared time is the lowest common multiple of 8 and 18, which is 72."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "Ravi and Harish share ₹2790 in the ratio 4:5. What is Harish's share?",
+  "options": [
+   "₹1550",
+   "₹1240",
+   "₹1395",
+   "₹2480"
+  ],
+  "why": "There are 9 equal parts of ₹310 each. Harish gets 5 parts, which is ₹1550."
+ },
+ {
+  "t": "unit_price",
+  "stem": "6 sketch pens cost ₹270. What do 3 sketch pens cost at the same rate?",
+  "options": [
+   "₹135",
+   "₹267",
+   "₹90",
+   "₹180"
+  ],
+  "why": "Each one costs ₹270 ÷ 6 = ₹45. So 3 cost 3 × ₹45 = ₹135."
+ },
+ {
+  "t": "discount",
+  "stem": "The list price of a cotton saree is ₹400. After a discount of 30%, what does it cost?",
+  "options": [
+   "₹280",
+   "₹520",
+   "₹120",
+   "₹370"
+  ],
+  "why": "The discount is 30% of ₹400 = ₹120. ₹400 − ₹120 = ₹280."
+ },
+ {
+  "t": "distance",
+  "stem": "A train moves at 80 km/h for 2.5 hours. What distance is covered?",
+  "options": [
+   "200 km",
+   "120 km",
+   "210 km",
+   "280 km"
+  ],
+  "why": "Distance = speed × time = 80 × 2.5 = 200 km."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square mat has a perimeter of 120 cm. What is its area?",
+  "options": [
+   "900 cm²",
+   "960 cm²",
+   "961 cm²",
+   "3600 cm²"
+  ],
+  "why": "Each side is 120 ÷ 4 = 30 cm. The area is 30 × 30 = 900 cm²."
+ },
+ {
+  "t": "leftover",
+  "stem": "119 stickers are shared equally among 15 students, giving each as many whole ones as possible. How many stickers are left over?",
+  "options": [
+   "14",
+   "1",
+   "15",
+   "13"
+  ],
+  "why": "15 × 7 = 105. 119 − 105 = 14 left over."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 4 kurtas and 8 dupattas. Choosing one of each, how many different outfits are possible?",
+  "options": [
+   "32",
+   "64",
+   "28",
+   "40"
+  ],
+  "why": "Each of the 4 kurtas can go with any of the 8 dupattas: 4 × 8 = 32."
+ },
+ {
+  "t": "savings",
+  "stem": "Asha already has ₹450 and saves ₹75 every week for a sewing machine. How much will there be after 22 weeks?",
+  "options": [
+   "₹2100",
+   "₹2025",
+   "₹525",
+   "₹2550"
+  ],
+  "why": "Savings add 75 × 22 = ₹1650. With the ₹450 already there, the total is ₹2100."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 28 + 9 × 9?",
+  "options": [
+   "109",
+   "261",
+   "46",
+   "333"
+  ],
+  "why": "Multiply first: 9 × 9 = 81. Then 28 + 81 = 109."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A gift box is 10 cm long, 9 cm wide and 4 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "360 cm³",
+   "332 cm³",
+   "90 cm³",
+   "450 cm³"
+  ],
+  "why": "Volume = 10 × 9 × 4 = 360 cm³."
+ },
+ {
+  "t": "distance",
+  "stem": "A cyclist moves at 20 km/h for 5 hours. What distance is covered?",
+  "options": [
+   "100 km",
+   "80 km",
+   "110 km",
+   "120 km"
+  ],
+  "why": "Distance = speed × time = 20 × 5 = 100 km."
+ },
+ {
+  "t": "unit_price",
+  "stem": "4 juice packs cost ₹60. What do 9 juice packs cost at the same rate?",
+  "options": [
+   "₹135",
+   "₹120",
+   "₹150",
+   "₹65"
+  ],
+  "why": "Each one costs ₹60 ÷ 4 = ₹15. So 9 cost 9 × ₹15 = ₹135."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, juices cost ₹45 each and ice creams cost ₹40 each. What is the bill for 2 juices and 4 ice creams?",
+  "options": [
+   "₹250",
+   "₹85",
+   "₹270",
+   "₹260"
+  ],
+  "why": "2 × ₹45 = ₹90 and 4 × ₹40 = ₹160. Together that is ₹250."
+ },
+ {
+  "t": "discount",
+  "stem": "The list price of a wall clock is ₹3800. After a discount of 5%, what does it cost?",
+  "options": [
+   "₹3610",
+   "₹3560",
+   "₹3990",
+   "₹3795"
+  ],
+  "why": "The discount is 5% of ₹3800 = ₹190. ₹3800 − ₹190 = ₹3610."
+ },
+ {
+  "t": "probability_draw",
+  "stem": "A bag has 3 white, 5 blue and 2 orange marbles. One is picked at random. What is the probability that it is white?",
+  "options": [
+   "3/10",
+   "1/10",
+   "3/7",
+   "7/10"
+  ],
+  "why": "There are 10 marbles in all and 3 are white. The probability is 3/10."
+ },
+ {
+  "t": "think_number",
+  "stem": "Harish thinks of a number, multiplies it by 4 and adds 3. The result is 63. What was the number?",
+  "options": [
+   "15",
+   "14",
+   "17",
+   "60"
+  ],
+  "why": "Work backwards: 63 − 3 = 60, and 60 ÷ 4 = 15."
+ },
+ {
+  "t": "what_percent",
+  "stem": "A basket holds 60 fruits and 36 of them are oranges. What percent are oranges?",
+  "options": [
+   "60%",
+   "70%",
+   "55%",
+   "36%"
+  ],
+  "why": "36 ÷ 60 × 100 = 60%."
+ },
+ {
+  "t": "packing",
+  "stem": "Ravi has 90 pencils and 36 erasers. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "18",
+   "19",
+   "7",
+   "54"
+  ],
+  "why": "The answer is the highest common factor of 90 and 36, which is 18."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 10 shelves, with an average of 18 books on each shelf. What is the total number of books?",
+  "options": [
+   "180",
+   "198",
+   "162",
+   "190"
+  ],
+  "why": "Total = average × count = 18 × 10 = 180."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A road trip lasts 3 hours 47 minutes. How many minutes is that in all?",
+  "options": [
+   "227 minutes",
+   "237 minutes",
+   "347 minutes",
+   "287 minutes"
+  ],
+  "why": "3 × 60 = 180 minutes. Add 47 to get 227 minutes."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Ira is 14 years old. Arjun is 7 years older than Ira. How old will Arjun be after 4 years?",
+  "options": [
+   "25",
+   "11",
+   "18",
+   "32"
+  ],
+  "why": "Arjun is 14 + 7 = 21 now. After 4 years the age is 25."
+ },
+ {
+  "t": "speed",
+  "stem": "A car takes 5 hours to travel 425 km without stopping. What is its average speed?",
+  "options": [
+   "85 km/h",
+   "90 km/h",
+   "80 km/h",
+   "95 km/h"
+  ],
+  "why": "Speed = distance ÷ time = 425 ÷ 5 = 85 km/h."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A journey is 68 km long. A bus has covered 3/4 of it. How many kilometres remain?",
+  "options": [
+   "17",
+   "51",
+   "21",
+   "13"
+  ],
+  "why": "3/4 of 68 is 51. 68 − 51 = 17."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a cyclist take to cover 90 km at 18 km/h?",
+  "options": [
+   "5 hours",
+   "4 hours",
+   "7 hours",
+   "8 hours"
+  ],
+  "why": "Time = distance ÷ speed = 90 ÷ 18 = 5 hours."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 16, 17, 19, 22, …?",
+  "options": [
+   "26",
+   "28",
+   "29",
+   "27"
+  ],
+  "why": "The gaps are 1, 2, 3 and then 4. So the next term is 26."
+ },
+ {
+  "t": "price_rise",
+  "stem": "A monthly bus pass costs ₹540. The price goes up by 20%. What is the new price?",
+  "options": [
+   "₹648",
+   "₹560",
+   "₹756",
+   "₹432"
+  ],
+  "why": "20% of ₹540 is ₹108. Add it to ₹540 to get ₹648."
+ },
+ {
+  "t": "percent_of",
+  "stem": "Find 10% of 340.",
+  "options": [
+   "34",
+   "17",
+   "68",
+   "35"
+  ],
+  "why": "10% of 340 = 340 × 10 ÷ 100 = 34."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a box, the ratio of pens to pencils is 3:4. There are 30 pens. How many pencils are there?",
+  "options": [
+   "40",
+   "31",
+   "70",
+   "43"
+  ],
+  "why": "3 parts make 30, so one part is 10. 4 parts make 40."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "What is 1/5 − 1/8?",
+  "options": [
+   "3/40",
+   "1/10",
+   "13/41",
+   "2/13"
+  ],
+  "why": "Use the common denominator 40: 8/40 − 5/40 = 3/40."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many multiples of 7 are there from 1 to 295?",
+  "options": [
+   "42",
+   "43",
+   "44",
+   "41"
+  ],
+  "why": "295 ÷ 7 gives a whole-number part of 42. So there are 42 multiples."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 4 breads and 7 fillings. Choosing one of each, how many different sandwiches are possible?",
+  "options": [
+   "28",
+   "11",
+   "35",
+   "24"
+  ],
+  "why": "Each of the 4 breads can go with any of the 7 fillings: 4 × 7 = 28."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "From 2 litres 700 ml of juice, 350 ml is taken away. How many millilitres remain?",
+  "options": [
+   "2350 ml",
+   "3050 ml",
+   "2250 ml",
+   "2450 ml"
+  ],
+  "why": "2 litres 700 ml = 2700 ml. 2700 − 350 = 2350 ml."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "Two angles together make a straight line. One of them is 104°. What is the other?",
+  "options": [
+   "76°",
+   "86°",
+   "66°",
+   "71°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 104 = 76°."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "What is the simple interest on ₹5000 at 4% a year for 2 years?",
+  "options": [
+   "₹400",
+   "₹800",
+   "₹450",
+   "₹200"
+  ],
+  "why": "Simple interest = 5000 × 4 × 2 ÷ 100 = ₹400."
+ },
+ {
+  "t": "profit",
+  "stem": "A shopkeeper buys a fan for ₹1010 and sells it for ₹1055. What is the profit?",
+  "options": [
+   "₹45",
+   "₹55",
+   "₹145",
+   "₹35"
+  ],
+  "why": "Profit = selling price − cost price = ₹1055 − ₹1010 = ₹45."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "A rectangular farm plot is 28 m by 22 m. What length of fencing goes once around it?",
+  "options": [
+   "100 m",
+   "144 m",
+   "50 m",
+   "78 m"
+  ],
+  "why": "Perimeter = 2 × (28 + 22) = 100 m."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular table top is 59 cm long and 45 cm wide. What is its area?",
+  "options": [
+   "2655 cm²",
+   "2714 cm²",
+   "2610 cm²",
+   "2391 cm²"
+  ],
+  "why": "Area = length × width = 59 × 45 = 2655 cm²."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A machine makes 150 buttons in 15 minutes. At the same rate, how many buttons are made in 14 minutes?",
+  "options": [
+   "140",
+   "149",
+   "130",
+   "150"
+  ],
+  "why": "The rate is 150 ÷ 15 = 10 a minute. In 14 minutes that is 10 × 14 = 140."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 3/4 of 60 flowers?",
+  "options": [
+   "45",
+   "49",
+   "15",
+   "60"
+  ],
+  "why": "1/4 of 60 is 15. Take 3 of these: 3 × 15 = 45."
+ },
+ {
+  "t": "square_root",
+  "stem": "What is 26 squared?",
+  "options": [
+   "676",
+   "625",
+   "650",
+   "686"
+  ],
+  "why": "26 × 26 = 676."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "₹700 is divided between Asha and Ira in the ratio 1:4. How much goes to Ira?",
+  "options": [
+   "₹560",
+   "₹350",
+   "₹140",
+   "₹700"
+  ],
+  "why": "There are 5 equal parts of ₹140 each. Ira gets 4 parts, which is ₹560."
+ },
+ {
+  "t": "average_list",
+  "stem": "Ravi walked these many minutes on 5 days: 67, 37, 21, 64, 21. What is the daily average?",
+  "options": [
+   "42",
+   "41",
+   "46",
+   "43"
+  ],
+  "why": "The total is 210. Divide by 5 to get 42."
+ },
+ {
+  "t": "linear",
+  "stem": "If 4x − 11 = 41, what is x?",
+  "options": [
+   "13",
+   "14",
+   "12",
+   "15"
+  ],
+  "why": "Add 11 to both sides: 4 times the unknown is 52. Divide by 4 to get 13."
+ },
+ {
+  "t": "end_time",
+  "stem": "A cooking show starts at 1:40 p.m. and lasts 2 hr 55 min. When does it end?",
+  "options": [
+   "4:35 p.m.",
+   "5:35 p.m.",
+   "4:30 p.m.",
+   "3:35 p.m."
+  ],
+  "why": "Adding 2 hr 55 min to 1:40 p.m. gives an end time of 4:35 p.m."
+ },
+ {
+  "t": "bells",
+  "stem": "Two bells chime every 30 and 25 minutes. They chime together now. After how many minutes will they next chime together?",
+  "options": [
+   "150",
+   "75",
+   "55",
+   "300"
+  ],
+  "why": "The next shared time is the lowest common multiple of 30 and 25, which is 150."
+ },
+ {
+  "t": "change_back",
+  "stem": "Ira buys 5 samosas at ₹36 each and pays with a ₹200 note. How much change comes back?",
+  "options": [
+   "₹20",
+   "₹10",
+   "₹56",
+   "₹30"
+  ],
+  "why": "The cost is 5 × ₹36 = ₹180. The change is ₹200 − ₹180 = ₹20."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 41 − 3 × 5 + 2?",
+  "options": [
+   "28",
+   "20",
+   "24",
+   "30"
+  ],
+  "why": "Multiply first: 3 × 5 = 15. Then 41 − 15 + 2 = 28."
+ },
+ {
+  "t": "leftover",
+  "stem": "273 sweets are shared equally among 15 children, giving each as many whole ones as possible. How many sweets are left over?",
+  "options": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "why": "15 × 18 = 270. 273 − 270 = 3 left over."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "Two angles of a triangle are 79° and 73°. What is the third angle?",
+  "options": [
+   "28°",
+   "38°",
+   "18°",
+   "101°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 79 − 73 = 28°."
+ },
+ {
+  "t": "savings",
+  "stem": "Meera already has ₹400 and saves ₹165 every week for a holiday. How much will there be after 11 weeks?",
+  "options": [
+   "₹2215",
+   "₹2050",
+   "₹2615",
+   "₹565"
+  ],
+  "why": "Savings add 165 × 11 = ₹1815. With the ₹400 already there, the total is ₹2215."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square mat has a perimeter of 64 cm. What is its area?",
+  "options": [
+   "256 cm²",
+   "288 cm²",
+   "64 cm²",
+   "289 cm²"
+  ],
+  "why": "Each side is 64 ÷ 4 = 16 cm. The area is 16 × 16 = 256 cm²."
+ },
+ {
+  "t": "fraction_left",
+  "stem": "A baker made 78 buns and sold 1/6 of them. How many buns are left?",
+  "options": [
+   "65",
+   "71",
+   "59",
+   "62"
+  ],
+  "why": "1/6 of 78 is 13. 78 − 13 = 65."
+ },
+ {
+  "t": "straight_line_angle",
+  "stem": "A stick meets a straight rod and makes an angle of 103° on one side. What is the angle on the other side?",
+  "options": [
+   "77°",
+   "87°",
+   "67°",
+   "62°"
+  ],
+  "why": "Angles on a straight line add to 180°. 180 − 103 = 77°."
+ },
+ {
+  "t": "unit_convert",
+  "stem": "How many grams are there in 7 kg 850 g of rice?",
+  "options": [
+   "7850 g",
+   "8850 g",
+   "6950 g",
+   "7950 g"
+  ],
+  "why": "7 kg = 7000 g. Add 850 to get 7850 g."
+ },
+ {
+  "t": "rect_perimeter",
+  "stem": "Tara walks once around the edge of a rectangular play area measuring 28 m by 20 m. How far is that?",
+  "options": [
+   "96 m",
+   "136 m",
+   "48 m",
+   "76 m"
+  ],
+  "why": "Perimeter = 2 × (28 + 20) = 96 m."
+ },
+ {
+  "t": "price_rise",
+  "stem": "A music class fee costs ₹1220. The price goes up by 20%. What is the new price?",
+  "options": [
+   "₹1464",
+   "₹976",
+   "₹1708",
+   "₹1240"
+  ],
+  "why": "20% of ₹1220 is ₹244. Add it to ₹1220 to get ₹1464."
+ },
+ {
+  "t": "ratio_find",
+  "stem": "In a play school, the ratio of teachers to helpers is 2:5. There are 22 teachers. How many helpers are there?",
+  "options": [
+   "55",
+   "50",
+   "25",
+   "77"
+  ],
+  "why": "2 parts make 22, so one part is 11. 5 parts make 55."
+ },
+ {
+  "t": "bells",
+  "stem": "Two alarms ring every 6 and 20 minutes. They ring together now. After how many minutes will they next ring together?",
+  "options": [
+   "60",
+   "30",
+   "26",
+   "120"
+  ],
+  "why": "The next shared time is the lowest common multiple of 6 and 20, which is 60."
+ },
+ {
+  "t": "profit",
+  "stem": "A shopkeeper buys a fan for ₹270 and sells it for ₹300. What is the profit?",
+  "options": [
+   "₹30",
+   "₹20",
+   "₹40",
+   "₹25"
+  ],
+  "why": "Profit = selling price − cost price = ₹300 − ₹270 = ₹30."
+ },
+ {
+  "t": "square_from_perimeter",
+  "stem": "A square handkerchief has a perimeter of 92 cm. What is its area?",
+  "options": [
+   "529 cm²",
+   "575 cm²",
+   "2116 cm²",
+   "576 cm²"
+  ],
+  "why": "Each side is 92 ÷ 4 = 23 cm. The area is 23 × 23 = 529 cm²."
+ },
+ {
+  "t": "travel_time",
+  "stem": "How long does a bus take to cover 440 km at 55 km/h?",
+  "options": [
+   "8 hours",
+   "10 hours",
+   "7 hours",
+   "9 hours"
+  ],
+  "why": "Time = distance ÷ speed = 440 ÷ 55 = 8 hours."
+ },
+ {
+  "t": "total_from_average",
+  "stem": "There are 6 rows, with an average of 18 plants in each row. What is the total number of plants?",
+  "options": [
+   "108",
+   "126",
+   "114",
+   "90"
+  ],
+  "why": "Total = average × count = 18 × 6 = 108."
+ },
+ {
+  "t": "packing",
+  "stem": "Ira has 14 pencils and 49 erasers. What is the largest number of identical packs that can be made, using everything?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "14"
+  ],
+  "why": "The answer is the highest common factor of 14 and 49, which is 7."
+ },
+ {
+  "t": "square_root",
+  "stem": "A square patch has 36 plants in each of 36 rows. How many plants are there?",
+  "options": [
+   "1296",
+   "1306",
+   "1332",
+   "1260"
+  ],
+  "why": "36 × 36 = 1296."
+ },
+ {
+  "t": "hours_to_minutes",
+  "stem": "A music concert lasts 2 hours 26 minutes. How many minutes is that in all?",
+  "options": [
+   "146 minutes",
+   "52 minutes",
+   "94 minutes",
+   "206 minutes"
+  ],
+  "why": "2 × 60 = 120 minutes. Add 26 to get 146 minutes."
+ },
+ {
+  "t": "distance",
+  "stem": "A scooter moves at 35 km/h for 6 hours. What distance is covered?",
+  "options": [
+   "210 km",
+   "175 km",
+   "220 km",
+   "245 km"
+  ],
+  "why": "Distance = speed × time = 35 × 6 = 210 km."
+ },
+ {
+  "t": "age_simple",
+  "stem": "Sameer is 28 years old. Ravi is 11 years older than Sameer. How old will Ravi be after 3 years?",
+  "options": [
+   "42",
+   "53",
+   "20",
+   "39"
+  ],
+  "why": "Ravi is 28 + 11 = 39 now. After 3 years the age is 42."
+ },
+ {
+  "t": "triangle_angle",
+  "stem": "A triangular flag has angles of 74° and 40° at two corners. What is the angle at the third corner?",
+  "options": [
+   "66°",
+   "114°",
+   "56°",
+   "106°"
+  ],
+  "why": "The angles of a triangle add to 180°. So the third is 180 − 74 − 40 = 66°."
+ },
+ {
+  "t": "change_back",
+  "stem": "Vikram buys 9 notebooks at ₹40 each and pays with a ₹500 note. How much change comes back?",
+  "options": [
+   "₹140",
+   "₹130",
+   "₹360",
+   "₹460"
+  ],
+  "why": "The cost is 9 × ₹40 = ₹360. The change is ₹500 − ₹360 = ₹140."
+ },
+ {
+  "t": "bill_total",
+  "stem": "At a café, muffins cost ₹55 each and coffees cost ₹40 each. What is the bill for 2 muffins and 2 coffees?",
+  "options": [
+   "₹190",
+   "₹220",
+   "₹150",
+   "₹210"
+  ],
+  "why": "2 × ₹55 = ₹110 and 2 × ₹40 = ₹80. Together that is ₹190."
+ },
+ {
+  "t": "unit_price",
+  "stem": "9 flower pots cost ₹225. What do 2 flower pots cost at the same rate?",
+  "options": [
+   "₹50",
+   "₹75",
+   "₹60",
+   "₹25"
+  ],
+  "why": "Each one costs ₹225 ÷ 9 = ₹25. So 2 cost 2 × ₹25 = ₹50."
+ },
+ {
+  "t": "simple_interest",
+  "stem": "Manoj deposits ₹2000 at 5% simple interest a year. How much interest is earned in 5 years?",
+  "options": [
+   "₹500",
+   "₹520",
+   "₹1000",
+   "₹550"
+  ],
+  "why": "Simple interest = 2000 × 5 × 5 ÷ 100 = ₹500."
+ },
+ {
+  "t": "rect_area",
+  "stem": "A rectangular room is 15 m long and 12 m wide. What is its area?",
+  "options": [
+   "180 m²",
+   "195 m²",
+   "54 m²",
+   "168 m²"
+  ],
+  "why": "Area = length × width = 15 × 12 = 180 m²."
+ },
+ {
+  "t": "average_list",
+  "stem": "A shop sold these many notebooks over 6 days: 29, 60, 44, 35, 15, 27. What is the average per day?",
+  "options": [
+   "35",
+   "34",
+   "38",
+   "45"
+  ],
+  "why": "The total is 210. Divide by 6 to get 35."
+ },
+ {
+  "t": "add_fractions",
+  "stem": "What is 1/8 + 1/10?",
+  "options": [
+   "9/40",
+   "1/2",
+   "1/80",
+   "19/80"
+  ],
+  "why": "Use the common denominator 80: 10/80 + 8/80 = 9/40."
+ },
+ {
+  "t": "next_term",
+  "stem": "What comes next in the pattern 32, 38, 44, 50, …?",
+  "options": [
+   "56",
+   "55",
+   "58",
+   "62"
+  ],
+  "why": "Each term is 6 more than the one before. So the next term is 56."
+ },
+ {
+  "t": "what_percent",
+  "stem": "Farah scored 68 marks out of 80. What percentage is that?",
+  "options": [
+   "85%",
+   "90%",
+   "95%",
+   "68%"
+  ],
+  "why": "68 ÷ 80 × 100 = 85%."
+ },
+ {
+  "t": "count_multiples",
+  "stem": "How many multiples of 14 are there from 1 to 150?",
+  "options": [
+   "10",
+   "140",
+   "12",
+   "9"
+  ],
+  "why": "150 ÷ 14 gives a whole-number part of 10. So there are 10 multiples."
+ },
+ {
+  "t": "think_number",
+  "stem": "Leela thinks of a number, multiplies it by 5 and adds 25. The result is 60. What was the number?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "6"
+  ],
+  "why": "Work backwards: 60 − 25 = 35, and 35 ÷ 5 = 7."
+ },
+ {
+  "t": "fraction_of",
+  "stem": "What is 4/9 of 216 rupees?",
+  "options": [
+   "96",
+   "105",
+   "24",
+   "120"
+  ],
+  "why": "1/9 of 216 is 24. Take 4 of these: 4 × 24 = 96."
+ },
+ {
+  "t": "ratio_share",
+  "stem": "₹3960 is divided between Zoya and Manoj in the ratio 5:6. How much goes to Manoj?",
+  "options": [
+   "₹2160",
+   "₹1980",
+   "₹3600",
+   "₹1800"
+  ],
+  "why": "There are 11 equal parts of ₹360 each. Manoj gets 6 parts, which is ₹2160."
+ },
+ {
+  "t": "outfits",
+  "stem": "There are 9 flavours and 3 toppings. Choosing one of each, how many different ice cream cups are possible?",
+  "options": [
+   "27",
+   "12",
+   "18",
+   "54"
+  ],
+  "why": "Each of the 9 flavours can go with any of the 3 toppings: 9 × 3 = 27."
+ },
+ {
+  "t": "leftover",
+  "stem": "158 beads are shared equally among 13 bracelets, giving each as many whole ones as possible. How many beads are left over?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "12"
+  ],
+  "why": "13 × 12 = 156. 158 − 156 = 2 left over."
+ },
+ {
+  "t": "order_of_ops",
+  "stem": "What is the value of 20 + 9 ÷ 3 × 3?",
+  "options": [
+   "29",
+   "26",
+   "21",
+   "30"
+  ],
+  "why": "Divide and multiply from left to right: 9 ÷ 3 × 3 = 9. Then add 20 to get 29."
+ },
+ {
+  "t": "box_volume",
+  "stem": "A lunch box is 9 cm long, 7 cm wide and 7 cm high, shaped as a cuboid. What is its volume?",
+  "options": [
+   "441 cm³",
+   "350 cm³",
+   "504 cm³",
+   "375 cm³"
+  ],
+  "why": "Volume = 9 × 7 × 7 = 441 cm³."
+ },
+ {
+  "t": "percent_of",
+  "stem": "A library has 1120 books and 15% of them are story books. How many story books are there?",
+  "options": [
+   "168",
+   "280",
+   "336",
+   "84"
+  ],
+  "why": "15% of 1120 = 1120 × 15 ÷ 100 = 168."
+ },
+ {
+  "t": "proportion_rate",
+  "stem": "A cook makes 30 rotis in 5 minutes. At the same rate, how many rotis are made in 15 minutes?",
+  "options": [
+   "90",
+   "96",
+   "84",
+   "40"
+  ],
+  "why": "The rate is 30 ÷ 5 = 6 a minute. In 15 minutes that is 6 × 15 = 90."
+ },
+ {
+  "t": "savings",
+  "stem": "Zoya already has ₹500 and saves ₹50 every week for a sewing machine. How much will there be after 14 weeks?",
+  "options": [
+   "₹1200",
+   "₹700",
+   "₹1700",
+   "₹1150"
+  ],
+  "why": "Savings add 50 × 14 = ₹700. With the ₹500 already there, the total is ₹1200."
+ }
+]

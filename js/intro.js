@@ -1,37 +1,122 @@
 // The opening scene: a baby panda and a tiny dragon walk up to her, then run past into the app.
-// The art is original and fixed; no data goes into this markup.
+// The characters are our own, painted in the brush-and-wash tradition. No data goes into this markup.
 const SEEN = "little-leaves-intro";
 
-const eye = (x, y) => `<circle cx="${x}" cy="${y}" r="6" fill="#241c1a"/><circle cx="${x + 2}" cy="${y - 2}" r="2.2" fill="#fff"/>`;
-const blush = (x, y) => `<ellipse cx="${x}" cy="${y}" rx="8" ry="5" fill="#f59aa8"/>`;
-const smile = (x, y) => `<path d="M${x - 8} ${y}q8 9 16 0" fill="none" stroke="#241c1a" stroke-width="3" stroke-linecap="round"/>`;
+// Brush and ink, painted with arithmetic. No filters, so it stays smooth while it moves.
+const INK = "#191716";
+const LEAF = "#4a8f4f";
 
-const PANDA = `<svg viewBox="0 0 160 200" aria-hidden="true">
-  <g class="foot foot--a"><ellipse cx="58" cy="184" rx="20" ry="13" fill="#2f2a2a"/></g>
-  <g class="foot foot--b"><ellipse cx="102" cy="184" rx="20" ry="13" fill="#2f2a2a"/></g>
-  <ellipse cx="80" cy="145" rx="46" ry="42" fill="#fff" stroke="#d9d4cd" stroke-width="2"/>
-  <g class="arm arm--a"><ellipse cx="36" cy="140" rx="13" ry="27" fill="#2f2a2a" transform="rotate(24 36 140)"/></g>
-  <g class="arm arm--b"><ellipse cx="124" cy="140" rx="13" ry="27" fill="#2f2a2a" transform="rotate(-24 124 140)"/></g>
-  <circle cx="34" cy="34" r="22" fill="#2f2a2a"/><circle cx="126" cy="34" r="22" fill="#2f2a2a"/>
-  <ellipse cx="80" cy="74" rx="62" ry="56" fill="#fff" stroke="#d9d4cd" stroke-width="2"/>
-  <ellipse cx="55" cy="74" rx="15" ry="20" fill="#2f2a2a" transform="rotate(32 55 74)"/>
-  <ellipse cx="105" cy="74" rx="15" ry="20" fill="#2f2a2a" transform="rotate(-32 105 74)"/>
-  ${eye(58, 72)}${eye(102, 72)}<ellipse cx="80" cy="92" rx="8" ry="6" fill="#2f2a2a"/>${smile(80, 101)}${blush(38, 98)}${blush(122, 98)}
+let seed = 7;
+const wobble = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647 - 0.5; };
+const f = (n) => n.toFixed(1);
+
+// A smooth closed shape through points.
+function shape(pts, fill, extra = "") {
+  const mid = (a, b) => `${f((a[0] + b[0]) / 2)} ${f((a[1] + b[1]) / 2)}`;
+  const d = pts.map((p, i) => `Q${f(p[0])} ${f(p[1])} ${mid(p, pts[(i + 1) % pts.length])}`).join("");
+  return `<path d="M${mid(pts[pts.length - 1], pts[0])}${d}Z" fill="${fill}" ${extra}/>`;
+}
+
+// A dab of ink or wash: an oval with an uneven edge.
+function blob(cx, cy, rx, ry, fill = INK, turn = 0, rough = 0.09, extra = "") {
+  const a0 = (turn * Math.PI) / 180;
+  return shape(Array.from({ length: 16 }, (_, i) => {
+    const a = (i / 16) * Math.PI * 2, k = 1 + wobble() * rough;
+    const x = Math.cos(a) * rx * k, y = Math.sin(a) * ry * k;
+    return [cx + x * Math.cos(a0) - y * Math.sin(a0), cy + x * Math.sin(a0) + y * Math.cos(a0)];
+  }), fill, extra);
+}
+
+// A brush stroke through points: thin where the brush lands and lifts, heavy in the middle.
+function brush(pts, width, fill = INK, extra = "") {
+  const at = (i) => pts[Math.max(0, Math.min(pts.length - 1, i))];
+  const line = [];
+  for (let s = 0; s < pts.length - 1; s++) {
+    for (let k = 0; k < 8; k++) {
+      const t = k / 8;
+      line.push([0, 1].map((d) => 0.5 * (2 * at(s)[d] + (at(s + 1)[d] - at(s - 1)[d]) * t
+        + (2 * at(s - 1)[d] - 5 * at(s)[d] + 4 * at(s + 1)[d] - at(s + 2)[d]) * t * t
+        + (3 * at(s)[d] - at(s - 1)[d] - 3 * at(s + 1)[d] + at(s + 2)[d]) * t * t * t)));
+    }
+  }
+  line.push(at(pts.length - 1));
+  const sides = [[], []];
+  line.forEach((p, i) => {
+    const a = line[Math.max(0, i - 1)], b = line[Math.min(line.length - 1, i + 1)];
+    const len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+    const w = (width / 2) * (0.25 + 0.75 * Math.sin(Math.PI * (0.06 + 0.86 * (i / (line.length - 1))))) * (1 + wobble() * 0.35);
+    const nx = (-(b[1] - a[1]) / len) * w, ny = ((b[0] - a[0]) / len) * w;
+    sides[0].push([p[0] + nx, p[1] + ny]);
+    sides[1].unshift([p[0] - nx, p[1] - ny]);
+  });
+  return `<path d="M${sides.flat().map((p) => `${f(p[0])} ${f(p[1])}`).join("L")}Z" fill="${fill}" ${extra}/>`;
+}
+
+// A circle drawn in one sweep, left a little open, as ink painters do.
+const sweep = (cx, cy, rx, ry, from, to, width) => brush(Array.from({ length: 9 }, (_, i) => {
+  const a = ((from + ((to - from) * i) / 8) * Math.PI) / 180;
+  return [cx + Math.cos(a) * rx * (1 + wobble() * 0.04), cy + Math.sin(a) * ry * (1 + wobble() * 0.04)];
+}), width);
+
+const eye = (x, y) => blob(x, y, 5.5, 6, INK) + `<circle cx="${x + 2}" cy="${y - 2}" r="2" fill="#fff"/>`;
+const smile = (x, y) => brush([[x - 9, y - 1], [x, y + 6], [x + 9, y - 1]], 4);
+const leaf = (x, y, turn) => `<g transform="rotate(${turn} ${x} ${y})">${shape([[x, y], [x + 10, y - 11], [x + 28, y - 8], [x + 36, y], [x + 24, y + 7], [x + 9, y + 7]], LEAF)}${brush([[x - 6, y + 2], [x + 12, y - 1], [x + 28, y - 2]], 2)}</g>`;
+
+// Our own panda cub, with a new leaf on its head.
+const panda = () => `<svg viewBox="0 0 160 200" aria-hidden="true">
+  <g class="foot foot--a">${blob(55, 181, 22, 15, INK, -8)}</g><g class="foot foot--b">${blob(105, 181, 22, 15, INK, 8)}</g>
+  ${blob(80, 146, 45, 40, "#fff")}${blob(100, 152, 20, 28, "#8d8883", 10, 0.2, 'opacity=".22"')}
+  ${blob(80, 124, 48, 17, INK, 0, 0.14)}
+  ${sweep(80, 146, 45, 40, 5, 175, 6)}
+  <g class="arm arm--a">${blob(37, 145, 14, 30, INK, 26, 0.13)}</g><g class="arm arm--b">${blob(123, 145, 14, 30, INK, -26, 0.13)}</g>
+  ${blob(34, 32, 20, 19, INK, -20, 0.18)}${blob(126, 32, 20, 19, INK, 20, 0.18)}
+  ${blob(80, 73, 60, 54, "#fff", 0, 0.04)}${blob(108, 84, 26, 34, "#8d8883", 25, 0.2, 'opacity=".16"')}
+  ${sweep(80, 73, 60, 54, -60, 245, 6)}
+  ${blob(54, 74, 15, 21, INK, 34, 0.15)}${blob(106, 74, 15, 21, INK, -34, 0.15)}
+  ${eye(57, 72)}${eye(103, 72)}<circle cx="57" cy="72" r="6.5" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="103" cy="72" r="6.5" fill="none" stroke="#fff" stroke-width="1.5"/>
+  ${blob(80, 92, 9, 6, INK)}${smile(80, 104)}${leaf(80, 19, -34)}
 </svg>`;
 
-const DRAGON = `<svg viewBox="0 0 160 200" aria-hidden="true">
-  <g class="wing wing--a"><path d="M52 118C16 74 4 92 8 128c12-8 20-4 22 8 8-10 16-8 22 2z" fill="#c9b2ee"/></g>
-  <g class="wing wing--b"><path d="M108 118c36-44 48-26 44 10-12-8-20-4-22 8-8-10-16-8-22 2z" fill="#c9b2ee"/></g>
-  <path d="M112 168q36 10 36-18l10 8-6-22-16 14 8 3q-4 14-30 2z" fill="#5fbfa8"/>
-  <g class="foot foot--a"><ellipse cx="60" cy="184" rx="18" ry="12" fill="#4aa791"/></g>
-  <g class="foot foot--b"><ellipse cx="100" cy="184" rx="18" ry="12" fill="#4aa791"/></g>
-  <ellipse cx="80" cy="145" rx="40" ry="42" fill="#6fcfb6"/><ellipse cx="80" cy="154" rx="24" ry="28" fill="#fdf0cd"/>
-  <g class="arm arm--a"><ellipse cx="44" cy="138" rx="10" ry="20" fill="#5fbfa8" transform="rotate(34 44 138)"/></g>
-  <g class="arm arm--b"><ellipse cx="116" cy="138" rx="10" ry="20" fill="#5fbfa8" transform="rotate(-34 116 138)"/></g>
-  <path d="M48 34L36 4l30 20zM112 34l12-30-30 20z" fill="#f0b429"/>
-  <path d="M68 24l6-14 6 12 6-12 6 14z" fill="#f28c28"/>
-  <ellipse cx="80" cy="70" rx="54" ry="50" fill="#6fcfb6"/><ellipse cx="80" cy="96" rx="34" ry="22" fill="#8fdcc7"/>
-  ${eye(58, 66)}${eye(102, 66)}<circle cx="70" cy="90" r="3" fill="#2f6d5f"/><circle cx="90" cy="90" r="3" fill="#2f6d5f"/>${smile(80, 101)}${blush(40, 88)}${blush(120, 88)}
+// Our own dragon hatchling, still wearing a piece of its shell.
+const dragon = () => `<svg viewBox="0 0 160 200" aria-hidden="true">
+  <g class="wing wing--a">${shape([[55, 118], [22, 82], [6, 104], [12, 134], [26, 122], [36, 138], [46, 128], [60, 140]], "#55504c")}${brush([[56, 118], [24, 84], [7, 108], [12, 134]], 7)}</g>
+  <g class="wing wing--b">${shape([[105, 118], [138, 82], [154, 104], [148, 134], [134, 122], [124, 138], [114, 128], [100, 140]], "#55504c")}${brush([[104, 118], [136, 84], [153, 108], [148, 134]], 7)}</g>
+  ${brush([[104, 170], [132, 183], [150, 170], [144, 152], [154, 142]], 15)}
+  <g class="foot foot--a">${blob(60, 183, 18, 11, INK, -6)}</g><g class="foot foot--b">${blob(100, 183, 18, 11, INK, 6)}</g>
+  ${blob(80, 146, 38, 40, "#9d9893", 0, 0.08)}${blob(80, 154, 22, 27, "#fff", 0, 0.1)}
+  ${sweep(80, 146, 39, 41, -20, 200, 6)}
+  ${[142, 154, 166].map((y) => brush([[66, y], [80, y + 4], [94, y]], 2.5)).join("")}
+  <g class="arm arm--a">${brush([[52, 126], [40, 142], [46, 156]], 16)}</g><g class="arm arm--b">${brush([[108, 126], [120, 142], [114, 156]], 16)}</g>
+  ${blob(80, 74, 52, 47, "#b9b4ae", 0, 0.05)}${blob(80, 97, 34, 22, "#fff", 0, 0.06)}
+  ${sweep(80, 74, 52, 47, -50, 240, 6)}
+  ${brush([[42, 44], [28, 26], [26, 8]], 12)}${brush([[118, 44], [132, 26], [134, 8]], 12)}
+  ${shape([[50, 34], [56, 18], [72, 8], [92, 8], [106, 19], [112, 36], [100, 28], [91, 40], [80, 28], [70, 40], [61, 29]], "#fff")}${brush([[50, 34], [56, 17], [80, 6], [104, 17], [112, 36]], 4)}${brush([[50, 34], [61, 30], [70, 40], [80, 29], [91, 40], [100, 29], [112, 36]], 2.5)}
+  ${eye(59, 69)}${eye(101, 69)}${blob(72, 91, 3, 3.5)}${blob(88, 91, 3, 3.5)}${smile(80, 104)}
+  ${brush([[50, 96], [34, 100], [24, 112]], 3)}${brush([[110, 96], [126, 100], [136, 112]], 3)}
+</svg>`;
+
+// Still scenery: misty hills, bamboo and a wet stroke of ground.
+const hill = (x, y, w, h, o) => shape([[x - w, y], [x - w * 0.5, y - h * 0.55], [x - w * 0.15, y - h], [x + w * 0.2, y - h * 0.92], [x + w * 0.55, y - h * 0.45], [x + w, y], [x, y + 20]], "url(#mist)", `opacity="${o}"`);
+
+function cane(x, y, height, lean) {
+  const at = (t) => [x + lean * t * t, y - height * t];
+  let out = "";
+  for (let i = 0; i < 4; i++) out += brush([at(i / 4 + 0.008), at(i / 4 + 0.12), at((i + 1) / 4 - 0.008)], 7 - i);
+  for (const t of [0.45, 0.72, 0.98]) {
+    const [px, py] = at(t);
+    for (const [dx, dy] of [[34, 12], [-30, 16], [20, -22]]) out += brush([[px, py], [px + dx * 0.5, py + dy * 0.35], [px + dx * (1 + wobble() * 0.4), py + dy]], 8);
+  }
+  return out;
+}
+
+const scenery = () => `<svg class="intro__scene" viewBox="0 0 390 844" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs><linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f6a66"/><stop offset="1" stop-color="#6f6a66" stop-opacity="0"/></linearGradient></defs>
+  ${hill(70, 520, 105, 290, 0.3)}${hill(330, 500, 120, 320, 0.26)}${hill(205, 500, 90, 190, 0.17)}
+  ${brush([[10, 655], [110, 640], [220, 652], [385, 634]], 20, "#55504c", 'opacity=".28"')}
+  ${brush([[30, 668], [150, 660], [290, 668]], 6, INK, 'opacity=".55"')}
+  ${cane(26, 690, 250, 22)}${cane(52, 680, 160, -14)}${cane(366, 672, 270, -26)}${cane(342, 690, 150, 16)}
+  ${blob(44, 678, 46, 20, "#8d8883", -6, 0.25, 'opacity=".5"')}${sweep(44, 678, 46, 20, 180, 360, 5)}
+  ${blob(352, 674, 40, 24, "#8d8883", 8, 0.25, 'opacity=".5"')}${sweep(352, 674, 40, 24, 170, 350, 5)}
 </svg>`;
 
 // Resolves when the scene ends or she taps it. Shows once each time the app is opened.
@@ -44,9 +129,10 @@ export function playIntro() {
   scene.type = "button";
   scene.className = "intro";
   scene.setAttribute("aria-label", "Skip the opening scene");
-  scene.innerHTML = `<span class="intro__title">Little Leaves</span>
-    <span class="intro__pal intro__pal--left"><span class="intro__hop">${PANDA}</span></span>
-    <span class="intro__pal intro__pal--right"><span class="intro__hop">${DRAGON}</span></span>
+  seed = 7;   // the same painting every time
+  scene.innerHTML = `${scenery()}<span class="intro__title">Little Leaves<small>Small steps. Warm hearts. Let’s begin.</small></span>
+    <span class="intro__pal intro__pal--left"><span class="intro__hop">${panda()}</span></span>
+    <span class="intro__pal intro__pal--right"><span class="intro__hop">${dragon()}</span></span>
     <span class="intro__skip">Tap to skip</span>`;
   document.body.append(scene);
   return new Promise((resolve) => {

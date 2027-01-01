@@ -4,17 +4,27 @@ A calm daily quiz with extra rounds, trophies and science cards.
 Static site. No server, no libraries, no tracking.
 
 ## What is in it
-- **Daily quiz:** 2 English, 2 DILR and 2 maths questions. Only this quiz moves the level.
+- **Daily quiz:** 2 English, 2 DILR and 2 maths questions.
 - **Extra quizzes:** no limit. Mixed or one subject.
 - **Question bank:** 5,100 questions, 1,020 at each of 5 levels.
 - **Trophies:** for levels, streaks and milestones. A trophy is never taken away.
 - **Science, biatch:** 200 swipe cards, each with a source link.
 
-## Rules
-- A daily quiz counts from 4 answered questions.
-- 24 of 30 over the last 5 counted days moves up one level. There is no automatic move down.
-- Any level can be picked in Settings. A picked level wins no trophy.
-- A streak survives one rest day at a time.
+## Level algorithm
+It runs after every answer, in every quiz. See `answer()` in `js/engine.js`.
+
+```
+right answer:  run = run + 1
+               if run = 3 and level < 5:  level = level + 1, run = 0
+miss or skip:  run = 0
+               if level > 1:  level = level - 1
+then:          swap the unseen questions to the new level
+```
+
+- A DILR pair that is already on screen stays as it is.
+- A level picked in Settings sets `run` to 0. It wins no level trophy.
+- A streak of days survives one rest day at a time.
+- To change the difficulty, change `UP_STREAK` in `js/engine.js`.
 
 ## Run on your computer
 1. Run `python3 -m http.server 8000`.

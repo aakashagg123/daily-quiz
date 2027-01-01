@@ -2,9 +2,7 @@
 export const LEVELS = ["Seed", "Sprout", "Bud", "Bloom", "Canopy"];
 export const SECTIONS = ["English", "DILR", "Maths"];
 export const MAX_LEVEL = 5;
-export const WINDOW = 5;          // counted daily quizzes that decide a level-up
-export const PASS = 24;           // correct answers needed out of 30
-export const MIN_ANSWERED = 4;    // a daily quiz counts from this many answers
+export const UP_STREAK = 3;       // right answers in a row that move up one level
 export const PER_ROUND = 6;
 
 export function dateKey(d = new Date()) {
@@ -15,7 +13,7 @@ export function dateKey(d = new Date()) {
 const dayNumber = (key) => Math.round(Date.parse(`${key}T00:00:00Z`) / 86400000);
 
 export function initialState() {
-  return { v: 2, level: 1, highest: 1, window: [], rounds: [], trophies: {}, facts: { seen: [], saved: [] },
+  return { v: 2, level: 1, highest: 1, run: 0, rounds: [], trophies: {}, facts: { seen: [], saved: [] },
     settings: { babyLines: true, largeText: false } };
 }
 
@@ -67,40 +65,70 @@ export function startRound(state, bank, date, { daily = false, section = "Mixed"
 export const score = (round, questions) => round.answers.reduce((n, a, i) => n + (a === questions[i].answer ? 1 : 0), 0);
 export const answeredCount = (round) => round.answers.filter((a) => a !== null).length;
 
-// Close a round once. Only a daily quiz moves the level. Returns the new level, else null.
-export function finishRound(state, round, questions) {
-  if (!round || round.done) return null;
+// THE LEVEL ALGORITHM. It runs after every answer, in every quiz.
+//   right answer      -> run + 1. At UP_STREAK: level + 1 (up to MAX_LEVEL), run = 0.
+//   miss or skip      -> run = 0, level - 1 (down to 1).
+// So after a fall she climbs back only with UP_STREAK right answers in a row.
+// Returns +1, -1 or 0: the change of level.
+export function answer(state, round, choice, correct) {
+  round.answers.push(choice);
+  const before = state.level;
+  if (choice === correct) {
+    state.run = (state.run ?? 0) + 1;
+    if (state.run >= UP_STREAK && state.level < MAX_LEVEL) {
+      state.level += 1;
+      state.highest = Math.max(state.highest, state.level);
+      state.run = 0;
+    }
+    state.run = Math.min(state.run, UP_STREAK - 1);
+  } else {
+    state.run = 0;
+    state.level = Math.max(1, state.level - 1);
+  }
+  return state.level - before;
+}
+
+// Swap the questions she has not seen yet for ones at her present level.
+// bank must be the bank of state.level. A DILR pair already begun is kept whole.
+export function retune(state, bank, round) {
+  const sectionOf = (i) => round.section !== "Mixed" ? round.section : SECTIONS[Math.floor(i / 2)];
+  let from = round.answers.length;
+  // DILR pairs sit at even + odd positions. The context of a begun pair is already read.
+  if (from % 2 === 1 && sectionOf(from) === "DILR") from += 1;
+  const stale = [];
+  for (let i = from; i < round.ids.length; i++) if (Number(round.ids[i][1]) !== state.level) stale.push(i);
+  if (!stale.length) return;
+  const kept = round.ids.filter((_, i) => !stale.includes(i));
+  const others = { rounds: state.rounds.map((r) => (r === round ? { ids: kept } : r)) };
+  for (const section of SECTIONS) {
+    const slots = stale.filter((i) => sectionOf(i) === section);
+    if (!slots.length) continue;
+    const fresh = pickQuestions(others, bank, section).filter((id) => !kept.includes(id));
+    slots.forEach((i, k) => { round.ids[i] = fresh[k]; });
+  }
+}
+
+// Close a round once.
+export function finishRound(round, questions) {
+  if (!round || round.done) return;
   round.done = true;
   round.score = score(round, questions);
-  if (!round.daily || answeredCount(round) < MIN_ANSWERED || round.level !== state.level) return null;
-  state.window = [...state.window, round.score].slice(-WINDOW);
-  const total = state.window.reduce((a, b) => a + b, 0);
-  if (state.window.length < WINDOW || total < PASS || state.level >= MAX_LEVEL) return null;
-  delete state.parked?.[state.level];
-  state.level += 1;
-  state.highest = Math.max(state.highest, state.level);
-  state.window = [];
-  return state.level;
 }
 
 // Close daily quizzes left half done on earlier days.
 export function settle(state, today, questionsFor) {
-  let levelUp = null;
   for (const round of state.rounds) {
     if (round.done || !round.daily || round.date >= today) continue;
     const questions = questionsFor(round.ids);
-    if (questions) levelUp = finishRound(state, round, questions) ?? levelUp;
+    if (questions) finishRound(round, questions);
   }
-  return levelUp;
 }
 
 // A level chosen by hand. It does not change "highest", so it wins no level trophy.
-// Points are kept per level, so switching away and back loses nothing.
 export function setLevel(state, level) {
   if (!Number.isInteger(level) || level < 1 || level > MAX_LEVEL || level === state.level) return;
-  state.parked = { ...state.parked, [state.level]: state.window };
-  state.window = state.parked[level] ?? [];
   state.level = level;
+  state.run = 0;
 }
 
 export const playedDates = (state) => [...new Set(state.rounds.filter((r) => answeredCount(r) > 0).map((r) => r.date))].sort();
@@ -124,7 +152,7 @@ export function migrate(old) {
     date, daily: true, section: "Mixed", level: d.level, ids: [1, 2, 3, 4, 5, 6].map((k) => `${d.set}-q${k}`),
     answers: d.answers, done: d.done, ...(d.done ? { score: d.score ?? 0 } : {}),
   }));
-  return { ...initialState(), level: old.level, highest: old.highest, window: old.window, rounds, settings: old.settings };
+  return { ...initialState(), level: old.level, highest: old.highest, rounds, settings: old.settings };
 }
 
 // Check a saved or restored state before the app trusts it.
@@ -133,7 +161,7 @@ export function isValidState(s) {
   const strings = (a) => Array.isArray(a) && a.every((x) => typeof x === "string");
   return Boolean(
     s && s.v === 2 && int(s.level, 1, MAX_LEVEL) && int(s.highest, 1, MAX_LEVEL)
-    && [s.window, ...Object.values(s.parked ?? {})].every((w) => Array.isArray(w) && w.length <= WINDOW && w.every((n) => int(n, 0, PER_ROUND)))
+    && int(s.run ?? 0, 0, UP_STREAK - 1)
     && s.settings && typeof s.settings.babyLines === "boolean" && typeof s.settings.largeText === "boolean"
     && s.trophies && typeof s.trophies === "object" && Object.values(s.trophies).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
     && s.facts && strings(s.facts.seen) && strings(s.facts.saved)

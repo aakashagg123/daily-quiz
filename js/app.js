@@ -81,10 +81,10 @@ function show(tab, ...nodes) {
 async function refresh() {
   today = E.dateKey();
   await needIds(state.rounds.filter((r) => !r.done && r.daily).flatMap((r) => r.ids));
-  const up = E.settle(state, today, questionsFor);
+  E.settle(state, today, questionsFor);
   const won = award(state, today);
   persist();
-  return { up, won };
+  return { won };
 }
 
 const wonCard = (won) => won.length ? h("section", { class: "card card--soft stack" },
@@ -93,29 +93,28 @@ const wonCard = (won) => won.length ? h("section", { class: "card card--soft sta
 
 // ---------- quiz ----------
 async function home() {
-  const { up, won } = await refresh();
+  const { won } = await refresh();
   const bank = await need(state.level);
   const daily = E.dailyFor(state, today);
   const open = [...state.rounds].reverse().find((r) => !r.daily && !r.done && r.date === today);
   const grown = E.playedDates(state).length;
   const streak = E.streaks(state, today).current;
-  const total = state.window.reduce((a, b) => a + b, 0);
+  const run = state.run ?? 0;
   const section = h("select", { "aria-label": "Subject for an extra quiz" },
     h("option", { value: "Mixed" }, "Mixed"), E.SECTIONS.map((s) => h("option", { value: s }, s)));
   show("home",
-    up ? h("p", { class: "card card--soft" }, `${line("levelUp", baby(), today)} Welcome to ${levelName(up)}.`) : null,
     wonCard(won),
     h("section", { class: "card card--soft" }, h("p", { class: "small soft" }, "Today’s thought"), h("h2", {}, line("thought", baby(), today))),
     h("section", { class: "card stack" },
       h("div", { class: "row row--between" }, h("h3", {}, "Daily quiz"), h("span", { class: "small soft" }, "6 questions · about 10 minutes")),
-      h("div", { class: "meter", role: "img", "aria-label": `${total} of ${E.PASS} points to the next level` }, h("span", { style: `width:${Math.min(100, (total / E.PASS) * 100)}%` })),
+      h("div", { class: "meter", role: "img", "aria-label": `${run} of ${E.UP_STREAK} right answers in a row` }, h("span", { style: `width:${(run / E.UP_STREAK) * 100}%` })),
       h("p", { class: "small soft" }, state.level < E.MAX_LEVEL
-        ? `Points: ${total} of ${E.PASS}. Counted days: ${state.window.length} of ${E.WINDOW}. Only the daily quiz moves your level.`
-        : "You are at the top level."),
+        ? `Right answers in a row: ${run} of ${E.UP_STREAK}. Reach ${E.UP_STREAK} to move up. A miss moves you down one level.`
+        : "You are at the top level. A miss moves you down one level."),
       button(!daily ? "Start today’s quiz" : daily.done ? "See today’s result" : "Continue today’s quiz", () => play({ daily: true }), "btn--block")),
     h("section", { class: "card stack" },
       h("h3", {}, "Extra quizzes"),
-      h("p", { class: "small soft" }, "Play as many as you like. They are practice and do not change your level."),
+      h("p", { class: "small soft" }, "Play as many as you like. Every answer counts towards your level."),
       open ? button(`Continue your ${open.section.toLowerCase() === "dilr" ? "DILR" : open.section.toLowerCase()} quiz`, () => run(open), "btn--block") : null,
       h("div", { class: "row" }, section, button("Start a new one", () => play({ section: section.value }), "btn--quiet")),
       h("p", { class: "small soft" }, `${E.freshLeft(state, bank).toLocaleString("en-IN")} fresh questions left at this level.`)),
@@ -136,6 +135,10 @@ async function play(options) {
 }
 
 async function run(round) {
+  if (!round.done && round.answers.length < E.PER_ROUND) {
+    E.retune(state, await need(state.level), round);
+    persist();
+  }
   await needIds(round.ids);
   const questions = questionsFor(round.ids);
   if (!questions) {   // a question was withdrawn after this round was made
@@ -147,16 +150,16 @@ async function run(round) {
   question(round, questions, round.answers.length, false);
 }
 
-function question(round, questions, i, answered) {
+function question(round, questions, i, answered, move = 0) {
   const q = questions[i];
   const picked = round.answers[i];
   const choose = (choice) => {
     // A tab left open past midnight starts the new day.
     if (E.dateKey() !== today) return home();
     if (round.answers.length !== i) return run(round);
-    round.answers.push(choice);
+    const change = E.answer(state, round, choice, q.answer);
     persist();
-    question(round, questions, i, true);
+    question(round, questions, i, true, change);
   };
   const option = (text, k) => {
     const right = answered && k === q.answer;
@@ -177,12 +180,14 @@ function question(round, questions, i, answered) {
       ? h("section", { class: "card card--soft", "aria-live": "polite" },
           h("h3", {}, line(mood, baby(), q.id + today)),
           h("p", { class: "context" }, q.why),
+          move > 0 ? h("p", {}, h("strong", {}, `${line("levelUp", baby(), q.id)} Now at ${levelName(state.level)}.`)) : null,
+          move < 0 ? h("p", { class: "small" }, `Next up: ${levelName(state.level)}. ${E.UP_STREAK} right in a row takes you back up.`) : null,
           button(i + 1 < questions.length ? "Next question" : "See my result", () => run(round), "btn--block"))
       : button("Skip this one", () => choose(null), "btn--quiet"));
 }
 
 function summary(round, questions) {
-  const up = E.finishRound(state, round, questions);
+  E.finishRound(round, questions);
   const won = award(state, today);
   persist();
   const bySection = E.SECTIONS.map((s) => {
@@ -191,12 +196,11 @@ function summary(round, questions) {
   }).filter(([, , of]) => of);
   show("home",
     h("section", { class: "card card--soft" }, h("h1", {}, line("done", baby(), `${round.date}-${state.rounds.length}`))),
-    up ? h("section", { class: "card card--soft" }, h("h2", {}, line("levelUp", baby(), today)), h("p", {}, `From your next quiz: ${levelName(up)}.`)) : null,
     wonCard(won),
     h("section", { class: "card stack" },
       h("h2", {}, `${round.score} of ${questions.length}`),
       bySection.map(([s, got, of]) => h("div", { class: "field" }, h("span", {}, s), h("span", { class: "badge" }, `${got} of ${of}`))),
-      round.daily && E.answeredCount(round) < E.MIN_ANSWERED ? h("p", { class: "small soft" }, "A gentle day. It does not count for or against your level.") : null),
+      h("p", { class: "small soft" }, `You are at ${levelName(state.level)}.`)),
     button("One more quiz", () => play({ section: round.section }), "btn--block"),
     button("Review the answers", () => review(round), "btn--quiet btn--block"));
 }
@@ -397,7 +401,7 @@ function settings() {
     h("section", { class: "card stack" },
       toggle("babyLines", "Baby lines"), toggle("largeText", "Larger text"),
       h("h3", {}, "Level"), levels,
-      h("p", { class: "small soft" }, "Pick any level. It applies from the next quiz you start. Level trophies are won by playing, not by picking.")),
+      h("p", { class: "small soft" }, "Pick any level. It applies from the next question. Level trophies are won by playing, not by picking.")),
     h("section", { class: "card stack" },
       h("h3", {}, "Daily reminder"),
       h("p", { class: "small soft" }, "Make a calendar file, then open it to add the reminder."),

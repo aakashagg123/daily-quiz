@@ -14,23 +14,59 @@ const date = (n) => new Date(Date.UTC(2027, 0, n)).toISOString().slice(0, 10);
 function playDay(state, n, right, options = { daily: true }) {
   const round = E.startRound(state, bank, date(n), options);
   const q = questionsFor(round.ids);
-  round.answers = q.map((x, i) => (i < right ? x.answer : (x.answer + 1) % 4));
-  return E.finishRound(state, round, q);
+  q.forEach((x, i) => E.answer(state, round, i < right ? x.answer : (x.answer + 1) % 4, x.answer));
+  E.finishRound(round, q);
 }
 
-test("24 of 30 moves up, 23 does not", () => {
-  for (const [scores, level] of [[[6, 6, 4, 4, 4], 2], [[6, 5, 4, 4, 4], 1]]) {
+const banks = [1, 2, 3, 4, 5].map(read);
+const level = (id) => Number(id[1]);
+function give(state, ...marks) {   // 1 = right, 0 = miss, null = skip
+  const round = { answers: [] };
+  return marks.map((m) => E.answer(state, round, m === null ? null : m ? 2 : 0, 2));
+}
+
+test("three right in a row moves up; one miss or skip moves down", () => {
+  const state = E.initialState();
+  assert.deepEqual(give(state, 1, 1, 1), [0, 0, 1]);
+  assert.deepEqual(give(state, 1, 1, null), [0, 0, -1]);
+  assert.equal(state.level, 1);
+  assert.deepEqual(give(state, 1, 1, 0, 1, 1), [0, 0, 0, 0, 0]);
+  assert.deepEqual(give(state, 1), [1]);
+});
+
+test("level stays between 1 and 5, and a binge can reach the top", () => {
+  const state = E.initialState();
+  give(state, 0, 0);
+  assert.equal(state.level, 1);
+  for (let i = 0; i < 30; i++) give(state, 1);
+  assert.equal(state.level, 5);
+  assert.ok(E.isValidState(JSON.parse(JSON.stringify(state))));
+  give(state, 0);
+  assert.equal(state.level, 4);
+  assert.equal(state.highest, 5);
+});
+
+test("unseen questions follow the level; a begun DILR pair stays whole", () => {
+  for (const [section, seen] of [["Mixed", 1], ["Mixed", 3], ["DILR", 1], ["Maths", 2]]) {
     const state = E.initialState();
-    scores.forEach((s, i) => playDay(state, i + 1, s));
-    assert.equal(state.level, level);
+    const round = E.startRound(state, bank, date(1), { section });
+    const before = [...round.ids];
+    round.answers = Array(seen).fill(0);
+    state.level = 3;
+    E.retune(state, banks[2], round);
+    const pair = section !== "Maths" && seen % 2 === 1 && (section === "DILR" || seen === 3);
+    const keep = seen + (pair ? 1 : 0);
+    assert.deepEqual(round.ids.slice(0, keep), before.slice(0, keep));
+    assert.ok(round.ids.slice(keep).every((id) => level(id) === 3), `${section} ${seen}`);
+    assert.equal(new Set(round.ids).size, 6);
+    const sections = round.ids.map((id) => E.SECTIONS.find((s) => banks[level(id) - 1][s].some((q) => q.id === id)));
+    assert.deepEqual(sections, section === "Mixed" ? ["English", "English", "DILR", "DILR", "Maths", "Maths"] : Array(6).fill(section));
   }
 });
 
-test("extra quizzes are unlimited, fresh, and never move the level", () => {
+test("extra quizzes are unlimited and fresh", () => {
   const state = E.initialState();
-  for (let i = 0; i < 40; i++) playDay(state, 1, 6, { section: "Mixed" });
-  assert.equal(state.level, 1);
-  assert.deepEqual(state.window, []);
+  for (let i = 0; i < 20; i++) playDay(state, 1, 0, { section: "Mixed" });
   const ids = state.rounds.flatMap((r) => r.ids);
   assert.equal(new Set(ids).size, ids.length);
 });
@@ -46,22 +82,13 @@ test("subject quizzes hold one subject, and DILR stays in pairs", () => {
   for (const i of [0, 2, 4]) assert.equal(d[i].g, d[i + 1].g);
 });
 
-test("one daily quiz per date, and finishing twice counts once", () => {
+test("one daily quiz per date; a half-done one is closed later", () => {
   const state = E.initialState();
   const first = E.startRound(state, bank, date(1), { daily: true });
   assert.equal(E.startRound(state, bank, date(1), { daily: true }), first);
-  playDay(state, 2, 6);
-  E.finishRound(state, state.rounds[1], questionsFor(state.rounds[1].ids));
-  assert.equal(state.window.length, 1);
-});
-
-test("a short daily does not count; a half-done one is closed later", () => {
-  const state = E.initialState();
-  const round = E.startRound(state, bank, date(1), { daily: true });
-  round.answers = [0, 1, 2];
+  first.answers = [0, 1, 2];
   E.settle(state, date(2), questionsFor);
-  assert.deepEqual(state.window, []);
-  assert.ok(round.done);
+  assert.ok(first.done);
 });
 
 test("with every question used, the oldest come back", () => {
@@ -70,18 +97,14 @@ test("with every question used, the oldest come back", () => {
   for (let i = 0; i < 10; i++) assert.equal(new Set(E.pickQuestions(state, small, "Mixed")).size, 6), E.startRound(state, small, date(1));
 });
 
-test("any level can be picked by hand; it wins no trophy and keeps points", () => {
+test("any level can be picked by hand; it wins no trophy", () => {
   const state = E.initialState();
-  playDay(state, 1, 5);
+  playDay(state, 1, 2);
   E.setLevel(state, 5);
-  assert.equal(state.level, 5);
-  assert.equal(state.highest, 1);
-  assert.ok(E.isValidState(JSON.parse(JSON.stringify(state))));
+  assert.deepEqual([state.level, state.highest, state.run], [5, 1, 0]);
   assert.ok(!award(state, date(1)).some((t) => t.id.startsWith("l")));
   E.setLevel(state, 9);
   assert.equal(state.level, 5);
-  E.setLevel(state, 1);
-  assert.deepEqual(state.window, [5]);
 });
 
 test("one rest day keeps a streak, two end it", () => {
@@ -95,9 +118,9 @@ test("one rest day keeps a streak, two end it", () => {
 test("trophies are won once and kept", () => {
   const state = E.initialState();
   [1, 2, 3].forEach((n) => playDay(state, n, 6));
-  assert.deepEqual(award(state, date(3)).map((t) => t.id).sort(), ["first", "perfect", "s3"]);
+  assert.deepEqual(award(state, date(3)).map((t) => t.id).sort(), ["first", "l2", "l3", "l4", "l5", "perfect", "s3"]);
   assert.deepEqual(award(state, date(40)), []);
-  assert.equal(Object.keys(state.trophies).length, 3);
+  assert.equal(Object.keys(state.trophies).length, 7);
   for (const t of TROPHIES) assert.match(trophySvg(t), /^<svg.*<\/svg>$/);
 });
 

@@ -21,7 +21,7 @@ def table(level, r):
         growth = {s: (v[2] - v[0]) / v[0] for s, v in d.items()}
         ranked = sorted(shops, key=lambda s: -tot[s])
         g = sorted(shops, key=lambda s: -growth[s])
-        if tot[ranked[0]] != tot[ranked[1]] and growth[g[0]] - growth[g[1]] > 0.02:
+        if tot[ranked[0]] != tot[ranked[1]] and growth[g[0]] > 0 and growth[g[0]] - growth[g[1]] > 0.02:
             break
     ctx = "Books sold by each shop\n" + "\n".join(f"{s}: " + ", ".join(f"{m} {v}" for m, v in zip(months, d[s])) for s in shops)
     others = lambda win: r.sample([s for s in shops if s != win], 3)
@@ -39,7 +39,7 @@ def table(level, r):
               f"{a} sold {tot[a]} and {b} sold {tot[b]}. The difference is {diff}.")
     else:
         q2 = (ctx, "Which shop had the highest percentage growth from Jan to Mar?", g[0], others(g[0]),
-              "Growth: " + ", ".join(f"{s} {growth[s] * 100:.1f}%" for s in shops) + ".")
+              "Growth: " + ", ".join(f"{s} {growth[s] * 100:.2f}%" for s in shops) + ".")
     return [q1, q2]
 
 

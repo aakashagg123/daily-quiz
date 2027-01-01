@@ -35,7 +35,7 @@ def near(rng, x, steps, fmt=num):
 def percent_of(r):
     p, n = r.choice([5, 10, 15, 20, 25, 40, 60, 75]), r.choice(range(80, 900, 20))
     a = Fraction(p * n, 100)
-    return f"What is {p}% of {n}?", num(a), near(r, a, [2, 5, 10, 20]), f"10% of {n} is {num(Fraction(n, 10))}. Scale it to {p}%: {num(a)}."
+    return f"What is {p}% of {n}?", num(a), near(r, a, [2, 5, 10, 20]), f"10% means one tenth: {n} ÷ 10 = {num(a)}." if p == 10 else f"10% of {n} is {num(Fraction(n, 10))}. Scale it to {p}%: {num(a)}."
 
 
 def discount(r):
@@ -105,7 +105,7 @@ def bells(r):
 
 def fraction_left(r):
     d = r.choice([4, 5, 6, 8])
-    k = r.randrange(1, d // 2 + 1)
+    k = r.choice([k for k in range(1, d // 2 + 1) if gcd(k, d) == 1])
     n = d * r.randrange(6, 30)
     left = n - n * k // d
     return (f"A book has {n} pages. {r.choice(NAMES)} has read {k}/{d} of it. How many pages are left?",
@@ -130,7 +130,8 @@ def successive(r):
         if v != net and word(v) not in wrong:
             wrong.append(word(v))
     return (f"A price rises by {a}% and then falls by {b}%. What is the net change?", word(net), wrong[:3],
-            f"100 → {100 + a} → {num(100 + net)}. That is {word(net)}.")
+            f"100 → {100 + a} → {num(100 + net)}. " + ("So there is no change." if net == 0 else
+            f"That is {'an' if word(net).startswith(('8', '11', '18')) else 'a'} {word(net)}."))
 
 
 def markup(r):
@@ -153,7 +154,7 @@ def pipes(r):
     t = Fraction(a * b, b - a)
     h = lambda z: f"{num(z)} hours"
     return (f"A pipe fills a tank in {a} hours. A leak empties the full tank in {b} hours. With both open, how long does the empty tank take to fill?",
-            h(t), near(r, t, [2, 3, 4], h), f"Each hour adds 1/{a} and loses 1/{b}. That is {b - a}/{a * b} of the tank. So {num(t)} hours.")
+            h(t), near(r, t, [2, 3, 4], h), f"Each hour adds 1/{a} and loses 1/{b}. The net gain is {Fraction(1, a) - Fraction(1, b)} of the tank per hour. So {num(t)} hours.")
 
 
 def trains(r):
@@ -171,7 +172,7 @@ def add_water(r):
     a, b, k = r.choice([(3, 1), (4, 1), (5, 2), (7, 3), (2, 1), (5, 3)]) + (r.choice([4, 5, 6, 8, 10]),)
     milk, water = a * k, b * k
     add = milk - water
-    return (f"A {milk + water} litre mix has milk and water in the ratio {a}:{b}. How much water makes the ratio 1:1?",
+    return (f"A {milk + water} litre mix has milk and water in the ratio {a}:{b}. How much water must be added to make the ratio 1:1?",
             f"{add} litres", near(r, add, [2, 4, k, 5], lambda z: f"{num(z)} litres"), f"Milk {milk}, water {water}. Add {milk} − {water} = {add} litres.")
 
 
@@ -184,7 +185,11 @@ def compound(r):
 
 
 def ages(r):
-    child, k, yrs = r.randrange(6, 14), r.choice([3, 4, 5]), r.choice([4, 5, 6, 8])
+    while True:  # the mother was 20 to 35 when her son was born
+        child, k = r.randrange(6, 14), r.choice([3, 4, 5])
+        if 20 <= child * (k - 1) <= 35:
+            break
+    yrs = r.choice([4, 5, 6, 8])
     parent = child * k
     return (f"A mother is {k} times as old as her son. In {yrs} years their ages will add to {parent + child + 2 * yrs}. How old is the son now?",
             num(child), near(r, child, [1, 2, 3, 4]), f"Now their sum is {parent + child} = {k + 1} × son. So the son is {child}.")

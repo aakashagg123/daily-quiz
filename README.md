@@ -35,7 +35,8 @@ CAUTION: A rebuild can change the questions behind a saved set ID.
 1. Do not rebuild a level that is in use without a reason.
 2. To correct one question, edit the source, rebuild, then check the difference with `git diff data/`.
 
-All questions are original. The answer keys for English have had no second reviewer.
+All questions are original. A separate AI solver answered all 360 without the key, then checked the
+explanations. No person has reviewed them yet. Repeat the blind check after any change to `data/`.
 
 ## Design
 See `DESIGN.md` and `styleguide.html`.

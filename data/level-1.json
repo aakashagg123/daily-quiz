@@ -40,22 +40,22 @@
      "Bharat"
     ],
     "answer": 3,
-    "why": "Totals: Bharat 500, Deepak 240, Chandni 350, Anand 400.",
-    "context": "Books sold by each shop\nBharat: Jan 190, Feb 140, Mar 170\nDeepak: Jan 40, Feb 100, Mar 100\nChandni: Jan 100, Feb 180, Mar 70\nAnand: Jan 120, Feb 190, Mar 90"
+    "why": "Totals: Bharat 400, Deepak 210, Anand 260, Chandni 320.",
+    "context": "Books sold by each shop\nBharat: Jan 70, Feb 140, Mar 190\nDeepak: Jan 40, Feb 110, Mar 60\nAnand: Jan 60, Feb 140, Mar 60\nChandni: Jan 100, Feb 180, Mar 40"
    },
    {
     "id": "L1-001-q4",
     "section": "DILR",
-    "stem": "How many more books did Bharat sell than Deepak in all?",
+    "stem": "How many more books did Bharat sell than Chandni in all?",
     "options": [
-     "270",
-     "280",
-     "250",
-     "260"
+     "90",
+     "100",
+     "70",
+     "80"
     ],
     "answer": 3,
-    "why": "Bharat sold 500 and Deepak sold 240. The difference is 260.",
-    "context": "Books sold by each shop\nBharat: Jan 190, Feb 140, Mar 170\nDeepak: Jan 40, Feb 100, Mar 100\nChandni: Jan 100, Feb 180, Mar 70\nAnand: Jan 120, Feb 190, Mar 90"
+    "why": "Bharat sold 400 and Chandni sold 320. The difference is 80.",
+    "context": "Books sold by each shop\nBharat: Jan 70, Feb 140, Mar 190\nDeepak: Jan 40, Feb 110, Mar 60\nAnand: Jan 60, Feb 140, Mar 60\nChandni: Jan 100, Feb 180, Mar 40"
    },
    {
     "id": "L1-001-q5",
@@ -118,21 +118,21 @@
    {
     "id": "L1-002-q3",
     "section": "DILR",
-    "stem": "Who sits 4th from the left?",
+    "stem": "Who sits 3rd from the left?",
     "options": [
-     "Chetan",
+     "Lata",
      "Jay",
      "Isha",
-     "Esha"
+     "Diya"
     ],
     "answer": 1,
-    "why": "Left to right: Chetan, Isha, Esha, Jay.",
-    "context": "Isha, Jay, Esha and Chetan sit in a row of 4 chairs, all facing you. Left means your left.\n• Esha sits immediately to the left of Jay.\n• Chetan is not 4th from the left.\n• Isha sits immediately to the left of Esha."
+    "why": "Left to right: Lata, Diya, Jay, Isha.",
+    "context": "Isha, Lata, Diya and Jay sit in a row of 4 chairs, all facing you. Left means your left.\n• Lata and Jay do not sit next to each other.\n• Lata sits somewhere to the left of Jay.\n• Diya sits somewhere to the left of Isha.\n• Isha is not 3rd from the left."
    },
    {
     "id": "L1-002-q4",
     "section": "DILR",
-    "stem": "Where does Chetan sit, counting from the left?",
+    "stem": "Where does Lata sit, counting from the left?",
     "options": [
      "3rd",
      "1st",
@@ -140,8 +140,8 @@
      "4th"
     ],
     "answer": 1,
-    "why": "Left to right: Chetan, Isha, Esha, Jay.",
-    "context": "Isha, Jay, Esha and Chetan sit in a row of 4 chairs, all facing you. Left means your left.\n• Esha sits immediately to the left of Jay.\n• Chetan is not 4th from the left.\n• Isha sits immediately to the left of Esha."
+    "why": "Left to right: Lata, Diya, Jay, Isha.",
+    "context": "Isha, Lata, Diya and Jay sit in a row of 4 chairs, all facing you. Left means your left.\n• Lata and Jay do not sit next to each other.\n• Lata sits somewhere to the left of Jay.\n• Diya sits somewhere to the left of Isha.\n• Isha is not 3rd from the left."
    },
    {
     "id": "L1-002-q5",
@@ -204,30 +204,30 @@
    {
     "id": "L1-003-q3",
     "section": "DILR",
-    "stem": "Which drink does Asha like?",
+    "stem": "Which drink does Isha like?",
     "options": [
      "Cannot be told",
-     "buttermilk",
      "coffee",
-     "lassi"
+     "buttermilk",
+     "juice"
     ],
     "answer": 3,
-    "why": "Answer: Chetan – buttermilk; Diya – coffee; Asha – lassi.",
-    "context": "Chetan, Diya and Asha each like a different drink: lassi, buttermilk, coffee.\n• Asha does not drink buttermilk.\n• Diya does not drink lassi.\n• Diya does not drink buttermilk."
+    "why": "Answer: Isha – juice; Esha – buttermilk; Asha – coffee.",
+    "context": "Isha, Esha and Asha each like a different drink: juice, coffee, buttermilk.\n• Isha does not drink coffee.\n• Esha does not drink juice.\n• Esha does not drink coffee."
    },
    {
     "id": "L1-003-q4",
     "section": "DILR",
-    "stem": "Who drinks coffee?",
+    "stem": "Who drinks buttermilk?",
     "options": [
      "Cannot be told",
      "Asha",
-     "Diya",
-     "Chetan"
+     "Esha",
+     "Isha"
     ],
     "answer": 2,
-    "why": "Answer: Chetan – buttermilk; Diya – coffee; Asha – lassi.",
-    "context": "Chetan, Diya and Asha each like a different drink: lassi, buttermilk, coffee.\n• Asha does not drink buttermilk.\n• Diya does not drink lassi.\n• Diya does not drink buttermilk."
+    "why": "Answer: Isha – juice; Esha – buttermilk; Asha – coffee.",
+    "context": "Isha, Esha and Asha each like a different drink: juice, coffee, buttermilk.\n• Isha does not drink coffee.\n• Esha does not drink juice.\n• Esha does not drink coffee."
    },
    {
     "id": "L1-003-q5",
@@ -272,7 +272,7 @@
      "We discussed about the plan."
     ],
     "answer": 0,
-    "why": "“Discuss” takes no preposition."
+    "why": "“Discuss” needs no preposition before its object."
    },
    {
     "id": "L1-004-q2",
@@ -293,27 +293,27 @@
     "stem": "How many do yoga but do not walk?",
     "options": [
      "20",
-     "27",
-     "22",
-     "25"
+     "18",
+     "13",
+     "15"
     ],
     "answer": 2,
-    "why": "29 − 7 = 22.",
-    "context": "In a group of 63 women, 29 do yoga, 29 go walking and 7 do both."
+    "why": "32 − 19 = 13.",
+    "context": "In a group of 50 women, 32 do yoga, 34 go walking and 19 do both."
    },
    {
     "id": "L1-004-q4",
     "section": "DILR",
     "stem": "How many do neither?",
     "options": [
-     "12",
-     "17",
-     "9",
-     "10"
+     "3",
+     "6",
+     "0",
+     "1"
     ],
     "answer": 0,
-    "why": "63 − (29 + 29 − 7) = 12.",
-    "context": "In a group of 63 women, 29 do yoga, 29 go walking and 7 do both."
+    "why": "50 − (32 + 34 − 19) = 3.",
+    "context": "In a group of 50 women, 32 do yoga, 34 go walking and 19 do both."
    },
    {
     "id": "L1-004-q5",
@@ -350,7 +350,7 @@
    {
     "id": "L1-005-q1",
     "section": "English",
-    "stem": "Three sentences form a paragraph. Which one does not belong?\nA. Honeybees visit flowers to collect nectar.\nB. In doing so they carry pollen.\nC. This helps plants make seeds.\nD. Some people are afraid of lizards.",
+    "stem": "Which sentence does not belong in the paragraph?\nA. Honeybees visit flowers to collect nectar.\nB. In doing so they carry pollen.\nC. This helps plants make seeds.\nD. Some people are afraid of lizards.",
     "options": [
      "Sentence A",
      "Sentence B",
@@ -363,7 +363,7 @@
    {
     "id": "L1-005-q2",
     "section": "English",
-    "stem": "Three sentences form a paragraph. Which one does not belong?\nA. Walking is a gentle form of exercise.\nB. It needs no special equipment.\nC. Shoe factories employ many workers.\nD. Even ten minutes can lift your mood.",
+    "stem": "Which sentence does not belong in the paragraph?\nA. Walking is a gentle form of exercise.\nB. It needs no special equipment.\nC. Shoe factories employ many workers.\nD. Even ten minutes can lift your mood.",
     "options": [
      "Sentence C",
      "Sentence A",
@@ -378,28 +378,28 @@
     "section": "DILR",
     "stem": "Which shop sold the most books over the three months?",
     "options": [
+     "Anand",
      "Bharat",
      "Chandni",
-     "Deepak",
      "Ekta"
     ],
     "answer": 2,
-    "why": "Totals: Bharat 380, Chandni 320, Ekta 310, Deepak 520.",
-    "context": "Books sold by each shop\nBharat: Jan 70, Feb 170, Mar 140\nChandni: Jan 40, Feb 190, Mar 90\nEkta: Jan 40, Feb 80, Mar 190\nDeepak: Jan 180, Feb 180, Mar 160"
+    "why": "Totals: Chandni 420, Ekta 240, Anand 340, Bharat 340.",
+    "context": "Books sold by each shop\nChandni: Jan 120, Feb 130, Mar 170\nEkta: Jan 70, Feb 70, Mar 100\nAnand: Jan 80, Feb 140, Mar 120\nBharat: Jan 100, Feb 170, Mar 70"
    },
    {
     "id": "L1-005-q4",
     "section": "DILR",
-    "stem": "How many more books did Deepak sell than Bharat in all?",
+    "stem": "How many more books did Anand sell than Ekta in all?",
     "options": [
-     "150",
-     "130",
-     "140",
-     "160"
+     "110",
+     "90",
+     "100",
+     "120"
     ],
     "answer": 2,
-    "why": "Deepak sold 520 and Bharat sold 380. The difference is 140.",
-    "context": "Books sold by each shop\nBharat: Jan 70, Feb 170, Mar 140\nChandni: Jan 40, Feb 190, Mar 90\nEkta: Jan 40, Feb 80, Mar 190\nDeepak: Jan 180, Feb 180, Mar 160"
+    "why": "Anand sold 340 and Ekta sold 240. The difference is 100.",
+    "context": "Books sold by each shop\nChandni: Jan 120, Feb 130, Mar 170\nEkta: Jan 70, Feb 70, Mar 100\nAnand: Jan 80, Feb 140, Mar 120\nBharat: Jan 100, Feb 170, Mar 70"
    },
    {
     "id": "L1-005-q5",
@@ -436,7 +436,7 @@
    {
     "id": "L1-006-q1",
     "section": "English",
-    "stem": "Three sentences form a paragraph. Which one does not belong?\nA. Libraries lend books free of charge.\nB. Many also offer quiet rooms for study.\nC. Some run story hours for children.\nD. Paper is made from wood pulp.",
+    "stem": "Which sentence does not belong in the paragraph?\nA. Libraries lend books free of charge.\nB. Many also offer quiet rooms for study.\nC. Some run story hours for children.\nD. Paper is made from wood pulp.",
     "options": [
      "Sentence D",
      "Sentence A",
@@ -462,30 +462,30 @@
    {
     "id": "L1-006-q3",
     "section": "DILR",
-    "stem": "Who sits 1st from the left?",
+    "stem": "Who sits 3rd from the left?",
     "options": [
-     "Esha",
+     "Bina",
      "Isha",
-     "Gauri",
-     "Bina"
+     "Farhan",
+     "Gauri"
     ],
     "answer": 2,
-    "why": "Left to right: Gauri, Bina, Esha, Isha.",
-    "context": "Gauri, Esha, Isha and Bina sit in a row of 4 chairs, all facing you. Left means your left.\n• Bina sits immediately to the left of Esha.\n• Gauri sits at one of the two ends.\n• Isha sits at one of the two ends.\n• Exactly one person sits between Gauri and Esha."
+    "why": "Left to right: Bina, Gauri, Farhan, Isha.",
+    "context": "Bina, Gauri, Farhan and Isha sit in a row of 4 chairs, all facing you. Left means your left.\n• Farhan sits immediately to the left of Isha.\n• Bina and Isha do not sit next to each other.\n• Gauri sits immediately to the left of Farhan."
    },
    {
     "id": "L1-006-q4",
     "section": "DILR",
-    "stem": "Where does Isha sit, counting from the left?",
+    "stem": "Where does Gauri sit, counting from the left?",
     "options": [
+     "1st",
      "2nd",
      "4th",
-     "1st",
      "3rd"
     ],
     "answer": 1,
-    "why": "Left to right: Gauri, Bina, Esha, Isha.",
-    "context": "Gauri, Esha, Isha and Bina sit in a row of 4 chairs, all facing you. Left means your left.\n• Bina sits immediately to the left of Esha.\n• Gauri sits at one of the two ends.\n• Isha sits at one of the two ends.\n• Exactly one person sits between Gauri and Esha."
+    "why": "Left to right: Bina, Gauri, Farhan, Isha.",
+    "context": "Bina, Gauri, Farhan and Isha sit in a row of 4 chairs, all facing you. Left means your left.\n• Farhan sits immediately to the left of Isha.\n• Bina and Isha do not sit next to each other.\n• Gauri sits immediately to the left of Farhan."
    },
    {
     "id": "L1-006-q5",
@@ -548,30 +548,30 @@
    {
     "id": "L1-007-q3",
     "section": "DILR",
-    "stem": "Which drink does Asha like?",
+    "stem": "Which drink does Gauri like?",
     "options": [
-     "buttermilk",
+     "lassi",
      "Cannot be told",
      "juice",
-     "chai"
+     "coffee"
     ],
     "answer": 3,
-    "why": "Answer: Bina – juice; Esha – buttermilk; Asha – chai.",
-    "context": "Bina, Esha and Asha each like a different drink: buttermilk, juice, chai.\n• Esha does not drink juice.\n• Asha does not drink juice.\n• Esha does not drink chai."
+    "why": "Answer: Gauri – coffee; Lata – lassi; Isha – juice.",
+    "context": "Gauri, Lata and Isha each like a different drink: lassi, coffee, juice.\n• Isha does not drink coffee.\n• Lata does not drink juice.\n• Lata does not drink coffee."
    },
    {
     "id": "L1-007-q4",
     "section": "DILR",
-    "stem": "Who drinks buttermilk?",
+    "stem": "Who drinks lassi?",
     "options": [
-     "Bina",
-     "Asha",
-     "Esha",
+     "Gauri",
+     "Isha",
+     "Lata",
      "Cannot be told"
     ],
     "answer": 2,
-    "why": "Answer: Bina – juice; Esha – buttermilk; Asha – chai.",
-    "context": "Bina, Esha and Asha each like a different drink: buttermilk, juice, chai.\n• Esha does not drink juice.\n• Asha does not drink juice.\n• Esha does not drink chai."
+    "why": "Answer: Gauri – coffee; Lata – lassi; Isha – juice.",
+    "context": "Gauri, Lata and Isha each like a different drink: lassi, coffee, juice.\n• Isha does not drink coffee.\n• Lata does not drink juice.\n• Lata does not drink coffee."
    },
    {
     "id": "L1-007-q5",
@@ -636,28 +636,28 @@
     "section": "DILR",
     "stem": "How many do yoga but do not walk?",
     "options": [
-     "19",
-     "9",
-     "12",
-     "14"
+     "30",
+     "34",
+     "27",
+     "25"
     ],
     "answer": 2,
-    "why": "17 − 5 = 12.",
-    "context": "In a group of 46 women, 17 do yoga, 30 go walking and 5 do both."
+    "why": "35 − 8 = 27.",
+    "context": "In a group of 76 women, 35 do yoga, 41 go walking and 8 do both."
    },
    {
     "id": "L1-008-q4",
     "section": "DILR",
     "stem": "How many do neither?",
     "options": [
-     "4",
-     "7",
-     "11",
-     "6"
+     "8",
+     "5",
+     "6",
+     "10"
     ],
     "answer": 0,
-    "why": "46 − (17 + 30 − 5) = 4.",
-    "context": "In a group of 46 women, 17 do yoga, 30 go walking and 5 do both."
+    "why": "76 − (35 + 41 − 8) = 8.",
+    "context": "In a group of 76 women, 35 do yoga, 41 go walking and 8 do both."
    },
    {
     "id": "L1-008-q5",
@@ -723,27 +723,27 @@
     "stem": "Which shop sold the most books over the three months?",
     "options": [
      "Chandni",
+     "Ekta",
      "Bharat",
-     "Anand",
-     "Ekta"
+     "Deepak"
     ],
     "answer": 2,
-    "why": "Totals: Chandni 320, Ekta 370, Anand 520, Bharat 470.",
-    "context": "Books sold by each shop\nChandni: Jan 100, Feb 80, Mar 140\nEkta: Jan 110, Feb 180, Mar 80\nAnand: Jan 180, Feb 170, Mar 170\nBharat: Jan 110, Feb 190, Mar 170"
+    "why": "Totals: Ekta 190, Deepak 330, Bharat 460, Chandni 360.",
+    "context": "Books sold by each shop\nEkta: Jan 40, Feb 80, Mar 70\nDeepak: Jan 140, Feb 150, Mar 40\nBharat: Jan 190, Feb 120, Mar 150\nChandni: Jan 150, Feb 50, Mar 160"
    },
    {
     "id": "L1-009-q4",
     "section": "DILR",
-    "stem": "How many more books did Anand sell than Ekta in all?",
+    "stem": "How many more books did Chandni sell than Deepak in all?",
     "options": [
-     "160",
-     "140",
-     "170",
-     "150"
+     "40",
+     "20",
+     "50",
+     "30"
     ],
     "answer": 3,
-    "why": "Anand sold 520 and Ekta sold 370. The difference is 150.",
-    "context": "Books sold by each shop\nChandni: Jan 100, Feb 80, Mar 140\nEkta: Jan 110, Feb 180, Mar 80\nAnand: Jan 180, Feb 170, Mar 170\nBharat: Jan 110, Feb 190, Mar 170"
+    "why": "Chandni sold 360 and Deepak sold 330. The difference is 30.",
+    "context": "Books sold by each shop\nEkta: Jan 40, Feb 80, Mar 70\nDeepak: Jan 140, Feb 150, Mar 40\nBharat: Jan 190, Feb 120, Mar 150\nChandni: Jan 150, Feb 50, Mar 160"
    },
    {
     "id": "L1-009-q5",
@@ -808,28 +808,28 @@
     "section": "DILR",
     "stem": "Who sits 3rd from the left?",
     "options": [
-     "Farhan",
-     "Diya",
-     "Isha",
-     "Esha"
+     "Chetan",
+     "Gauri",
+     "Hari",
+     "Jay"
     ],
     "answer": 0,
-    "why": "Left to right: Esha, Diya, Farhan, Isha.",
-    "context": "Farhan, Diya, Esha and Isha sit in a row of 4 chairs, all facing you. Left means your left.\n• Exactly one person sits between Diya and Isha.\n• Esha sits immediately to the left of Diya.\n• Diya sits somewhere to the left of Isha."
+    "why": "Left to right: Hari, Gauri, Chetan, Jay.",
+    "context": "Chetan, Hari, Jay and Gauri sit in a row of 4 chairs, all facing you. Left means your left.\n• Jay is not 2nd from the left.\n• Exactly one person sits between Hari and Chetan.\n• Chetan is not 2nd from the left.\n• Hari sits at one of the two ends."
    },
    {
     "id": "L1-010-q4",
     "section": "DILR",
-    "stem": "Where does Esha sit, counting from the left?",
+    "stem": "Where does Jay sit, counting from the left?",
     "options": [
-     "1st",
-     "2nd",
      "4th",
-     "3rd"
+     "3rd",
+     "2nd",
+     "1st"
     ],
     "answer": 0,
-    "why": "Left to right: Esha, Diya, Farhan, Isha.",
-    "context": "Farhan, Diya, Esha and Isha sit in a row of 4 chairs, all facing you. Left means your left.\n• Exactly one person sits between Diya and Isha.\n• Esha sits immediately to the left of Diya.\n• Diya sits somewhere to the left of Isha."
+    "why": "Left to right: Hari, Gauri, Chetan, Jay.",
+    "context": "Chetan, Hari, Jay and Gauri sit in a row of 4 chairs, all facing you. Left means your left.\n• Jay is not 2nd from the left.\n• Exactly one person sits between Hari and Chetan.\n• Chetan is not 2nd from the left.\n• Hari sits at one of the two ends."
    },
    {
     "id": "L1-010-q5",
@@ -892,30 +892,30 @@
    {
     "id": "L1-011-q3",
     "section": "DILR",
-    "stem": "Which drink does Kiran like?",
+    "stem": "Which drink does Lata like?",
     "options": [
      "Cannot be told",
-     "chai",
+     "coffee",
      "juice",
      "lassi"
     ],
     "answer": 2,
-    "why": "Answer: Isha – chai; Farhan – lassi; Kiran – juice.",
-    "context": "Isha, Farhan and Kiran each like a different drink: lassi, chai, juice.\n• Isha does not drink lassi.\n• Kiran does not drink lassi.\n• Kiran does not drink chai."
+    "why": "Answer: Lata – juice; Chetan – coffee; Asha – lassi.",
+    "context": "Lata, Chetan and Asha each like a different drink: juice, lassi, coffee.\n• Lata does not drink lassi.\n• Asha does not drink coffee.\n• Lata does not drink coffee."
    },
    {
     "id": "L1-011-q4",
     "section": "DILR",
-    "stem": "Who drinks lassi?",
+    "stem": "Who drinks coffee?",
     "options": [
-     "Isha",
-     "Farhan",
-     "Kiran",
+     "Lata",
+     "Chetan",
+     "Asha",
      "Cannot be told"
     ],
     "answer": 1,
-    "why": "Answer: Isha – chai; Farhan – lassi; Kiran – juice.",
-    "context": "Isha, Farhan and Kiran each like a different drink: lassi, chai, juice.\n• Isha does not drink lassi.\n• Kiran does not drink lassi.\n• Kiran does not drink chai."
+    "why": "Answer: Lata – juice; Chetan – coffee; Asha – lassi.",
+    "context": "Lata, Chetan and Asha each like a different drink: juice, lassi, coffee.\n• Lata does not drink lassi.\n• Asha does not drink coffee.\n• Lata does not drink coffee."
    },
    {
     "id": "L1-011-q5",
@@ -980,50 +980,50 @@
     "section": "DILR",
     "stem": "How many do yoga but do not walk?",
     "options": [
-     "27",
      "28",
-     "37",
-     "30"
+     "32",
+     "27",
+     "25"
     ],
     "answer": 3,
-    "why": "44 − 14 = 30.",
-    "context": "In a group of 69 women, 44 do yoga, 28 go walking and 14 do both."
+    "why": "40 − 15 = 25.",
+    "context": "In a group of 66 women, 40 do yoga, 27 go walking and 15 do both."
    },
    {
     "id": "L1-012-q4",
     "section": "DILR",
     "stem": "How many do neither?",
     "options": [
-     "8",
-     "18",
-     "16",
-     "11"
+     "19",
+     "17",
+     "12",
+     "14"
     ],
     "answer": 3,
-    "why": "69 − (44 + 28 − 14) = 11.",
-    "context": "In a group of 69 women, 44 do yoga, 28 go walking and 14 do both."
+    "why": "66 − (40 + 27 − 15) = 14.",
+    "context": "In a group of 66 women, 40 do yoga, 27 go walking and 15 do both."
    },
    {
     "id": "L1-012-q5",
     "section": "Maths",
-    "stem": "A book has 138 pages. Tara has read 3/6 of it. How many pages are left?",
+    "stem": "A book has 126 pages. Ravi has read 1/6 of it. How many pages are left?",
     "options": [
-     "69",
-     "66",
-     "46",
-     "63"
+     "105",
+     "99",
+     "108",
+     "102"
     ],
     "answer": 0,
-    "why": "3/6 of 138 is 69. 138 − 69 = 69."
+    "why": "1/6 of 126 is 21. 126 − 21 = 105."
    },
    {
     "id": "L1-012-q6",
     "section": "Maths",
-    "stem": "Meera can paint a wall in 10 hours and Imran in 15 hours. How long do they take together?",
+    "stem": "Ravi can paint a wall in 10 hours and Arjun in 15 hours. How long do they take together?",
     "options": [
-     "8 hours",
+     "4 hours",
      "6 hours",
-     "5 hours",
+     "8 hours",
      "7 hours"
     ],
     "answer": 1,
@@ -1038,15 +1038,15 @@
    {
     "id": "L1-013-q1",
     "section": "English",
-    "stem": "The shop on our lane closes on Tuesdays. Today the shutter is up and the owner is selling milk.\n\nWhat can we conclude?",
+    "stem": "The shop on our lane is always shut on Tuesdays. Today is a Tuesday, yet the shutter is up and the owner is selling milk.\n\nWhat can we conclude?",
     "options": [
      "The shop has a new owner.",
-     "Milk is sold only today.",
-     "The shop never closes.",
-     "Today is not an ordinary closed Tuesday."
+     "The shop will never shut again.",
+     "The shop sells milk only on Tuesdays.",
+     "Today is an exception to the usual pattern."
     ],
     "answer": 3,
-    "why": "An open shop suggests it is not Tuesday, or the usual rule changed today."
+    "why": "The usual pattern is broken today. Nothing tells us why, or what happens next."
    },
    {
     "id": "L1-013-q2",
@@ -1066,54 +1066,54 @@
     "section": "DILR",
     "stem": "Which shop sold the most books over the three months?",
     "options": [
-     "Anand",
-     "Bharat",
+     "Deepak",
+     "Ekta",
      "Chandni",
-     "Ekta"
+     "Anand"
     ],
     "answer": 1,
-    "why": "Totals: Anand 300, Ekta 320, Bharat 480, Chandni 280.",
-    "context": "Books sold by each shop\nAnand: Jan 110, Feb 110, Mar 80\nEkta: Jan 70, Feb 160, Mar 90\nBharat: Jan 150, Feb 180, Mar 150\nChandni: Jan 100, Feb 90, Mar 90"
+    "why": "Totals: Chandni 190, Deepak 190, Ekta 360, Anand 300.",
+    "context": "Books sold by each shop\nChandni: Jan 50, Feb 50, Mar 90\nDeepak: Jan 50, Feb 70, Mar 70\nEkta: Jan 60, Feb 180, Mar 120\nAnand: Jan 110, Feb 110, Mar 80"
    },
    {
     "id": "L1-013-q4",
     "section": "DILR",
-    "stem": "How many more books did Anand sell than Chandni in all?",
+    "stem": "How many more books did Anand sell than Deepak in all?",
     "options": [
-     "10",
-     "40",
-     "30",
-     "20"
+     "100",
+     "130",
+     "120",
+     "110"
     ],
     "answer": 3,
-    "why": "Anand sold 300 and Chandni sold 280. The difference is 20.",
-    "context": "Books sold by each shop\nAnand: Jan 110, Feb 110, Mar 80\nEkta: Jan 70, Feb 160, Mar 90\nBharat: Jan 150, Feb 180, Mar 150\nChandni: Jan 100, Feb 90, Mar 90"
+    "why": "Anand sold 300 and Deepak sold 190. The difference is 110.",
+    "context": "Books sold by each shop\nChandni: Jan 50, Feb 50, Mar 90\nDeepak: Jan 50, Feb 70, Mar 70\nEkta: Jan 60, Feb 180, Mar 120\nAnand: Jan 110, Feb 110, Mar 80"
    },
    {
     "id": "L1-013-q5",
     "section": "Maths",
-    "stem": "What is 25% of 560?",
+    "stem": "What is 10% of 860?",
     "options": [
-     "120",
-     "150",
-     "140",
-     "142"
+     "91",
+     "96",
+     "86",
+     "66"
     ],
     "answer": 2,
-    "why": "10% of 560 is 56. Scale it to 25%: 140."
+    "why": "10% means one tenth: 860 ÷ 10 = 86."
    },
    {
     "id": "L1-013-q6",
     "section": "Maths",
-    "stem": "A kurta is marked at ₹2100. The shop gives 30% off. What do you pay?",
+    "stem": "A kurta is marked at ₹1200. The shop gives 25% off. What do you pay?",
     "options": [
-     "₹1570",
-     "₹1370",
-     "₹1470",
-     "₹1520"
+     "₹1000",
+     "₹800",
+     "₹900",
+     "₹920"
     ],
     "answer": 2,
-    "why": "The discount is 30% of ₹2100 = ₹630. You pay ₹1470."
+    "why": "The discount is 25% of ₹1200 = ₹300. You pay ₹900."
    }
   ]
  },
@@ -1150,56 +1150,56 @@
    {
     "id": "L1-014-q3",
     "section": "DILR",
-    "stem": "Who sits 2nd from the left?",
+    "stem": "Who sits 3rd from the left?",
     "options": [
-     "Jay",
+     "Lata",
      "Farhan",
-     "Chetan",
-     "Kiran"
+     "Jay",
+     "Hari"
     ],
     "answer": 1,
-    "why": "Left to right: Jay, Farhan, Kiran, Chetan.",
-    "context": "Chetan, Kiran, Jay and Farhan sit in a row of 4 chairs, all facing you. Left means your left.\n• Exactly one person sits between Kiran and Jay.\n• Jay and Chetan do not sit next to each other.\n• Kiran sits somewhere to the left of Chetan."
+    "why": "Left to right: Lata, Hari, Farhan, Jay.",
+    "context": "Jay, Lata, Hari and Farhan sit in a row of 4 chairs, all facing you. Left means your left.\n• Hari is not 3rd from the left.\n• Lata sits at one of the two ends.\n• Farhan is not 2nd from the left.\n• Farhan sits immediately to the left of Jay."
    },
    {
     "id": "L1-014-q4",
     "section": "DILR",
-    "stem": "Where does Chetan sit, counting from the left?",
+    "stem": "Where does Hari sit, counting from the left?",
     "options": [
-     "3rd",
-     "2nd",
+     "1st",
      "4th",
-     "1st"
+     "2nd",
+     "3rd"
     ],
     "answer": 2,
-    "why": "Left to right: Jay, Farhan, Kiran, Chetan.",
-    "context": "Chetan, Kiran, Jay and Farhan sit in a row of 4 chairs, all facing you. Left means your left.\n• Exactly one person sits between Kiran and Jay.\n• Jay and Chetan do not sit next to each other.\n• Kiran sits somewhere to the left of Chetan."
+    "why": "Left to right: Lata, Hari, Farhan, Jay.",
+    "context": "Jay, Lata, Hari and Farhan sit in a row of 4 chairs, all facing you. Left means your left.\n• Hari is not 3rd from the left.\n• Lata sits at one of the two ends.\n• Farhan is not 2nd from the left.\n• Farhan sits immediately to the left of Jay."
    },
    {
     "id": "L1-014-q5",
     "section": "Maths",
-    "stem": "Find the average of 37, 30, 50, 22, 26.",
+    "stem": "Find the average of 31, 44, 58, 57, 40.",
     "options": [
-     "36",
-     "33",
-     "34",
-     "35"
+     "44",
+     "46",
+     "48",
+     "41"
     ],
     "answer": 1,
-    "why": "The total is 165. Divide by 5 to get 33."
+    "why": "The total is 230. Divide by 5 to get 46."
    },
    {
     "id": "L1-014-q6",
     "section": "Maths",
-    "stem": "Ravi and Tara share ₹1920 in the ratio 5:7. How much does Tara get?",
+    "stem": "Meera and Arjun share ₹810 in the ratio 4:5. How much does Arjun get?",
     "options": [
-     "₹800",
-     "₹1760",
-     "₹1120",
-     "₹1280"
+     "₹360",
+     "₹720",
+     "₹450",
+     "₹540"
     ],
     "answer": 2,
-    "why": "There are 12 parts of ₹160 each. Tara gets 7 parts = ₹1120."
+    "why": "There are 9 parts of ₹90 each. Arjun gets 5 parts = ₹450."
    }
   ]
  },
@@ -1236,56 +1236,56 @@
    {
     "id": "L1-015-q3",
     "section": "DILR",
-    "stem": "Which drink does Kiran like?",
+    "stem": "Which drink does Gauri like?",
     "options": [
      "Cannot be told",
-     "buttermilk",
+     "coffee",
      "chai",
      "juice"
     ],
     "answer": 2,
-    "why": "Answer: Kiran – chai; Gauri – juice; Jay – buttermilk.",
-    "context": "Kiran, Gauri and Jay each like a different drink: juice, chai, buttermilk.\n• Jay does not drink juice.\n• Jay does not drink chai.\n• Gauri does not drink chai."
+    "why": "Answer: Hari – juice; Isha – coffee; Gauri – chai.",
+    "context": "Hari, Isha and Gauri each like a different drink: juice, coffee, chai.\n• Isha does not drink chai.\n• Hari does not drink chai.\n• Isha does not drink juice."
    },
    {
     "id": "L1-015-q4",
     "section": "DILR",
-    "stem": "Who drinks juice?",
+    "stem": "Who drinks coffee?",
     "options": [
-     "Gauri",
+     "Isha",
      "Cannot be told",
-     "Jay",
-     "Kiran"
+     "Gauri",
+     "Hari"
     ],
     "answer": 0,
-    "why": "Answer: Kiran – chai; Gauri – juice; Jay – buttermilk.",
-    "context": "Kiran, Gauri and Jay each like a different drink: juice, chai, buttermilk.\n• Jay does not drink juice.\n• Jay does not drink chai.\n• Gauri does not drink chai."
+    "why": "Answer: Hari – juice; Isha – coffee; Gauri – chai.",
+    "context": "Hari, Isha and Gauri each like a different drink: juice, coffee, chai.\n• Isha does not drink chai.\n• Hari does not drink chai.\n• Isha does not drink juice."
    },
    {
     "id": "L1-015-q5",
     "section": "Maths",
-    "stem": "A car travels at 30 km/h for 2 hours. How far does it go?",
+    "stem": "A car travels at 60 km/h for 4 hours. How far does it go?",
     "options": [
-     "90 km",
-     "60 km",
-     "40 km",
-     "50 km"
+     "180 km",
+     "240 km",
+     "220 km",
+     "260 km"
     ],
     "answer": 1,
-    "why": "Distance = speed × time = 30 × 2 = 60 km."
+    "why": "Distance = speed × time = 60 × 4 = 240 km."
    },
    {
     "id": "L1-015-q6",
     "section": "Maths",
-    "stem": "If 8x + 17 = 145, what is x?",
+    "stem": "If 2x + 7 = 41, what is x?",
     "options": [
-     "14",
-     "13",
-     "12",
-     "16"
+     "15",
+     "21",
+     "16",
+     "17"
     ],
     "answer": 3,
-    "why": "Subtract 17: 8x = 128. Divide by 8: x = 16."
+    "why": "Subtract 7: 2x = 34. Divide by 2: x = 17."
    }
   ]
  },
@@ -1324,54 +1324,54 @@
     "section": "DILR",
     "stem": "How many do yoga but do not walk?",
     "options": [
-     "19",
-     "10",
-     "12",
-     "17"
+     "34",
+     "33",
+     "31",
+     "28"
     ],
     "answer": 2,
-    "why": "30 − 18 = 12.",
-    "context": "In a group of 64 women, 30 do yoga, 49 go walking and 18 do both."
+    "why": "39 − 8 = 31.",
+    "context": "In a group of 76 women, 39 do yoga, 34 go walking and 8 do both."
    },
    {
     "id": "L1-016-q4",
     "section": "DILR",
     "stem": "How many do neither?",
     "options": [
-     "3",
-     "8",
-     "0",
-     "6"
+     "11",
+     "18",
+     "16",
+     "13"
     ],
     "answer": 0,
-    "why": "64 − (30 + 49 − 18) = 3.",
-    "context": "In a group of 64 women, 30 do yoga, 49 go walking and 18 do both."
+    "why": "76 − (39 + 34 − 8) = 11.",
+    "context": "In a group of 76 women, 39 do yoga, 34 go walking and 8 do both."
    },
    {
     "id": "L1-016-q5",
     "section": "Maths",
-    "stem": "A rectangle has length 11 m and perimeter 36 m. What is its area?",
+    "stem": "A rectangle has length 14 m and perimeter 38 m. What is its area?",
     "options": [
-     "70 m²",
-     "67 m²",
-     "85 m²",
-     "77 m²"
+     "60 m²",
+     "84 m²",
+     "78 m²",
+     "70 m²"
     ],
     "answer": 3,
-    "why": "Width = 36/2 − 11 = 7 m. Area = 11 × 7 = 77 m²."
+    "why": "Width = 38/2 − 14 = 5 m. Area = 14 × 5 = 70 m²."
    },
    {
     "id": "L1-016-q6",
     "section": "Maths",
-    "stem": "6 notebooks cost ₹72. What do 8 notebooks cost?",
+    "stem": "4 notebooks cost ₹140. What do 12 notebooks cost?",
     "options": [
-     "₹86",
-     "₹108",
-     "₹96",
-     "₹91"
+     "₹415",
+     "₹425",
+     "₹420",
+     "₹410"
     ],
     "answer": 2,
-    "why": "One notebook costs ₹12. So 8 cost ₹96."
+    "why": "One notebook costs ₹35. So 12 cost ₹420."
    }
   ]
  },
@@ -1395,7 +1395,7 @@
    {
     "id": "L1-017-q2",
     "section": "English",
-    "stem": "Three sentences form a paragraph. Which one does not belong?\nA. Mangoes arrive in Indian markets in summer.\nB. My scooter needs a new tyre.\nC. Alphonso and Kesar are popular kinds.\nD. Families often turn them into aamras.",
+    "stem": "Which sentence does not belong in the paragraph?\nA. Mangoes arrive in Indian markets in summer.\nB. My scooter needs a new tyre.\nC. Alphonso and Kesar are popular kinds.\nD. Families often turn them into aamras.",
     "options": [
      "Sentence A",
      "Sentence C",
@@ -1410,54 +1410,54 @@
     "section": "DILR",
     "stem": "Which shop sold the most books over the three months?",
     "options": [
-     "Ekta",
-     "Chandni",
      "Deepak",
-     "Bharat"
+     "Chandni",
+     "Bharat",
+     "Anand"
     ],
     "answer": 2,
-    "why": "Totals: Ekta 370, Chandni 330, Deepak 390, Bharat 330.",
-    "context": "Books sold by each shop\nEkta: Jan 190, Feb 100, Mar 80\nChandni: Jan 60, Feb 110, Mar 160\nDeepak: Jan 100, Feb 110, Mar 180\nBharat: Jan 80, Feb 160, Mar 90"
+    "why": "Totals: Chandni 250, Anand 370, Bharat 420, Deepak 260.",
+    "context": "Books sold by each shop\nChandni: Jan 80, Feb 60, Mar 110\nAnand: Jan 160, Feb 100, Mar 110\nBharat: Jan 180, Feb 80, Mar 160\nDeepak: Jan 90, Feb 50, Mar 120"
    },
    {
     "id": "L1-017-q4",
     "section": "DILR",
-    "stem": "How many more books did Ekta sell than Bharat in all?",
+    "stem": "How many more books did Anand sell than Chandni in all?",
     "options": [
-     "40",
-     "60",
-     "50",
-     "30"
+     "120",
+     "140",
+     "130",
+     "110"
     ],
     "answer": 0,
-    "why": "Ekta sold 370 and Bharat sold 330. The difference is 40.",
-    "context": "Books sold by each shop\nEkta: Jan 190, Feb 100, Mar 80\nChandni: Jan 60, Feb 110, Mar 160\nDeepak: Jan 100, Feb 110, Mar 180\nBharat: Jan 80, Feb 160, Mar 90"
+    "why": "Anand sold 370 and Chandni sold 250. The difference is 120.",
+    "context": "Books sold by each shop\nChandni: Jan 80, Feb 60, Mar 110\nAnand: Jan 160, Feb 100, Mar 110\nBharat: Jan 180, Feb 80, Mar 160\nDeepak: Jan 90, Feb 50, Mar 120"
    },
    {
     "id": "L1-017-q5",
     "section": "Maths",
-    "stem": "What is the simple interest on ₹4000 at 8% a year for 2 years?",
+    "stem": "What is the simple interest on ₹3000 at 5% a year for 3 years?",
     "options": [
-     "₹640",
-     "₹680",
-     "₹720",
-     "₹740"
+     "₹450",
+     "₹390",
+     "₹480",
+     "₹420"
     ],
     "answer": 0,
-    "why": "Interest = 4000 × 8 × 2 / 100 = ₹640."
+    "why": "Interest = 3000 × 5 × 3 / 100 = ₹450."
    },
    {
     "id": "L1-017-q6",
     "section": "Maths",
-    "stem": "Two alarms ring every 6 and 8 minutes. They ring together now. After how many minutes do they next ring together?",
+    "stem": "Two alarms ring every 10 and 15 minutes. They ring together now. After how many minutes do they next ring together?",
     "options": [
-     "24",
-     "12",
-     "48",
-     "14"
+     "30",
+     "15",
+     "150",
+     "25"
     ],
     "answer": 0,
-    "why": "Take the lowest common multiple of 6 and 8. It is 24."
+    "why": "Take the lowest common multiple of 10 and 15. It is 30."
    }
   ]
  },
@@ -1496,19 +1496,19 @@
     "section": "DILR",
     "stem": "Who sits 1st from the left?",
     "options": [
-     "Kiran",
      "Isha",
-     "Bina",
-     "Lata"
+     "Esha",
+     "Kiran",
+     "Bina"
     ],
     "answer": 1,
-    "why": "Left to right: Isha, Bina, Kiran, Lata.",
-    "context": "Bina, Kiran, Isha and Lata sit in a row of 4 chairs, all facing you. Left means your left.\n• Isha sits immediately to the left of Bina.\n• Bina is not 3rd from the left.\n• Bina is not 4th from the left.\n• Exactly one person sits between Isha and Kiran."
+    "why": "Left to right: Esha, Kiran, Isha, Bina.",
+    "context": "Kiran, Isha, Bina and Esha sit in a row of 4 chairs, all facing you. Left means your left.\n• Isha is not 2nd from the left.\n• Esha and Bina do not sit next to each other.\n• Exactly one person sits between Kiran and Bina."
    },
    {
     "id": "L1-018-q4",
     "section": "DILR",
-    "stem": "Where does Lata sit, counting from the left?",
+    "stem": "Where does Bina sit, counting from the left?",
     "options": [
      "4th",
      "1st",
@@ -1516,34 +1516,34 @@
      "2nd"
     ],
     "answer": 0,
-    "why": "Left to right: Isha, Bina, Kiran, Lata.",
-    "context": "Bina, Kiran, Isha and Lata sit in a row of 4 chairs, all facing you. Left means your left.\n• Isha sits immediately to the left of Bina.\n• Bina is not 3rd from the left.\n• Bina is not 4th from the left.\n• Exactly one person sits between Isha and Kiran."
+    "why": "Left to right: Esha, Kiran, Isha, Bina.",
+    "context": "Kiran, Isha, Bina and Esha sit in a row of 4 chairs, all facing you. Left means your left.\n• Isha is not 2nd from the left.\n• Esha and Bina do not sit next to each other.\n• Exactly one person sits between Kiran and Bina."
    },
    {
     "id": "L1-018-q5",
     "section": "Maths",
-    "stem": "A book has 40 pages. Dev has read 1/5 of it. How many pages are left?",
+    "stem": "A book has 68 pages. Asha has read 1/4 of it. How many pages are left?",
     "options": [
-     "32",
-     "27",
-     "29",
-     "40"
+     "51",
+     "68",
+     "54",
+     "47"
     ],
     "answer": 0,
-    "why": "1/5 of 40 is 8. 40 − 8 = 32."
+    "why": "1/4 of 68 is 17. 68 − 17 = 51."
    },
    {
     "id": "L1-018-q6",
     "section": "Maths",
-    "stem": "Ravi can paint a wall in 15 hours and Imran in 10 hours. How long do they take together?",
+    "stem": "Nisha can paint a wall in 20 hours and Arjun in 30 hours. How long do they take together?",
     "options": [
-     "4 hours",
-     "7 hours",
-     "6 hours",
-     "8 hours"
+     "14 hours",
+     "15 hours",
+     "12 hours",
+     "13 hours"
     ],
     "answer": 2,
-    "why": "In one hour they do 1/15 + 1/10 = 1/6 of the wall. So 6 hours."
+    "why": "In one hour they do 1/20 + 1/30 = 1/12 of the wall. So 12 hours."
    }
   ]
  },
@@ -1608,28 +1608,28 @@
    {
     "id": "L1-019-q5",
     "section": "Maths",
-    "stem": "What is 60% of 560?",
+    "stem": "What is 5% of 880?",
     "options": [
-     "346",
-     "334",
-     "326",
-     "336"
+     "49",
+     "46",
+     "42",
+     "44"
     ],
     "answer": 3,
-    "why": "10% of 560 is 56. Scale it to 60%: 336."
+    "why": "10% of 880 is 88. Scale it to 5%: 44."
    },
    {
     "id": "L1-019-q6",
     "section": "Maths",
-    "stem": "A kurta is marked at ₹400. The shop gives 20% off. What do you pay?",
+    "stem": "A kurta is marked at ₹1900. The shop gives 25% off. What do you pay?",
     "options": [
-     "₹270",
-     "₹340",
-     "₹300",
-     "₹320"
+     "₹1405",
+     "₹1525",
+     "₹1475",
+     "₹1425"
     ],
     "answer": 3,
-    "why": "The discount is 20% of ₹400 = ₹80. You pay ₹320."
+    "why": "The discount is 25% of ₹1900 = ₹475. You pay ₹1425."
    }
   ]
  },
@@ -1694,28 +1694,28 @@
    {
     "id": "L1-020-q5",
     "section": "Maths",
-    "stem": "Find the average of 53, 43, 44, 13, 27.",
+    "stem": "Find the average of 50, 18, 42, 55, 45.",
     "options": [
-     "36",
-     "33",
-     "41",
-     "35"
+     "42",
+     "37",
+     "40",
+     "45"
     ],
     "answer": 0,
-    "why": "The total is 180. Divide by 5 to get 36."
+    "why": "The total is 210. Divide by 5 to get 42."
    },
    {
     "id": "L1-020-q6",
     "section": "Maths",
-    "stem": "Ravi and Arjun share ₹540 in the ratio 4:5. How much does Arjun get?",
+    "stem": "Meera and Arjun share ₹960 in the ratio 3:5. How much does Arjun get?",
     "options": [
-     "₹240",
      "₹360",
-     "₹480",
-     "₹300"
+     "₹720",
+     "₹840",
+     "₹600"
     ],
     "answer": 3,
-    "why": "There are 9 parts of ₹60 each. Arjun gets 5 parts = ₹300."
+    "why": "There are 8 parts of ₹120 each. Arjun gets 5 parts = ₹600."
    }
   ]
  }

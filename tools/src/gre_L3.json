@@ -125,9 +125,9 @@
   "stem": "What does “magnanimous” mean?",
   "options": [
    "forgiving and big-hearted, especially to a rival",
-   "understood by only a few",
-   "changing suddenly without reason",
-   "found everywhere"
+   "understood by no more than a small number of people",
+   "changing suddenly and without any reason",
+   "found to be present almost everywhere"
   ],
   "why": "“magnanimous” means forgiving and big-hearted, especially to a rival. A close partner word is “generous”."
  },
@@ -610,7 +610,7 @@
   "options": [
    "confident calm in a difficult moment",
    "a strong liking",
-   "the highest point",
+   "the highest point that something reaches",
    "too small an amount"
   ],
   "why": "“aplomb” means confident calm in a difficult moment. A close partner word is “poise”."
@@ -741,9 +741,9 @@
   "stem": "What does “juxtapose” mean?",
   "options": [
    "to set side by side so that differences show",
-   "to make a bad situation better",
-   "to support with evidence",
-   "to stress the importance of"
+   "to make a bad situation a good deal better",
+   "to support a claim by bringing evidence",
+   "to stress how very important something is"
   ],
   "why": "“juxtapose” means to set side by side so that differences show. A close partner word is “contrast”."
  },
@@ -798,7 +798,7 @@
    "offer another explanation that weakens the assumption",
    "give further proof that the village was wealthy",
    "show that historians never visit villages",
-   "deny that the granary existed"
+   "deny that any such granary ever existed at all"
   ],
   "why": "A big store may signal fear of shortage, not wealth."
  },
@@ -807,9 +807,9 @@
   "stem": "Praise for the new bus route has come chiefly from residents near its stops. Those whose old route was cancelled to fund it have been notably silent, perhaps because no one has asked them.\n\nThe author implies that",
   "options": [
    "the praise may not reflect the views of all residents",
-   "the new route is a failure",
+   "the new bus route has turned out to be a complete failure",
    "the silent residents approve of the route",
-   "no one uses the new route"
+   "no one at all has made use of the new bus route"
   ],
   "why": "Only one group has been heard."
  },
@@ -818,9 +818,9 @@
   "stem": "A medicine that helps most people in a trial may still do nothing for a particular person. An average describes a group, not each of its members.\n\nWhich is best supported?",
   "options": [
    "A positive trial result does not guarantee a benefit to every patient.",
-   "Trials are of no use.",
-   "Averages are always false.",
-   "Each patient must run a trial."
+   "Trials of medicines are of no use to any patient.",
+   "Figures that are averages are in every case false.",
+   "Each patient must run a separate trial before taking a medicine."
   ],
   "why": "The passage separates group averages from individual effects."
  },
@@ -840,9 +840,9 @@
   "stem": "Because the museum's visitors doubled after entry became free, the director argues that price had been keeping people away. The museum also opened a much advertised new gallery that week.\n\nWhat would most help to test the argument?",
   "options": [
    "Whether visitors came mainly to see the new gallery",
-   "The height of the museum",
-   "The director's age",
-   "The colour of the tickets"
+   "The height of the building that houses the museum",
+   "How old the director was when entry to the museum became free",
+   "The colour of the tickets that visitors were given"
   ],
   "why": "It would separate the effect of the price from that of the gallery."
  }

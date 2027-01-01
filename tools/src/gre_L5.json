@@ -104,7 +104,7 @@
   "options": [
    "fond of delivering pompous moral sayings",
    "praising too much to seem sincere",
-   "childishly simple or dull",
+   "childishly simple, shallow or dull in thought",
    "promoting a particular point of view"
   ],
   "why": "“sententious” means fond of delivering pompous moral sayings. A close partner word is “moralising”."
@@ -235,8 +235,8 @@
   "stem": "What does “bombastic” mean?",
   "options": [
    "using inflated language with little meaning",
-   "changing mood quickly",
-   "too great to be put into words",
+   "changing in mood quickly and without warning",
+   "too great to be fully put into words",
    "praising too much to seem sincere"
   ],
   "why": "“bombastic” means using inflated language with little meaning. A close partner word is “grandiloquent”."
@@ -323,7 +323,7 @@
   "stem": "What does “inveigh” mean?",
   "options": [
    "to protest strongly against something",
-   "to ease without curing",
+   "to ease something without curing it",
    "to deny or dispute",
    "to take the place of"
   ],
@@ -545,7 +545,7 @@
    "roughness of tone or manner",
    "strong public abuse",
    "strong honesty",
-   "betrayal of trust"
+   "betrayal of another's trust"
   ],
   "why": "“asperity” means roughness of tone or manner. A close partner word is “harshness”."
  },
@@ -796,9 +796,9 @@
   "stem": "That a theory has survived every test devised for it is a reason for confidence only in proportion to the severity of those tests. A claim that no conceivable observation could embarrass has not passed; it has merely abstained.\n\nBy 'abstained', the author means that such a claim",
   "options": [
    "never exposed itself to the possibility of failure",
-   "was rejected by all who tested it",
-   "was tested many times and passed",
-   "is too new to be judged"
+   "was rejected by all of those who tried to test it",
+   "was put to the test many times and came through",
+   "is still too new for anyone to pass judgement"
   ],
   "why": "A claim that cannot fail has taken no real test."
  },
@@ -807,8 +807,8 @@
   "stem": "The reformers' opponents did not deny that the old system was unfair. They held, rather, that its unfairness was at least familiar, and that the new one would merely be unfair in ways no one had yet learned to work around.\n\nThe opponents' position is best described as",
   "options": [
    "a preference for known faults over unknown ones",
-   "a defence of the old system as just",
-   "a demand for faster reform",
+   "a defence of the old system as fair to everyone",
+   "a demand that reform be carried out much faster",
    "a denial that any system can be unfair"
   ],
   "why": "They accept the unfairness but fear unfamiliar forms of it."
@@ -818,9 +818,9 @@
   "stem": "Biographers who find in a childhood sketch the seed of the mature painter rarely pause over the thousands of children whose equally promising sketches led nowhere.\n\nThe passage criticises biographers for",
   "options": [
    "reading significance backwards from a known outcome",
-   "ignoring childhood altogether",
-   "preferring sketches to paintings",
-   "writing about too many children"
+   "ignoring the painter's childhood altogether",
+   "preferring a painter's sketches to the finished works",
+   "giving their attention to far too many other children"
   ],
   "why": "Without the failures, the sign cannot be shown to predict anything."
  },
@@ -829,7 +829,7 @@
   "stem": "The committee's report is a model of caution: each finding is so hedged that it is difficult to see what observation could count against it, or what action could follow from it.\n\nThe author's tone towards the report is",
   "options": [
    "critical of its excessive qualification",
-   "admiring of its rigour",
+   "admiring of the rigour of its findings",
    "neutral about its quality",
    "amused by its boldness"
   ],
@@ -840,9 +840,9 @@
   "stem": "Markets are sometimes said to know what no participant knows. The remark is defensible so long as participants err independently; when they copy one another, a thousand opinions may contain the information of one.\n\nThe passage implies that collective judgement deteriorates when",
   "options": [
    "individuals stop forming their views independently",
-   "more people take part",
-   "participants disagree",
-   "prices are published"
+   "more and more people choose to take part",
+   "those taking part disagree with one another",
+   "the prices in the market are openly published"
   ],
   "why": "Copying removes the independent errors that cancel out."
  }

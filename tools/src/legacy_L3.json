@@ -166,7 +166,7 @@
   "options": [
    "secretly broken",
    "understood without being said",
-   "written and signed",
+   "openly written down and signed",
    "reluctant and loud"
   ],
   "answer": 1,
@@ -644,7 +644,7 @@
   "section": "English",
   "stem": "Choice is usually counted as a good. Yet with thirty kinds of jam on a shelf, a shopper may spend longer deciding, and wonder afterwards about the twenty-nine left behind.\n\nWhich best states the implication?",
   "options": [
-   "Shops should sell one product.",
+   "Shops ought to sell just one of each product.",
    "Choice always saves time.",
    "Shoppers dislike jam.",
    "More options can reduce satisfaction."
@@ -977,7 +977,7 @@
   "section": "English",
   "stem": "What does “laconic” mean here? “His laconic reply was “Fine.””",
   "options": [
-   "very rude",
+   "very rude to others",
    "using very few words",
    "confused",
    "full of joy"
@@ -1367,7 +1367,7 @@
    "Wells need engineers.",
    "Evidence gives disagreement force.",
    "Memory is always wrong.",
-   "Engineers distrust villages."
+   "Engineers do not trust what villages say."
   ],
   "answer": 1,
   "why": "Records turn disagreement into argument."
@@ -1525,9 +1525,9 @@
   "stem": "We admire the person who never changes course and call it conviction. But a navigator who ignores new readings is not steadfast; he is lost with confidence.\n\nWhat is the author's point?",
   "options": [
    "Holding firm is no virtue if it ignores evidence.",
-   "Navigators are usually stubborn.",
-   "Conviction is always harmful.",
-   "One should change course often."
+   "Those who steer ships are usually very stubborn people.",
+   "Holding a firm belief of any kind always does harm.",
+   "People ought to change the course they are on as often as possible."
   ],
   "answer": 0,
   "why": "The author objects to firmness that ignores new readings, not to all conviction."

@@ -17,7 +17,7 @@
    "attentive to fine differences",
    "strongly hostile",
    "hastily formed",
-   "entirely favourable"
+   "entirely and warmly favourable"
   ],
   "why": "A nuanced view notes shades of difference instead of a flat verdict."
  },
@@ -59,8 +59,8 @@
   "stem": "We tend to think creativity needs total freedom. Yet a blank page often freezes a writer, while a tight rule, say a poem of fourteen lines, gets the pen moving. Limits narrow the field so that the mind can start searching.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Constraints can aid creativity by giving the mind a place to begin.",
-   "Poems should always have fourteen lines.",
-   "Freedom destroys creativity in every case.",
+   "Every poem that is written should be exactly fourteen lines long.",
+   "Total freedom destroys creativity in every kind of work and for every writer.",
    "Writers fear blank pages more than anything else."
   ],
   "why": "The passage says limits help one start; it does not call freedom always harmful."
@@ -81,9 +81,9 @@
   "stem": "A gym found that members who attend morning classes renew more often than others. It concludes that moving members to mornings will raise renewals.\n\nWhich of these, if true, most weakens the conclusion?",
   "options": [
    "Members who are already keen tend to choose morning classes.",
-   "Morning classes are held in a larger room.",
-   "The gym opens at six.",
-   "Some members renew online."
+   "Morning classes at the gym are held in a larger and brighter room than others.",
+   "The gym opens its doors to members at six o'clock in the morning.",
+   "Some members choose to renew their membership online."
   ],
   "why": "If keenness drives both choices, changing the timing may not change renewals."
  },
@@ -147,9 +147,9 @@
   "stem": "A thank-you note costs the writer a few minutes. Writers often expect the reader to find it slightly awkward. Readers, in fact, tend to be far more pleased than writers predict. The mismatch leads many of us to leave kind words unsent.\n\nWhich option best sums up the paragraph?",
   "options": [
    "We underrate how welcome our thanks will be, and so often withhold it.",
-   "Thank-you notes make most readers feel awkward.",
-   "Writing notes takes too long to be worth it.",
-   "Readers can predict what writers will say."
+   "Most people who receive a thank-you note find it awkward and wish it unsent.",
+   "Writing a thank-you note takes far too long to be worth the effort.",
+   "Readers can tell in advance just what those writing to them will say."
   ],
   "why": "The key point is the gap between expected and actual reaction, and its result."
  },
@@ -192,7 +192,7 @@
   "options": [
    "chosen without a clear reason",
    "fixed by careful study",
-   "agreed by everyone",
+   "agreed on by every person",
    "easy to remember"
   ],
   "why": "An arbitrary choice has no reasoned basis."
@@ -235,9 +235,9 @@
   "stem": "Old stepwells are sometimes restored only as tourist sights. Cleaned and lit, they look fine, but remain dry because the channels that fed them stay blocked. A true restoration would attend to the water as much as to the stone.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Restoring a stepwell should revive its water supply, not just its appearance.",
-   "Stepwells should not be opened to tourists.",
-   "Lighting damages old stone structures.",
-   "All stepwells are now beyond repair."
+   "Stepwells should be closed to tourists so that the old stonework is not harmed.",
+   "The bright lighting of old sites damages the stone structures over time.",
+   "All of the old stepwells have by now decayed beyond any hope of repair."
   ],
   "why": "The passage contrasts cosmetic repair with restoring the water."
  },
@@ -257,9 +257,9 @@
   "stem": "A school will give every pupil a library card so that they read more.\n\nThe plan assumes which of the following?",
   "options": [
    "Lack of a card is one thing that keeps pupils from reading.",
-   "Every pupil already reads daily.",
-   "The library has only new books.",
-   "Cards are costly to print."
+   "Every pupil at the school already reads something of their own choosing daily.",
+   "The school library holds only books that are new.",
+   "Library cards are costly for the school to print."
   ],
   "why": "A card can raise reading only if not having one was a barrier."
  },
@@ -280,7 +280,7 @@
   "options": [
    "producing a great many works",
    "widely translated",
-   "slow and careful",
+   "slow and very careful in writing",
    "newly published"
   ],
   "why": "Prolific means producing a lot."
@@ -323,9 +323,9 @@
   "stem": "Maps on phones guide us turn by turn, and we arrive without fail. But a traveller who only follows prompts may learn little of the city. Those who now and then find their own way build a picture of it that no voice can supply.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Relying only on prompts can limit what we learn about a place, while finding our way builds knowledge.",
-   "Phone maps are usually wrong.",
-   "Travellers should never use phones.",
-   "Cities are too complex to be understood."
+   "The maps on phones are wrong so often that travellers learn a city only when they give them up.",
+   "Travellers ought never to use their phones to find their way around.",
+   "Cities are far too complicated for any traveller to understand them, with or without help."
   ],
   "why": "The passage weighs convenience against learning without rejecting maps."
  },
@@ -345,9 +345,9 @@
   "stem": "A town replaced its street lamps with brighter ones. The next month, shops reported more evening customers.\n\nWhich, if true, most strengthens the view that the lamps caused the rise?",
   "options": [
    "A nearby town with no new lamps saw no such rise that month.",
-   "The lamps were made locally.",
-   "A festival fell in the same month.",
-   "Shopkeepers had wanted the lamps for years."
+   "The new lamps were made by a firm that is based in the town.",
+   "A large festival was held in the town during that same month.",
+   "Shopkeepers in the town had been asking for brighter lamps for several years."
   ],
   "why": "A comparison without the change helps rule out other causes."
  },
@@ -368,7 +368,7 @@
   "options": [
    "guesswork without firm proof",
    "an official count",
-   "a printing error",
+   "a mistake made in printing",
    "a settled fact"
   ],
   "why": "Conjecture is an opinion formed on incomplete evidence."
@@ -411,9 +411,9 @@
   "stem": "Experts advise us to read the instructions first. Most of us start pressing buttons instead, and turn to the manual only when stuck. This is not mere impatience: a manual makes far more sense once we know what puzzles us.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Reading instructions after trying can make sense because we then know what to look for.",
-   "Manuals are badly written and best ignored.",
-   "Impatient people never read instructions.",
-   "Experts are wrong about all appliances."
+   "Manuals are so badly written that most people are right to ignore them and rely on trial and error.",
+   "People who are impatient never read instructions at any point.",
+   "The advice that experts give is wrong for appliances of every kind."
   ],
   "why": "The passage defends turning to the manual late as more than impatience."
  },
@@ -422,8 +422,8 @@
   "stem": "Every shop in the row put up a “sale” sign in March. By April it was clear that the prices below the signs were the prices of February.\n\nWhat can be inferred?",
   "options": [
    "The signs did not reflect real price cuts.",
-   "The shops closed in April.",
-   "Prices doubled in March.",
+   "The shops in the row all closed down in April.",
+   "Prices in every shop had doubled during March.",
    "Customers stopped visiting the row."
   ],
   "why": "Unchanged prices under sale signs mean there was no real discount."
@@ -434,7 +434,7 @@
   "options": [
    "Popularity does not show that the app works.",
    "A million is too small a number.",
-   "Memory cannot be measured at all.",
+   "Memory is something that cannot be measured at all.",
    "Downloads are always counted wrongly."
   ],
   "why": "The number of users is not evidence of effect."
@@ -455,7 +455,7 @@
   "stem": "What does “volatile” mean here? “Vegetable prices were volatile this quarter.”",
   "options": [
    "liable to change suddenly",
-   "steadily rising",
+   "rising slowly and steadily",
    "unusually low",
    "fixed by law"
   ],
@@ -499,9 +499,9 @@
   "stem": "A city counts the cars that pass a junction, but rarely the people who wish to cross it. What is counted gets planned for. So the road widens, and the walker waits longer.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Planning favours what is measured, which can leave pedestrians worse off.",
-   "Cities should ban cars from junctions.",
-   "Walkers are too few to be counted.",
-   "Wider roads reduce waiting for everyone."
+   "Cities ought to ban all cars from passing through busy junctions.",
+   "Too few people walk to the junction for it to be worth the trouble of counting them.",
+   "Making roads wider reduces the time that everyone has to wait."
   ],
   "why": "The argument runs from what is counted to what is built."
  },
@@ -521,9 +521,9 @@
   "stem": "All the winners of the baking contest used a particular flour. The flour maker claims that it is the secret of winning.\n\nWhich fact would most undermine the claim?",
   "options": [
    "Nearly all the losing entrants used the same flour.",
-   "The flour is sold in two pack sizes.",
-   "One winner had baked for years.",
-   "The contest is held every winter."
+   "The flour is sold in packs of two different sizes.",
+   "One of the winners had been baking with that flour for many years.",
+   "The contest is held each year during the winter."
   ],
   "why": "If losers used it too, the flour does not separate winners from others."
  },
@@ -587,9 +587,9 @@
   "stem": "When a friend brings us a problem, we often rush to offer a fix. The friend may not be short of fixes. Often what helps is to be heard to the end, after which they find their own way forward.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Listening fully can help more than quickly offering solutions.",
-   "Friends never want advice.",
-   "Problems solve themselves if ignored.",
-   "Good friends always know the best fix."
+   "Friends who bring us problems never want to be given advice.",
+   "Most problems will solve themselves if they are simply ignored.",
+   "A good friend will always know the best fix and should offer it at once."
   ],
   "why": "“Often” keeps the claim moderate: hearing someone out can matter more than fixes."
  },
@@ -598,9 +598,9 @@
   "stem": "The café's suggestion box used to fill up within a week. Since the owner stopped posting replies on the wall, it has held two slips in three months.\n\nWhat does the passage suggest?",
   "options": [
    "People wrote more when they saw that they were heard.",
-   "Customers now have no complaints.",
-   "The box was too small.",
-   "The café has lost all its customers."
+   "Customers of the café no longer had anything to complain about.",
+   "The suggestion box was too small to hold all the slips.",
+   "The café has by now lost every one of its customers."
   ],
   "why": "The drop followed the end of visible replies."
  },
@@ -609,9 +609,9 @@
   "stem": "A clerk argues: “We have always filed by date, so filing by date is the best method.”\n\nWhat does the argument overlook?",
   "options": [
    "A long habit may persist even when a better method exists.",
-   "Dates can be written in words.",
-   "Files are made of paper.",
-   "Some clerks are new."
+   "Dates can be written in words as well as in figures.",
+   "The files in the office are all kept on paper.",
+   "Some of the clerks may be too new to know the system."
   ],
   "why": "Age of a practice is not proof of its merit."
  },
@@ -675,9 +675,9 @@
   "stem": "A forecast that is nearly always right can still be useless. In a desert town, saying “no rain today” every morning would score well, yet it would never warn of the one wet day that matters.\n\nWhich option best sums up the paragraph?",
   "options": [
    "High accuracy can hide a failure to predict the rare events that matter.",
-   "Desert forecasts are always wrong.",
-   "Rain cannot be forecast at all.",
-   "Accuracy is the only test of a forecast."
+   "Forecasts made for desert towns are wrong more often than they are right.",
+   "No method that exists can be used to forecast rain at all.",
+   "The only test of whether a forecast is useful is how often it is right."
   ],
   "why": "The example shows a high score with no useful warning."
  },
@@ -697,9 +697,9 @@
   "stem": "Commuters on the new route spend less on fuel. The council says the route therefore saves the city money.\n\nWhich information is most needed to judge this?",
   "options": [
    "what the route cost to build and maintain",
-   "the colour of the road signs",
-   "the names of the commuters",
-   "how many cars are white"
+   "the colour and size of the signs put up along the route",
+   "the names of those who commute on it",
+   "how many of the commuters' cars are white"
   ],
   "why": "Savings to commuters must be weighed against the city's costs."
  },
@@ -764,8 +764,8 @@
   "options": [
    "Hands-on displays can deepen learning rather than merely amuse.",
    "Museums have given up teaching in favour of fun.",
-   "Labels in museums are inaccurate.",
-   "Original objects should be handled by all visitors."
+   "The labels that museums put beside objects are often wrong.",
+   "Every original object in a museum ought to be handled by visitors."
   ],
   "why": "The passage says touch teaches, and it concerns replicas and tools."
  },
@@ -774,9 +774,9 @@
   "stem": "The author does not claim that screens are harmful. Her worry is narrower: a screen at the dinner table takes the place of talk, and talk is where children pick up much of their language.\n\nWhat is the author's concern?",
   "options": [
    "Screens at meals crowd out conversation that builds language.",
-   "All screen use damages children.",
-   "Children talk too much at dinner.",
-   "Language can be learnt only from screens."
+   "All use of screens by children is damaging to how they grow.",
+   "Children are given to talking far too much during dinner.",
+   "Screens are the only means by which children can learn a language."
   ],
   "why": "The passage limits the worry to the lost talk at meals."
  },
@@ -851,9 +851,9 @@
   "stem": "We praise the worker who stays late. Yet long hours can be a sign that the work is poorly arranged. An office that rewards presence may get plenty of it, and little else.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Rewarding long hours may encourage presence rather than good work.",
-   "Staying late is always a sign of laziness.",
+   "Staying late at work is in every case a sure sign of laziness.",
    "Offices should shorten every working day to four hours.",
-   "Good workers never stay late."
+   "A person who is good at a job never stays late at the office."
   ],
   "why": "The passage questions what is rewarded, without condemning every late evening."
  },
@@ -862,9 +862,9 @@
   "stem": "“We value your time,” said the recorded voice, for the ninth time in half an hour.\n\nWhat does the sentence convey?",
   "options": [
    "irony, since the long wait contradicts the words",
-   "sincere gratitude",
-   "excitement about the service",
-   "the caller's patience"
+   "sincere gratitude for the caller's time",
+   "excitement about the service on offer",
+   "deep admiration for the caller's great patience"
   ],
   "why": "Repeating the line during a long wait undercuts it."
  },
@@ -873,9 +873,9 @@
   "stem": "Every sweet in this box contains nuts. Ravi ate a sweet that contained nuts.\n\nWhich conclusion is correct?",
   "options": [
    "The sweet may or may not have come from this box.",
-   "The sweet came from this box.",
+   "The sweet that Ravi ate came from this box.",
    "The sweet did not come from this box.",
-   "All sweets with nuts are in this box."
+   "Every sweet that contains nuts is packed in this box."
   ],
   "why": "Nuts in a sweet do not show which box it came from."
  },
@@ -897,7 +897,7 @@
    "quick and not thorough",
    "long and careful",
    "suspicious",
-   "admiring"
+   "admiring and warm"
   ],
   "why": "Cursory means done in a hurry without attention to detail."
  },
@@ -939,9 +939,9 @@
   "stem": "Standard sizes are a quiet triumph. Because a bulb made in one town fits a socket made in another, neither maker needs to know the other. We notice standards only when a plug will not fit.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Shared standards let parts work together so smoothly that we rarely notice them.",
-   "Every bulb should be made in one town.",
-   "Plugs often fail to fit sockets.",
-   "Makers must know each other to cooperate."
+   "All the bulbs in a country should be made in a single town.",
+   "Plugs and sockets made by different firms fail to fit far more often than they succeed.",
+   "Makers of parts have to know one another personally in order to cooperate."
   ],
   "why": "The passage praises the unnoticed coordination that standards provide."
  },
@@ -950,9 +950,9 @@
   "stem": "In a blind tasting, most guests preferred the cheaper tea. Told the prices beforehand, a second group preferred the costlier one.\n\nWhat can reasonably be concluded?",
   "options": [
    "Knowing the price may have influenced judgements of taste.",
-   "The cheaper tea is better for health.",
+   "The cheaper tea that most guests chose is also the better one for their health.",
    "The second group had a poor sense of taste.",
-   "Costly tea always tastes better."
+   "A tea that costs more will always taste better than a cheap one."
   ],
   "why": "The preference flipped when price was known."
  },
@@ -961,9 +961,9 @@
   "stem": "A firm saw fewer sick days after it added plants to the office. The manager credits the plants.\n\nWhich, if true, offers another explanation?",
   "options": [
    "The firm began allowing work from home in the same month.",
-   "The plants need water twice a week.",
+   "The plants in the office need to be watered twice a week.",
    "The office has large windows that were always there.",
-   "Some staff dislike gardening."
+   "Some members of the staff have a dislike of gardening."
   ],
   "why": "A second change at the same time could account for the fall."
  },
@@ -1027,9 +1027,9 @@
   "stem": "A child who asks “why” five times can tire any adult. Each answer, though, exposes something the adult had taken on trust. The honest reply at the end, “I don't know”, is a fine place to start finding out.\n\nWhich option best sums up the paragraph?",
   "options": [
    "A child's repeated questions can reveal gaps in adult knowledge and prompt inquiry.",
-   "Adults should discourage repeated questions.",
-   "Children know more than adults.",
-   "Every question has a ready answer."
+   "Adults should gently discourage children from asking the same question again and again.",
+   "Young children on the whole know a great deal more than adults do.",
+   "Each question that a child can ask has an answer ready to be given."
   ],
   "why": "The passage treats the questions as a way into what we do not know."
  },
@@ -1038,9 +1038,9 @@
   "stem": "The ant carries loads many times its weight. Before we feel humbled, we should note that small bodies get this advantage from their size: an ant as large as a goat could hardly stand.\n\nWhat is the passage's main purpose?",
   "options": [
    "to explain that the ant's strength comes largely from being small",
-   "to argue that ants are stronger than goats in every way",
-   "to urge readers to carry heavier loads",
-   "to claim that giant ants once existed"
+   "to argue that an ant is stronger than a goat in every way",
+   "to urge readers to try carrying loads that are heavier than usual",
+   "to claim that ants as large as goats once lived on the earth"
   ],
   "why": "The writer tempers admiration with an explanation of scale."
  },
@@ -1049,9 +1049,9 @@
   "stem": "A coaching centre says 90% of its students who took the exam passed.\n\nWhich question would best test how impressive this is?",
   "options": [
    "How many enrolled students did not take the exam?",
-   "What time do classes start?",
-   "How old is the building?",
-   "Which colour are the study books?"
+   "At what time of day do the classes start?",
+   "How old is the building in which the classes are held?",
+   "Which colour are the books that students study from?"
   ],
   "why": "If weak students were held back, the pass rate would look higher."
  },
@@ -1072,7 +1072,7 @@
   "options": [
    "based on observation or experiment",
    "based on theory alone",
-   "backed by a famous person",
+   "supported by a well-known person",
    "written in formal language"
   ],
   "why": "Empirical evidence comes from what is observed."
@@ -1115,9 +1115,9 @@
   "stem": "It is tempting to copy the morning routine of a successful person. But we hear about the routines of those who succeeded, not of the many who woke just as early and did not. The routine may matter less than it seems.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Copying successful people's habits can mislead because those who failed with the same habits go unseen.",
-   "Waking early prevents success.",
-   "Successful people hide their routines.",
-   "Routines have no use of any kind."
+   "Getting up early in the morning is in fact what prevents people from becoming successful.",
+   "Successful people tend to hide their real routines, so that copying what they report gets one nowhere.",
+   "A morning routine is of no use of any kind to anyone who wishes to succeed in life."
   ],
   "why": "The point is that we see only one side of the evidence."
  },
@@ -1126,9 +1126,9 @@
   "stem": "Ritu took up running in order to get fit. She kept it up, she says, because of the people she met at the park gate each morning.\n\nWhat does the passage imply?",
   "options": [
    "The reason for starting a habit may differ from the reason for keeping it.",
-   "Ritu never became fit.",
-   "Running is dull for everyone.",
-   "Ritu joined the group before she began running."
+   "Ritu never managed to become fit by running.",
+   "Running is a dull activity for everyone who takes it up.",
+   "Ritu had joined the group at the park gate before she ever began to run."
   ],
   "why": "Fitness started the habit; company sustained it."
  },
@@ -1137,9 +1137,9 @@
   "stem": "A survey of people leaving a bookshop found that most read every day. A journalist concludes that most city residents read daily.\n\nWhy is this conclusion doubtful?",
   "options": [
    "Bookshop visitors are likely to read more than residents in general.",
-   "The survey was done in daylight.",
-   "Some books are long.",
-   "The shop also sells pens."
+   "The survey of those leaving the shop was carried out during daylight hours.",
+   "Some of the books on sale there are very long ones that take weeks to finish.",
+   "The shop in question sells pens as well as books."
   ],
   "why": "The sample is not representative of the city."
  },
@@ -1160,7 +1160,7 @@
   "options": [
    "deliberately avoid",
    "collect",
-   "recycle",
+   "recycle often",
    "manufacture"
   ],
   "why": "To eschew is to keep away from something on purpose."
@@ -1203,9 +1203,9 @@
   "stem": "Repairing a torn shirt takes longer than buying a new one. Those who mend, however, often say the patched shirt becomes the one they will not give up. Effort spent on a thing can make it dearer to us.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Putting effort into something can increase how much we value it.",
-   "Mending is always cheaper than buying.",
-   "New shirts are of poor quality.",
-   "People should never discard clothes."
+   "Mending a garment always works out cheaper than buying a new one.",
+   "The shirts that are sold new nowadays are of poor quality.",
+   "People ought never to throw away any piece of clothing that they own."
   ],
   "why": "The shirt example supports the link between effort and attachment."
  },
@@ -1225,9 +1225,9 @@
   "stem": "Cutting the fare will bring more riders to the metro, and more riders will mean more revenue.\n\nWhich is a hidden assumption in the second step?",
   "options": [
    "The extra riders will more than make up for the lower fare per trip.",
-   "The metro runs on all days.",
-   "Riders prefer window seats.",
-   "Buses charge the same fare."
+   "The metro will keep running on all seven days of the week as before.",
+   "Riders on the metro mostly prefer to have a window seat.",
+   "The buses in the city charge the same fare as the metro does."
   ],
   "why": "Revenue rises only if the gain in riders outweighs the price cut."
  },
@@ -1247,9 +1247,9 @@
   "stem": "What does “fastidious” mean here? “He is fastidious about his desk.”",
   "options": [
    "very particular about neatness and detail",
-   "careless",
-   "secretive",
-   "indifferent"
+   "careless about how it looks",
+   "secretive about what is kept on it",
+   "indifferent to what lies on it"
   ],
   "why": "A fastidious person is hard to satisfy on details."
  },
@@ -1291,9 +1291,9 @@
   "stem": "Meetings often end with everyone agreeing that something should be done. A week later nothing has happened, since each assumed another would do it. A name and a date beside each task prevent this.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Assigning each task to a person with a deadline stops shared agreement from turning into inaction.",
-   "Meetings should be abolished.",
-   "People who attend meetings are careless.",
-   "Agreement in meetings is usually false."
+   "Meetings rarely lead to anything, so offices would get more done if they stopped holding them.",
+   "People who make a habit of attending meetings are careless about the work that follows them.",
+   "When people say at a meeting that they agree, they usually do not mean what they say."
   ],
   "why": "Problem, cause and remedy are all in the correct summary."
  },
@@ -1302,9 +1302,9 @@
   "stem": "A gardener who digs up seeds each day to see whether they have sprouted will have no garden.\n\nWhat is the writer's point?",
   "options": [
    "Some efforts need patience and suffer from constant checking.",
-   "Seeds should be planted very deep.",
-   "Gardening is not worth the trouble.",
-   "One should never look at a garden."
+   "Seeds ought to be planted very deep in the soil of a garden.",
+   "Gardening takes so much trouble that it is rarely worth doing.",
+   "It is best for a gardener never to look at the garden at all."
   ],
   "why": "The seeds stand for work that needs time."
  },
@@ -1313,9 +1313,9 @@
   "stem": "A family noticed that their plants do better when they talk to them. They conclude that plants enjoy conversation.\n\nWhich alternative is most plausible?",
   "options": [
    "People who talk to plants also check and water them more often.",
-   "Plants can understand only Hindi.",
-   "The plants are green.",
-   "Some families have no plants."
+   "The plants in question can understand only Hindi.",
+   "The plants that the family keeps are green ones.",
+   "Some families who talk a lot do not keep any plants at home."
   ],
   "why": "Extra attention could explain the better growth."
  },
@@ -1379,9 +1379,9 @@
   "stem": "Bees that find flowers report the route to others by dancing. The dance is not a perfect map, and followers often search a while. It is enough to bring them close, where scent and sight do the rest.\n\nWhich option best sums up the paragraph?",
   "options": [
    "The bees' dance gives approximate directions, which other senses complete.",
-   "Bees locate flowers only by scent.",
-   "The dance is too vague to be of use.",
-   "Followers find flowers exactly from the dance alone."
+   "Bees find flowers by scent alone, so that the dance plays no real part.",
+   "The dance that bees perform is too vague to be of any use to others.",
+   "Bees that follow are able to find the flowers exactly from the dance alone."
   ],
   "why": "The passage says the dance brings bees close, not all the way."
  },
@@ -1390,9 +1390,9 @@
   "stem": "Attendance at the evening class fell sharply in May. May is also the month when the only bus to the centre stopped running after six.\n\nWhich inference is best supported?",
   "options": [
    "Lack of transport may explain part of the fall.",
-   "The teacher was replaced in May.",
+   "The teacher of the class was replaced in May.",
    "The students lost all interest in learning.",
-   "The class was moved to mornings."
+   "The class was moved to the mornings in May."
   ],
   "why": "The timing suggests a link, though it does not prove one."
  },
@@ -1401,9 +1401,9 @@
   "stem": "The library should stay open late, because students say they would use it at night.\n\nWhich, if true, most weakens the argument?",
   "options": [
    "When it stayed open late last term, almost no one came.",
-   "The library has two floors.",
-   "Students also like the canteen.",
-   "Some books are new."
+   "The library building has two floors for readers.",
+   "Students are also fond of spending their evenings in the canteen.",
+   "Some of the books in the library are new ones."
   ],
   "why": "Past behaviour suggests that stated plans may not be carried out."
  },
@@ -1467,9 +1467,9 @@
   "stem": "Handing a learner the answer saves time today. A hint that leaves the last step to them takes longer, but what they work out tends to stay. The slower lesson is often the quicker one in the end.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Letting learners complete the thinking takes longer at first but tends to last better.",
-   "Teachers should never give answers.",
-   "Hints confuse learners more than they help.",
-   "Fast lessons are always forgotten entirely."
+   "Teachers should never give a learner the answer to any question, however little time there is.",
+   "Giving hints confuses learners a good deal more than it ever helps them to learn.",
+   "Lessons that are taught quickly are always forgotten completely within a short time."
   ],
   "why": "The passage compares short-term speed with lasting learning."
  },
@@ -1478,9 +1478,9 @@
   "stem": "I used to think that a tidy desk showed a tidy mind. Then I shared an office with the most orderly thinker I know, whose desk looked like a paper recycling depot.\n\nWhat does the writer now believe?",
   "options": [
    "The state of a desk is not a reliable guide to how someone thinks.",
-   "Messy desks cause clear thinking.",
-   "Tidy people think poorly.",
-   "Offices should not be shared."
+   "An untidy desk is what causes a person to think in a clear and orderly way.",
+   "People who keep their desks tidy are on the whole poor at thinking.",
+   "Offices ought not to be shared by people who work in different ways."
   ],
   "why": "One clear counter-example breaks the writer's earlier rule."
  },
@@ -1555,9 +1555,9 @@
   "stem": "A house designed for a hot region once had thick walls, high ceilings and a shaded yard. Sealed glass boxes now replace many such houses, and depend on machines to stay bearable. The older design did part of that work for free.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Traditional hot-climate design cooled homes in ways that many modern buildings leave to machines.",
-   "Glass should be banned in all buildings.",
-   "Old houses were cooler than any air-conditioned room.",
-   "Machines cannot cool glass buildings."
+   "The use of glass ought to be banned in buildings of every kind, whatever the climate may be.",
+   "Old houses with thick walls were cooler inside than any room with an air conditioner can now be made.",
+   "Machines are not able to keep the inside of a building made largely of glass cool."
   ],
   "why": "The contrast is between passive cooling and reliance on machines."
  },
@@ -1566,9 +1566,9 @@
   "stem": "Nobody in the family would call Dadi a strict woman. Still, not one of us has ever left the table before she has finished her story.\n\nWhat is suggested about Dadi?",
   "options": [
    "She holds attention and respect without being stern.",
-   "She forces everyone to stay.",
-   "Her stories are very short.",
-   "The family dislikes mealtimes."
+   "She forces everyone to stay at the table.",
+   "The stories that she tells are very short.",
+   "The family has come to dislike the mealtimes that she leads."
   ],
   "why": "They stay willingly although she is not strict."
  },
@@ -1577,9 +1577,9 @@
   "stem": "Since the new manager joined, profits have risen. Hence the manager is excellent.\n\nWhich, if true, most weakens this?",
   "options": [
    "Profits rose by a similar amount across the whole industry that year.",
-   "The manager lives near the office.",
-   "The firm has a new logo.",
-   "The previous manager retired."
+   "The new manager lives close to the office.",
+   "The firm has adopted a new logo since the manager joined.",
+   "The previous manager retired from the firm last year."
   ],
   "why": "A general trend could explain the rise without the manager."
  },
@@ -1599,7 +1599,7 @@
   "stem": "What does “judicious” mean here? “A judicious use of colour lifts the room.”",
   "options": [
    "showing good sense",
-   "lavish",
+   "lavish and loud",
    "random",
    "timid"
   ],
@@ -1643,9 +1643,9 @@
   "stem": "People often say they have no time to exercise. What they may lack is a fixed slot, since minutes left over at the end of a day are usually taken by something else. A time booked in advance is harder to lose.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Scheduling an activity in advance protects it better than waiting for spare time.",
-   "Nobody is truly busy.",
-   "Exercise is best done late at night.",
-   "Spare minutes are enough if one is determined."
+   "Nobody who says that they are busy is telling the truth about how their days are spent.",
+   "The best time of all for anyone to take exercise is late at night, after work.",
+   "People who are determined enough will find that spare minutes give them all they need."
   ],
   "why": "The remedy offered is a slot fixed beforehand."
  },
@@ -1654,9 +1654,9 @@
   "stem": "Let us not pretend the repair will be cheap or quick. It will be neither. It is still far better than waiting for the roof to fail.\n\nWhat is the writer's stance?",
   "options": [
    "frank about the cost but in favour of acting now",
-   "opposed to any repair",
-   "sure the work will be easy",
-   "undecided about the roof"
+   "opposed to carrying out any repair",
+   "sure that the work will be easy to do",
+   "unable to decide what to do about the roof"
   ],
   "why": "The drawbacks are admitted, then action is preferred."
  },
@@ -1731,9 +1731,9 @@
   "stem": "A dictionary does not make the meaning of words; it records it. When enough people use a word in a new way, editors add the sense. Those who object are often defending a usage that was once new itself.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Word meanings shift with use, and dictionaries follow rather than decree.",
-   "Dictionaries should reject all new senses.",
-   "Editors invent most new meanings.",
-   "Old usages are always wrong."
+   "Dictionaries ought to refuse new senses so that words keep the meanings they first had.",
+   "It is the editors of dictionaries who invent most new meanings.",
+   "The older usages of a word are in every case the wrong ones."
   ],
   "why": "The passage gives dictionaries a recording role."
  },
@@ -1742,9 +1742,9 @@
   "stem": "The first edition of the guide listed forty walks. The latest lists twenty-five, and its preface thanks readers who reported fences, new roads and locked gates.\n\nWhat can be inferred?",
   "options": [
    "Some earlier walks may no longer be open or practical.",
-   "The author has stopped walking.",
-   "The first edition was never sold.",
-   "Readers prefer shorter books."
+   "The author of the guide has given up walking.",
+   "Copies of the first edition were never put on sale.",
+   "Readers of walking guides now prefer much shorter books."
   ],
   "why": "The preface points to obstacles reported on routes."
  },
@@ -1753,9 +1753,9 @@
   "stem": "Households with more books tend to have children who do better at school. A charity plans to send books to every home.\n\nWhich, if true, most weakens the hope that this alone will raise marks?",
   "options": [
    "The link arises mainly because parents who read with children also buy more books.",
-   "Books can be sent by post.",
-   "Some children like comics.",
-   "Schools open in June."
+   "Books can be sent to homes by post at low cost.",
+   "Some of the children who receive the books may prefer reading comics to anything else.",
+   "Schools in the area open again in June each year."
   ],
   "why": "If reading together is the real cause, delivering books alone may do little."
  },
@@ -1819,9 +1819,9 @@
   "stem": "Some shoppers buy the larger pack because it costs less per gram. The saving is real only if the extra gets used. Food that goes stale in the cupboard was never a bargain.\n\nWhich option best sums up the paragraph?",
   "options": [
    "A lower unit price saves money only when what is bought is actually used.",
-   "Large packs are always a waste.",
-   "Small packs cost less per gram.",
-   "Food in cupboards always goes stale."
+   "Buying the larger pack is in the end always a waste of money and food.",
+   "Smaller packs in fact cost shoppers less per gram than large ones.",
+   "Any food that is kept in a cupboard is certain to go stale in the end."
   ],
   "why": "The condition “only if the extra gets used” is the core."
  },
@@ -1830,9 +1830,9 @@
   "stem": "Praise from Mr Dutta is rare. When he wrote “not bad” on her essay, Sana read it twice and then took a photograph.\n\nWhy did Sana photograph the comment?",
   "options": [
    "Coming from him, the mild phrase was high praise.",
-   "She thought the essay had failed.",
-   "She wanted to complain about it.",
-   "He had asked her to keep a record."
+   "She believed that her essay had failed to pass.",
+   "She meant to complain to someone about what he wrote.",
+   "He had asked her to keep a record of his comments."
   ],
   "why": "The value of the words depends on who said them and how rarely."
  },
@@ -1841,9 +1841,9 @@
   "stem": "A bakery raised prices and sold just as many loaves. The owner says that price never affects sales.\n\nWhy is the claim too strong?",
   "options": [
    "One case cannot show what happens for all price changes or products.",
-   "Loaves are baked daily.",
-   "The owner counted the loaves.",
-   "Bread is sold in many towns."
+   "Loaves are baked fresh every day, so one day's sales tell us nothing.",
+   "The owner took care to count the loaves that were sold.",
+   "Bread is sold by bakeries in a great many different towns."
   ],
   "why": "A single result does not justify “never”."
  },
@@ -1907,9 +1907,9 @@
   "stem": "A scientist reported that a method had failed. Such reports are rarely printed, so others may repeat the same dead end for years. Publishing what did not work would spare much effort.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Sharing failed results could prevent others from wasting effort on the same path.",
-   "Scientists should stop testing new methods.",
-   "Only successful studies are reliable.",
-   "Failed methods will work if repeated often enough."
+   "Scientists ought to give up testing new methods, since most of them are likely to fail.",
+   "Only studies that report a success can be relied upon by other scientists who read them.",
+   "A method that has failed will be found to work if it is repeated often enough."
   ],
   "why": "The passage argues for the value of negative results."
  },
@@ -1918,9 +1918,9 @@
   "stem": "A fitness band can tell you that you slept badly. It cannot tell you that you stayed up talking with an old friend and would do so again.\n\nWhat is the writer suggesting?",
   "options": [
    "Measurements leave out why something happened and what it was worth.",
-   "Fitness bands record sleep wrongly.",
-   "Talking with friends harms health.",
-   "People should stop sleeping at night."
+   "Fitness bands often record a night's sleep quite wrongly.",
+   "Spending time talking with friends does harm to a person's health.",
+   "People who wear fitness bands ought to stop sleeping at night."
   ],
   "why": "The band gives a figure but not its meaning."
  },
@@ -1929,9 +1929,9 @@
   "stem": "Either we buy a new printer or we stop printing reports.\n\nWhat weakness does this argument have?",
   "options": [
    "It ignores other choices, such as repairing the old printer.",
-   "It mentions reports.",
-   "Printers use ink.",
-   "It is too short to be true."
+   "It brings reports into a question about printers.",
+   "It overlooks that all printers need ink to work.",
+   "It is too short an argument to be taken as true."
   ],
   "why": "The argument offers only two options when more exist."
  },
@@ -1952,7 +1952,7 @@
   "options": [
    "done as a routine, without real feeling",
    "deeply felt",
-   "long and detailed",
+   "given at great length and in detail",
    "given in writing"
   ],
   "why": "Perfunctory actions are done with minimum care."
@@ -1995,9 +1995,9 @@
   "stem": "Silence in a conversation makes many people uneasy, and they hurry to fill it. Yet a pause often means the other person is thinking. Wait a little, and the better answer may arrive.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Allowing pauses can give others room to offer more considered replies.",
-   "Silence always signals disagreement.",
-   "Talking quickly leads to better answers.",
-   "Uneasy people should avoid conversations."
+   "When someone falls silent in a conversation, it is a sign that they disagree.",
+   "Those who talk quickly usually go on to give the better answers.",
+   "People who feel uneasy in silence should keep away from conversations."
   ],
   "why": "The pause is presented as thinking time that is worth protecting."
  },
@@ -2006,9 +2006,9 @@
   "stem": "The survey was sent by email and asked whether people were comfortable using email. Almost all who replied said yes.\n\nWhat is the weakness the passage points to?",
   "options": [
    "Those uneasy with email were unlikely to reply.",
-   "The survey was too long.",
+   "The survey was too long for people to finish.",
    "People did not tell the truth about their age.",
-   "Email is no longer widely used."
+   "Email is no longer a tool that many people use."
   ],
   "why": "The method filtered out the very people who might say no."
  },
@@ -2017,9 +2017,9 @@
   "stem": "A helmet shop found that riders who own costly helmets report more scratches on them. It claims costly helmets scratch more easily.\n\nWhich, if true, best explains the finding otherwise?",
   "options": [
    "Owners of costly helmets inspect them far more closely for marks.",
-   "Helmets come in several sizes.",
-   "The shop sells gloves too.",
-   "Scratches are usually thin."
+   "Helmets are sold in several sizes, and costly ones come in more of them.",
+   "The shop also sells gloves for riders.",
+   "Scratches on a helmet are usually very thin ones."
   ],
   "why": "Closer inspection would raise reports without more actual scratching."
  },
@@ -2039,7 +2039,7 @@
   "stem": "What does “resilient” mean here? “The crop is resilient to dry spells.”",
   "options": [
    "able to cope and recover",
-   "easily damaged",
+   "easily and badly damaged",
    "slow to ripen",
    "rarely grown"
   ],
@@ -2083,9 +2083,9 @@
   "stem": "A shared kitchen stays clean when each user washes up at once. Let one pan wait, and the next person feels free to add another. Small lapses invite larger ones.\n\nWhich option best sums up the paragraph?",
   "options": [
    "A small neglect can encourage others to follow, so mess builds up.",
-   "Shared kitchens can never stay clean.",
-   "Pans are the hardest things to wash.",
-   "Only one person should use a kitchen."
+   "A kitchen that is shared among several users can never be kept clean.",
+   "Of all the things in a kitchen, pans are the hardest to wash well.",
+   "Only one person should ever be allowed to use a kitchen at all."
   ],
   "why": "The pan illustrates how one lapse licenses the next."
  },
@@ -2105,9 +2105,9 @@
   "stem": "All the monuments in the guide are open on Sundays. The old fort is closed on Sundays.\n\nWhat follows?",
   "options": [
    "The old fort is not among the monuments in the guide.",
-   "The guide is out of date.",
-   "The fort is open on Mondays.",
-   "No fort appears in any guide."
+   "The guide that lists the monuments must be badly out of date.",
+   "The old fort is open to visitors on Mondays instead.",
+   "No fort of any kind is ever listed in a guide."
   ],
   "why": "A monument in the guide would be open on Sunday, which the fort is not."
  },
@@ -2127,7 +2127,7 @@
   "stem": "What does “superfluous” mean here? “The last slide was superfluous.”",
   "options": [
    "more than was needed",
-   "essential",
+   "essential to the talk",
    "unclear",
    "out of order"
   ],
@@ -2171,9 +2171,9 @@
   "stem": "Translations of proverbs often fall flat. The words survive but the picture behind them does not travel, since listeners have never seen the well, the ox or the season it refers to. A different proverb with the same point may serve better.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Proverbs rely on shared experience, so matching the point can work better than matching the words.",
-   "Proverbs cannot be understood by anyone outside a village.",
-   "Translators usually get the words wrong.",
-   "All languages have identical proverbs."
+   "A proverb cannot be understood by anyone who lives outside the village where it was first used.",
+   "The chief reason is that translators usually get the words of a proverb quite wrong.",
+   "The proverbs that are found in one language are identical to those found in all the others."
   ],
   "why": "The problem is the lost picture; the remedy is an equivalent proverb."
  },
@@ -2193,9 +2193,9 @@
   "stem": "A company trialled a four-day week with its most experienced team, and output held steady. It expects the same from all teams.\n\nWhat is the main risk in this expectation?",
   "options": [
    "Newer teams may not cope as the experienced team did.",
-   "Four is an even number.",
-   "The trial had a name.",
-   "Output was measured in writing."
+   "Four days is too even a number to divide work well.",
+   "The trial that the company ran was given a name.",
+   "The output of the team was recorded in writing."
   ],
   "why": "The trial group may differ from the others in ways that matter."
  },
@@ -2259,9 +2259,9 @@
   "stem": "We remember the end of a holiday far more than its middle. A pleasant last day can colour the whole week, and a missed train can sour it. Memory is a poor accountant of time.\n\nWhich option best sums up the paragraph?",
   "options": [
    "Our memory of an experience is shaped unduly by how it ends.",
-   "Holidays should be only one day long.",
-   "Trains spoil most holidays.",
-   "We remember every day of a holiday equally."
+   "Holidays ought to last for no longer than a single day.",
+   "Missed trains are what spoil the majority of holidays.",
+   "We remember each day of a holiday about equally well, whatever happens."
   ],
   "why": "The examples show that the ending outweighs duration."
  },
@@ -2270,9 +2270,9 @@
   "stem": "All the tailors in Lal Market stop accepting cloth at eight. Imran handed cloth to a tailor who accepted it at nine last night.\n\nWhat follows?",
   "options": [
    "That tailor is not one of those in Lal Market.",
-   "Imran is a tailor.",
+   "Imran is himself a tailor by trade.",
    "Every tailor in the city closes by eight.",
-   "The cloth was stitched overnight."
+   "The cloth that Imran gave was stitched overnight."
   ],
   "why": "A Lal Market tailor would have closed by eight, so this one is not among them."
  },
@@ -2281,9 +2281,9 @@
   "stem": "“Our grandparents walked to school, and they were healthy. So walking to school guarantees good health.”\n\nWhat is the error?",
   "options": [
    "It treats one possible factor as a guarantee.",
-   "Grandparents cannot be trusted.",
-   "Schools were closer then.",
-   "Walking is not exercise."
+   "Grandparents cannot be trusted to remember.",
+   "Schools in those days were closer to homes.",
+   "It assumes that walking is not a form of exercise."
   ],
   "why": "Health depends on many things, so one habit cannot guarantee it."
  },
@@ -2348,7 +2348,7 @@
   "options": [
    "understanding before attempting change",
    "keeping every old practice",
-   "changing things at once",
+   "changing things as soon as one arrives",
    "leaving after a month"
   ],
   "why": "Those who last begin by learning the reasons."
@@ -2358,9 +2358,9 @@
   "stem": "A website shows that visitors who watch its video stay longer. It plans to play the video automatically to keep everyone longer.\n\nWhich consideration most threatens the plan?",
   "options": [
    "Visitors who choose to watch may already be the most interested ones.",
-   "The video has music.",
-   "The site was launched last year.",
-   "Some visitors use laptops."
+   "The video that the website shows has music.",
+   "The website that shows the video was launched only last year.",
+   "Some of those who visit the site use laptops."
   ],
   "why": "Forcing the video on others need not produce the interest that choosing it reflected."
  }

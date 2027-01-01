@@ -16,8 +16,8 @@
   "options": [
    "to speak unclearly in order to avoid committing",
    "to cause to happen suddenly or sooner",
-   "to become rigid and unable to change",
-   "to become less intense"
+   "to become rigid and no longer able to change",
+   "to become less intense or less severe"
   ],
   "why": "“equivocate” means to speak unclearly in order to avoid committing. A close partner word is “prevaricate”."
  },
@@ -148,7 +148,7 @@
   "options": [
    "quick to notice and understand",
    "inactive for a time",
-   "eager to argue or fight",
+   "eager to argue or to fight",
    "not yet fully formed"
   ],
   "why": "“perspicacious” means quick to notice and understand. A close partner word is “discerning”."
@@ -281,7 +281,7 @@
    "a person who flatters to gain favour",
    "unwillingness to speak freely",
    "brisk willingness",
-   "something strongly disliked"
+   "something that is strongly disliked"
   ],
   "why": "“sycophant” means a person who flatters to gain favour. A close partner word is “toady”."
  },
@@ -367,7 +367,7 @@
   "stem": "What does “obfuscate” mean?",
   "options": [
    "to make unclear on purpose",
-   "to clear of blame",
+   "to clear someone of blame",
    "to praise highly",
    "to deliberately avoid"
   ],
@@ -721,7 +721,7 @@
    "showing great authority or mastery",
    "refusing to change a position",
    "inactive for a time",
-   "tending to obstruct or damage"
+   "tending to obstruct or cause damage"
   ],
   "why": "“magisterial” means showing great authority or mastery. A close partner word is “authoritative”."
  },
@@ -742,7 +742,7 @@
   "options": [
    "little known and hard to understand",
    "happening by lucky chance",
-   "showing a lack of courage",
+   "showing a complete lack of courage",
    "eager to argue or fight"
   ],
   "why": "“recondite” means little known and hard to understand. A close partner word is “abstruse”."
@@ -796,9 +796,9 @@
   "stem": "To say that a habit is ancient is not to say that it is wise. Some customs survive because they serve us well; others survive merely because abandoning them would require someone to go first.\n\nThe author's main point is that",
   "options": [
    "long survival alone does not show that a custom is valuable",
-   "all old customs are harmful",
-   "new customs are always better",
-   "no one ever changes a custom"
+   "all customs that are very old do more harm than good",
+   "new customs are in every case better than old ones",
+   "no one is ever willing to be the first to change a custom"
   ],
   "why": "The passage gives a second reason for survival unrelated to merit."
  },
@@ -807,9 +807,9 @@
   "stem": "The firm credits its four-day week for a rise in output. It adopted the week, however, only after a record quarter had made managers confident enough to experiment.\n\nThe information suggests that",
   "options": [
    "output may have been rising before the change was made",
-   "the four-day week reduced output",
-   "managers opposed the experiment",
-   "the record quarter never happened"
+   "the four-day week brought output down from its record",
+   "managers at the firm were opposed to trying the experiment",
+   "the record quarter that the firm reported never took place"
   ],
   "why": "Strong performance preceded the change, so it may explain some of the rise."
  },
@@ -818,9 +818,9 @@
   "stem": "Far from dismissing intuition, the author argues that it is reliable precisely where it has been trained by prompt and repeated feedback, and suspect everywhere else.\n\nAccording to the passage, intuition is most trustworthy when",
   "options": [
    "it has developed with quick, frequent correction",
-   "it feels very strong",
-   "the problem is new",
-   "the person is very confident"
+   "it is felt very strongly by the person",
+   "the problem is entirely new to the person",
+   "the person who has it is very confident"
   ],
   "why": "Training by feedback is the stated condition."
  },
@@ -829,9 +829,9 @@
   "stem": "Translators are often praised for being invisible. The compliment is a strange one: it rewards them for persuading readers that no choices were made, when a translation consists of little else.\n\nThe writer regards the compliment as",
   "options": [
    "odd, because it hides the many decisions translators make",
-   "fully deserved and clear",
-   "an insult intended by readers",
-   "relevant only to poetry"
+   "fully deserved, because good translators ought to stay unseen",
+   "an insult that readers intend for translators",
+   "relevant only to those who translate poetry and not prose"
   ],
   "why": "The passage stresses that translation is made of choices."
  },
@@ -840,9 +840,9 @@
   "stem": "A survey found that people who keep a diary report more worries than those who do not. It would be rash to advise the worried to stop writing, since worry may be what drove them to the diary in the first place.\n\nThe author warns against",
   "options": [
    "mistaking the direction of cause and effect",
-   "keeping any records",
-   "trusting people who worry",
-   "running surveys at all"
+   "keeping records of any kind about oneself",
+   "placing trust in what worried people say",
+   "carrying out surveys of any kind at all"
   ],
   "why": "The worry may lead to the diary rather than follow from it."
  }

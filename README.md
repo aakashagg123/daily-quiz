@@ -1,6 +1,6 @@
 # Little Leaves
 
-A calm daily quiz with extra rounds, trophies and science cards.
+A calm daily quiz with extra rounds, and trophies.
 Static site. No server, no libraries, no tracking.
 
 ## What is in it
@@ -9,8 +9,8 @@ Static site. No server, no libraries, no tracking.
 - **Extra quizzes:** no limit. Mixed or one subject.
 - **Question bank:** 6,327 questions across 5 levels. Maths includes trigonometry, exponentials and coordinate geometry. DILR includes bar, line and donut charts. English includes GRE-style questions.
 - **Trophies:** for levels, streaks and milestones. A trophy is never taken away.
-- **Science, biatch:** 200 swipe cards, each with a source link.
-- **Nighttime sleep sounds:** 7 sounds made on the device, a fade-out timer and bedtime manifestations.
+- **Science, biatch:** 200 swipe cards, each with a source link. Hidden for now.
+- **Nighttime sleep sounds:** 7 sounds made on the device, a fade-out timer and bedtime manifestations. Hidden for now.
 - **Reading font:** Inter by default, or a font that the device already has.
 
 ## Level algorithm

@@ -13,6 +13,8 @@ const root = document.getElementById("app");
 const banks = {};
 const byId = new Map();
 let facts = null;
+// Tabs that are off for now. Empty this list to bring them back.
+const HIDDEN = ["science", "sleep"];
 let view = 0;          // grows with every screen, so slow work knows if she has moved on
 let starting = false;  // stops a double tap from making two quizzes
 let { state, problem } = load();
@@ -86,7 +88,8 @@ function show(tab, ...nodes) {
     problem ? h("p", { class: "card card--note", role: "alert" }, problem) : null,
     ...nodes,
     h("nav", { class: "tabs", "aria-label": "Main" },
-      item("home", "Quiz", home), item("trophies", "Trophies", hall), item("science", "Science", science), item("sleep", "Sleep", sleep), item("settings", "Settings", settings)),
+      [["home", "Quiz", home], ["trophies", "Trophies", hall], ["science", "Science", science], ["sleep", "Sleep", sleep], ["settings", "Settings", settings]]
+        .filter(([id]) => !HIDDEN.includes(id)).map(([id, label, go]) => item(id, label, go))),
   ].flat().filter(Boolean));
   window.scrollTo(0, 0);
   root.focus({ preventScroll: true });
@@ -259,11 +262,13 @@ async function review(round) {
 
 // ---------- trophies ----------
 function hall() {
-  const won = TROPHIES.filter((t) => state.trophies[t.id]).length;
+  // A trophy that needs a hidden tab stays out of the hall unless she already has it.
+  const list = TROPHIES.filter((t) => state.trophies[t.id] || !(t.id === "sci" && HIDDEN.includes("science")));
+  const won = list.filter((t) => state.trophies[t.id]).length;
   show("trophies",
     h("h1", {}, "Hall of fame"),
-    h("p", { class: "soft" }, `${won} of ${TROPHIES.length} baby mama trophies collected.`),
-    h("div", { class: "hall" }, TROPHIES.map((t) => {
+    h("p", { class: "soft" }, `${won} of ${list.length} baby mama trophies collected.`),
+    h("div", { class: "hall" }, list.map((t) => {
       const locked = !state.trophies[t.id];
       return h("button", { type: "button", class: `trophy${locked ? " trophy--locked" : ""}`, onclick: () => trophy(t) }, trophyImg(t, locked), t.name);
     })));

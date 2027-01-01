@@ -83,3 +83,26 @@
     --shadow: none;
   }
 }
+
+/* The sleep screen is always dark. Keep the same values as the dark theme above. */
+:root[data-night] {
+    color-scheme: dark;
+    --bg: #101a13;
+    --surface: #17241b;
+    --surface-soft: #1d2e22;
+    --border: #2f4535;
+    --text: #e8f0e4;
+    --text-soft: #a9bcab;
+    --brand: #8fd08a;
+    --brand-hover: #abdfa6;
+    --on-brand: #0d1a10;
+    --right-bg: #1f3d26;
+    --right-border: #7cc178;
+    --yet-bg: #3a3014;
+    --yet-border: #e0b04a;
+    --note-bg: #3a2a22;
+    --note-text: #f0bfa2;
+    --leaf: #7cc178;
+    --leaf-soft: #4a8f4f;
+    --shadow: none;
+}

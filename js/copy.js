@@ -52,3 +52,35 @@ export function line(kind, babyLines, seed) {
   for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   return pool[h % pool.length];
 }
+
+// Lines for bedtime. They are kind wishes, not promises about health or birth.
+export const AFFIRM = {
+  base: [
+    "I did enough today.",
+    "I can put the day down now.",
+    "My mind is allowed to be quiet.",
+    "I am patient with myself.",
+    "Rest is something I deserve, not something I earn.",
+    "I am learning, and learning is enough.",
+    "Tomorrow gets a fresh start, and so do I.",
+    "I breathe in calm. I breathe out hurry.",
+    "I am stronger than I felt at my most tired.",
+    "I welcome help, and I ask for it freely.",
+    "Good things can grow slowly.",
+    "I am loved on the ordinary days too.",
+  ],
+  baby: [
+    "My body is working hard. I thank it.",
+    "I do not need to be a perfect mother. I need to be a present one.",
+    "Little one, we are resting now.",
+    "I am growing into this, one day at a time.",
+    "Whatever I feel tonight, there is room for it.",
+    "I trust myself to learn what my baby needs.",
+    "I am more than a mum-to-be. I am still me.",
+    "Love does not have to be loud to be real.",
+    "I give my worries to the morning. Tonight is for rest.",
+    "We have time. Nothing needs solving at bedtime.",
+    "I am building a calm corner for both of us.",
+    "I meet my baby with curiosity, not a checklist.",
+  ],
+};

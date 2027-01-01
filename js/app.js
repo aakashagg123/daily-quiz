@@ -1,5 +1,8 @@
 import * as E from "./engine.js";
-import { line } from "./copy.js";
+import { line, AFFIRM } from "./copy.js";
+import * as player from "./player.js";
+import { SOUNDS } from "./sounds.js";
+import { FONTS, applyFont, available } from "./fonts.js";
 import { load, save } from "./store.js";
 import { TROPHIES, award, trophySvg, svgUrl } from "./trophies.js";
 
@@ -8,6 +11,7 @@ const banks = {};
 const byId = new Map();
 let facts = [];
 let { state, problem } = load();
+applyFont(state.settings.font);
 let today = E.dateKey();
 
 // Build elements with textContent only, so no data is ever read as HTML.
@@ -65,13 +69,16 @@ function persist() {
 
 function show(tab, ...nodes) {
   document.documentElement.dataset.size = state.settings.largeText ? "large" : "";
+  document.documentElement.toggleAttribute("data-night", tab === "sleep");
+  applyFont(state.settings.font);
+  if (tab !== "sleep") player.onChange(() => {});
   const item = (id, label, go) => h("button", { type: "button", "aria-current": tab === id ? "page" : false, onclick: go }, label);
   root.replaceChildren(...[
     h("header", { class: "row row--between" }, h("span", { class: "brand" }, "Little Leaves"), h("span", { class: "badge" }, levelName(state.level))),
     problem ? h("p", { class: "card card--note", role: "alert" }, problem) : null,
     ...nodes,
     h("nav", { class: "tabs", "aria-label": "Main" },
-      item("home", "Quiz", home), item("trophies", "Trophies", hall), item("science", "Science", science), item("settings", "Settings", settings)),
+      item("home", "Quiz", home), item("trophies", "Trophies", hall), item("science", "Science", science), item("sleep", "Sleep", sleep), item("settings", "Settings", settings)),
   ].flat().filter(Boolean));
   window.scrollTo(0, 0);
   root.focus({ preventScroll: true });
@@ -353,6 +360,38 @@ function kept() {
     button("Back to the cards", science, "btn--quiet btn--block"));
 }
 
+// ---------- sleep ----------
+let affirmFrom = new Date().getDate() * 3;
+
+function affirmations() {
+  const pool = baby() ? AFFIRM.base.flatMap((x, i) => [AFFIRM.baby[i], x]) : AFFIRM.base;
+  return [0, 1, 2].map((k) => pool[(affirmFrom + k) % pool.length]);
+}
+
+function sleep(preparing) {
+  const { playing, minutes, left } = player.status();
+  player.onChange((why) => sleep(why === "preparing"));
+  const y = window.scrollY;
+  const timer = h("select", { "aria-label": "Sleep timer", onchange: () => player.setTimer(Number(timer.value)) },
+    [15, 30, 45, 60, 0].map((m) => h("option", { value: m, selected: m === minutes }, m ? `${m} minutes` : "Until I stop it")));
+  show("sleep",
+    h("h1", {}, "Nighttime sleep sounds"),
+    h("section", { class: "card stack" },
+      h("h3", {}, "Tonight’s manifestations"),
+      affirmations().map((text) => h("p", { class: "affirm" }, text)),
+      button("Three more", () => { affirmFrom += 3; sleep(); }, "btn--quiet")),
+    h("div", { class: "stack" }, SOUNDS.map((s) => h("button", { type: "button", class: "option sound", "aria-pressed": String(playing === s.id),
+      onclick: () => (playing === s.id ? player.stop() : player.start(s.id).catch(() => { player.stop(); problem = "The sound did not start. Tap it again."; sleep(); })) },
+      h("span", { class: "sound__icon", "aria-hidden": "true" }, s.icon),
+      h("span", {}, h("strong", {}, s.name), h("br"), h("span", { class: "small soft" }, s.note)),
+      h("span", { class: "option__tag" }, playing === s.id ? (preparing ? "Preparing…" : "Stop ■") : "Play ▶")))),
+    h("section", { class: "card stack" },
+      h("div", { class: "field" }, "Sleep timer", timer),
+      h("p", { class: "small soft", "aria-live": "polite" }, playing && left !== null ? `Fades out in about ${left} min.` : "The sound fades out when the timer ends."),
+      h("p", { class: "small soft" }, "Keep the volume low. Keep the phone and headphones off your bump.")));
+  window.scrollTo(0, y);
+}
+
 // ---------- settings ----------
 function download(name, blob) {
   const a = h("a", { href: URL.createObjectURL(blob), download: name });
@@ -391,6 +430,12 @@ function toggle(key, label) {
   return h("label", { class: "field" }, label, box);
 }
 
+function fontPicker() {
+  return h("div", { class: "fonts", role: "group", "aria-label": "Reading font" }, FONTS.filter(available).map((f) =>
+    h("button", { type: "button", "aria-pressed": String((state.settings.font ?? "inter") === f.id), style: `font-family:${f.stack}`,
+      onclick: () => { state.settings.font = f.id; persist(); settings(); } }, f.name)));
+}
+
 function settings() {
   const time = h("input", { type: "time", value: "10:30", "aria-label": "Reminder time" });
   const levels = h("div", { class: "levels", role: "group", "aria-label": "Level" }, E.LEVELS.map((name, i) =>
@@ -400,6 +445,8 @@ function settings() {
   show("settings", h("h1", {}, "Settings"),
     h("section", { class: "card stack" },
       toggle("babyLines", "Baby lines"), toggle("largeText", "Larger text"),
+      h("h3", {}, "Reading font"), fontPicker(),
+      h("p", { class: "small soft" }, "Only fonts that this device has are shown."),
       h("h3", {}, "Level"), levels,
       h("p", { class: "small soft" }, "Pick any level. It applies from the next question. Level trophies are won by playing, not by picking.")),
     h("section", { class: "card stack" },

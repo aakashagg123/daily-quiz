@@ -9,6 +9,8 @@ Static site. No server, no libraries, no tracking.
 - **Question bank:** 5,100 questions, 1,020 at each of 5 levels.
 - **Trophies:** for levels, streaks and milestones. A trophy is never taken away.
 - **Science, biatch:** 200 swipe cards, each with a source link.
+- **Nighttime sleep sounds:** 7 sounds made on the device, a fade-out timer and bedtime manifestations.
+- **Reading font:** Inter by default, or a font that the device already has.
 
 ## Level algorithm
 It runs after every answer, in every quiz. See `answer()` in `js/engine.js`.

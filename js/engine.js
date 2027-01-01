@@ -14,7 +14,7 @@ const dayNumber = (key) => Math.round(Date.parse(`${key}T00:00:00Z`) / 86400000)
 
 export function initialState() {
   return { v: 2, level: 1, highest: 1, run: 0, rounds: [], trophies: {}, facts: { seen: [], saved: [] },
-    settings: { babyLines: true, largeText: false } };
+    settings: { babyLines: true, largeText: false, font: "inter" } };
 }
 
 // Unused items first, in bank order. With too few left, the ones used longest ago.

@@ -4,6 +4,7 @@ A calm daily quiz with extra rounds, trophies and science cards.
 Static site. No server, no libraries, no tracking.
 
 ## What is in it
+- **Opening scene:** a baby panda and a tiny dragon. Tap to skip. It does not show if the phone reduces motion.
 - **Daily quiz:** 2 English, 2 DILR and 2 maths questions.
 - **Extra quizzes:** no limit. Mixed or one subject.
 - **Question bank:** 5,100 questions, 1,020 at each of 5 levels.
@@ -48,6 +49,11 @@ Past quizzes then show it as withdrawn.
 ## How answers were checked
 Separate AI solvers answered the questions without the key. Science cards were checked against
 sources by a second AI. No person has reviewed the full bank. The checks can miss things.
+
+## Safety and speed
+- The page loads code, data and fonts only from its own address. A content security policy enforces this.
+- The app saves a full copy on the phone. An update appears at the second start after a deploy.
+- Progress is in the browser storage of the `github.io` address. Other sites on the same account can read it.
 
 ## Add to a phone
 1. Open the site in Safari or Chrome.

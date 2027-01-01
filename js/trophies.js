@@ -71,7 +71,7 @@ export function trophySvg(trophy, locked = false) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="600" height="600">`
     + p("M68 150l-16 46 22-9 13 17 13-44zM132 150l16 46-22-9-13 17-13-44z", strong)
     + c(100, 100, 92, strong) + c(100, 100, 80, "#fff") + c(100, 100, 73, soft)
-    + (locked ? `<g opacity=".22" style="filter:grayscale(1)">${art}</g>` + p("M86 100h28v24H86z", "#6d726a") + p("M91 100v-7a9 9 0 0118 0v7", "none", 'stroke="#6d726a" stroke-width="5"') : art)
+    + (locked ? `<g opacity=".22">${art}</g>` + p("M86 100h28v24H86z", "#6d726a") + p("M91 100v-7a9 9 0 0118 0v7", "none", 'stroke="#6d726a" stroke-width="5"') : art)
     + `</svg>`;
 }
 

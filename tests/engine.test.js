@@ -137,3 +137,17 @@ test("no line says wrong or incorrect", () => {
   const all = [...Object.values(BASE), ...Object.values(BABY)].flat().join(" ");
   assert.doesNotMatch(all, /wrong|incorrect/i);
 });
+
+test("old and damaged saves are handled", () => {
+  const old = { ...E.initialState(), window: [4], parked: { 2: [1] } };
+  delete old.run;
+  delete old.settings.font;
+  const now = E.migrate(old);
+  assert.ok(E.isValidState(now));
+  assert.deepEqual([now.run, now.settings.font, "window" in now, "parked" in now], [0, "inter", false, false]);
+  for (const bad of [null, 7, "x", {}, { v: 2 }, { v: 1 }]) assert.equal(E.isValidState(E.migrate(bad)), false);
+  const state = E.initialState();
+  playDay(state, 1, 6);
+  state.rounds[0].score = "<b>";
+  assert.equal(E.isValidState(state), false);
+});

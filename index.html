@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Little Leaves · Daily quiz</title>
@@ -14,10 +16,32 @@
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/components.css">
+<link rel="modulepreload" href="js/engine.js">
+<link rel="modulepreload" href="js/copy.js">
+<link rel="modulepreload" href="js/player.js">
+<link rel="modulepreload" href="js/sounds.js">
+<link rel="modulepreload" href="js/loader.js">
+<link rel="modulepreload" href="js/fonts.js">
+<link rel="modulepreload" href="js/store.js">
+<link rel="modulepreload" href="js/trophies.js">
+<link rel="modulepreload" href="js/intro.js">
 <script type="module" src="js/app.js"></script>
 </head>
 <body>
-<main id="app" class="page stack" tabindex="-1" style="outline:none"><p>Watering the garden…</p></main>
+<main id="app" class="page stack" tabindex="-1"></main>
+<div id="loader" class="loader" role="status">
+  <svg class="sprout" viewBox="0 0 120 130" width="120" height="130" aria-hidden="true">
+    <g class="sprout__plant">
+      <path class="sprout__stem" d="M60 82V48"/>
+      <path class="sprout__leaf sprout__leaf--left" d="M60 56C40 60 26 48 24 30c20-2 34 8 36 26z"/>
+      <path class="sprout__leaf sprout__leaf--right" d="M60 50C62 30 76 20 96 22c-2 18-16 30-36 28z"/>
+    </g>
+    <path class="sprout__pot" d="M30 82h60l-8 40H38z"/>
+    <circle class="sprout__eye" cx="49" cy="96" r="3.5"/><circle class="sprout__eye" cx="71" cy="96" r="3.5"/>
+    <path class="sprout__smile" d="M52 106q8 8 16 0"/>
+  </svg>
+  <p>Watering the garden…</p>
+</div>
 <noscript><p class="page">Turn on JavaScript to play the quiz.</p></noscript>
 </body>
 </html>

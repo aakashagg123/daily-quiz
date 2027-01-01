@@ -4,10 +4,10 @@ html { -webkit-text-size-adjust: 100%; }
 html[data-size="large"] { font-size: 118.75%; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
-  font: var(--text-md)/var(--leading) var(--font-body);
+  font: var(--text-md)/var(--leading) var(--font-body); -webkit-font-smoothing: antialiased;
 }
 button, input, select { font-family: var(--font-body); }
-body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+#app:focus { outline: none; }
 h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 var(--space-3); font-weight: 700; }
 h1 { font-size: var(--text-2xl); }
 h2 { font-size: var(--text-xl); }
@@ -91,7 +91,7 @@ select, input[type="time"] {
 }
 input[type="checkbox"] { width: 1.5rem; height: 1.5rem; accent-color: var(--brand); }
 
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
 /* Bottom tabs */
 .tabs {
@@ -100,7 +100,7 @@ input[type="checkbox"] { width: 1.5rem; height: 1.5rem; accent-color: var(--bran
   background: var(--surface); border-top: 1px solid var(--border);
 }
 .tabs button {
-  flex: 1; max-width: 9rem; min-height: var(--tap); border: 0; border-radius: var(--radius-pill);
+  flex: 1; max-width: 9rem; min-height: var(--tap); padding: 0 var(--space-1); border: 0; border-radius: var(--radius-pill);
   background: transparent; color: var(--text-soft); font: 600 var(--text-sm) var(--font-body); cursor: pointer;
 }
 .tabs button[aria-current="page"] { background: var(--surface-soft); color: var(--brand); }
@@ -142,4 +142,45 @@ a { color: var(--brand); }
 .sound__icon { font-size: var(--text-xl); }
 .sound[aria-pressed="true"] { border-color: var(--brand); background: var(--surface-soft); }
 .affirm { font-size: var(--text-lg); }
-.tabs button { padding: 0 var(--space-1); }
+
+.is-locked { filter: grayscale(1); }
+
+/* Loader: a sprout that sways in its pot */
+.loader { position: fixed; inset: 0; z-index: 3; display: grid; place-content: center; justify-items: center; gap: var(--space-3);
+  background: var(--bg); color: var(--text-soft); font-weight: 600; }
+.loader[hidden] { display: none; }
+.sprout { overflow: visible; }
+.sprout__plant { transform-origin: 60px 82px; animation: sway 1.4s ease-in-out infinite alternate; }
+.sprout__stem { fill: none; stroke: var(--leaf); stroke-width: 6; stroke-linecap: round; }
+.sprout__leaf { fill: var(--leaf); transform-origin: 60px 53px; animation: unfurl 1.4s ease-in-out infinite alternate; }
+.sprout__leaf--right { fill: var(--leaf-soft); animation-delay: .2s; }
+.sprout__pot { fill: var(--yet-border); stroke: var(--yet-border); stroke-width: 8; stroke-linejoin: round; }
+.sprout__eye { fill: var(--green-900); }
+.sprout__smile { fill: none; stroke: var(--green-900); stroke-width: 3; stroke-linecap: round; }
+@keyframes sway { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+@keyframes unfurl { from { transform: scale(.75); } to { transform: scale(1.05); } }
+
+/* Opening scene: 0 to 70% walk towards her, then run past */
+.intro { position: fixed; inset: 0; z-index: 4; overflow: hidden; display: block; width: 100%; border: 0; padding: 0;
+  background: linear-gradient(var(--bg) 58%, var(--surface-soft) 58%); color: var(--text); cursor: pointer;
+  animation: intro-out 3.9s linear forwards; }
+.intro__title { position: absolute; left: 0; right: 0; top: 14%; font-size: var(--text-2xl); font-weight: 700; color: var(--brand); }
+.intro__skip { position: absolute; left: 0; right: 0; bottom: max(var(--space-5), env(safe-area-inset-bottom)); font: var(--text-sm) var(--font-body); color: var(--text-soft); }
+.intro__pal { position: absolute; top: 38%; width: min(44vw, 13rem); transform-origin: 50% 100%; will-change: transform; }
+.intro__pal svg { display: block; width: 100%; height: auto; overflow: visible; }
+.intro__pal--left { left: calc(50% - min(44vw, 13rem)); animation: come-left 3.9s linear forwards; }
+.intro__pal--right { left: 50%; animation: come-right 3.9s linear forwards; }
+.intro__hop { display: block; animation: waddle .52s ease-in-out infinite, waddle-run .24s ease-in-out 2.7s infinite; }
+.intro__pal--right .intro__hop { animation-delay: .13s, 2.76s; }
+.foot, .arm { animation: step .52s ease-in-out infinite; }
+.foot--b, .arm--a { animation-delay: .26s; }
+.wing { transform-box: fill-box; transform-origin: 100% 100%; animation: flap .4s ease-in-out infinite alternate; }
+.wing--b { transform-origin: 0 100%; animation-name: flap-b; }
+@keyframes come-left { 0% { transform: translate(15%, -55%) scale(.16); } 68% { transform: translate(-3%, 12%) scale(1); } 74% { transform: translate(-3%, 12%) scale(1.04); } 100% { transform: translate(-135%, 85%) scale(2.6); } }
+@keyframes come-right { 0% { transform: translate(-15%, -55%) scale(.16); } 68% { transform: translate(3%, 12%) scale(1); } 74% { transform: translate(3%, 12%) scale(1.04); } 100% { transform: translate(135%, 85%) scale(2.6); } }
+@keyframes waddle { 0%, 100% { transform: rotate(-4deg) translateY(0); } 25%, 75% { transform: translateY(-8px); } 50% { transform: rotate(4deg) translateY(0); } }
+@keyframes waddle-run { 0%, 100% { transform: rotate(-7deg) translateY(0); } 50% { transform: rotate(7deg) translateY(-18px); } }
+@keyframes step { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes flap { to { transform: rotate(-22deg); } }
+@keyframes flap-b { to { transform: rotate(22deg); } }
+@keyframes intro-out { 0%, 92% { opacity: 1; } 100% { opacity: 0; } }

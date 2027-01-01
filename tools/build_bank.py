@@ -4,7 +4,7 @@
 Question ids come from the question text, so a rebuild keeps ids and option order stable.
 legacy_L{n}.json holds the first 360 questions with the ids already in saved progress.
 """
-import glob, hashlib, json, random, sys
+import glob, hashlib, json, random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent

@@ -2,14 +2,18 @@ import * as E from "./engine.js";
 import { line, AFFIRM } from "./copy.js";
 import * as player from "./player.js";
 import { SOUNDS } from "./sounds.js";
+import { busy } from "./loader.js";
+import { playIntro } from "./intro.js";
 import { FONTS, applyFont, available } from "./fonts.js";
-import { load, save } from "./store.js";
+import { load, save, KEY } from "./store.js";
 import { TROPHIES, award, trophySvg, svgUrl } from "./trophies.js";
 
 const root = document.getElementById("app");
 const banks = {};
 const byId = new Map();
-let facts = [];
+let facts = null;
+let view = 0;          // grows with every screen, so slow work knows if she has moved on
+let starting = false;  // stops a double tap from making two quizzes
 let { state, problem } = load();
 applyFont(state.settings.font);
 let today = E.dateKey();
@@ -20,6 +24,7 @@ function h(tag, props = {}, ...kids) {
   for (const [k, v] of Object.entries(props)) {
     if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
     else if (k === "class") el.className = v;
+    else if (k === "style") el.style.cssText = v;   // allowed by the security policy; a style attribute is not
     else if (v !== false && v != null) el.setAttribute(k, v === true ? "" : v);
   }
   el.append(...kids.flat().filter((c) => c != null && c !== false && c !== ""));
@@ -42,7 +47,7 @@ const button = (label, onclick, extra = "") => h("button", { type: "button", cla
 const baby = () => state.settings.babyLines;
 const levelName = (n) => `Level ${n} · ${E.LEVELS[n - 1]}`;
 const niceDate = (key) => new Date(`${key}T12:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short", weekday: "short" });
-const trophyImg = (t, locked, cls = "") => h("img", { src: svgUrl(trophySvg(t, locked)), alt: "", class: cls, width: 600, height: 600 });
+const trophyImg = (t, locked, cls = "") => h("img", { src: svgUrl(trophySvg(t, locked)), alt: "", class: `${cls}${locked ? " is-locked" : ""}`, width: 600, height: 600 });
 
 // ---------- data ----------
 async function getJson(url) {
@@ -61,6 +66,7 @@ async function need(level) {
 
 const needIds = (ids) => Promise.all([...new Set(ids.map((id) => Number(id[1])))].map(need));
 const questionsFor = (ids) => { const out = ids.map((id) => byId.get(id)); return out.every(Boolean) ? out : null; };
+const loadFacts = async () => (facts ??= await getJson("data/facts.json"));
 
 // ---------- frame ----------
 function persist() {
@@ -68,6 +74,7 @@ function persist() {
 }
 
 function show(tab, ...nodes) {
+  view += 1;
   document.documentElement.dataset.size = state.settings.largeText ? "large" : "";
   document.documentElement.toggleAttribute("data-night", tab === "sleep");
   applyFont(state.settings.font);
@@ -91,7 +98,7 @@ async function refresh() {
   E.settle(state, today, questionsFor);
   const won = award(state, today);
   persist();
-  return { won };
+  return won;
 }
 
 const wonCard = (won) => won.length ? h("section", { class: "card card--soft stack" },
@@ -100,13 +107,13 @@ const wonCard = (won) => won.length ? h("section", { class: "card card--soft sta
 
 // ---------- quiz ----------
 async function home() {
-  const { won } = await refresh();
-  const bank = await need(state.level);
+  const at = ++view;
+  const [won, bank] = await busy(Promise.all([refresh(), need(state.level)]));
+  if (at !== view) return;
   const daily = E.dailyFor(state, today);
   const open = [...state.rounds].reverse().find((r) => !r.daily && !r.done && r.date === today);
   const grown = E.playedDates(state).length;
   const streak = E.streaks(state, today).current;
-  const run = state.run ?? 0;
   const section = h("select", { "aria-label": "Subject for an extra quiz" },
     h("option", { value: "Mixed" }, "Mixed"), E.SECTIONS.map((s) => h("option", { value: s }, s)));
   show("home",
@@ -114,15 +121,15 @@ async function home() {
     h("section", { class: "card card--soft" }, h("p", { class: "small soft" }, "Today’s thought"), h("h2", {}, line("thought", baby(), today))),
     h("section", { class: "card stack" },
       h("div", { class: "row row--between" }, h("h3", {}, "Daily quiz"), h("span", { class: "small soft" }, "6 questions · about 10 minutes")),
-      h("div", { class: "meter", role: "img", "aria-label": `${run} of ${E.UP_STREAK} right answers in a row` }, h("span", { style: `width:${(run / E.UP_STREAK) * 100}%` })),
+      h("div", { class: "meter", role: "img", "aria-label": `${state.run} of ${E.UP_STREAK} right answers in a row` }, h("span", { style: `width:${(state.run / E.UP_STREAK) * 100}%` })),
       h("p", { class: "small soft" }, state.level < E.MAX_LEVEL
-        ? `Right answers in a row: ${run} of ${E.UP_STREAK}. Reach ${E.UP_STREAK} to move up. A miss moves you down one level.`
+        ? `Right answers in a row: ${state.run} of ${E.UP_STREAK}. Reach ${E.UP_STREAK} to move up. A miss moves you down one level.`
         : "You are at the top level. A miss moves you down one level."),
       button(!daily ? "Start today’s quiz" : daily.done ? "See today’s result" : "Continue today’s quiz", () => play({ daily: true }), "btn--block")),
     h("section", { class: "card stack" },
       h("h3", {}, "Extra quizzes"),
       h("p", { class: "small soft" }, "Play as many as you like. Every answer counts towards your level."),
-      open ? button(`Continue your ${open.section.toLowerCase() === "dilr" ? "DILR" : open.section.toLowerCase()} quiz`, () => run(open), "btn--block") : null,
+      open ? button(`Continue your ${open.section.toLowerCase() === "dilr" ? "DILR" : open.section.toLowerCase()} quiz`, () => resume(open), "btn--block") : null,
       h("div", { class: "row" }, section, button("Start a new one", () => play({ section: section.value }), "btn--quiet")),
       h("p", { class: "small soft" }, `${E.freshLeft(state, bank).toLocaleString("en-IN")} fresh questions left at this level.`)),
     h("section", { class: "card stack" },
@@ -134,19 +141,28 @@ async function home() {
 }
 
 async function play(options) {
-  await refresh();
-  const bank = await need(state.level);
-  const round = E.startRound(state, bank, today, options);
-  persist();
-  await run(round);
+  if (starting) return;
+  starting = true;
+  try {
+    const [, bank] = await busy(Promise.all([refresh(), need(state.level)]));
+    const round = E.startRound(state, bank, today, options);
+    persist();
+    await resume(round);
+  } finally {
+    starting = false;
+  }
 }
 
-async function run(round) {
-  if (!round.done && round.answers.length < E.PER_ROUND) {
-    E.retune(state, await need(state.level), round);
+// Show the next open question of a round, or its result.
+async function resume(round) {
+  const at = ++view;
+  const open = !round.done && round.answers.length < E.PER_ROUND;
+  const [bank] = await busy(Promise.all([open ? need(state.level) : null, needIds(round.ids)]));
+  if (at !== view) return;
+  if (open) {
+    E.retune(state, bank, round);
     persist();
   }
-  await needIds(round.ids);
   const questions = questionsFor(round.ids);
   if (!questions) {   // a question was withdrawn after this round was made
     state.rounds.splice(state.rounds.indexOf(round), 1);
@@ -163,7 +179,7 @@ function question(round, questions, i, answered, move = 0) {
   const choose = (choice) => {
     // A tab left open past midnight starts the new day.
     if (E.dateKey() !== today) return home();
-    if (round.answers.length !== i) return run(round);
+    if (round.answers.length !== i) return resume(round);
     const change = E.answer(state, round, choice, q.answer);
     persist();
     question(round, questions, i, true, change);
@@ -189,7 +205,7 @@ function question(round, questions, i, answered, move = 0) {
           h("p", { class: "context" }, q.why),
           move > 0 ? h("p", {}, h("strong", {}, `${line("levelUp", baby(), q.id)} Now at ${levelName(state.level)}.`)) : null,
           move < 0 ? h("p", { class: "small" }, `Next up: ${levelName(state.level)}. ${E.UP_STREAK} right in a row takes you back up.`) : null,
-          button(i + 1 < questions.length ? "Next question" : "See my result", () => run(round), "btn--block"))
+          button(i + 1 < questions.length ? "Next question" : "See my result", () => resume(round), "btn--block"))
       : button("Skip this one", () => choose(null), "btn--quiet"));
 }
 
@@ -222,7 +238,9 @@ function past() {
 }
 
 async function review(round) {
-  await needIds(round.ids);
+  const at = ++view;
+  await busy(needIds(round.ids));
+  if (at !== view) return;
   show("home", h("h1", {}, niceDate(round.date)),
     round.ids.map((id, i) => {
       const q = byId.get(id);
@@ -256,7 +274,7 @@ function trophy(t) {
       trophyImg(t, !date, "trophy-big"),
       h("h1", {}, t.name),
       h("p", {}, date ? `Yours since ${niceDate(date)}.` : t.hint),
-      date ? button("Show it off", () => share(t, date), "btn--block") : null,
+      date ? button("Show it off", () => busy(share(t, date), "Framing your trophy…"), "btn--block") : null,
       button("Back to the hall", hall, "btn--quiet btn--block")));
 }
 
@@ -282,13 +300,12 @@ async function share(t, date) {
   g.fillText(row, W / 2, y);
   g.fillStyle = "#52635a"; g.font = '500 48px "Inter"';
   g.fillText(`Earned ${niceDate(date)}`, W / 2, y + 120);
-  canvas.toBlob(async (blob) => {
-    const file = new File([blob], `little-leaves-${t.id}.png`, { type: "image/png" });
-    if (navigator.canShare?.({ files: [file] })) {
-      try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === "AbortError") return; }
-    }
-    download(file.name, blob);
-  }, "image/png");
+  const blob = await new Promise((done) => canvas.toBlob(done, "image/png"));
+  const file = new File([blob], `little-leaves-${t.id}.png`, { type: "image/png" });
+  if (navigator.canShare?.({ files: [file] })) {
+    // Not awaited: the share sheet stays open as long as she likes.
+    navigator.share({ files: [file] }).catch((e) => { if (e.name !== "AbortError") download(file.name, blob); });
+  } else download(file.name, blob);
 }
 
 // ---------- science ----------
@@ -309,8 +326,10 @@ function factCard(f, extra) {
     extra);
 }
 
-function science() {
-  if (!facts.length) return show("science", h("h1", {}, "Science, biatch"), h("p", { class: "card card--note" }, "The cards did not load. Connect to the internet and reload."));
+async function science() {
+  const at = ++view;
+  await busy(loadFacts(), "Polishing the science…");
+  if (at !== view) return;
   const f = nextFact();
   let gone = false;
   const act = (keep) => {
@@ -322,7 +341,8 @@ function science() {
     if (keep && !state.facts.saved.includes(f.id)) state.facts.saved.push(f.id);
     const won = award(state, E.dateKey());
     persist();
-    setTimeout(() => (won.length ? trophy(won[0]) : science()), 180);
+    const shown = view;
+    setTimeout(() => { if (shown === view) (won.length ? trophy(won[0]) : science()); }, 180);
   };
   const card = factCard(f);
   let start = null, dx = 0;
@@ -352,7 +372,10 @@ function science() {
     button(`My kept cards (${state.facts.saved.length})`, kept, "btn--quiet btn--block"));
 }
 
-function kept() {
+async function kept() {
+  const at = ++view;
+  await busy(loadFacts());
+  if (at !== view) return;
   const list = state.facts.saved.map((id) => facts.find((f) => f.id === id)).filter(Boolean).reverse();
   show("science", h("h1", {}, "Kept cards"),
     list.length ? list.map((f) => factCard(f, button("Remove", () => { state.facts.saved = state.facts.saved.filter((x) => x !== f.id); persist(); kept(); }, "btn--quiet")))
@@ -368,12 +391,16 @@ function affirmations() {
   return [0, 1, 2].map((k) => pool[(affirmFrom + k) % pool.length]);
 }
 
-function sleep(preparing) {
+function sleep() {
   const { playing, minutes, left } = player.status();
-  player.onChange((why) => sleep(why === "preparing"));
+  player.onChange(sleep);
   const y = window.scrollY;
   const timer = h("select", { "aria-label": "Sleep timer", onchange: () => player.setTimer(Number(timer.value)) },
     [15, 30, 45, 60, 0].map((m) => h("option", { value: m, selected: m === minutes }, m ? `${m} minutes` : "Until I stop it")));
+  const toggleSound = (id) => {
+    if (playing === id) return player.stop();
+    busy(player.start(id), "Tuning your lullaby…").catch(() => { player.stop(); oops("The sound did not start. Tap it again."); });
+  };
   show("sleep",
     h("h1", {}, "Nighttime sleep sounds"),
     h("section", { class: "card stack" },
@@ -381,10 +408,10 @@ function sleep(preparing) {
       affirmations().map((text) => h("p", { class: "affirm" }, text)),
       button("Three more", () => { affirmFrom += 3; sleep(); }, "btn--quiet")),
     h("div", { class: "stack" }, SOUNDS.map((s) => h("button", { type: "button", class: "option sound", "aria-pressed": String(playing === s.id),
-      onclick: () => (playing === s.id ? player.stop() : player.start(s.id).catch(() => { player.stop(); problem = "The sound did not start. Tap it again."; sleep(); })) },
+      onclick: () => toggleSound(s.id) },
       h("span", { class: "sound__icon", "aria-hidden": "true" }, s.icon),
       h("span", {}, h("strong", {}, s.name), h("br"), h("span", { class: "small soft" }, s.note)),
-      h("span", { class: "option__tag" }, playing === s.id ? (preparing ? "Preparing…" : "Stop ■") : "Play ▶")))),
+      h("span", { class: "option__tag" }, playing === s.id ? "Stop ■" : "Play ▶")))),
     h("section", { class: "card stack" },
       h("div", { class: "field" }, "Sleep timer", timer),
       h("p", { class: "small soft", "aria-live": "polite" }, playing && left !== null ? `Fades out in about ${left} min.` : "The sound fades out when the timer ends."),
@@ -413,7 +440,7 @@ function reminder(time) {
 
 async function restore(file) {
   let data = null;
-  try { data = E.migrate(JSON.parse(await file.text())); } catch { /* not JSON */ }
+  try { if (file.size < 5e6) data = E.migrate(JSON.parse(await file.text())); } catch { /* not JSON */ }
   if (!E.isValidState(data)) {
     problem = "This file is not a Little Leaves backup. Select the backup file.";
     return settings();
@@ -432,7 +459,7 @@ function toggle(key, label) {
 
 function fontPicker() {
   return h("div", { class: "fonts", role: "group", "aria-label": "Reading font" }, FONTS.filter(available).map((f) =>
-    h("button", { type: "button", "aria-pressed": String((state.settings.font ?? "inter") === f.id), style: `font-family:${f.stack}`,
+    h("button", { type: "button", "aria-pressed": String(state.settings.font === f.id), style: `font-family:${f.stack}`,
       onclick: () => { state.settings.font = f.id; persist(); settings(); } }, f.name)));
 }
 
@@ -462,22 +489,31 @@ function settings() {
     h("p", { class: "small soft" }, "These puzzles are for your enjoyment. They are not medical advice, and they promise nothing about your baby."));
 }
 
-function failed() {
-  root.replaceChildren(h("p", { class: "card card--note", role: "alert" }, "The questions did not load. Connect to the internet and reload the page."));
+// A problem never wipes the screen. She can read the note and tap again.
+function oops(text = "Something did not load. Check your connection, then tap again.") {
+  root.querySelector(".oops")?.remove();
+  root.querySelector("header")?.after(h("p", { class: "card card--note oops", role: "alert" }, text));
 }
 
 async function boot() {
+  const intro = playIntro();   // the app loads behind the scene
   try {
-    await need(state.level);
-    facts = await getJson("data/facts.json").catch(() => []);
     await home();
   } catch {
-    return failed();
+    root.replaceChildren(h("p", { class: "card card--note", role: "alert" }, "The questions did not load. Connect to the internet."),
+      button("Try again", () => location.reload(), "btn--block"));
+    return;
+  } finally {
+    await intro;
+    document.getElementById("loader").hidden = true;
   }
-  addEventListener("unhandledrejection", failed);
-  addEventListener("storage", () => { ({ state, problem } = load()); home(); });
+  addEventListener("unhandledrejection", () => oops());
+  addEventListener("error", () => oops());
+  // Only our own key. Other sites on the same github.io address also write to storage.
+  addEventListener("storage", (e) => { if (e.key === KEY) { ({ state, problem } = load()); home(); } });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && E.dateKey() !== today) home(); });
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  // Not on a developer's computer: the offline copy would hide new changes.
+  if ("serviceWorker" in navigator && !["localhost", "127.0.0.1"].includes(location.hostname)) navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 
 boot();

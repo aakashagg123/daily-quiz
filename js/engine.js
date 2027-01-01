@@ -74,7 +74,7 @@ export function answer(state, round, choice, correct) {
   round.answers.push(choice);
   const before = state.level;
   if (choice === correct) {
-    state.run = (state.run ?? 0) + 1;
+    state.run += 1;
     if (state.run >= UP_STREAK && state.level < MAX_LEVEL) {
       state.level += 1;
       state.highest = Math.max(state.highest, state.level);
@@ -145,14 +145,19 @@ export function streaks(state, today) {
   return { current: prev !== null && dayNumber(today) - prev <= 2 ? run : 0, best };
 }
 
-// Earlier saves used one set of six per day. Keep that progress.
+// Bring an older save up to date. Anything unexpected is returned as it is, for isValidState to judge.
 export function migrate(old) {
+  if (old?.v === 2) {
+    const { window, parked, ...rest } = old;   // left over from an older level rule
+    return { run: 0, ...rest, settings: { font: "inter", ...rest.settings } };
+  }
   if (old?.v !== 1) return old;
+  // Version 1 had one set of six per day.
   const rounds = Object.entries(old.days ?? {}).sort(([a], [b]) => a.localeCompare(b)).map(([date, d]) => ({
     date, daily: true, section: "Mixed", level: d.level, ids: [1, 2, 3, 4, 5, 6].map((k) => `${d.set}-q${k}`),
     answers: d.answers, done: d.done, ...(d.done ? { score: d.score ?? 0 } : {}),
   }));
-  return { ...initialState(), level: old.level, highest: old.highest, rounds, settings: old.settings };
+  return { ...initialState(), level: old.level, highest: old.highest, rounds, settings: { ...initialState().settings, ...old.settings } };
 }
 
 // Check a saved or restored state before the app trusts it.
@@ -161,7 +166,7 @@ export function isValidState(s) {
   const strings = (a) => Array.isArray(a) && a.every((x) => typeof x === "string");
   return Boolean(
     s && s.v === 2 && int(s.level, 1, MAX_LEVEL) && int(s.highest, 1, MAX_LEVEL)
-    && int(s.run ?? 0, 0, UP_STREAK - 1)
+    && int(s.run, 0, UP_STREAK - 1)
     && s.settings && typeof s.settings.babyLines === "boolean" && typeof s.settings.largeText === "boolean"
     && s.trophies && typeof s.trophies === "object" && Object.values(s.trophies).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
     && s.facts && strings(s.facts.seen) && strings(s.facts.saved)
@@ -169,5 +174,6 @@ export function isValidState(s) {
       r && /^\d{4}-\d{2}-\d{2}$/.test(r.date) && typeof r.daily === "boolean" && typeof r.done === "boolean"
       && ["Mixed", ...SECTIONS].includes(r.section) && int(r.level, 1, MAX_LEVEL)
       && strings(r.ids) && r.ids.length === PER_ROUND && r.ids.every((id) => /^L[1-5]-/.test(id))
+      && (!r.done || int(r.score, 0, PER_ROUND))
       && Array.isArray(r.answers) && r.answers.length <= PER_ROUND && r.answers.every((a) => a === null || int(a, 0, 3))));
 }

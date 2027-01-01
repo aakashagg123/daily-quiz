@@ -1,11 +1,15 @@
-// Network first, cache as the fallback: updates arrive online, the quiz still opens offline.
-const CACHE = "little-leaves-v4";
-const FILES = ["./", "index.html", "css/tokens.css", "css/components.css", "js/app.js", "js/engine.js", "js/store.js", "js/copy.js", "js/trophies.js", "js/sounds.js", "js/player.js", "js/fonts.js",
+// The whole app is saved as one version and served from the phone, so it opens at once and works offline.
+// The deploy job writes the commit id over __VERSION__. A new version takes over at the next start.
+const CACHE = "little-leaves-__VERSION__";
+const FILES = ["./", "index.html", "manifest.webmanifest", "icons/leaf.svg", "css/tokens.css", "css/components.css",
+  "js/app.js", "js/engine.js", "js/store.js", "js/copy.js", "js/trophies.js", "js/fonts.js", "js/loader.js", "js/intro.js",
+  "js/sounds.js", "js/sound-worker.js", "js/player.js",
   "fonts/inter-latin-wght-normal.woff2", "fonts/inter-latin-ext-wght-normal.woff2",
-  "data/bank-L1.json", "data/bank-L2.json", "data/bank-L3.json", "data/bank-L4.json", "data/bank-L5.json", "data/facts.json", "manifest.webmanifest", "icons/leaf.svg"];
+  "data/bank-L1.json", "data/bank-L2.json", "data/bank-L3.json", "data/bank-L4.json", "data/bank-L5.json", "data/facts.json"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
+  // "no-cache" asks the server again, so an old browser copy never enters a new version.
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: "no-cache" })))));
 });
 
 self.addEventListener("activate", (e) => {
@@ -17,10 +21,7 @@ self.addEventListener("activate", (e) => {
 
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
-  e.respondWith(fetch(e.request)
-    .then((res) => {
-      if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); }
-      return res;
-    })
-    .catch(() => caches.match(e.request, { ignoreSearch: true })));
+  e.respondWith(caches.open(CACHE)
+    .then((c) => c.match(e.request, { ignoreSearch: true }))
+    .then((saved) => saved ?? fetch(e.request)));
 });

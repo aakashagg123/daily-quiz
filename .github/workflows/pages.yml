@@ -22,8 +22,11 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+      - name: Check that data matches its source
+        run: python3 tools/build_bank.py && git diff --exit-code data
       - run: python3 tools/validate_bank.py
       - run: mkdir _site && cp -r index.html styleguide.html sw.js manifest.webmanifest css js data icons fonts _site/
+      - run: sed -i "s/__VERSION__/${GITHUB_SHA::12}/" _site/sw.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

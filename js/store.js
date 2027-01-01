@@ -1,6 +1,6 @@
 import { initialState, isValidState, migrate } from "./engine.js";
 
-const KEY = "little-leaves";
+export const KEY = "little-leaves";
 
 export function load() {
   let raw = null;

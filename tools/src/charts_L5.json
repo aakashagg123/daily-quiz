@@ -1,0 +1,2188 @@
+[
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Visitors to a museum",
+   "unit": "visitors",
+   "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+   ],
+   "series": [
+    {
+     "name": "visitors",
+     "values": [
+      45,
+      85,
+      350,
+      170,
+      335,
+      317
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 217."
+   },
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "Tue to Wed",
+     "Mon to Tue",
+     "Wed to Thu",
+     "Thu to Fri"
+    ],
+    "why": "The rise there is 85 to 350, the biggest share of its starting value."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      115,
+      40,
+      205,
+      140,
+      295,
+      195
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 165."
+   },
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "2020 to 2021",
+     "2019 to 2020",
+     "2021 to 2022",
+     "2022 to 2023"
+    ],
+    "why": "The rise there is 40 to 205, the biggest share of its starting value."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      30,
+      24,
+      6,
+      25,
+      15
+     ]
+    }
+   ],
+   "total": "Total: ₹36,000"
+  },
+  "questions": [
+   {
+    "stem": "What is the angle of the Savings slice at the centre?",
+    "options": [
+     "90°",
+     "25°",
+     "45°",
+     "93.6°"
+    ],
+    "why": "25% of 360° = 90°."
+   },
+   {
+    "stem": "If Savings is left out, what is Travel as a per cent of what remains?",
+    "options": [
+     "8%",
+     "6%",
+     "75%",
+     "11%"
+    ],
+    "why": "6 ÷ (100 − 25) × 100 = 8%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      340,
+      200,
+      360,
+      170,
+      260
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      200,
+      70,
+      160,
+      190,
+      350
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is North ahead of South?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of North and South differ?",
+    "options": [
+     "360",
+     "200",
+     "580",
+     "370"
+    ],
+    "why": "The totals are 1330 and 970."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      170,
+      240,
+      270,
+      290,
+      300
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      130,
+      100,
+      140,
+      360,
+      60
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Over all five periods, by how much do the totals of Pickle and Jam differ?",
+    "options": [
+     "480",
+     "240",
+     "620",
+     "490"
+    ],
+    "why": "The totals are 1270 and 790."
+   },
+   {
+    "stem": "What is the average of Jam over the five periods?",
+    "options": [
+     "158",
+     "254",
+     "168",
+     "148"
+    ],
+    "why": "790 ÷ 5 = 158."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Bags of rice packed at five mills",
+   "unit": "bags",
+   "labels": [
+    "Asha",
+    "Bela",
+    "Chitra",
+    "Disha",
+    "Esha"
+   ],
+   "series": [
+    {
+     "name": "bags",
+     "values": [
+      350,
+      190,
+      300,
+      180,
+      125
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Chitra is what per cent more than Esha?",
+    "options": [
+     "140%",
+     "145%",
+     "135%",
+     "150%"
+    ],
+    "why": "(300 − 125) ÷ 125 = 140%."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "225",
+     "475",
+     "235",
+     "215"
+    ],
+    "why": "350 − 125 = 225."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Units of solar power made on a rooftop",
+   "unit": "units",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "units",
+     "values": [
+      335,
+      65,
+      340,
+      140,
+      315,
+      215
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 235."
+   },
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "Feb to Mar",
+     "Jan to Feb",
+     "Mar to Apr",
+     "Apr to May"
+    ],
+    "why": "The rise there is 65 to 340, the biggest share of its starting value."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Favourite season of people surveyed",
+   "unit": "%",
+   "labels": [
+    "Spring",
+    "Summer",
+    "Monsoon",
+    "Autumn",
+    "Winter"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      19,
+      32,
+      8,
+      25,
+      16
+     ]
+    }
+   ],
+   "total": "Total: 7,200 people"
+  },
+  "questions": [
+   {
+    "stem": "Spring is what per cent more than Monsoon?",
+    "options": [
+     "137.5%",
+     "11%",
+     "142.5%",
+     "132.5%"
+    ],
+    "why": "(19 − 8) ÷ 8 × 100 = 137.5%."
+   },
+   {
+    "stem": "What is the angle of the Spring slice at the centre?",
+    "options": [
+     "68.4°",
+     "19°",
+     "34.2°",
+     "72°"
+    ],
+    "why": "19% of 360° = 68.4°."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      320,
+      370,
+      330,
+      70,
+      80
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      80,
+      290,
+      320,
+      390,
+      120
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of Jam over the five periods?",
+    "options": [
+     "240",
+     "234",
+     "250",
+     "230"
+    ],
+    "why": "1200 ÷ 5 = 240."
+   },
+   {
+    "stem": "What is the ratio of the total of Pickle to the total of Jam?",
+    "options": [
+     "39 : 40",
+     "40 : 39",
+     "1 : 1",
+     "39 : 41"
+    ],
+    "why": "1170 : 1200 reduces to 39 : 40."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      250,
+      100,
+      360,
+      180,
+      300
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      370,
+      190,
+      70,
+      230,
+      250
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is Shop A ahead of Shop B?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of Shop A and Shop B differ?",
+    "options": [
+     "80",
+     "290",
+     "600",
+     "90"
+    ],
+    "why": "The totals are 1190 and 1110."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      40,
+      265,
+      50,
+      70,
+      245
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "The average is 134."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "225",
+     "305",
+     "235",
+     "215"
+    ],
+    "why": "265 − 40 = 225."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      385,
+      235,
+      65,
+      335,
+      175,
+      215
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "Mar to Apr",
+     "Jan to Feb",
+     "Feb to Mar",
+     "Apr to May"
+    ],
+    "why": "The rise there is 65 to 335, the biggest share of its starting value."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "The average is 235."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Fruit in an orchard",
+   "unit": "%",
+   "labels": [
+    "Mango",
+    "Guava",
+    "Lemon",
+    "Papaya",
+    "Chikoo"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      12,
+      18,
+      16,
+      41,
+      13
+     ]
+    }
+   ],
+   "total": "Total: 4,500 trees"
+  },
+  "questions": [
+   {
+    "stem": "What is the angle of the Papaya slice at the centre?",
+    "options": [
+     "147.6°",
+     "41°",
+     "73.8°",
+     "151.2°"
+    ],
+    "why": "41% of 360° = 147.6°."
+   },
+   {
+    "stem": "The total grows by 20% and the share of Papaya stays the same. How many trees fall under Papaya then?",
+    "options": [
+     "2,214",
+     "1,845",
+     "2,745",
+     "2,304"
+    ],
+    "why": "41% of 5,400 = 2,214."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      170,
+      100,
+      340,
+      90,
+      250
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      270,
+      350,
+      120,
+      200,
+      310
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Over all five periods, by how much do the totals of Shop A and Shop B differ?",
+    "options": [
+     "300",
+     "250",
+     "740",
+     "310"
+    ],
+    "why": "The totals are 950 and 1250."
+   },
+   {
+    "stem": "What is the average of Shop B over the five periods?",
+    "options": [
+     "250",
+     "190",
+     "260",
+     "240"
+    ],
+    "why": "1250 ÷ 5 = 250."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      290,
+      340,
+      270,
+      300,
+      400
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      70,
+      90,
+      290,
+      270,
+      150
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of South over the five periods?",
+    "options": [
+     "174",
+     "320",
+     "184",
+     "164"
+    ],
+    "why": "870 ÷ 5 = 174."
+   },
+   {
+    "stem": "In how many periods is North ahead of South?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      55,
+      250,
+      75,
+      100,
+      60
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "195",
+     "305",
+     "205",
+     "185"
+    ],
+    "why": "250 − 55 = 195."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "1",
+     "0",
+     "2",
+     "3"
+    ],
+    "why": "The average is 108."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      50,
+      370,
+      160,
+      275,
+      255,
+      324
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "2019 to 2020",
+     "2020 to 2021",
+     "2021 to 2022",
+     "2022 to 2023"
+    ],
+    "why": "The rise there is 50 to 370, the biggest share of its starting value."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 239."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      7,
+      45,
+      23,
+      11,
+      14
+     ]
+    }
+   ],
+   "total": "Total: ₹240,000"
+  },
+  "questions": [
+   {
+    "stem": "What is the angle of the Rent slice at the centre?",
+    "options": [
+     "162°",
+     "45°",
+     "81°",
+     "165.6°"
+    ],
+    "why": "45% of 360° = 162°."
+   },
+   {
+    "stem": "The total grows by 20% and the share of Rent stays the same. How many rupees fall under Rent then?",
+    "options": [
+     "129,600",
+     "108,000",
+     "156,000",
+     "134,400"
+    ],
+    "why": "45% of 288,000 = 129,600."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      210,
+      150,
+      60,
+      300,
+      230
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      100,
+      180,
+      350,
+      200,
+      220
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of South over the five periods?",
+    "options": [
+     "210",
+     "190",
+     "220",
+     "200"
+    ],
+    "why": "1050 ÷ 5 = 210."
+   },
+   {
+    "stem": "What is the ratio of the total of North to the total of South?",
+    "options": [
+     "19 : 21",
+     "21 : 19",
+     "20 : 21",
+     "19 : 22"
+    ],
+    "why": "950 : 1050 reduces to 19 : 21."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      100,
+      180,
+      320,
+      220,
+      240
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      370,
+      70,
+      140,
+      240,
+      280
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Over all five periods, by how much do the totals of North and South differ?",
+    "options": [
+     "40",
+     "270",
+     "620",
+     "50"
+    ],
+    "why": "The totals are 1060 and 1100."
+   },
+   {
+    "stem": "What is the ratio of the total of North to the total of South?",
+    "options": [
+     "53 : 55",
+     "55 : 53",
+     "54 : 55",
+     "53 : 56"
+    ],
+    "why": "1060 : 1100 reduces to 53 : 55."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      105,
+      125,
+      75,
+      350,
+      60
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "290",
+     "410",
+     "300",
+     "280"
+    ],
+    "why": "350 − 60 = 290."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "1",
+     "0",
+     "2",
+     "3"
+    ],
+    "why": "The average is 143."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      50,
+      370,
+      95,
+      310,
+      275,
+      256
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 226."
+   },
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "2019 to 2020",
+     "2020 to 2021",
+     "2021 to 2022",
+     "2022 to 2023"
+    ],
+    "why": "The rise there is 50 to 370, the biggest share of its starting value."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Fruit in an orchard",
+   "unit": "%",
+   "labels": [
+    "Mango",
+    "Guava",
+    "Lemon",
+    "Papaya",
+    "Chikoo"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      17,
+      6,
+      35,
+      23,
+      19
+     ]
+    }
+   ],
+   "total": "Total: 12,000 trees"
+  },
+  "questions": [
+   {
+    "stem": "What is the angle of the Papaya slice at the centre?",
+    "options": [
+     "82.8°",
+     "23°",
+     "41.4°",
+     "86.4°"
+    ],
+    "why": "23% of 360° = 82.8°."
+   },
+   {
+    "stem": "The total grows by 20% and the share of Papaya stays the same. How many trees fall under Papaya then?",
+    "options": [
+     "3,312",
+     "2,760",
+     "5,160",
+     "3,552"
+    ],
+    "why": "23% of 14,400 = 3,312."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      230,
+      160,
+      380,
+      110,
+      280
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      280,
+      160,
+      180,
+      390,
+      380
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of South over the five periods?",
+    "options": [
+     "278",
+     "232",
+     "288",
+     "268"
+    ],
+    "why": "1390 ÷ 5 = 278."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of North and South differ?",
+    "options": [
+     "230",
+     "280",
+     "630",
+     "240"
+    ],
+    "why": "The totals are 1160 and 1390."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      130,
+      140,
+      380,
+      250,
+      400
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      230,
+      390,
+      110,
+      220,
+      150
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is North ahead of South?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of North and South differ?",
+    "options": [
+     "200",
+     "270",
+     "900",
+     "210"
+    ],
+    "why": "The totals are 1300 and 1100."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      100,
+      305,
+      225,
+      40,
+      165
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "The average is 167."
+   },
+   {
+    "stem": "Tulsi is what per cent more than Masala?",
+    "options": [
+     "65%",
+     "70%",
+     "60%",
+     "75%"
+    ],
+    "why": "(165 − 100) ÷ 100 = 65%."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      165,
+      360,
+      390,
+      305,
+      255,
+      325
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 300."
+   },
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "2019 to 2020",
+     "2020 to 2021",
+     "2021 to 2022",
+     "2022 to 2023"
+    ],
+    "why": "The rise there is 165 to 360, the biggest share of its starting value."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      16,
+      20,
+      28,
+      12,
+      24
+     ]
+    }
+   ],
+   "total": "Total: 4,500 people"
+  },
+  "questions": [
+   {
+    "stem": "Yoga is what per cent more than Dance?",
+    "options": [
+     "20%",
+     "4%",
+     "25%",
+     "15%"
+    ],
+    "why": "(24 − 20) ÷ 20 × 100 = 20%."
+   },
+   {
+    "stem": "What is the angle of the Yoga slice at the centre?",
+    "options": [
+     "86.4°",
+     "24°",
+     "43.2°",
+     "90°"
+    ],
+    "why": "24% of 360° = 86.4°."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      200,
+      230,
+      340,
+      110,
+      300
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      160,
+      180,
+      330,
+      340,
+      100
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Over all five periods, by how much do the totals of Pickle and Jam differ?",
+    "options": [
+     "70",
+     "230",
+     "530",
+     "80"
+    ],
+    "why": "The totals are 1180 and 1110."
+   },
+   {
+    "stem": "What is the average of Jam over the five periods?",
+    "options": [
+     "222",
+     "236",
+     "232",
+     "212"
+    ],
+    "why": "1110 ÷ 5 = 222."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      100,
+      140,
+      160,
+      310,
+      80
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      310,
+      80,
+      200,
+      120,
+      110
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of Shop B over the five periods?",
+    "options": [
+     "164",
+     "158",
+     "174",
+     "154"
+    ],
+    "why": "820 ÷ 5 = 164."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of Shop A and Shop B differ?",
+    "options": [
+     "30",
+     "210",
+     "530",
+     "40"
+    ],
+    "why": "The totals are 790 and 820."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      195,
+      285,
+      115,
+      160,
+      150
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Masala is what per cent more than Tulsi?",
+    "options": [
+     "30%",
+     "35%",
+     "25%",
+     "40%"
+    ],
+    "why": "(195 − 150) ÷ 150 = 30%."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "The average is 181."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      170,
+      135,
+      245,
+      165,
+      120,
+      329
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "May to Jun",
+     "Jan to Feb",
+     "Feb to Mar",
+     "Mar to Apr"
+    ],
+    "why": "The rise there is 120 to 329, the biggest share of its starting value."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "The average is 194."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      23,
+      21,
+      5,
+      44,
+      7
+     ]
+    }
+   ],
+   "total": "Total: ₹48,000"
+  },
+  "questions": [
+   {
+    "stem": "What is the angle of the Savings slice at the centre?",
+    "options": [
+     "158.4°",
+     "44°",
+     "79.2°",
+     "162°"
+    ],
+    "why": "44% of 360° = 158.4°."
+   },
+   {
+    "stem": "Savings is what per cent more than Travel?",
+    "options": [
+     "780%",
+     "39%",
+     "785%",
+     "775%"
+    ],
+    "why": "(44 − 5) ÷ 5 × 100 = 780%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      310,
+      380,
+      290,
+      220,
+      90
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      190,
+      180,
+      210,
+      230,
+      90
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Over all five periods, by how much do the totals of Shop A and Shop B differ?",
+    "options": [
+     "390",
+     "200",
+     "410",
+     "400"
+    ],
+    "why": "The totals are 1290 and 900."
+   },
+   {
+    "stem": "What is the average of Shop B over the five periods?",
+    "options": [
+     "180",
+     "258",
+     "190",
+     "170"
+    ],
+    "why": "900 ÷ 5 = 180."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      90,
+      80,
+      120,
+      270,
+      350
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      210,
+      140,
+      190,
+      360,
+      180
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is Shop A ahead of Shop B?",
+    "options": [
+     "1",
+     "0",
+     "2",
+     "3"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of Shop A and Shop B differ?",
+    "options": [
+     "170",
+     "510",
+     "180",
+     "160"
+    ],
+    "why": "The totals are 910 and 1080."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      345,
+      135,
+      265,
+      130,
+      380
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 251."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "250",
+     "510",
+     "260",
+     "240"
+    ],
+    "why": "380 − 130 = 250."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      140,
+      205,
+      175,
+      235,
+      45,
+      298
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the percentage rise largest?",
+    "options": [
+     "2023 to 2024",
+     "2019 to 2020",
+     "2020 to 2021",
+     "2021 to 2022"
+    ],
+    "why": "The rise there is 45 to 298, the biggest share of its starting value."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 183."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      25,
+      23,
+      8,
+      13,
+      31
+     ]
+    }
+   ],
+   "total": "Total: 3,600 people"
+  },
+  "questions": [
+   {
+    "stem": "The total grows by 20% and the share of Music stays the same. How many people fall under Music then?",
+    "options": [
+     "1,080",
+     "900",
+     "1,620",
+     "1,152"
+    ],
+    "why": "25% of 4,320 = 1,080."
+   },
+   {
+    "stem": "What is the angle of the Music slice at the centre?",
+    "options": [
+     "90°",
+     "25°",
+     "45°",
+     "93.6°"
+    ],
+    "why": "25% of 360° = 90°."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      60,
+      280,
+      150,
+      210,
+      130
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      100,
+      220,
+      360,
+      350,
+      310
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is Pickle ahead of Jam?",
+    "options": [
+     "1",
+     "0",
+     "2",
+     "3"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of Pickle and Jam differ?",
+    "options": [
+     "510",
+     "210",
+     "630",
+     "520"
+    ],
+    "why": "The totals are 830 and 1340."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      230,
+      270,
+      350,
+      170,
+      140
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      340,
+      220,
+      280,
+      150,
+      300
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is North ahead of South?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "Over all five periods, by how much do the totals of North and South differ?",
+    "options": [
+     "130",
+     "160",
+     "410",
+     "140"
+    ],
+    "why": "The totals are 1160 and 1290."
+   }
+  ]
+ }
+]

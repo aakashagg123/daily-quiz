@@ -1,0 +1,992 @@
+[
+ {
+  "t": "trig",
+  "stem": "What is the value of 4 cos 60° + 4 sin 30°?",
+  "options": [
+   "4",
+   "8",
+   "5",
+   "3"
+  ],
+  "why": "cos 60° = 1/2 and sin 30° = 1/2, so the total is 4."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 2 cos 0° + 8 cos 60°?",
+  "options": [
+   "6",
+   "5",
+   "10",
+   "7"
+  ],
+  "why": "cos 0° = 1 and cos 60° = 1/2, so the total is 6."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 6 cos² 60° + 3 tan² 60°?",
+  "options": [
+   "21/2",
+   "23/2",
+   "19/2",
+   "25/2"
+  ],
+  "why": "cos² 60° = 1/4 and tan² 60° = 3, so the total is 21/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 3 cos 0° + 3 cos 60°?",
+  "options": [
+   "9/2",
+   "3",
+   "6",
+   "11/2"
+  ],
+  "why": "cos 0° = 1 and cos 60° = 1/2, so the total is 9/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 9 sin² 60° + 3 sin² 30°?",
+  "options": [
+   "15/2",
+   "17/2",
+   "13/2",
+   "19/2"
+  ],
+  "why": "sin² 60° = 3/4 and sin² 30° = 1/4, so the total is 15/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 8 sin 90° + 3 tan 45°?",
+  "options": [
+   "11",
+   "11/2",
+   "12",
+   "10"
+  ],
+  "why": "sin 90° = 1 and tan 45° = 1, so the total is 11."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 3 cos 60° + 3 sin 30°?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "2"
+  ],
+  "why": "cos 60° = 1/2 and sin 30° = 1/2, so the total is 3."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 7 cos 60° + 8 tan 45°?",
+  "options": [
+   "23/2",
+   "15/2",
+   "15",
+   "25/2"
+  ],
+  "why": "cos 60° = 1/2 and tan 45° = 1, so the total is 23/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 2 sin 30° + 8 tan 45°?",
+  "options": [
+   "9",
+   "5",
+   "10",
+   "8"
+  ],
+  "why": "sin 30° = 1/2 and tan 45° = 1, so the total is 9."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 8 sin² 45° + 7 cos² 60°?",
+  "options": [
+   "23/4",
+   "27/4",
+   "19/4",
+   "31/4"
+  ],
+  "why": "sin² 45° = 1/2 and cos² 60° = 1/4, so the total is 23/4."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 4 tan² 60° + 3 sin² 45°?",
+  "options": [
+   "27/2",
+   "29/2",
+   "25/2",
+   "31/2"
+  ],
+  "why": "tan² 60° = 3 and sin² 45° = 1/2, so the total is 27/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 8 tan² 60° + 6 tan² 30°?",
+  "options": [
+   "26",
+   "27",
+   "25",
+   "28"
+  ],
+  "why": "tan² 60° = 3 and tan² 30° = 1/3, so the total is 26."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 5 sin² 45° + 6 cos² 30°?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "9"
+  ],
+  "why": "sin² 45° = 1/2 and cos² 30° = 3/4, so the total is 7."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 7 sin 90° + 6 sin 30°?",
+  "options": [
+   "10",
+   "13/2",
+   "13",
+   "11"
+  ],
+  "why": "sin 90° = 1 and sin 30° = 1/2, so the total is 10."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 3 cos² 45° + 7 cos² 60°?",
+  "options": [
+   "13/4",
+   "17/4",
+   "9/4",
+   "21/4"
+  ],
+  "why": "cos² 45° = 1/2 and cos² 60° = 1/4, so the total is 13/4."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 8 cos 60° + 6 sin 30°?",
+  "options": [
+   "7",
+   "14",
+   "8",
+   "6"
+  ],
+  "why": "cos 60° = 1/2 and sin 30° = 1/2, so the total is 7."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 6 sin 30° + 5 cos 0°?",
+  "options": [
+   "8",
+   "11/2",
+   "11",
+   "9"
+  ],
+  "why": "sin 30° = 1/2 and cos 0° = 1, so the total is 8."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 8 cos 0° + 6 sin 90°?",
+  "options": [
+   "14",
+   "7",
+   "15",
+   "13"
+  ],
+  "why": "cos 0° = 1 and sin 90° = 1, so the total is 14."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 7 cos² 45° + 5 cos² 30°?",
+  "options": [
+   "29/4",
+   "33/4",
+   "25/4",
+   "37/4"
+  ],
+  "why": "cos² 45° = 1/2 and cos² 30° = 3/4, so the total is 29/4."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 5 sin 90° + 8 cos 60°?",
+  "options": [
+   "9",
+   "13/2",
+   "13",
+   "10"
+  ],
+  "why": "sin 90° = 1 and cos 60° = 1/2, so the total is 9."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 2 sin² 60° + 7 tan² 30°?",
+  "options": [
+   "23/6",
+   "29/6",
+   "17/6",
+   "35/6"
+  ],
+  "why": "sin² 60° = 3/4 and tan² 30° = 1/3, so the total is 23/6."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 2 cos² 60° + 4 sin² 60°?",
+  "options": [
+   "7/2",
+   "9/2",
+   "5/2",
+   "11/2"
+  ],
+  "why": "cos² 60° = 1/4 and sin² 60° = 3/4, so the total is 7/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 3 sin 30° + 8 tan 45°?",
+  "options": [
+   "19/2",
+   "11/2",
+   "11",
+   "21/2"
+  ],
+  "why": "sin 30° = 1/2 and tan 45° = 1, so the total is 19/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 3 sin² 45° + 6 cos² 30°?",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "why": "sin² 45° = 1/2 and cos² 30° = 3/4, so the total is 6."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 5 cos² 30° + 9 tan² 60°?",
+  "options": [
+   "123/4",
+   "127/4",
+   "119/4",
+   "131/4"
+  ],
+  "why": "cos² 30° = 3/4 and tan² 60° = 3, so the total is 123/4."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 5 sin 30° + 6 cos 60°?",
+  "options": [
+   "11/2",
+   "11",
+   "13/2",
+   "9/2"
+  ],
+  "why": "sin 30° = 1/2 and cos 60° = 1/2, so the total is 11/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 6 sin² 60° + 2 cos² 45°?",
+  "options": [
+   "11/2",
+   "13/2",
+   "9/2",
+   "15/2"
+  ],
+  "why": "sin² 60° = 3/4 and cos² 45° = 1/2, so the total is 11/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 6 cos² 45° + 8 tan² 30°?",
+  "options": [
+   "17/3",
+   "20/3",
+   "14/3",
+   "23/3"
+  ],
+  "why": "cos² 45° = 1/2 and tan² 30° = 1/3, so the total is 17/3."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 7 sin 30° + 2 cos 60°?",
+  "options": [
+   "9/2",
+   "9",
+   "11/2",
+   "7/2"
+  ],
+  "why": "sin 30° = 1/2 and cos 60° = 1/2, so the total is 9/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the value of 2 cos 60° + 9 tan 45°?",
+  "options": [
+   "10",
+   "11/2",
+   "11",
+   "9"
+  ],
+  "why": "cos 60° = 1/2 and tan 45° = 1, so the total is 10."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 5) = 243, what is x?",
+  "options": [
+   "0",
+   "5",
+   "10",
+   "1"
+  ],
+  "why": "243 is 3⁵, so the exponent equals 5, giving x = 0."
+ },
+ {
+  "t": "expo",
+  "stem": "If 6^(x − 4) = 36, what is x?",
+  "options": [
+   "6",
+   "2",
+   "−2",
+   "7"
+  ],
+  "why": "36 is 6², so the exponent equals 2, giving x = 6."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x − 1) = 81, what is x?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "why": "81 is 3⁴, so the exponent equals 4, giving x = 5."
+ },
+ {
+  "t": "expo",
+  "stem": "If 6^(x − 3) = 1296, what is x?",
+  "options": [
+   "7",
+   "4",
+   "1",
+   "8"
+  ],
+  "why": "1296 is 6⁴, so the exponent equals 4, giving x = 7."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^x = 256, what is x?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "why": "256 is 4⁴, so the exponent equals 4, giving x = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "If 6^(x + 2) = 1296, what is x?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "3"
+  ],
+  "why": "1296 is 6⁴, so the exponent equals 4, giving x = 2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x − 4) = 729, what is x?",
+  "options": [
+   "10",
+   "6",
+   "2",
+   "11"
+  ],
+  "why": "729 is 3⁶, so the exponent equals 6, giving x = 10."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x − 3) = 9, what is x?",
+  "options": [
+   "5",
+   "2",
+   "−1",
+   "6"
+  ],
+  "why": "9 is 3², so the exponent equals 2, giving x = 5."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x − 2) = 81, what is x?",
+  "options": [
+   "6",
+   "4",
+   "2",
+   "7"
+  ],
+  "why": "81 is 3⁴, so the exponent equals 4, giving x = 6."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^(x + 4) = 256, what is x?",
+  "options": [
+   "0",
+   "4",
+   "8",
+   "1"
+  ],
+  "why": "256 is 4⁴, so the exponent equals 4, giving x = 0."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^(x + 4) = 64, what is x?",
+  "options": [
+   "−1",
+   "3",
+   "7",
+   "0"
+  ],
+  "why": "64 is 4³, so the exponent equals 3, giving x = −1."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x − 3) = 128, what is x?",
+  "options": [
+   "10",
+   "7",
+   "4",
+   "11"
+  ],
+  "why": "128 is 2⁷, so the exponent equals 7, giving x = 10."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 1) = 243, what is x?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "why": "243 is 3⁵, so the exponent equals 5, giving x = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "If 6^(x − 2) = 1296, what is x?",
+  "options": [
+   "6",
+   "4",
+   "2",
+   "7"
+  ],
+  "why": "1296 is 6⁴, so the exponent equals 4, giving x = 6."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^x = 32, what is x?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "why": "32 is 2⁵, so the exponent equals 5, giving x = 5."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 5) = 8, what is x?",
+  "options": [
+   "−2",
+   "3",
+   "8",
+   "−1"
+  ],
+  "why": "8 is 2³, so the exponent equals 3, giving x = −2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 5^(x − 4) = 125, what is x?",
+  "options": [
+   "7",
+   "3",
+   "−1",
+   "8"
+  ],
+  "why": "125 is 5³, so the exponent equals 3, giving x = 7."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x − 3) = 81, what is x?",
+  "options": [
+   "7",
+   "4",
+   "1",
+   "8"
+  ],
+  "why": "81 is 3⁴, so the exponent equals 4, giving x = 7."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 3) = 243, what is x?",
+  "options": [
+   "2",
+   "5",
+   "8",
+   "3"
+  ],
+  "why": "243 is 3⁵, so the exponent equals 5, giving x = 2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^(x − 2) = 64, what is x?",
+  "options": [
+   "5",
+   "3",
+   "1",
+   "6"
+  ],
+  "why": "64 is 4³, so the exponent equals 3, giving x = 5."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^(x + 1) = 256, what is x?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "why": "256 is 4⁴, so the exponent equals 4, giving x = 3."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 3) = 4, what is x?",
+  "options": [
+   "−1",
+   "2",
+   "5",
+   "0"
+  ],
+  "why": "4 is 2², so the exponent equals 2, giving x = −1."
+ },
+ {
+  "t": "expo",
+  "stem": "If 5^x = 125, what is x?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "why": "125 is 5³, so the exponent equals 3, giving x = 3."
+ },
+ {
+  "t": "expo",
+  "stem": "If 6^(x + 4) = 36, what is x?",
+  "options": [
+   "−2",
+   "2",
+   "6",
+   "−1"
+  ],
+  "why": "36 is 6², so the exponent equals 2, giving x = −2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^(x − 4) = 16, what is x?",
+  "options": [
+   "6",
+   "2",
+   "−2",
+   "7"
+  ],
+  "why": "16 is 4², so the exponent equals 2, giving x = 6."
+ },
+ {
+  "t": "expo",
+  "stem": "If 6^(x − 1) = 216, what is x?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "why": "216 is 6³, so the exponent equals 3, giving x = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "If 6^(x − 4) = 216, what is x?",
+  "options": [
+   "7",
+   "3",
+   "−1",
+   "8"
+  ],
+  "why": "216 is 6³, so the exponent equals 3, giving x = 7."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 3) = 8, what is x?",
+  "options": [
+   "0",
+   "3",
+   "6",
+   "1"
+  ],
+  "why": "8 is 2³, so the exponent equals 3, giving x = 0."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^(x + 5) = 64, what is x?",
+  "options": [
+   "−2",
+   "3",
+   "8",
+   "−1"
+  ],
+  "why": "64 is 4³, so the exponent equals 3, giving x = −2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 4^(x + 2) = 16, what is x?",
+  "options": [
+   "0",
+   "2",
+   "4",
+   "1"
+  ],
+  "why": "16 is 4², so the exponent equals 2, giving x = 0."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (4, −1) and (6, −19)?",
+  "options": [
+   "−9",
+   "9",
+   "−1/9",
+   "1/9"
+  ],
+  "why": "Slope = change in y ÷ change in x = −18 ÷ 2."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (−1, 5) and (−3, 3)?",
+  "options": [
+   "1",
+   "−1",
+   "2",
+   "0"
+  ],
+  "why": "Slope = change in y ÷ change in x = −2 ÷ −2."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (0, −5) and (−4, 13)?",
+  "options": [
+   "−9/2",
+   "9/2",
+   "−2/9",
+   "2/9"
+  ],
+  "why": "Slope = change in y ÷ change in x = 18 ÷ −4."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (5, 1) and (−3, 16)?",
+  "options": [
+   "17",
+   "23",
+   "7",
+   "18"
+  ],
+  "why": "The differences are 8 and 15, so the distance is √(8² + 15²) = 17."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (−5, 0) and (−1, 20)?",
+  "options": [
+   "5",
+   "−5",
+   "1/5",
+   "−1/5"
+  ],
+  "why": "Slope = change in y ÷ change in x = 20 ÷ 4."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (5, −9) and (9, −5)?",
+  "options": [
+   "1",
+   "−1",
+   "2",
+   "0"
+  ],
+  "why": "Slope = change in y ÷ change in x = 4 ÷ 4."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (3, −6) and (23, 15)?",
+  "options": [
+   "29",
+   "41",
+   "1",
+   "30"
+  ],
+  "why": "The differences are 20 and 21, so the distance is √(20² + 21²) = 29."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (7, 1) and (14, 25)?",
+  "options": [
+   "25",
+   "31",
+   "17",
+   "26"
+  ],
+  "why": "The differences are 7 and 24, so the distance is √(7² + 24²) = 25."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (9, −1) and (−11, 20)?",
+  "options": [
+   "29",
+   "41",
+   "1",
+   "30"
+  ],
+  "why": "The differences are 20 and 21, so the distance is √(20² + 21²) = 29."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (3, −5) and (5, 4)?",
+  "options": [
+   "9/2",
+   "−9/2",
+   "2/9",
+   "−2/9"
+  ],
+  "why": "Slope = change in y ÷ change in x = 9 ÷ 2."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (5, −5) and (−3, 10)?",
+  "options": [
+   "17",
+   "23",
+   "7",
+   "18"
+  ],
+  "why": "The differences are 8 and 15, so the distance is √(8² + 15²) = 17."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−6, −4) and (−9, 0)?",
+  "options": [
+   "5",
+   "7",
+   "1",
+   "6"
+  ],
+  "why": "The differences are 3 and 4, so the distance is √(3² + 4²) = 5."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−5, 8) and (0, −4)?",
+  "options": [
+   "13",
+   "17",
+   "7",
+   "14"
+  ],
+  "why": "The differences are 5 and 12, so the distance is √(5² + 12²) = 13."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−9, −5) and (−6, −9)?",
+  "options": [
+   "5",
+   "7",
+   "1",
+   "6"
+  ],
+  "why": "The differences are 3 and 4, so the distance is √(3² + 4²) = 5."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (−4, −2) and (−7, −20)?",
+  "options": [
+   "6",
+   "−6",
+   "1/6",
+   "−1/6"
+  ],
+  "why": "Slope = change in y ÷ change in x = −18 ÷ −3."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (3, 5) and (6, 1)?",
+  "options": [
+   "5",
+   "7",
+   "1",
+   "6"
+  ],
+  "why": "The differences are 3 and 4, so the distance is √(3² + 4²) = 5."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (−1, 8) and (5, 26)?",
+  "options": [
+   "3",
+   "−3",
+   "1/3",
+   "−1/3"
+  ],
+  "why": "Slope = change in y ÷ change in x = 18 ÷ 6."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (0, −9) and (−7, −33)?",
+  "options": [
+   "25",
+   "31",
+   "17",
+   "26"
+  ],
+  "why": "The differences are 7 and 24, so the distance is √(7² + 24²) = 25."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (1, −4) and (21, −25)?",
+  "options": [
+   "29",
+   "41",
+   "1",
+   "30"
+  ],
+  "why": "The differences are 20 and 21, so the distance is √(20² + 21²) = 29."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (0, −1) and (−2, −7)?",
+  "options": [
+   "3",
+   "−3",
+   "1/3",
+   "−1/3"
+  ],
+  "why": "Slope = change in y ÷ change in x = −6 ÷ −2."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (−5, 5) and (1, 23)?",
+  "options": [
+   "3",
+   "−3",
+   "1/3",
+   "−1/3"
+  ],
+  "why": "Slope = change in y ÷ change in x = 18 ÷ 6."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (4, −4) and (−16, −25)?",
+  "options": [
+   "29",
+   "41",
+   "1",
+   "30"
+  ],
+  "why": "The differences are 20 and 21, so the distance is √(20² + 21²) = 29."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−1, 8) and (6, 32)?",
+  "options": [
+   "25",
+   "31",
+   "17",
+   "26"
+  ],
+  "why": "The differences are 7 and 24, so the distance is √(7² + 24²) = 25."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (4, 6) and (−3, 30)?",
+  "options": [
+   "25",
+   "31",
+   "17",
+   "26"
+  ],
+  "why": "The differences are 7 and 24, so the distance is √(7² + 24²) = 25."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (−2, 4) and (−8, −44)?",
+  "options": [
+   "8",
+   "−8",
+   "1/8",
+   "−1/8"
+  ],
+  "why": "Slope = change in y ÷ change in x = −48 ÷ −6."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−3, 8) and (−23, 29)?",
+  "options": [
+   "29",
+   "41",
+   "1",
+   "30"
+  ],
+  "why": "The differences are 20 and 21, so the distance is √(20² + 21²) = 29."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (−9, −9) and (−6, −16)?",
+  "options": [
+   "−7/3",
+   "7/3",
+   "−3/7",
+   "3/7"
+  ],
+  "why": "Slope = change in y ÷ change in x = −7 ÷ 3."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of the line through (5, 6) and (1, 10)?",
+  "options": [
+   "−1",
+   "1",
+   "0",
+   "−2"
+  ],
+  "why": "Slope = change in y ÷ change in x = 4 ÷ −4."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−6, 7) and (−9, 11)?",
+  "options": [
+   "5",
+   "7",
+   "1",
+   "6"
+  ],
+  "why": "The differences are 3 and 4, so the distance is √(3² + 4²) = 5."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−5, 6) and (−12, −18)?",
+  "options": [
+   "25",
+   "31",
+   "17",
+   "26"
+  ],
+  "why": "The differences are 7 and 24, so the distance is √(7² + 24²) = 25."
+ }
+]

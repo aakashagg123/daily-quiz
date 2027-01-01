@@ -1,0 +1,2194 @@
+[
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Books issued by a library",
+   "unit": "books",
+   "labels": [
+    "Fiction",
+    "Science",
+    "History",
+    "Art",
+    "Travel",
+    "Poetry"
+   ],
+   "series": [
+    {
+     "name": "books",
+     "values": [
+      390,
+      180,
+      220,
+      230,
+      290,
+      100
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of Science to Poetry?",
+    "options": [
+     "9 : 5",
+     "5 : 9",
+     "2 : 1",
+     "3 : 2"
+    ],
+    "why": "180 : 100 reduces to 9 : 5."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "290",
+     "490",
+     "300",
+     "280"
+    ],
+    "why": "390 − 100 = 290."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      140,
+      360,
+      290,
+      330,
+      260,
+      84
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of Mar to Jan?",
+    "options": [
+     "29 : 14",
+     "14 : 29",
+     "15 : 7",
+     "29 : 15"
+    ],
+    "why": "290 : 140 reduces to 29 : 14."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 244."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Fruit in an orchard",
+   "unit": "%",
+   "labels": [
+    "Mango",
+    "Guava",
+    "Lemon",
+    "Papaya",
+    "Chikoo"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      5,
+      25,
+      40,
+      10,
+      20
+     ]
+    }
+   ],
+   "total": "Total: 200 trees"
+  },
+  "questions": [
+   {
+    "stem": "How many trees fall under Chikoo?",
+    "options": [
+     "40",
+     "20",
+     "50",
+     "42"
+    ],
+    "why": "20% of 200 = 40."
+   },
+   {
+    "stem": "Chikoo is what per cent more than Papaya?",
+    "options": [
+     "100%",
+     "10%",
+     "105%",
+     "95%"
+    ],
+    "why": "(20 − 10) ÷ 10 × 100 = 100%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      320,
+      110,
+      280,
+      80,
+      70
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      110,
+      70,
+      300,
+      240,
+      150
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is Pickle ahead of Jam?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "Mar",
+     "Jan",
+     "Feb",
+     "Apr"
+    ],
+    "why": "The combined figure there is 580."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      180,
+      160,
+      170,
+      150,
+      190
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      120,
+      70,
+      170,
+      380,
+      230
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of Jam over the five periods?",
+    "options": [
+     "194",
+     "170",
+     "204",
+     "184"
+    ],
+    "why": "970 ÷ 5 = 194."
+   },
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "Apr",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "The difference there is 230."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      380,
+      160,
+      350,
+      70,
+      110
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "310",
+     "450",
+     "320",
+     "300"
+    ],
+    "why": "380 − 70 = 310."
+   },
+   {
+    "stem": "What is the ratio of Green to Ginger?",
+    "options": [
+     "35 : 16",
+     "16 : 35",
+     "9 : 4",
+     "35 : 17"
+    ],
+    "why": "350 : 160 reduces to 35 : 16."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      320,
+      190,
+      200,
+      240,
+      290,
+      230
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of 2019 to 2022?",
+    "options": [
+     "4 : 3",
+     "3 : 4",
+     "5 : 3",
+     "1 : 1"
+    ],
+    "why": "320 : 240 reduces to 4 : 3."
+   },
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "245",
+     "240",
+     "294",
+     "250"
+    ],
+    "why": "1470 ÷ 6 = 245."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Fruit in an orchard",
+   "unit": "%",
+   "labels": [
+    "Mango",
+    "Guava",
+    "Lemon",
+    "Papaya",
+    "Chikoo"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      35,
+      5,
+      20,
+      15,
+      25
+     ]
+    }
+   ],
+   "total": "Total: 800 trees"
+  },
+  "questions": [
+   {
+    "stem": "How many trees fall under Mango?",
+    "options": [
+     "280",
+     "200",
+     "120",
+     "288"
+    ],
+    "why": "35% of 800 = 280."
+   },
+   {
+    "stem": "Mango is what per cent more than Chikoo?",
+    "options": [
+     "40%",
+     "10%",
+     "45%",
+     "35%"
+    ],
+    "why": "(35 − 25) ÷ 25 × 100 = 40%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      350,
+      250,
+      380,
+      280,
+      160
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      200,
+      360,
+      400,
+      60,
+      130
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "Apr",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "The difference there is 220."
+   },
+   {
+    "stem": "What is the average of Jam over the five periods?",
+    "options": [
+     "230",
+     "284",
+     "240",
+     "220"
+    ],
+    "why": "1150 ÷ 5 = 230."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      80,
+      330,
+      290,
+      210,
+      310
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      320,
+      350,
+      260,
+      190,
+      300
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is North ahead of South?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "What is the average of South over the five periods?",
+    "options": [
+     "284",
+     "244",
+     "294",
+     "274"
+    ],
+    "why": "1420 ÷ 5 = 284."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      140,
+      330,
+      200,
+      370,
+      280,
+      84
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Jan to Feb",
+     "Feb to Mar",
+     "Mar to Apr",
+     "Apr to May"
+    ],
+    "why": "The rise from Jan to Feb is 190."
+   },
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "234",
+     "239",
+     "229",
+     "244"
+    ],
+    "why": "1404 ÷ 6 = 234."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      150,
+      140,
+      350,
+      50,
+      360,
+      384
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Apr to May",
+     "Jan to Feb",
+     "Feb to Mar",
+     "Mar to Apr"
+    ],
+    "why": "The rise from Apr to May is 310."
+   },
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "239",
+     "244",
+     "234",
+     "249"
+    ],
+    "why": "1434 ÷ 6 = 239."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      25,
+      10,
+      30,
+      20,
+      15
+     ]
+    }
+   ],
+   "total": "Total: 3,000 people"
+  },
+  "questions": [
+   {
+    "stem": "Music is what per cent more than Dance?",
+    "options": [
+     "150%",
+     "15%",
+     "155%",
+     "145%"
+    ],
+    "why": "(25 − 10) ÷ 10 × 100 = 150%."
+   },
+   {
+    "stem": "What is the angle of the Music slice at the centre?",
+    "options": [
+     "90°",
+     "25°",
+     "45°",
+     "93.6°"
+    ],
+    "why": "25% of 360° = 90°."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      250,
+      210,
+      300,
+      270,
+      150
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      170,
+      120,
+      60,
+      380,
+      160
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "Mar",
+     "Jan",
+     "Feb",
+     "Apr"
+    ],
+    "why": "The difference there is 240."
+   },
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "Apr",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "The combined figure there is 650."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      100,
+      240,
+      200,
+      380,
+      370
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      400,
+      60,
+      100,
+      80,
+      210
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is Shop A ahead of Shop B?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "What is the average of Shop B over the five periods?",
+    "options": [
+     "170",
+     "258",
+     "180",
+     "160"
+    ],
+    "why": "850 ÷ 5 = 170."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      230,
+      60,
+      360,
+      110,
+      180
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "The average is 188."
+   },
+   {
+    "stem": "What is the average of the 5 values?",
+    "options": [
+     "188",
+     "180",
+     "235",
+     "193"
+    ],
+    "why": "940 ÷ 5 = 188."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      230,
+      140,
+      360,
+      260,
+      250,
+      374
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "2020 to 2021",
+     "2019 to 2020",
+     "2021 to 2022",
+     "2022 to 2023"
+    ],
+    "why": "The rise from 2020 to 2021 is 220."
+   },
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "269",
+     "274",
+     "264",
+     "279"
+    ],
+    "why": "1614 ÷ 6 = 269."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      20,
+      25,
+      35,
+      15,
+      5
+     ]
+    }
+   ],
+   "total": "Total: 300 minutes"
+  },
+  "questions": [
+   {
+    "stem": "Weeding is what per cent more than Resting?",
+    "options": [
+     "400%",
+     "20%",
+     "405%",
+     "395%"
+    ],
+    "why": "(25 − 5) ÷ 5 × 100 = 400%."
+   },
+   {
+    "stem": "How many minutes fall under Weeding?",
+    "options": [
+     "75",
+     "15",
+     "45",
+     "78"
+    ],
+    "why": "25% of 300 = 75."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      230,
+      140,
+      280,
+      340,
+      290
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      250,
+      90,
+      160,
+      150,
+      180
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In how many periods is Shop A ahead of Shop B?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   },
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "2022",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The combined figure there is 490."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      150,
+      230,
+      80,
+      160,
+      70
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      220,
+      60,
+      260,
+      120,
+      350
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "2023",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The combined figure there is 420."
+   },
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "2023",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The difference there is 280."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      120,
+      80,
+      160,
+      310,
+      40
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "why": "The average is 142."
+   },
+   {
+    "stem": "What is the ratio of Banyan to Neem?",
+    "options": [
+     "31 : 12",
+     "12 : 31",
+     "8 : 3",
+     "31 : 13"
+    ],
+    "why": "310 : 120 reduces to 31 : 12."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Members of a reading club",
+   "unit": "members",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "members",
+     "values": [
+      380,
+      150,
+      200,
+      280,
+      90,
+      400
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of 2022 to 2020?",
+    "options": [
+     "28 : 15",
+     "15 : 28",
+     "29 : 15",
+     "7 : 4"
+    ],
+    "why": "280 : 150 reduces to 28 : 15."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "2023 to 2024",
+     "2019 to 2020",
+     "2020 to 2021",
+     "2021 to 2022"
+    ],
+    "why": "The rise from 2023 to 2024 is 310."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      5,
+      30,
+      35,
+      10,
+      20
+     ]
+    }
+   ],
+   "total": "Total: ₹16,000"
+  },
+  "questions": [
+   {
+    "stem": "How many more rupees fall under Travel than under Other?",
+    "options": [
+     "2,400",
+     "5,600",
+     "8,800",
+     "2,560"
+    ],
+    "why": "The gap is 15% of 16,000."
+   },
+   {
+    "stem": "How many rupees fall under Travel?",
+    "options": [
+     "5,600",
+     "3,200",
+     "800",
+     "5,760"
+    ],
+    "why": "35% of 16,000 = 5,600."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      310,
+      330,
+      370,
+      130,
+      340
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      120,
+      290,
+      110,
+      400,
+      320
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "2022",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The difference there is 270."
+   },
+   {
+    "stem": "In how many periods is North ahead of South?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      240,
+      170,
+      70,
+      280,
+      80
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      190,
+      80,
+      100,
+      120,
+      270
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "2023",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The difference there is 190."
+   },
+   {
+    "stem": "What is the average of Shop B over the five periods?",
+    "options": [
+     "152",
+     "168",
+     "162",
+     "142"
+    ],
+    "why": "760 ÷ 5 = 152."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Bags of rice packed at five mills",
+   "unit": "bags",
+   "labels": [
+    "Asha",
+    "Bela",
+    "Chitra",
+    "Disha",
+    "Esha"
+   ],
+   "series": [
+    {
+     "name": "bags",
+     "values": [
+      100,
+      270,
+      230,
+      190,
+      130
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 184."
+   },
+   {
+    "stem": "What is the ratio of Esha to Asha?",
+    "options": [
+     "13 : 10",
+     "10 : 13",
+     "7 : 5",
+     "13 : 11"
+    ],
+    "why": "130 : 100 reduces to 13 : 10."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      370,
+      330,
+      50,
+      310,
+      260,
+      102
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "237",
+     "242",
+     "232",
+     "247"
+    ],
+    "why": "1422 ÷ 6 = 237."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 237."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      40,
+      20,
+      10,
+      5,
+      25
+     ]
+    }
+   ],
+   "total": "Total: 200 people"
+  },
+  "questions": [
+   {
+    "stem": "Music is what per cent more than Dance?",
+    "options": [
+     "100%",
+     "20%",
+     "105%",
+     "95%"
+    ],
+    "why": "(40 − 20) ÷ 20 × 100 = 100%."
+   },
+   {
+    "stem": "What is the angle of the Music slice at the centre?",
+    "options": [
+     "144°",
+     "40°",
+     "72°",
+     "147.6°"
+    ],
+    "why": "40% of 360° = 144°."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      340,
+      100,
+      390,
+      260,
+      90
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      220,
+      120,
+      390,
+      370,
+      300
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "2021",
+     "2019",
+     "2020",
+     "2022"
+    ],
+    "why": "The combined figure there is 780."
+   },
+   {
+    "stem": "What is the average of Shop B over the five periods?",
+    "options": [
+     "280",
+     "236",
+     "290",
+     "270"
+    ],
+    "why": "1400 ÷ 5 = 280."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Saplings planted by two schools",
+   "unit": "saplings",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "North",
+     "values": [
+      290,
+      380,
+      370,
+      100,
+      90
+     ]
+    },
+    {
+     "name": "South",
+     "values": [
+      320,
+      210,
+      120,
+      260,
+      160
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "2021",
+     "2019",
+     "2020",
+     "2022"
+    ],
+    "why": "The difference there is 250."
+   },
+   {
+    "stem": "What is the average of South over the five periods?",
+    "options": [
+     "214",
+     "246",
+     "224",
+     "204"
+    ],
+    "why": "1070 ÷ 5 = 214."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      110,
+      370,
+      390,
+      140,
+      80,
+      224
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of Feb to Jan?",
+    "options": [
+     "37 : 11",
+     "11 : 37",
+     "38 : 11",
+     "37 : 12"
+    ],
+    "why": "370 : 110 reduces to 37 : 11."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Jan to Feb",
+     "Feb to Mar",
+     "Mar to Apr",
+     "Apr to May"
+    ],
+    "why": "The rise from Jan to Feb is 260."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Units of solar power made on a rooftop",
+   "unit": "units",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "units",
+     "values": [
+      310,
+      140,
+      180,
+      130,
+      370,
+      340
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 245."
+   },
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "245",
+     "310",
+     "294",
+     "250"
+    ],
+    "why": "1470 ÷ 6 = 245."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      15,
+      5,
+      10,
+      30,
+      40
+     ]
+    }
+   ],
+   "total": "Total: ₹60,000"
+  },
+  "questions": [
+   {
+    "stem": "What is the angle of the Other slice at the centre?",
+    "options": [
+     "144°",
+     "40°",
+     "72°",
+     "147.6°"
+    ],
+    "why": "40% of 360° = 144°."
+   },
+   {
+    "stem": "Other is what per cent more than Rent?",
+    "options": [
+     "700%",
+     "35%",
+     "705%",
+     "695%"
+    ],
+    "why": "(40 − 5) ÷ 5 × 100 = 700%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Jars sold by two stalls",
+   "unit": "jars",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "Pickle",
+     "values": [
+      260,
+      290,
+      160,
+      70,
+      390
+     ]
+    },
+    {
+     "name": "Jam",
+     "values": [
+      350,
+      150,
+      360,
+      180,
+      260
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "May",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "The combined figure there is 650."
+   },
+   {
+    "stem": "What is the average of Jam over the five periods?",
+    "options": [
+     "260",
+     "234",
+     "270",
+     "250"
+    ],
+    "why": "1300 ÷ 5 = 260."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      270,
+      140,
+      350,
+      360,
+      400
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      260,
+      280,
+      130,
+      90,
+      370
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "2022",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The difference there is 270."
+   },
+   {
+    "stem": "In how many periods is Shop A ahead of Shop B?",
+    "options": [
+     "4",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "Compare the pair in each period."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      60,
+      390,
+      170,
+      100,
+      400,
+      260
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 230."
+   },
+   {
+    "stem": "What is the ratio of Mar to Jan?",
+    "options": [
+     "17 : 6",
+     "6 : 17",
+     "3 : 1",
+     "17 : 7"
+    ],
+    "why": "170 : 60 reduces to 17 : 6."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      300,
+      40,
+      70,
+      230,
+      160,
+      274
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "179",
+     "184",
+     "174",
+     "189"
+    ],
+    "why": "1074 ÷ 6 = 179."
+   },
+   {
+    "stem": "How many values are above the average?",
+    "options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "why": "The average is 179."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Favourite season of people surveyed",
+   "unit": "%",
+   "labels": [
+    "Spring",
+    "Summer",
+    "Monsoon",
+    "Autumn",
+    "Winter"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      30,
+      15,
+      5,
+      40,
+      10
+     ]
+    }
+   ],
+   "total": "Total: 2,000 people"
+  },
+  "questions": [
+   {
+    "stem": "How many more people fall under Summer than under Winter?",
+    "options": [
+     "100",
+     "300",
+     "500",
+     "120"
+    ],
+    "why": "The gap is 5% of 2,000."
+   },
+   {
+    "stem": "Summer is what per cent more than Winter?",
+    "options": [
+     "50%",
+     "5%",
+     "55%",
+     "45%"
+    ],
+    "why": "(15 − 10) ÷ 10 × 100 = 50%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      90,
+      80,
+      380,
+      60,
+      130
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      300,
+      290,
+      350,
+      180,
+      380
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "2023",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The difference there is 250."
+   },
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "2021",
+     "2019",
+     "2020",
+     "2022"
+    ],
+    "why": "The combined figure there is 730."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Sales at two bookshops",
+   "unit": "books",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "Shop A",
+     "values": [
+      290,
+      370,
+      240,
+      300,
+      90
+     ]
+    },
+    {
+     "name": "Shop B",
+     "values": [
+      200,
+      370,
+      260,
+      100,
+      80
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "In which period is the combined figure highest?",
+    "options": [
+     "2020",
+     "2019",
+     "2021",
+     "2022"
+    ],
+    "why": "The combined figure there is 740."
+   },
+   {
+    "stem": "In which period do the two differ the most?",
+    "options": [
+     "2022",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "The difference there is 200."
+   }
+  ]
+ }
+]

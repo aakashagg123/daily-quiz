@@ -4,6 +4,7 @@ import * as player from "./player.js";
 import { SOUNDS } from "./sounds.js";
 import { busy } from "./loader.js";
 import { playIntro } from "./intro.js";
+import { drawChart } from "./chart.js";
 import { FONTS, applyFont, available } from "./fonts.js";
 import { load, save, KEY } from "./store.js";
 import { TROPHIES, award, trophySvg, svgUrl } from "./trophies.js";
@@ -196,7 +197,8 @@ function question(round, questions, i, answered, move = 0) {
     h("div", { class: "progress", role: "img", "aria-label": `Question ${i + 1} of ${questions.length}` },
       questions.map((_, k) => h("span", { class: k < i || (k === i && answered) ? "is-done" : k === i ? "is-now" : "" }))),
     h("div", { class: "row row--between" }, h("span", { class: "badge" }, q.section), h("span", { class: "small soft" }, q.id)),
-    q.context ? h("section", { class: "card context" }, q.context) : null,
+    q.context && !q.chart ? h("section", { class: "card context" }, q.context) : null,
+    q.chart ? drawChart(q.chart) : null,
     h("p", { class: "stem" }, q.stem),
     h("div", { class: "stack" }, q.options.map(option)),
     answered
@@ -247,7 +249,7 @@ async function review(round) {
       if (!q) return h("p", { class: "card soft" }, "This question was withdrawn.");
       return h("section", { class: "card stack" },
         h("div", { class: "row row--between" }, h("span", { class: "badge" }, q.section), h("span", { class: "small soft" }, q.id)),
-        q.context ? h("p", { class: "context small" }, q.context) : null,
+        q.chart ? drawChart(q.chart) : q.context ? h("p", { class: "context small" }, q.context) : null,
         h("p", { class: "context" }, q.stem),
         h("p", { class: "option option--right" }, h("span", {}, q.options[q.answer]), h("span", { class: "option__tag" }, "✓ Answer")),
         round.answers[i] !== q.answer && round.answers[i] != null ? h("p", { class: "small soft" }, `Your pick: ${q.options[round.answers[i]]}`) : null,

@@ -2,7 +2,7 @@
 // The deploy job writes the commit id over __VERSION__. A new version takes over at the next start.
 const CACHE = "little-leaves-__VERSION__";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/leaf.svg", "css/tokens.css", "css/components.css",
-  "js/app.js", "js/engine.js", "js/store.js", "js/copy.js", "js/trophies.js", "js/fonts.js", "js/loader.js", "js/intro.js",
+  "js/app.js", "js/engine.js", "js/store.js", "js/copy.js", "js/trophies.js", "js/fonts.js", "js/loader.js", "js/intro.js", "js/chart.js",
   "js/sounds.js", "js/sound-worker.js", "js/player.js",
   "fonts/inter-latin-wght-normal.woff2", "fonts/inter-latin-ext-wght-normal.woff2",
   "data/bank-L1.json", "data/bank-L2.json", "data/bank-L3.json", "data/bank-L4.json", "data/bank-L5.json", "data/facts.json"];

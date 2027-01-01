@@ -1,0 +1,761 @@
+[
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nHer review was ___: she said plainly that the soup was too salty and the bread excellent.",
+  "options": [
+   "candid",
+   "vague",
+   "timid",
+   "costly"
+  ],
+  "why": "“candid” means honest and direct, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “candid” mean?",
+  "options": [
+   "honest and direct",
+   "of very little importance",
+   "not favouring either side",
+   "not proud"
+  ],
+  "why": "“candid” means honest and direct. A close partner word is “frank”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe ___ student checked every sum twice before handing in the sheet.",
+  "options": [
+   "diligent / hardworking",
+   "diligent / careless",
+   "hardworking / sleepy",
+   "noisy / careless"
+  ],
+  "why": "“diligent” and “hardworking” both mean careful and steady in work; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “diligent” mean?",
+  "options": [
+   "careful and steady in work",
+   "not eager to do something",
+   "new and unusual",
+   "no longer in use"
+  ],
+  "why": "“diligent” means careful and steady in work. A close partner word is “hardworking”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nBeing ___, he mended his old bag instead of buying a new one.",
+  "options": [
+   "frugal",
+   "lavish",
+   "forgetful",
+   "rude"
+  ],
+  "why": "“frugal” means careful not to waste money, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “frugal” mean?",
+  "options": [
+   "careful not to waste money",
+   "of very little importance",
+   "new and unusual",
+   "enough or more than enough"
+  ],
+  "why": "“frugal” means careful not to waste money. A close partner word is “thrifty”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nAt dawn the lake was so ___ that not one ripple broke the reflection of the hills.",
+  "options": [
+   "serene / tranquil",
+   "serene / turbulent",
+   "tranquil / crowded",
+   "gaudy / turbulent"
+  ],
+  "why": "“serene” and “tranquil” both mean calm and peaceful; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “serene” mean?",
+  "options": [
+   "calm and peaceful",
+   "quick to recover from difficulty",
+   "very dry",
+   "of very little importance"
+  ],
+  "why": "“serene” means calm and peaceful. A close partner word is “tranquil”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nMangoes were so ___ this summer that every neighbour was giving them away.",
+  "options": [
+   "abundant",
+   "scarce",
+   "bitter",
+   "fragile"
+  ],
+  "why": "“abundant” means present in large amounts, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “abundant” mean?",
+  "options": [
+   "present in large amounts",
+   "short and to the point",
+   "long and boring",
+   "bright and clear in the mind"
+  ],
+  "why": "“abundant” means present in large amounts. A close partner word is “plentiful”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHe was ___ to leave the warm bed, and got up only after the third alarm.",
+  "options": [
+   "reluctant / unwilling",
+   "reluctant / eager",
+   "unwilling / certain",
+   "delighted / eager"
+  ],
+  "why": "“reluctant” and “unwilling” both mean not eager to do something; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “reluctant” mean?",
+  "options": [
+   "not eager to do something",
+   "new and unusual",
+   "friendly and pleasant",
+   "careful not to waste money"
+  ],
+  "why": "“reluctant” means not eager to do something. A close partner word is “unwilling”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe tailor was ___, measuring each sleeve again and again until the fit was exact.",
+  "options": [
+   "meticulous",
+   "sloppy",
+   "hasty",
+   "indifferent"
+  ],
+  "why": "“meticulous” means very careful about details, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “meticulous” mean?",
+  "options": [
+   "very careful about details",
+   "long and boring",
+   "bright and clear in the mind",
+   "honest and direct"
+  ],
+  "why": "“meticulous” means very careful about details. A close partner word is “painstaking”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe ___ shopkeeper greets everyone by name and always stops for a chat.",
+  "options": [
+   "amiable / genial",
+   "amiable / surly",
+   "genial / secretive",
+   "anxious / surly"
+  ],
+  "why": "“amiable” and “genial” both mean friendly and pleasant; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “amiable” mean?",
+  "options": [
+   "friendly and pleasant",
+   "enough or more than enough",
+   "careful and steady in work",
+   "honest and direct"
+  ],
+  "why": "“amiable” means friendly and pleasant. A close partner word is “genial”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nOnce everyone carried a mobile phone, the booth on the corner became ___.",
+  "options": [
+   "obsolete",
+   "popular",
+   "essential",
+   "expensive"
+  ],
+  "why": "“obsolete” means no longer in use, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “obsolete” mean?",
+  "options": [
+   "no longer in use",
+   "not proud",
+   "not eager to do something",
+   "easy to understand"
+  ],
+  "why": "“obsolete” means no longer in use. A close partner word is “outdated”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe teacher's ___ account let even the youngest child follow how rain forms.",
+  "options": [
+   "lucid / clear",
+   "lucid / muddled",
+   "clear / tedious",
+   "harsh / muddled"
+  ],
+  "why": "“lucid” and “clear” both mean easy to understand; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “lucid” mean?",
+  "options": [
+   "easy to understand",
+   "careful because of possible risk",
+   "not proud",
+   "honest and direct"
+  ],
+  "why": "“lucid” means easy to understand. A close partner word is “clear”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThey laughed later at how ___ the quarrel was: it had been about who got the blue cup.",
+  "options": [
+   "trivial",
+   "grave",
+   "ancient",
+   "useful"
+  ],
+  "why": "“trivial” means of very little importance, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “trivial” mean?",
+  "options": [
+   "of very little importance",
+   "quick to recover from difficulty",
+   "very dry",
+   "very careful about details"
+  ],
+  "why": "“trivial” means of very little importance. A close partner word is “insignificant”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe ___ little plant sprang back within a week of being trampled.",
+  "options": [
+   "resilient / tough",
+   "resilient / delicate",
+   "tough / ornamental",
+   "rare / delicate"
+  ],
+  "why": "“resilient” and “tough” both mean quick to recover from difficulty; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “resilient” mean?",
+  "options": [
+   "quick to recover from difficulty",
+   "of very little importance",
+   "no longer in use",
+   "new and unusual"
+  ],
+  "why": "“resilient” means quick to recover from difficulty. A close partner word is “tough”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nUsing old saris as curtains was so ___ that none of us had seen it done before.",
+  "options": [
+   "novel",
+   "stale",
+   "cruel",
+   "dull"
+  ],
+  "why": "“novel” means new and unusual, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “novel” mean?",
+  "options": [
+   "new and unusual",
+   "not eager to do something",
+   "quick to recover from difficulty",
+   "careful because of possible risk"
+  ],
+  "why": "“novel” means new and unusual. A close partner word is “original”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe note was ___: three lines told us everything we needed.",
+  "options": [
+   "concise / succinct",
+   "concise / rambling",
+   "succinct / illegible",
+   "secret / rambling"
+  ],
+  "why": "“concise” and “succinct” both mean short and to the point; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “concise” mean?",
+  "options": [
+   "short and to the point",
+   "long and boring",
+   "calm and peaceful",
+   "not favouring either side"
+  ],
+  "why": "“concise” means short and to the point. A close partner word is “succinct”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nHaving been fooled once, she was ___ of offers that sounded too good.",
+  "options": [
+   "wary",
+   "fond",
+   "proud",
+   "envious"
+  ],
+  "why": "“wary” means careful because of possible risk, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “wary” mean?",
+  "options": [
+   "careful because of possible risk",
+   "careful not to waste money",
+   "fond of company",
+   "easy to understand"
+  ],
+  "why": "“wary” means careful because of possible risk. A close partner word is “cautious”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nDespite winning the prize, he stayed ___ and said the team had done the real work.",
+  "options": [
+   "humble / modest",
+   "humble / boastful",
+   "modest / furious",
+   "lazy / boastful"
+  ],
+  "why": "“humble” and “modest” both mean not proud; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “humble” mean?",
+  "options": [
+   "not proud",
+   "short and to the point",
+   "quick to recover from difficulty",
+   "present in large amounts"
+  ],
+  "why": "“humble” means not proud. A close partner word is “modest”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nNothing grew on the ___ land, which had not seen rain for two years.",
+  "options": [
+   "arid",
+   "lush",
+   "marshy",
+   "frozen"
+  ],
+  "why": "“arid” means very dry, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “arid” mean?",
+  "options": [
+   "very dry",
+   "new and unusual",
+   "long and boring",
+   "no longer in use"
+  ],
+  "why": "“arid” means very dry. A close partner word is “parched”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe two families had ___ relations, exchanging sweets at every festival.",
+  "options": [
+   "cordial / warm",
+   "cordial / hostile",
+   "warm / distant",
+   "formal / hostile"
+  ],
+  "why": "“cordial” and “warm” both mean polite and friendly; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “cordial” mean?",
+  "options": [
+   "polite and friendly",
+   "long and boring",
+   "fond of company",
+   "present in large amounts"
+  ],
+  "why": "“cordial” means polite and friendly. A close partner word is “warm”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nSweeping the yard during the dust storm proved ___, since it was covered again at once.",
+  "options": [
+   "futile",
+   "rewarding",
+   "urgent",
+   "pleasant"
+  ],
+  "why": "“futile” means unable to produce any result, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “futile” mean?",
+  "options": [
+   "unable to produce any result",
+   "long and boring",
+   "easy to understand",
+   "not eager to do something"
+  ],
+  "why": "“futile” means unable to produce any result. A close partner word is “pointless”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nMy ___ cousin is never happier than in a room full of people.",
+  "options": [
+   "gregarious / sociable",
+   "gregarious / solitary",
+   "sociable / gloomy",
+   "strict / solitary"
+  ],
+  "why": "“gregarious” and “sociable” both mean fond of company; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “gregarious” mean?",
+  "options": [
+   "fond of company",
+   "not favouring either side",
+   "quick to recover from difficulty",
+   "careful and steady in work"
+  ],
+  "why": "“gregarious” means fond of company. A close partner word is “sociable”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nCounting the coins one by one was so ___ that the children soon drifted away.",
+  "options": [
+   "tedious",
+   "thrilling",
+   "dangerous",
+   "simple"
+  ],
+  "why": "“tedious” means long and boring, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “tedious” mean?",
+  "options": [
+   "long and boring",
+   "fond of company",
+   "polite and friendly",
+   "bright and clear in the mind"
+  ],
+  "why": "“tedious” means long and boring. A close partner word is “monotonous”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHer description of the fair was so ___ that I could almost smell the jalebis.",
+  "options": [
+   "vivid / striking",
+   "vivid / faint",
+   "striking / brief",
+   "false / faint"
+  ],
+  "why": "“vivid” and “striking” both mean bright and clear in the mind; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “vivid” mean?",
+  "options": [
+   "bright and clear in the mind",
+   "not eager to do something",
+   "of very little importance",
+   "very careful about details"
+  ],
+  "why": "“vivid” means bright and clear in the mind. A close partner word is “striking”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThere was ___ time before the train, so we strolled and had tea.",
+  "options": [
+   "ample",
+   "meagre",
+   "wasted",
+   "borrowed"
+  ],
+  "why": "“ample” means enough or more than enough, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “ample” mean?",
+  "options": [
+   "enough or more than enough",
+   "not favouring either side",
+   "honest and direct",
+   "careful and steady in work"
+  ],
+  "why": "“ample” means enough or more than enough. A close partner word is “sufficient”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nA referee must be ___ even when a friend is playing.",
+  "options": [
+   "impartial / unbiased",
+   "impartial / partisan",
+   "unbiased / athletic",
+   "popular / partisan"
+  ],
+  "why": "“impartial” and “unbiased” both mean not favouring either side; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “impartial” mean?",
+  "options": [
+   "not favouring either side",
+   "quick to recover from difficulty",
+   "enough or more than enough",
+   "fond of company"
+  ],
+  "why": "“impartial” means not favouring either side. A close partner word is “unbiased”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe head was quick to ___ the volunteers, thanking each one for the fine work.",
+  "options": [
+   "praise",
+   "scold",
+   "ignore",
+   "replace"
+  ],
+  "why": "“praise” means to express approval of, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “praise” mean?",
+  "options": [
+   "to express approval of",
+   "to continue despite difficulty",
+   "to pass out of sight",
+   "to get in the way of"
+  ],
+  "why": "“praise” means to express approval of. A close partner word is “commend”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHeavy bags can ___ a walker and make a short path feel long.",
+  "options": [
+   "hinder / impede",
+   "hinder / assist",
+   "impede / amuse",
+   "describe / assist"
+  ],
+  "why": "“hinder” and “impede” both mean to get in the way of; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “hinder” mean?",
+  "options": [
+   "to get in the way of",
+   "to become smaller",
+   "to pass out of sight",
+   "to continue despite difficulty"
+  ],
+  "why": "“hinder” means to get in the way of. A close partner word is “impede”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThough the first five cakes sank, she chose to ___ until one rose.",
+  "options": [
+   "persist",
+   "surrender",
+   "celebrate",
+   "complain"
+  ],
+  "why": "“persist” means to continue despite difficulty, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “persist” mean?",
+  "options": [
+   "to continue despite difficulty",
+   "to pass out of sight",
+   "to make clear",
+   "to get in the way of"
+  ],
+  "why": "“persist” means to continue despite difficulty. A close partner word is “persevere”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nAs the evening wore on, the crowd began to ___ until only two stalls had buyers.",
+  "options": [
+   "dwindle / diminish",
+   "dwindle / swell",
+   "diminish / gather",
+   "sparkle / swell"
+  ],
+  "why": "“dwindle” and “diminish” both mean to become smaller; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “dwindle” mean?",
+  "options": [
+   "to become smaller",
+   "to continue despite difficulty",
+   "to make clear",
+   "to hold dear"
+  ],
+  "why": "“dwindle” means to become smaller. A close partner word is “diminish”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nNobody understood the rule, yet everyone still had to follow it, so the organiser was asked to ___ it.",
+  "options": [
+   "clarify",
+   "obscure",
+   "recite",
+   "repeat"
+  ],
+  "why": "“clarify” means to make clear, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “clarify” mean?",
+  "options": [
+   "to make clear",
+   "to become smaller",
+   "to get in the way of",
+   "to make less upset"
+  ],
+  "why": "“clarify” means to make clear. A close partner word is “explain”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nA soft song can ___ a restless child who will not settle.",
+  "options": [
+   "soothe / calm",
+   "soothe / agitate",
+   "calm / awaken",
+   "teach / agitate"
+  ],
+  "why": "“soothe” and “calm” both mean to make less upset; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “soothe” mean?",
+  "options": [
+   "to make less upset",
+   "to continue despite difficulty",
+   "to pass out of sight",
+   "to get in the way of"
+  ],
+  "why": "“soothe” means to make less upset. A close partner word is “calm”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nWe ___ my grandmother's letters and keep them safe in a wooden box.",
+  "options": [
+   "cherish",
+   "discard",
+   "doubt",
+   "correct"
+  ],
+  "why": "“cherish” means to hold dear, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “cherish” mean?",
+  "options": [
+   "to hold dear",
+   "to become smaller",
+   "to continue despite difficulty",
+   "to make less upset"
+  ],
+  "why": "“cherish” means to hold dear. A close partner word is “treasure”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nWe watched the kite rise until it seemed to ___ into the clouds.",
+  "options": [
+   "vanish / disappear",
+   "vanish / expand",
+   "disappear / descend",
+   "glow / expand"
+  ],
+  "why": "“vanish” and “disappear” both mean to pass out of sight; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “vanish” mean?",
+  "options": [
+   "to pass out of sight",
+   "to continue despite difficulty",
+   "to get in the way of",
+   "to make less upset"
+  ],
+  "why": "“vanish” means to pass out of sight. A close partner word is “disappear”."
+ },
+ {
+  "t": "inference",
+  "stem": "Ravi waters his plants every morning. On days when it rains at night, he skips the watering. This morning he did not water them.\n\nWhich can we conclude?",
+  "options": [
+   "It may have rained last night, but we cannot be sure.",
+   "It certainly rained last night.",
+   "It did not rain last night.",
+   "Ravi has stopped keeping plants."
+  ],
+  "why": "Rain is one reason he skips, but the passage does not say it is the only one."
+ },
+ {
+  "t": "inference",
+  "stem": "Every sweet in the red box has nuts. Meena picked a sweet with no nuts.\n\nWhat must be true?",
+  "options": [
+   "The sweet did not come from the red box.",
+   "The sweet came from a blue box.",
+   "No other box has nuts.",
+   "The red box is empty."
+  ],
+  "why": "All red-box sweets have nuts, so a nut-free sweet cannot be from it."
+ },
+ {
+  "t": "inference",
+  "stem": "The library is quieter on weekdays than on weekends. Anil prefers to read where it is quiet.\n\nWhich is best supported?",
+  "options": [
+   "Anil is likely to prefer the library on weekdays.",
+   "Anil never visits on weekends.",
+   "The library is silent on weekdays.",
+   "Anil works at the library."
+  ],
+  "why": "Weekdays are quieter, which matches what he prefers."
+ },
+ {
+  "t": "inference",
+  "stem": "A bakery sold more bread this week than last week. It did not change its price.\n\nWhich can be concluded?",
+  "options": [
+   "The bakery received more money from bread this week than last week.",
+   "The bread became tastier.",
+   "The bakery gained new customers.",
+   "The bakery baked less bread."
+  ],
+  "why": "The same price on more loaves means more money from bread."
+ },
+ {
+  "t": "inference",
+  "stem": "Sana always takes an umbrella when dark clouds gather. Dark clouds have gathered.\n\nWhat follows?",
+  "options": [
+   "Sana will take an umbrella.",
+   "It will rain.",
+   "Sana will stay at home.",
+   "The clouds will pass."
+  ],
+  "why": "The passage states that she always takes it in this case."
+ }
+]

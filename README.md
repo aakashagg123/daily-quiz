@@ -7,7 +7,7 @@ Static site. No server, no libraries, no tracking.
 - **Opening scene:** a baby panda and a tiny dragon. Tap to skip. It does not show if the phone reduces motion.
 - **Daily quiz:** 2 English, 2 DILR and 2 maths questions.
 - **Extra quizzes:** no limit. Mixed or one subject.
-- **Question bank:** 5,100 questions, 1,020 at each of 5 levels.
+- **Question bank:** 6,327 questions across 5 levels. Maths includes trigonometry, exponentials and coordinate geometry. DILR includes bar, line and donut charts. English includes GRE-style questions.
 - **Trophies:** for levels, streaks and milestones. A trophy is never taken away.
 - **Science, biatch:** 200 swipe cards, each with a source link.
 - **Nighttime sleep sounds:** 7 sounds made on the device, a fade-out timer and bedtime manifestations.

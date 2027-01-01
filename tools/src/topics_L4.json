@@ -1,0 +1,992 @@
+[
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 12/35. What is sin θ + 2 cos θ?",
+  "options": [
+   "82/37",
+   "59/37",
+   "47/37",
+   "83/37"
+  ],
+  "why": "The sides are 12, 35 and 37, so sin θ = 12/37 and cos θ = 35/37."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 4/5. What is 4 sin θ + tan θ?",
+  "options": [
+   "63/20",
+   "18/5",
+   "27/20",
+   "67/20"
+  ],
+  "why": "The sides are 3, 4 and 5, so sin θ = 3/5 and tan θ = 3/4."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 3/5. What is cos θ + 3 tan θ?",
+  "options": [
+   "61/20",
+   "63/20",
+   "31/20",
+   "13/4"
+  ],
+  "why": "The sides are 3, 4 and 5, so cos θ = 4/5 and tan θ = 3/4."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 40/41. What is 3 tan θ + 2 cos θ?",
+  "options": [
+   "1694/123",
+   "3523/369",
+   "1721/369",
+   "1697/123"
+  ],
+  "why": "The sides are 40, 9 and 41, so tan θ = 40/9 and cos θ = 9/41."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 3/5. What is cos θ + 2 tan θ?",
+  "options": [
+   "23/10",
+   "47/20",
+   "31/20",
+   "5/2"
+  ],
+  "why": "The sides are 3, 4 and 5, so cos θ = 4/5 and tan θ = 3/4."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 11/61. What is 3 tan θ + 2 cos θ?",
+  "options": [
+   "3071/1220",
+   "6071/1830",
+   "4271/3660",
+   "3091/1220"
+  ],
+  "why": "The sides are 11, 60 and 61, so tan θ = 11/60 and cos θ = 60/61."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 12/37. What is 3 sin θ + 2 tan θ?",
+  "options": [
+   "1925/222",
+   "1575/148",
+   "1715/444",
+   "1931/222"
+  ],
+  "why": "The sides are 35, 12 and 37, so sin θ = 35/37 and tan θ = 35/12."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 15/17. What is tan θ + 3 cos θ?",
+  "options": [
+   "447/136",
+   "829/136",
+   "319/136",
+   "455/136"
+  ],
+  "why": "The sides are 15, 8 and 17, so tan θ = 15/8 and cos θ = 8/17."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 40/9. What is 3 cos θ + 2 sin θ?",
+  "options": [
+   "107/41",
+   "138/41",
+   "49/41",
+   "108/41"
+  ],
+  "why": "The sides are 40, 9 and 41, so cos θ = 9/41 and sin θ = 40/41."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 24/25. What is 3 sin θ + 2 tan θ?",
+  "options": [
+   "427/300",
+   "287/200",
+   "343/600",
+   "439/300"
+  ],
+  "why": "The sides are 7, 24 and 25, so sin θ = 7/25 and tan θ = 7/24."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 35/12. What is 3 sin θ + 2 cos θ?",
+  "options": [
+   "129/37",
+   "106/37",
+   "47/37",
+   "130/37"
+  ],
+  "why": "The sides are 35, 12 and 37, so sin θ = 35/37 and cos θ = 12/37."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 9/41. What is cos θ + tan θ?",
+  "options": [
+   "1969/1640",
+   "49/40",
+   "241/205",
+   "2000/369"
+  ],
+  "why": "The sides are 9, 40 and 41, so cos θ = 40/41 and tan θ = 9/40."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 12/5. What is 4 cos θ + sin θ?",
+  "options": [
+   "32/13",
+   "53/13",
+   "17/13",
+   "33/13"
+  ],
+  "why": "The sides are 12, 5 and 13, so cos θ = 5/13 and sin θ = 12/13."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 60/61. What is cos θ + 3 tan θ?",
+  "options": [
+   "11101/671",
+   "4023/671",
+   "3781/671",
+   "11112/671"
+  ],
+  "why": "The sides are 60, 11 and 61, so cos θ = 11/61 and tan θ = 60/11."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 7/25. What is 4 cos θ + tan θ?",
+  "options": [
+   "2479/600",
+   "319/150",
+   "751/600",
+   "2503/600"
+  ],
+  "why": "The sides are 7, 24 and 25, so cos θ = 24/25 and tan θ = 7/24."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sin θ = 28/53. What is 4 cos θ + tan θ?",
+  "options": [
+   "9584/2385",
+   "7961/2385",
+   "3509/2385",
+   "9629/2385"
+  ],
+  "why": "The sides are 28, 45 and 53, so cos θ = 45/53 and tan θ = 28/45."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 24/7. What is sin θ + cos θ?",
+  "options": [
+   "31/25",
+   "32/25",
+   "192/175",
+   "343/600"
+  ],
+  "why": "The sides are 24, 7 and 25, so sin θ = 24/25 and cos θ = 7/25."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 7/24. What is sin θ + 3 cos θ?",
+  "options": [
+   "79/25",
+   "9/5",
+   "31/25",
+   "16/5"
+  ],
+  "why": "The sides are 7, 24 and 25, so sin θ = 7/25 and cos θ = 24/25."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 9/41. What is tan θ + 2 sin θ?",
+  "options": [
+   "2360/369",
+   "3640/369",
+   "2000/369",
+   "2369/369"
+  ],
+  "why": "The sides are 40, 9 and 41, so tan θ = 40/9 and sin θ = 40/41."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 28/45. What is sin θ + cos θ?",
+  "options": [
+   "73/53",
+   "74/53",
+   "3232/2385",
+   "3645/1484"
+  ],
+  "why": "The sides are 28, 45 and 53, so sin θ = 28/53 and cos θ = 45/53."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 9/41. What is sin θ + 3 tan θ?",
+  "options": [
+   "1760/123",
+   "2720/369",
+   "2000/369",
+   "43/3"
+  ],
+  "why": "The sides are 40, 9 and 41, so sin θ = 40/41 and tan θ = 40/9."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 15/8. What is 4 cos θ + sin θ?",
+  "options": [
+   "47/17",
+   "4",
+   "23/17",
+   "48/17"
+  ],
+  "why": "The sides are 15, 8 and 17, so cos θ = 8/17 and sin θ = 15/17."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 45/28. What is cos θ + 3 sin θ?",
+  "options": [
+   "163/53",
+   "129/53",
+   "73/53",
+   "164/53"
+  ],
+  "why": "The sides are 45, 28 and 53, so cos θ = 28/53 and sin θ = 45/53."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 12/35. What is cos θ + 3 sin θ?",
+  "options": [
+   "71/37",
+   "117/37",
+   "47/37",
+   "72/37"
+  ],
+  "why": "The sides are 12, 35 and 37, so cos θ = 35/37 and sin θ = 12/37."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 4/5. What is 2 sin θ + tan θ?",
+  "options": [
+   "39/20",
+   "21/10",
+   "27/20",
+   "43/20"
+  ],
+  "why": "The sides are 3, 4 and 5, so sin θ = 3/5 and tan θ = 3/4."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 60/11. What is cos θ + sin θ?",
+  "options": [
+   "71/61",
+   "72/61",
+   "720/671",
+   "1331/3660"
+  ],
+  "why": "The sides are 60, 11 and 61, so cos θ = 11/61 and sin θ = 60/61."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 40/9. What is 3 sin θ + 2 cos θ?",
+  "options": [
+   "138/41",
+   "107/41",
+   "49/41",
+   "139/41"
+  ],
+  "why": "The sides are 40, 9 and 41, so sin θ = 40/41 and cos θ = 9/41."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 21/29. What is 4 tan θ + sin θ?",
+  "options": [
+   "2740/609",
+   "2260/609",
+   "1000/609",
+   "2761/609"
+  ],
+  "why": "The sides are 20, 21 and 29, so tan θ = 20/21 and sin θ = 20/29."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and tan θ = 11/60. What is 2 sin θ + cos θ?",
+  "options": [
+   "82/61",
+   "131/61",
+   "71/61",
+   "83/61"
+  ],
+  "why": "The sides are 11, 60 and 61, so sin θ = 11/61 and cos θ = 60/61."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and cos θ = 9/41. What is 2 sin θ + tan θ?",
+  "options": [
+   "2360/369",
+   "3640/369",
+   "2000/369",
+   "2369/369"
+  ],
+  "why": "The sides are 40, 9 and 41, so sin θ = 40/41 and tan θ = 40/9."
+ },
+ {
+  "t": "expo",
+  "stem": "A culture of yeast doubles every 5 hours. It starts with 200 cells. How many cells are there after 25 hours?",
+  "options": [
+   "6400",
+   "2000",
+   "3200",
+   "12800"
+  ],
+  "why": "25 hours is 5 doublings: 200 × 2⁵."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 2) − 3^x = 648, what is x?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "3"
+  ],
+  "why": "Take out 3^x: 3^x × 8 = 648, so 3^x = 81."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 1) − 2^x = 64, what is x?",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "why": "Take out 2^x: 2^x = 64, so 2^x = 64."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹1000 doubles every 4 years. After how many years is it worth ₹128000?",
+  "options": [
+   "28",
+   "512",
+   "32",
+   "24"
+  ],
+  "why": "It must grow 128 times, which is 7 doublings of 4 years."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹6000 doubles every 12 years. After how many years is it worth ₹384000?",
+  "options": [
+   "72",
+   "768",
+   "84",
+   "60"
+  ],
+  "why": "It must grow 64 times, which is 6 doublings of 12 years."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 3) − 3^x = 702, what is x?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "2"
+  ],
+  "why": "Take out 3^x: 3^x × 26 = 702, so 3^x = 27."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹500 doubles every 4 years. After how many years is it worth ₹4000?",
+  "options": [
+   "12",
+   "32",
+   "16",
+   "8"
+  ],
+  "why": "It must grow 8 times, which is 3 doublings of 4 years."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 2) + 3^x = 7290, what is x?",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "5"
+  ],
+  "why": "Take out 3^x: 3^x × 10 = 7290, so 3^x = 729."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 2) − 2^x = 48, what is x?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "3"
+  ],
+  "why": "Take out 2^x: 2^x × 3 = 48, so 2^x = 16."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹3000 doubles every 5 years. After how many years is it worth ₹192000?",
+  "options": [
+   "30",
+   "320",
+   "35",
+   "25"
+  ],
+  "why": "It must grow 64 times, which is 6 doublings of 5 years."
+ },
+ {
+  "t": "expo",
+  "stem": "If 5^(x + 2) + 5^x = 650, what is x?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "why": "Take out 5^x: 5^x × 26 = 650, so 5^x = 25."
+ },
+ {
+  "t": "expo",
+  "stem": "A culture of yeast doubles every 12 hours. It starts with 100 cells. How many cells are there after 36 hours?",
+  "options": [
+   "800",
+   "600",
+   "400",
+   "1600"
+  ],
+  "why": "36 hours is 3 doublings: 100 × 2³."
+ },
+ {
+  "t": "expo",
+  "stem": "A culture of yeast doubles every 5 hours. It starts with 500 cells. How many cells are there after 35 hours?",
+  "options": [
+   "64000",
+   "7000",
+   "32000",
+   "128000"
+  ],
+  "why": "35 hours is 7 doublings: 500 × 2⁷."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 3) − 2^x = 112, what is x?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "3"
+  ],
+  "why": "Take out 2^x: 2^x × 7 = 112, so 2^x = 16."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹1000 doubles every 10 years. After how many years is it worth ₹8000?",
+  "options": [
+   "30",
+   "80",
+   "40",
+   "20"
+  ],
+  "why": "It must grow 8 times, which is 3 doublings of 10 years."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 3) + 2^x = 288, what is x?",
+  "options": [
+   "5",
+   "8",
+   "6",
+   "4"
+  ],
+  "why": "Take out 2^x: 2^x × 9 = 288, so 2^x = 32."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 1) + 2^x = 24, what is x?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "why": "Take out 2^x: 2^x × 3 = 24, so 2^x = 8."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 1) + 3^x = 324, what is x?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "why": "Take out 3^x: 3^x × 4 = 324, so 3^x = 81."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 2) + 2^x = 40, what is x?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "2"
+  ],
+  "why": "Take out 2^x: 2^x × 5 = 40, so 2^x = 8."
+ },
+ {
+  "t": "expo",
+  "stem": "If 5^(x + 1) − 5^x = 2500, what is x?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "why": "Take out 5^x: 5^x × 4 = 2500, so 5^x = 625."
+ },
+ {
+  "t": "expo",
+  "stem": "A culture of yeast doubles every 3 hours. It starts with 120 cells. How many cells are there after 9 hours?",
+  "options": [
+   "960",
+   "720",
+   "480",
+   "1920"
+  ],
+  "why": "9 hours is 3 doublings: 120 × 2³."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 1) − 3^x = 1458, what is x?",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "why": "Take out 3^x: 3^x × 2 = 1458, so 3^x = 729."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 1) − 2^x = 32, what is x?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "why": "Take out 2^x: 2^x = 32, so 2^x = 32."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹2000 doubles every 12 years. After how many years is it worth ₹16000?",
+  "options": [
+   "36",
+   "96",
+   "48",
+   "24"
+  ],
+  "why": "It must grow 8 times, which is 3 doublings of 12 years."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹6000 doubles every 12 years. After how many years is it worth ₹96000?",
+  "options": [
+   "48",
+   "192",
+   "60",
+   "36"
+  ],
+  "why": "It must grow 16 times, which is 4 doublings of 12 years."
+ },
+ {
+  "t": "expo",
+  "stem": "If 5^(x + 1) − 5^x = 500, what is x?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "why": "Take out 5^x: 5^x × 4 = 500, so 5^x = 125."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^(x + 1) − 3^x = 162, what is x?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "why": "Take out 3^x: 3^x × 2 = 162, so 3^x = 81."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 1) − 2^x = 4, what is x?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "why": "Take out 2^x: 2^x = 4, so 2^x = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "A fund of ₹4000 doubles every 2 years. After how many years is it worth ₹64000?",
+  "options": [
+   "8",
+   "32",
+   "10",
+   "6"
+  ],
+  "why": "It must grow 16 times, which is 4 doublings of 2 years."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^(x + 1) + 2^x = 48, what is x?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "why": "Take out 2^x: 2^x × 3 = 48, so 2^x = 16."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² + 10x − 12y + 57 = 0?",
+  "options": [
+   "(−5, 6)",
+   "(5, −6)",
+   "(10, −12)",
+   "(6, −5)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² − 16x + 6y − 27 = 0?",
+  "options": [
+   "(8, −3)",
+   "(−8, 3)",
+   "(−16, 6)",
+   "(−3, 8)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² − 2x − 4y − 20 = 0?",
+  "options": [
+   "(1, 2)",
+   "(−1, −2)",
+   "(−2, −4)",
+   "(2, 1)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² + 8x − 12y − 69 = 0?",
+  "options": [
+   "11",
+   "121",
+   "10",
+   "12"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 121."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² − 6x − 8y + 16 = 0?",
+  "options": [
+   "3",
+   "9",
+   "7",
+   "4"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 9."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² − 6x − 10y + 25 = 0?",
+  "options": [
+   "3",
+   "9",
+   "8",
+   "4"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 9."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² − 12x + 4y − 9 = 0?",
+  "options": [
+   "(6, −2)",
+   "(−6, 2)",
+   "(−12, 4)",
+   "(−2, 6)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "Point P divides the segment from A(−2, 8) to B(−7, 18) in the ratio AP : PB = 2 : 3. What is P?",
+  "options": [
+   "(−4, 12)",
+   "(−5, 14)",
+   "(−5, 13)",
+   "(−2, 4)"
+  ],
+  "why": "Move 2/5 of the way from A to B in both x and y."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² − 16x + 16y + 79 = 0?",
+  "options": [
+   "7",
+   "49",
+   "16",
+   "8"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 49."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of any line perpendicular to 3x + 7y = 24?",
+  "options": [
+   "7/3",
+   "−7/3",
+   "3/7",
+   "−3/7"
+  ],
+  "why": "The line has slope −3/7. A perpendicular slope is its negative reciprocal."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² − 12x − 6y + 29 = 0?",
+  "options": [
+   "4",
+   "16",
+   "9",
+   "5"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 16."
+ },
+ {
+  "t": "coord",
+  "stem": "Point P divides the segment from A(8, −6) to B(0, 6) in the ratio AP : PB = 1 : 3. What is P?",
+  "options": [
+   "(6, −3)",
+   "(2, 3)",
+   "(4, 0)",
+   "(−2, 3)"
+  ],
+  "why": "Move 1/4 of the way from A to B in both x and y."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of any line perpendicular to x + 7y = 12?",
+  "options": [
+   "7",
+   "−7",
+   "1/7",
+   "−1/7"
+  ],
+  "why": "The line has slope −1/7. A perpendicular slope is its negative reciprocal."
+ },
+ {
+  "t": "coord",
+  "stem": "Point P divides the segment from A(−6, 9) to B(9, 24) in the ratio AP : PB = 4 : 1. What is P?",
+  "options": [
+   "(6, 21)",
+   "(−3, 12)",
+   "(1, 16)",
+   "(12, 12)"
+  ],
+  "why": "Move 4/5 of the way from A to B in both x and y."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of any line perpendicular to 3x + 5y = 23?",
+  "options": [
+   "5/3",
+   "−5/3",
+   "3/5",
+   "−3/5"
+  ],
+  "why": "The line has slope −3/5. A perpendicular slope is its negative reciprocal."
+ },
+ {
+  "t": "coord",
+  "stem": "Point P divides the segment from A(−3, −4) to B(0, 5) in the ratio AP : PB = 2 : 1. What is P?",
+  "options": [
+   "(−1, 2)",
+   "(−2, −1)",
+   "(−2, 0)",
+   "(2, 6)"
+  ],
+  "why": "Move 2/3 of the way from A to B in both x and y."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of any line perpendicular to 3x + 7y = 9?",
+  "options": [
+   "7/3",
+   "−7/3",
+   "3/7",
+   "−3/7"
+  ],
+  "why": "The line has slope −3/7. A perpendicular slope is its negative reciprocal."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² + 12x + 6y − 36 = 0?",
+  "options": [
+   "(−6, −3)",
+   "(6, 3)",
+   "(12, 6)",
+   "(−3, −6)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² − 14x − 14y + 73 = 0?",
+  "options": [
+   "(7, 7)",
+   "(−7, −7)",
+   "(−14, −14)",
+   "(7, −7)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of any line perpendicular to 6x + 3y = 10?",
+  "options": [
+   "1/2",
+   "−1/2",
+   "2",
+   "−2"
+  ],
+  "why": "The line has slope −2. A perpendicular slope is its negative reciprocal."
+ },
+ {
+  "t": "coord",
+  "stem": "Point P divides the segment from A(6, −5) to B(−4, 5) in the ratio AP : PB = 1 : 4. What is P?",
+  "options": [
+   "(4, −3)",
+   "(−2, 3)",
+   "(1, 0)",
+   "(−2, 2)"
+  ],
+  "why": "Move 1/5 of the way from A to B in both x and y."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² + 8x − 16y − 1 = 0?",
+  "options": [
+   "9",
+   "81",
+   "12",
+   "10"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 81."
+ },
+ {
+  "t": "coord",
+  "stem": "Point P divides the segment from A(8, 0) to B(18, 5) in the ratio AP : PB = 4 : 1. What is P?",
+  "options": [
+   "(16, 4)",
+   "(10, 1)",
+   "(13, 2)",
+   "(8, 4)"
+  ],
+  "why": "Move 4/5 of the way from A to B in both x and y."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² + 6x + 16y − 27 = 0?",
+  "options": [
+   "10",
+   "100",
+   "11",
+   "9"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 100."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the radius of the circle x² + y² − 16x − 6y + 48 = 0?",
+  "options": [
+   "5",
+   "25",
+   "11",
+   "6"
+  ],
+  "why": "Complete the squares: (x − h)² + (y − k)² = 25."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the slope of any line perpendicular to 4x + 3y = 26?",
+  "options": [
+   "3/4",
+   "−3/4",
+   "4/3",
+   "−4/3"
+  ],
+  "why": "The line has slope −4/3. A perpendicular slope is its negative reciprocal."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² + 2x − 6y − 6 = 0?",
+  "options": [
+   "(−1, 3)",
+   "(1, −3)",
+   "(2, −6)",
+   "(3, −1)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² − 2x − 14y + 25 = 0?",
+  "options": [
+   "(1, 7)",
+   "(−1, −7)",
+   "(−2, −14)",
+   "(7, 1)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the centre of the circle x² + y² + 2x + 12y − 63 = 0?",
+  "options": [
+   "(−1, −6)",
+   "(1, 6)",
+   "(2, 12)",
+   "(−6, −1)"
+  ],
+  "why": "The centre is (−half the x coefficient, −half the y coefficient)."
+ },
+ {
+  "t": "coord",
+  "stem": "Point P divides the segment from A(2, 0) to B(10, 12) in the ratio AP : PB = 3 : 1. What is P?",
+  "options": [
+   "(8, 9)",
+   "(4, 3)",
+   "(6, 6)",
+   "(6, 9)"
+  ],
+  "why": "Move 3/4 of the way from A to B in both x and y."
+ }
+]

@@ -187,3 +187,27 @@ a { color: var(--brand); }
 @keyframes flap { to { transform: rotate(-22deg); } }
 @keyframes flap-b { to { transform: rotate(22deg); } }
 @keyframes intro-out { 0%, 92% { opacity: 1; } 100% { opacity: 0; } }
+
+/* DILR charts */
+.chart { margin-left: 0; margin-right: 0; padding: var(--space-4) var(--space-3); }
+.chart figcaption { font-weight: 600; font-size: var(--text-sm); margin-bottom: var(--space-2); }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { fill: var(--text); font-family: var(--font-body); text-anchor: middle; }
+.chart__value { font-size: 12px; font-weight: 600; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; }
+.chart__label { font-size: 12px; }
+.chart .chart__key { font-size: 13px; text-anchor: start; }
+.chart__axis { stroke: var(--border); stroke-width: 2; }
+.chart__line { fill: none; stroke-width: 3; }
+.chart__ring { fill: none; stroke-width: 30; }
+.chart__fill--0 { fill: var(--chart-0); }
+.chart__line--0 { stroke: var(--chart-0); }
+.chart__fill--1 { fill: var(--chart-1); }
+.chart__line--1 { stroke: var(--chart-1); }
+.chart__fill--2 { fill: var(--chart-2); }
+.chart__line--2 { stroke: var(--chart-2); }
+.chart__fill--3 { fill: var(--chart-3); }
+.chart__line--3 { stroke: var(--chart-3); }
+.chart__fill--4 { fill: var(--chart-4); }
+.chart__line--4 { stroke: var(--chart-4); }
+.chart__legend { display: flex; gap: var(--space-4); justify-content: center; margin: var(--space-2) 0 0; }
+.chart .chart__dot { display: inline-block; width: 0.75rem; height: 0.75rem; margin-right: var(--space-1); }

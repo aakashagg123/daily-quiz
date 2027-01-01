@@ -106,3 +106,7 @@
     --leaf-soft: #4a8f4f;
     --shadow: none;
 }
+
+/* Chart series, in order. Distinct in both themes. */
+:root { --chart-0: #35763d; --chart-1: #d99a1e; --chart-2: #3f7fb8; --chart-3: #b4566e; --chart-4: #8a70c4; }
+@media (prefers-color-scheme: dark) { :root { --chart-0: #7fc686; --chart-1: #f0bf55; --chart-2: #7cb4e8; --chart-3: #e8899f; --chart-4: #b7a1ee; } }

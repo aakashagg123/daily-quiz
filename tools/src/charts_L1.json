@@ -1,0 +1,2015 @@
+[
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      50,
+      270,
+      70,
+      90,
+      60
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Feb",
+     "Jan",
+     "Mar",
+     "Apr"
+    ],
+    "why": "Feb stands at 270, above the rest."
+   },
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr"
+    ],
+    "why": "Jan stands at 50, below the rest."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Members of a reading club",
+   "unit": "members",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "members",
+     "values": [
+      310,
+      90,
+      260,
+      140,
+      340
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "250",
+     "430",
+     "260",
+     "240"
+    ],
+    "why": "340 − 90 = 250."
+   },
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "2020",
+     "2019",
+     "2021",
+     "2022"
+    ],
+    "why": "2020 stands at 90, below the rest."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      25,
+      45,
+      15,
+      10,
+      5
+     ]
+    }
+   ],
+   "total": "Total: 800 people"
+  },
+  "questions": [
+   {
+    "stem": "How many people fall under Chess?",
+    "options": [
+     "80",
+     "40",
+     "200",
+     "88"
+    ],
+    "why": "10% of 800 = 80."
+   },
+   {
+    "stem": "What per cent do Chess and Yoga make together?",
+    "options": [
+     "15%",
+     "85%",
+     "20%",
+     "10%"
+    ],
+    "why": "10% + 5% = 15%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      100,
+      250,
+      110,
+      340,
+      370
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,170",
+     "1,070",
+     "800",
+     "1,180"
+    ],
+    "why": "Add the 5 values: 1170."
+   },
+   {
+    "stem": "By how much is Mar more than Jan?",
+    "options": [
+     "10",
+     "210",
+     "20",
+     "30"
+    ],
+    "why": "110 − 100 = 10."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      230,
+      270,
+      60,
+      200,
+      140
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Feb",
+     "Jan",
+     "Mar",
+     "Apr"
+    ],
+    "why": "Feb stands at 270, above the rest."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "900",
+     "840",
+     "630",
+     "910"
+    ],
+    "why": "Add the 5 values: 900."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      15,
+      25,
+      30,
+      10,
+      20
+     ]
+    }
+   ],
+   "total": "Total: 300 minutes"
+  },
+  "questions": [
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Pruning",
+     "Watering",
+     "Weeding",
+     "Planting"
+    ],
+    "why": "Pruning has 30%."
+   },
+   {
+    "stem": "How many minutes fall under Watering?",
+    "options": [
+     "45",
+     "30",
+     "75",
+     "48"
+    ],
+    "why": "15% of 300 = 45."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      120,
+      350,
+      160,
+      170,
+      130
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "930",
+     "810",
+     "580",
+     "940"
+    ],
+    "why": "Add the 5 values: 930."
+   },
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Ginger",
+     "Masala",
+     "Green",
+     "Lemon"
+    ],
+    "why": "Ginger stands at 350, above the rest."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      280,
+      230,
+      110,
+      270,
+      130
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "2021",
+     "2019",
+     "2020",
+     "2022"
+    ],
+    "why": "2021 stands at 110, below the rest."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "170",
+     "390",
+     "180",
+     "160"
+    ],
+    "why": "280 − 110 = 170."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Favourite season of people surveyed",
+   "unit": "%",
+   "labels": [
+    "Spring",
+    "Summer",
+    "Monsoon",
+    "Autumn",
+    "Winter"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      25,
+      20,
+      35,
+      15,
+      5
+     ]
+    }
+   ],
+   "total": "Total: 800 people"
+  },
+  "questions": [
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Monsoon",
+     "Spring",
+     "Summer",
+     "Autumn"
+    ],
+    "why": "Monsoon has 35%."
+   },
+   {
+    "stem": "What per cent do Spring and Autumn make together?",
+    "options": [
+     "40%",
+     "60%",
+     "45%",
+     "35%"
+    ],
+    "why": "25% + 15% = 40%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      230,
+      180,
+      160,
+      260,
+      140
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Apr",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "Apr stands at 260, above the rest."
+   },
+   {
+    "stem": "By how much is Jan more than Feb?",
+    "options": [
+     "50",
+     "410",
+     "60",
+     "40"
+    ],
+    "why": "230 − 180 = 50."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      370,
+      120,
+      90,
+      270,
+      150
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "2019",
+     "2020",
+     "2021",
+     "2022"
+    ],
+    "why": "2019 stands at 370, above the rest."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,000",
+     "910",
+     "630",
+     "1,010"
+    ],
+    "why": "Add the 5 values: 1000."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      5,
+      10,
+      30,
+      35,
+      20
+     ]
+    }
+   ],
+   "total": "Total: 100 minutes"
+  },
+  "questions": [
+   {
+    "stem": "What per cent do Pruning and Weeding make together?",
+    "options": [
+     "40%",
+     "60%",
+     "45%",
+     "35%"
+    ],
+    "why": "30% + 10% = 40%."
+   },
+   {
+    "stem": "How many minutes fall under Pruning?",
+    "options": [
+     "30",
+     "10",
+     "20",
+     "31"
+    ],
+    "why": "30% of 100 = 30."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      220,
+      360,
+      400,
+      130,
+      150
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,260",
+     "1,130",
+     "860",
+     "1,270"
+    ],
+    "why": "Add the 5 values: 1260."
+   },
+   {
+    "stem": "By how much is Mango more than Peepal?",
+    "options": [
+     "40",
+     "760",
+     "50",
+     "30"
+    ],
+    "why": "400 − 360 = 40."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Members of a reading club",
+   "unit": "members",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "members",
+     "values": [
+      100,
+      120,
+      290,
+      250,
+      160
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is 2021 more than 2023?",
+    "options": [
+     "130",
+     "450",
+     "140",
+     "120"
+    ],
+    "why": "290 − 160 = 130."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "190",
+     "390",
+     "200",
+     "180"
+    ],
+    "why": "290 − 100 = 190."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      20,
+      15,
+      5,
+      25,
+      35
+     ]
+    }
+   ],
+   "total": "Total: 1,200 people"
+  },
+  "questions": [
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Yoga",
+     "Music",
+     "Dance",
+     "Craft"
+    ],
+    "why": "Yoga has 35%."
+   },
+   {
+    "stem": "What per cent do Yoga and Music make together?",
+    "options": [
+     "55%",
+     "45%",
+     "60%",
+     "50%"
+    ],
+    "why": "35% + 20% = 55%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Books issued by a library",
+   "unit": "books",
+   "labels": [
+    "Fiction",
+    "Science",
+    "History",
+    "Art",
+    "Travel"
+   ],
+   "series": [
+    {
+     "name": "books",
+     "values": [
+      290,
+      310,
+      230,
+      130,
+      160
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Travel more than Art?",
+    "options": [
+     "30",
+     "290",
+     "40",
+     "20"
+    ],
+    "why": "160 − 130 = 30."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,120",
+     "990",
+     "810",
+     "1,130"
+    ],
+    "why": "Add the 5 values: 1120."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Members of a reading club",
+   "unit": "members",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "members",
+     "values": [
+      340,
+      330,
+      140,
+      260,
+      380
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "240",
+     "520",
+     "250",
+     "230"
+    ],
+    "why": "380 − 140 = 240."
+   },
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "2023",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "why": "2023 stands at 380, above the rest."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      10,
+      30,
+      35,
+      5,
+      20
+     ]
+    }
+   ],
+   "total": "Total: 3,000 people"
+  },
+  "questions": [
+   {
+    "stem": "How many people fall under Craft?",
+    "options": [
+     "1,050",
+     "150",
+     "900",
+     "1,080"
+    ],
+    "why": "35% of 3,000 = 1,050."
+   },
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Craft",
+     "Music",
+     "Dance",
+     "Chess"
+    ],
+    "why": "Craft has 35%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      70,
+      230,
+      370,
+      100,
+      250
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,020",
+     "950",
+     "650",
+     "1,030"
+    ],
+    "why": "Add the 5 values: 1020."
+   },
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Mar",
+     "Jan",
+     "Feb",
+     "Apr"
+    ],
+    "why": "Mar stands at 370, above the rest."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Units of solar power made on a rooftop",
+   "unit": "units",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "units",
+     "values": [
+      120,
+      280,
+      300,
+      340,
+      130
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Apr",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "Apr stands at 340, above the rest."
+   },
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr"
+    ],
+    "why": "Jan stands at 120, below the rest."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      40,
+      5,
+      25,
+      20,
+      10
+     ]
+    }
+   ],
+   "total": "Total: ₹40,000"
+  },
+  "questions": [
+   {
+    "stem": "How many rupees fall under Food?",
+    "options": [
+     "16,000",
+     "4,000",
+     "2,000",
+     "16,400"
+    ],
+    "why": "40% of 40,000 = 16,000."
+   },
+   {
+    "stem": "What per cent do Food and Other make together?",
+    "options": [
+     "50%",
+     "55%",
+     "45%",
+     "60%"
+    ],
+    "why": "40% + 10% = 50%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      300,
+      210,
+      140,
+      40,
+      60
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "Apr",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "Apr stands at 40, below the rest."
+   },
+   {
+    "stem": "By how much is Jan more than Apr?",
+    "options": [
+     "260",
+     "340",
+     "270",
+     "250"
+    ],
+    "why": "300 − 40 = 260."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      50,
+      400,
+      80,
+      140,
+      280
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "2019",
+     "2020",
+     "2021",
+     "2022"
+    ],
+    "why": "2019 stands at 50, below the rest."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "350",
+     "450",
+     "360",
+     "340"
+    ],
+    "why": "400 − 50 = 350."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      25,
+      5,
+      10,
+      15,
+      45
+     ]
+    }
+   ],
+   "total": "Total: ₹24,000"
+  },
+  "questions": [
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Other",
+     "Food",
+     "Rent",
+     "Travel"
+    ],
+    "why": "Other has 45%."
+   },
+   {
+    "stem": "What per cent do Food and Rent make together?",
+    "options": [
+     "30%",
+     "70%",
+     "35%",
+     "25%"
+    ],
+    "why": "25% + 5% = 30%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      50,
+      260,
+      60,
+      140,
+      170
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "Neem",
+     "Peepal",
+     "Mango",
+     "Banyan"
+    ],
+    "why": "Neem stands at 50, below the rest."
+   },
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Peepal",
+     "Neem",
+     "Mango",
+     "Banyan"
+    ],
+    "why": "Peepal stands at 260, above the rest."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      240,
+      160,
+      90,
+      140,
+      300
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is May more than Jan?",
+    "options": [
+     "60",
+     "540",
+     "70",
+     "50"
+    ],
+    "why": "300 − 240 = 60."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "930",
+     "840",
+     "630",
+     "940"
+    ],
+    "why": "Add the 5 values: 930."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      30,
+      20,
+      25,
+      10,
+      15
+     ]
+    }
+   ],
+   "total": "Total: 200 minutes"
+  },
+  "questions": [
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Watering",
+     "Weeding",
+     "Pruning",
+     "Planting"
+    ],
+    "why": "Watering has 30%."
+   },
+   {
+    "stem": "What per cent do Watering and Resting make together?",
+    "options": [
+     "45%",
+     "55%",
+     "50%",
+     "40%"
+    ],
+    "why": "30% + 15% = 45%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      260,
+      110,
+      350,
+      220,
+      70
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Green more than Lemon?",
+    "options": [
+     "130",
+     "570",
+     "140",
+     "120"
+    ],
+    "why": "350 − 220 = 130."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,010",
+     "940",
+     "660",
+     "1,020"
+    ],
+    "why": "Add the 5 values: 1010."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      270,
+      110,
+      210,
+      250,
+      70
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is 2020 more than 2023?",
+    "options": [
+     "40",
+     "180",
+     "50",
+     "30"
+    ],
+    "why": "110 − 70 = 40."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "200",
+     "340",
+     "210",
+     "190"
+    ],
+    "why": "270 − 70 = 200."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Favourite season of people surveyed",
+   "unit": "%",
+   "labels": [
+    "Spring",
+    "Summer",
+    "Monsoon",
+    "Autumn",
+    "Winter"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      15,
+      10,
+      5,
+      30,
+      40
+     ]
+    }
+   ],
+   "total": "Total: 1,000 people"
+  },
+  "questions": [
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Winter",
+     "Spring",
+     "Summer",
+     "Monsoon"
+    ],
+    "why": "Winter has 40%."
+   },
+   {
+    "stem": "How many people fall under Autumn?",
+    "options": [
+     "300",
+     "150",
+     "50",
+     "310"
+    ],
+    "why": "30% of 1,000 = 300."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      350,
+      120,
+      140,
+      290,
+      260
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,160",
+     "1,040",
+     "810",
+     "1,170"
+    ],
+    "why": "Add the 5 values: 1160."
+   },
+   {
+    "stem": "By how much is Mar more than Feb?",
+    "options": [
+     "20",
+     "260",
+     "30",
+     "10"
+    ],
+    "why": "140 − 120 = 20."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      260,
+      200,
+      220,
+      290,
+      300
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "May",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "May stands at 300, above the rest."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,270",
+     "1,070",
+     "970",
+     "1,280"
+    ],
+    "why": "Add the 5 values: 1270."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      20,
+      15,
+      25,
+      30,
+      10
+     ]
+    }
+   ],
+   "total": "Total: ₹16,000"
+  },
+  "questions": [
+   {
+    "stem": "What per cent do Travel and Rent make together?",
+    "options": [
+     "40%",
+     "60%",
+     "45%",
+     "35%"
+    ],
+    "why": "25% + 15% = 40%."
+   },
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Savings",
+     "Food",
+     "Rent",
+     "Travel"
+    ],
+    "why": "Savings has 30%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Books issued by a library",
+   "unit": "books",
+   "labels": [
+    "Fiction",
+    "Science",
+    "History",
+    "Art",
+    "Travel"
+   ],
+   "series": [
+    {
+     "name": "books",
+     "values": [
+      290,
+      100,
+      160,
+      330,
+      240
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Fiction more than Science?",
+    "options": [
+     "190",
+     "390",
+     "200",
+     "180"
+    ],
+    "why": "290 − 100 = 190."
+   },
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Art",
+     "Fiction",
+     "Science",
+     "History"
+    ],
+    "why": "Art stands at 330, above the rest."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Units of solar power made on a rooftop",
+   "unit": "units",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "units",
+     "values": [
+      230,
+      170,
+      390,
+      320,
+      240
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Mar",
+     "Jan",
+     "Feb",
+     "Apr"
+    ],
+    "why": "Mar stands at 390, above the rest."
+   },
+   {
+    "stem": "By how much is Apr more than May?",
+    "options": [
+     "80",
+     "560",
+     "90",
+     "70"
+    ],
+    "why": "320 − 240 = 80."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      25,
+      15,
+      30,
+      20,
+      10
+     ]
+    }
+   ],
+   "total": "Total: 300 minutes"
+  },
+  "questions": [
+   {
+    "stem": "Which part is the largest?",
+    "options": [
+     "Pruning",
+     "Watering",
+     "Weeding",
+     "Planting"
+    ],
+    "why": "Pruning has 30%."
+   },
+   {
+    "stem": "How many minutes fall under Weeding?",
+    "options": [
+     "45",
+     "30",
+     "90",
+     "48"
+    ],
+    "why": "15% of 300 = 45."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      90,
+      120,
+      280,
+      100,
+      250
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the lowest value?",
+    "options": [
+     "Neem",
+     "Peepal",
+     "Mango",
+     "Banyan"
+    ],
+    "why": "Neem stands at 90, below the rest."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "840",
+     "750",
+     "560",
+     "850"
+    ],
+    "why": "Add the 5 values: 840."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Units of solar power made on a rooftop",
+   "unit": "units",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "series": [
+    {
+     "name": "units",
+     "values": [
+      100,
+      210,
+      50,
+      350,
+      120
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Which has the highest value?",
+    "options": [
+     "Apr",
+     "Jan",
+     "Feb",
+     "Mar"
+    ],
+    "why": "Apr stands at 350, above the rest."
+   },
+   {
+    "stem": "By how much is Apr more than Mar?",
+    "options": [
+     "300",
+     "400",
+     "310",
+     "290"
+    ],
+    "why": "350 − 50 = 300."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      15,
+      10,
+      30,
+      25,
+      20
+     ]
+    }
+   ],
+   "total": "Total: 100 minutes"
+  },
+  "questions": [
+   {
+    "stem": "How many minutes fall under Resting?",
+    "options": [
+     "20",
+     "15",
+     "30",
+     "21"
+    ],
+    "why": "20% of 100 = 20."
+   },
+   {
+    "stem": "What per cent do Resting and Watering make together?",
+    "options": [
+     "35%",
+     "65%",
+     "40%",
+     "30%"
+    ],
+    "why": "20% + 15% = 35%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Books issued by a library",
+   "unit": "books",
+   "labels": [
+    "Fiction",
+    "Science",
+    "History",
+    "Art",
+    "Travel"
+   ],
+   "series": [
+    {
+     "name": "books",
+     "values": [
+      270,
+      240,
+      50,
+      290,
+      370
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Travel more than History?",
+    "options": [
+     "320",
+     "420",
+     "330",
+     "310"
+    ],
+    "why": "370 − 50 = 320."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,220",
+     "1,170",
+     "850",
+     "1,230"
+    ],
+    "why": "Add the 5 values: 1220."
+   }
+  ]
+ }
+]

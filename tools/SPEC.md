@@ -16,4 +16,11 @@ in about 2 minutes, no calculator).
 - `tools/src/maths_L{n}.json`: same shape; `t` is the template name. The JSON file is the source; edit it directly.
 - `tools/src/dilr_L{n}.json`: [{"t": "<type>", "context": "...", "questions": [{"stem","options","why"}, {...}]}]
   Each item is one puzzle with exactly 2 questions. The JSON file is the source; edit it directly.
+- `tools/src/gre_L{n}.json`: GRE-style English, same shape as `english_L{n}.json`.
+- `tools/src/topics_L{n}.json`: trigonometry, exponentials and coordinate geometry, same shape as `maths_L{n}.json`.
+- `tools/src/charts_L{n}.json`: like `dilr_L{n}.json`, plus a `chart` object: `type` (bar, line or donut), `title`, `unit`,
+  `labels`, `series` of `{name, values}`, and `total` for a donut. Values of a donut are per cent and add to 100.
+
+New material (gre, topics, charts) is placed early in the serving order.
+
 Newlines inside strings are allowed and shown to the reader. Files are UTF-8 JSON.

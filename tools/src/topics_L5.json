@@ -1,0 +1,992 @@
+[
+ {
+  "t": "trig",
+  "stem": "θ is acute and sec θ + tan θ = 7. What is tan θ?",
+  "options": [
+   "24/7",
+   "25/7",
+   "48/7",
+   "1/7"
+  ],
+  "why": "sec² θ − tan² θ = 1, so sec θ − tan θ = 1/7. Half the difference of the two gives tan θ = 24/7."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the largest value of 30 sin x + 16 cos x − 3, for real x?",
+  "options": [
+   "31",
+   "43",
+   "−49",
+   "−37"
+  ],
+  "why": "a sin x + b cos x lies between −√(a² + b²) and √(a² + b²), here ±34. Then add −3."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 7/5, what is sin x × cos x?",
+  "options": [
+   "12/25",
+   "−12/25",
+   "24/25",
+   "−24/25"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 49/25. So sin x cos x = 12/25."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sec θ + tan θ = 2. What is tan θ?",
+  "options": [
+   "3/4",
+   "5/4",
+   "3/2",
+   "1/2"
+  ],
+  "why": "sec² θ − tan² θ = 1, so sec θ − tan θ = 1/2. Half the difference of the two gives tan θ = 3/4."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sec θ + tan θ = 6. What is tan θ?",
+  "options": [
+   "35/12",
+   "37/12",
+   "35/6",
+   "1/6"
+  ],
+  "why": "sec² θ − tan² θ = 1, so sec θ − tan θ = 1/6. Half the difference of the two gives tan θ = 35/12."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 1/3, what is sin x × cos x?",
+  "options": [
+   "−4/9",
+   "4/9",
+   "−8/9",
+   "8/9"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 1/9. So sin x cos x = −4/9."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the smallest value of 12 sin x + 5 cos x + 8, for real x?",
+  "options": [
+   "−5",
+   "25",
+   "−9",
+   "21"
+  ],
+  "why": "a sin x + b cos x lies between −√(a² + b²) and √(a² + b²), here ±13. Then add 8."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 5/7, what is sin x × cos x?",
+  "options": [
+   "−12/49",
+   "12/49",
+   "−24/49",
+   "24/49"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 25/49. So sin x cos x = −12/49."
+ },
+ {
+  "t": "trig",
+  "stem": "A tower stands on level ground. From point P the angle of elevation of its top is 30°. After walking 60 m straight towards it, the angle is 60°. What is its height?",
+  "options": [
+   "30√3 m",
+   "60√3 m",
+   "30 m",
+   "60 m"
+  ],
+  "why": "With height h, h√3 − h/√3 = 60, so h = 60√3/2."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 2/3, what is sin x × cos x?",
+  "options": [
+   "−5/18",
+   "5/18",
+   "−5/9",
+   "5/9"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 4/9. So sin x cos x = −5/18."
+ },
+ {
+  "t": "trig",
+  "stem": "A tower stands on level ground. From point P the angle of elevation of its top is 30°. After walking 40 m straight towards it, the angle is 60°. What is its height?",
+  "options": [
+   "20√3 m",
+   "40√3 m",
+   "20 m",
+   "40 m"
+  ],
+  "why": "With height h, h√3 − h/√3 = 40, so h = 40√3/2."
+ },
+ {
+  "t": "trig",
+  "stem": "A tower stands on level ground. From point P the angle of elevation of its top is 30°. After walking 50 m straight towards it, the angle is 60°. What is its height?",
+  "options": [
+   "25√3 m",
+   "50√3 m",
+   "25 m",
+   "50 m"
+  ],
+  "why": "With height h, h√3 − h/√3 = 50, so h = 50√3/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the smallest value of 9 sin x + 12 cos x − 2, for real x?",
+  "options": [
+   "−17",
+   "19",
+   "−23",
+   "13"
+  ],
+  "why": "a sin x + b cos x lies between −√(a² + b²) and √(a² + b²), here ±15. Then add −2."
+ },
+ {
+  "t": "trig",
+  "stem": "A tower stands on level ground. From point P the angle of elevation of its top is 30°. After walking 150 m straight towards it, the angle is 60°. What is its height?",
+  "options": [
+   "75√3 m",
+   "150√3 m",
+   "75 m",
+   "150 m"
+  ],
+  "why": "With height h, h√3 − h/√3 = 150, so h = 150√3/2."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sec θ + tan θ = 4. What is tan θ?",
+  "options": [
+   "15/8",
+   "17/8",
+   "15/4",
+   "1/4"
+  ],
+  "why": "sec² θ − tan² θ = 1, so sec θ − tan θ = 1/4. Half the difference of the two gives tan θ = 15/8."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the smallest value of 30 sin x + 16 cos x − 3, for real x?",
+  "options": [
+   "−37",
+   "43",
+   "−49",
+   "31"
+  ],
+  "why": "a sin x + b cos x lies between −√(a² + b²) and √(a² + b²), here ±34. Then add −3."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sec θ + tan θ = 3. What is tan θ?",
+  "options": [
+   "4/3",
+   "5/3",
+   "8/3",
+   "1/3"
+  ],
+  "why": "sec² θ − tan² θ = 1, so sec θ − tan θ = 1/3. Half the difference of the two gives tan θ = 4/3."
+ },
+ {
+  "t": "trig",
+  "stem": "A tower stands on level ground. From point P the angle of elevation of its top is 30°. After walking 80 m straight towards it, the angle is 60°. What is its height?",
+  "options": [
+   "40√3 m",
+   "80√3 m",
+   "40 m",
+   "80 m"
+  ],
+  "why": "With height h, h√3 − h/√3 = 80, so h = 80√3/2."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the smallest value of 72 sin x + 21 cos x − 4, for real x?",
+  "options": [
+   "−79",
+   "89",
+   "−97",
+   "71"
+  ],
+  "why": "a sin x + b cos x lies between −√(a² + b²) and √(a² + b²), here ±75. Then add −4."
+ },
+ {
+  "t": "trig",
+  "stem": "A tower stands on level ground. From point P the angle of elevation of its top is 30°. After walking 20 m straight towards it, the angle is 60°. What is its height?",
+  "options": [
+   "10√3 m",
+   "20√3 m",
+   "10 m",
+   "20 m"
+  ],
+  "why": "With height h, h√3 − h/√3 = 20, so h = 20√3/2."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 6/5, what is sin x × cos x?",
+  "options": [
+   "11/50",
+   "−11/50",
+   "11/25",
+   "−11/25"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 36/25. So sin x cos x = 11/50."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 4/5, what is sin x × cos x?",
+  "options": [
+   "−9/50",
+   "9/50",
+   "−9/25",
+   "9/25"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 16/25. So sin x cos x = −9/50."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 5/6, what is sin x × cos x?",
+  "options": [
+   "−11/72",
+   "11/72",
+   "−11/36",
+   "11/36"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 25/36. So sin x cos x = −11/72."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sec θ + tan θ = 5. What is tan θ?",
+  "options": [
+   "12/5",
+   "13/5",
+   "24/5",
+   "1/5"
+  ],
+  "why": "sec² θ − tan² θ = 1, so sec θ − tan θ = 1/5. Half the difference of the two gives tan θ = 12/5."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the largest value of 12 sin x + 35 cos x − 4, for real x?",
+  "options": [
+   "33",
+   "43",
+   "−51",
+   "−41"
+  ],
+  "why": "a sin x + b cos x lies between −√(a² + b²) and √(a² + b²), here ±37. Then add −4."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 4/3, what is sin x × cos x?",
+  "options": [
+   "7/18",
+   "−7/18",
+   "7/9",
+   "−7/9"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 16/9. So sin x cos x = 7/18."
+ },
+ {
+  "t": "trig",
+  "stem": "θ is acute and sec θ + tan θ = 9. What is tan θ?",
+  "options": [
+   "40/9",
+   "41/9",
+   "80/9",
+   "1/9"
+  ],
+  "why": "sec² θ − tan² θ = 1, so sec θ − tan θ = 1/9. Half the difference of the two gives tan θ = 40/9."
+ },
+ {
+  "t": "trig",
+  "stem": "What is the largest value of 7 sin x + 24 cos x − 5, for real x?",
+  "options": [
+   "20",
+   "26",
+   "−36",
+   "−30"
+  ],
+  "why": "a sin x + b cos x lies between −√(a² + b²) and √(a² + b²), here ±25. Then add −5."
+ },
+ {
+  "t": "trig",
+  "stem": "If sin x + cos x = 3/4, what is sin x × cos x?",
+  "options": [
+   "−7/32",
+   "7/32",
+   "−7/16",
+   "7/16"
+  ],
+  "why": "Square both sides: 1 + 2 sin x cos x = 9/16. So sin x cos x = −7/32."
+ },
+ {
+  "t": "trig",
+  "stem": "A tower stands on level ground. From point P the angle of elevation of its top is 30°. After walking 100 m straight towards it, the angle is 60°. What is its height?",
+  "options": [
+   "50√3 m",
+   "100√3 m",
+   "50 m",
+   "100 m"
+  ],
+  "why": "With height h, h√3 − h/√3 = 100, so h = 100√3/2."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 3 + 3² + 3³ + … + 3⁵?",
+  "options": [
+   "364",
+   "729",
+   "728",
+   "486"
+  ],
+  "why": "The sum of this series is (3⁶ − 1) ÷ 2."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 3 + 3² + 3³ + … + 3⁴?",
+  "options": [
+   "121",
+   "243",
+   "242",
+   "162"
+  ],
+  "why": "The sum of this series is (3⁵ − 1) ÷ 2."
+ },
+ {
+  "t": "expo",
+  "stem": "4^x = 2^y = 8^z. If x = 3 and y = 6, what is z?",
+  "options": [
+   "2",
+   "9",
+   "3",
+   "5"
+  ],
+  "why": "Write all three with base 2: 2x = y = 3z. So z = 6 ÷ 3 = 2."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 3 + 3² + 3³ + … + 3⁸?",
+  "options": [
+   "9841",
+   "19683",
+   "19682",
+   "13122"
+  ],
+  "why": "The sum of this series is (3⁹ − 1) ÷ 2."
+ },
+ {
+  "t": "expo",
+  "stem": "9^x = 3^y = 27^z. If x = 3 and y = 6, what is z?",
+  "options": [
+   "2",
+   "9",
+   "3",
+   "5"
+  ],
+  "why": "Write all three with base 3: 2x = y = 3z. So z = 6 ÷ 3 = 2."
+ },
+ {
+  "t": "expo",
+  "stem": "25^x = 5^y = 125^z. If x = 3 and y = 6, what is z?",
+  "options": [
+   "2",
+   "9",
+   "3",
+   "5"
+  ],
+  "why": "Write all three with base 5: 2x = y = 3z. So z = 6 ÷ 3 = 2."
+ },
+ {
+  "t": "expo",
+  "stem": "4^x = 2^y = 8^z. If x = 6 and y = 12, what is z?",
+  "options": [
+   "4",
+   "18",
+   "6",
+   "5"
+  ],
+  "why": "Write all three with base 2: 2x = y = 3z. So z = 12 ÷ 3 = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 2 + 2² + 2³ + … + 2⁵?",
+  "options": [
+   "63",
+   "64",
+   "32",
+   "62"
+  ],
+  "why": "The sum of this series is (2⁶ − 1) ÷ 1."
+ },
+ {
+  "t": "expo",
+  "stem": "x, y and z are not zero, and 5^x = 7^y = 35^z. What is z in terms of x and y?",
+  "options": [
+   "xy/(x + y)",
+   "x + y",
+   "(x + y)/xy",
+   "xy"
+  ],
+  "why": "Take a common value K. Then 1/z = 1/x + 1/y."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 9^x − 28 × 3^x + 27 = 0. What is the product of the two values of x?",
+  "options": [
+   "0",
+   "28",
+   "27",
+   "3"
+  ],
+  "why": "Put y = 3^x. Then y is 1 or 27, so x is 0 or 3."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 4^x − 96 × 2^x + 2048 = 0. What is the sum of the two values of x?",
+  "options": [
+   "11",
+   "96",
+   "2048",
+   "30"
+  ],
+  "why": "Put y = 2^x. Then y is 32 or 64, so x is 5 or 6."
+ },
+ {
+  "t": "expo",
+  "stem": "9^x = 3^y = 27^z. If x = 6 and y = 12, what is z?",
+  "options": [
+   "4",
+   "18",
+   "6",
+   "5"
+  ],
+  "why": "Write all three with base 3: 2x = y = 3z. So z = 12 ÷ 3 = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "25^x = 5^y = 125^z. If x = 6 and y = 12, what is z?",
+  "options": [
+   "4",
+   "18",
+   "6",
+   "5"
+  ],
+  "why": "Write all three with base 5: 2x = y = 3z. So z = 12 ÷ 3 = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 9^x − 82 × 3^x + 81 = 0. What is the sum of the two values of x?",
+  "options": [
+   "4",
+   "82",
+   "81",
+   "0"
+  ],
+  "why": "Put y = 3^x. Then y is 1 or 81, so x is 0 or 4."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 4^x − 9 × 2^x + 8 = 0. What is the product of the two values of x?",
+  "options": [
+   "0",
+   "9",
+   "8",
+   "3"
+  ],
+  "why": "Put y = 2^x. Then y is 1 or 8, so x is 0 or 3."
+ },
+ {
+  "t": "expo",
+  "stem": "4^x = 2^y = 8^z. If x = 9 and y = 18, what is z?",
+  "options": [
+   "6",
+   "27",
+   "9",
+   "7"
+  ],
+  "why": "Write all three with base 2: 2x = y = 3z. So z = 18 ÷ 3 = 6."
+ },
+ {
+  "t": "expo",
+  "stem": "9^x = 3^y = 27^z. If x = 9 and y = 18, what is z?",
+  "options": [
+   "6",
+   "27",
+   "9",
+   "7"
+  ],
+  "why": "Write all three with base 3: 2x = y = 3z. So z = 18 ÷ 3 = 6."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 4^x − 66 × 2^x + 128 = 0. What is the larger value of x?",
+  "options": [
+   "6",
+   "66",
+   "128",
+   "7"
+  ],
+  "why": "Put y = 2^x. Then y is 2 or 64, so x is 1 or 6."
+ },
+ {
+  "t": "expo",
+  "stem": "25^x = 5^y = 125^z. If x = 9 and y = 18, what is z?",
+  "options": [
+   "6",
+   "27",
+   "9",
+   "7"
+  ],
+  "why": "Write all three with base 5: 2x = y = 3z. So z = 18 ÷ 3 = 6."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 2 + 2² + 2³ + … + 2⁷?",
+  "options": [
+   "255",
+   "256",
+   "128",
+   "254"
+  ],
+  "why": "The sum of this series is (2⁸ − 1) ÷ 1."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 2 + 2² + 2³ + … + 2⁶?",
+  "options": [
+   "127",
+   "128",
+   "64",
+   "126"
+  ],
+  "why": "The sum of this series is (2⁷ − 1) ÷ 1."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 3 + 3² + 3³ + … + 3⁷?",
+  "options": [
+   "3280",
+   "6561",
+   "6560",
+   "4374"
+  ],
+  "why": "The sum of this series is (3⁸ − 1) ÷ 2."
+ },
+ {
+  "t": "expo",
+  "stem": "4^x = 2^y = 8^z. If x = 12 and y = 24, what is z?",
+  "options": [
+   "8",
+   "36",
+   "12",
+   "9"
+  ],
+  "why": "Write all three with base 2: 2x = y = 3z. So z = 24 ÷ 3 = 8."
+ },
+ {
+  "t": "expo",
+  "stem": "9^x = 3^y = 27^z. If x = 12 and y = 24, what is z?",
+  "options": [
+   "8",
+   "36",
+   "12",
+   "9"
+  ],
+  "why": "Write all three with base 3: 2x = y = 3z. So z = 24 ÷ 3 = 8."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 25^x − 6 × 5^x + 5 = 0. What is the larger value of x?",
+  "options": [
+   "1",
+   "6",
+   "5",
+   "0"
+  ],
+  "why": "Put y = 5^x. Then y is 1 or 5, so x is 0 or 1."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 4^x − 10 × 2^x + 16 = 0. What is the larger value of x?",
+  "options": [
+   "3",
+   "10",
+   "16",
+   "4"
+  ],
+  "why": "Put y = 2^x. Then y is 2 or 8, so x is 1 or 3."
+ },
+ {
+  "t": "expo",
+  "stem": "x, y and z are not zero, and 2^x = 3^y = 6^z. What is z in terms of x and y?",
+  "options": [
+   "xy/(x + y)",
+   "x + y",
+   "(x + y)/xy",
+   "xy"
+  ],
+  "why": "Take a common value K. Then 1/z = 1/x + 1/y."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 1 + 2 + 2² + 2³ + … + 2⁴?",
+  "options": [
+   "31",
+   "32",
+   "16",
+   "30"
+  ],
+  "why": "The sum of this series is (2⁵ − 1) ÷ 1."
+ },
+ {
+  "t": "expo",
+  "stem": "25^x = 5^y = 125^z. If x = 12 and y = 24, what is z?",
+  "options": [
+   "8",
+   "36",
+   "12",
+   "9"
+  ],
+  "why": "Write all three with base 5: 2x = y = 3z. So z = 24 ÷ 3 = 8."
+ },
+ {
+  "t": "expo",
+  "stem": "x satisfies 25^x − 26 × 5^x + 25 = 0. What is the larger value of x?",
+  "options": [
+   "2",
+   "26",
+   "25",
+   "0"
+  ],
+  "why": "Put y = 5^x. Then y is 1 or 25, so x is 0 or 2."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (8, −4) in the line y = −x − 2?",
+  "options": [
+   "(2, −10)",
+   "(−4, 8)",
+   "(8, 0)",
+   "(4, −8)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (1, −5) and radius 17. What is the length of the chord it cuts on the line x = 9?",
+  "options": [
+   "30",
+   "15",
+   "34",
+   "9"
+  ],
+  "why": "The line is 8 from the centre. Half the chord is √(17² − 8²) = 15."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (9, −9) in the line y = x + 6?",
+  "options": [
+   "(−15, 15)",
+   "(−9, 9)",
+   "(9, 21)",
+   "(9, −9)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−4, 2) to the line 15x + 8y + 27 = 0?",
+  "options": [
+   "1",
+   "17",
+   "17/23",
+   "27"
+  ],
+  "why": "Distance = |15x + 8y + constant| ÷ √(15² + 8²) = 17 ÷ 17."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−6, 6) to the line 8x + 15y − 8 = 0?",
+  "options": [
+   "2",
+   "34",
+   "34/23",
+   "8"
+  ],
+  "why": "Distance = |8x + 15y + constant| ÷ √(8² + 15²) = 34 ÷ 17."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−8, 4) to the line 8x + 15y + 140 = 0?",
+  "options": [
+   "8",
+   "136",
+   "136/23",
+   "140"
+  ],
+  "why": "Distance = |8x + 15y + constant| ÷ √(8² + 15²) = 136 ÷ 17."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (8, 9) in the line y = −x?",
+  "options": [
+   "(−9, −8)",
+   "(9, 8)",
+   "(8, −9)",
+   "(−8, −9)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (−1, −1) and radius 26. What is the length of the chord it cuts on the line x = 23?",
+  "options": [
+   "20",
+   "10",
+   "52",
+   "2"
+  ],
+  "why": "The line is 24 from the centre. Half the chord is √(26² − 24²) = 10."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (9, −7) in the line y = x?",
+  "options": [
+   "(−7, 9)",
+   "(9, 7)",
+   "(7, −9)",
+   "(9, −7)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (1, 1) to the line 4x + 3y + 23 = 0?",
+  "options": [
+   "6",
+   "30",
+   "30/7",
+   "23"
+  ],
+  "why": "Distance = |4x + 3y + constant| ÷ √(4² + 3²) = 30 ÷ 5."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−3, 8) to the line 15x + 8y + 117 = 0?",
+  "options": [
+   "8",
+   "136",
+   "136/23",
+   "117"
+  ],
+  "why": "Distance = |15x + 8y + constant| ÷ √(15² + 8²) = 136 ÷ 17."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (−4, −1) and radius 34. What is the length of the chord it cuts on the line x = 26?",
+  "options": [
+   "32",
+   "16",
+   "68",
+   "4"
+  ],
+  "why": "The line is 30 from the centre. Half the chord is √(34² − 30²) = 16."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−9, −7) to the line 8x + 15y + 24 = 0?",
+  "options": [
+   "9",
+   "153",
+   "153/23",
+   "24"
+  ],
+  "why": "Distance = |8x + 15y + constant| ÷ √(8² + 15²) = 153 ÷ 17."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (3, −3) and radius 5. What is the length of the chord it cuts on the line x = 6?",
+  "options": [
+   "8",
+   "4",
+   "10",
+   "2"
+  ],
+  "why": "The line is 3 from the centre. Half the chord is √(5² − 3²) = 4."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (4, 8) in the line y = −x + 5?",
+  "options": [
+   "(−3, 1)",
+   "(8, 4)",
+   "(4, 2)",
+   "(−8, −4)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−5, 6) to the line 5x + 12y − 21 = 0?",
+  "options": [
+   "2",
+   "26",
+   "26/17",
+   "21"
+  ],
+  "why": "Distance = |5x + 12y + constant| ÷ √(5² + 12²) = 26 ÷ 13."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (−3, 1) in the line y = x + 5?",
+  "options": [
+   "(−4, 2)",
+   "(1, −3)",
+   "(−3, 9)",
+   "(−1, 3)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−6, 7) to the line 5x + 12y − 171 = 0?",
+  "options": [
+   "9",
+   "117",
+   "117/17",
+   "171"
+  ],
+  "why": "Distance = |5x + 12y + constant| ÷ √(5² + 12²) = 117 ÷ 13."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (−9, 7) to the line 3x + 4y − 26 = 0?",
+  "options": [
+   "5",
+   "25",
+   "25/7",
+   "26"
+  ],
+  "why": "Distance = |3x + 4y + constant| ÷ √(3² + 4²) = 25 ÷ 5."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (−3, 3) and radius 13. What is the length of the chord it cuts on the line x = 9?",
+  "options": [
+   "10",
+   "5",
+   "26",
+   "1"
+  ],
+  "why": "The line is 12 from the centre. Half the chord is √(13² − 12²) = 5."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the perpendicular distance from (5, −8) to the line 15x + 8y + 40 = 0?",
+  "options": [
+   "3",
+   "51",
+   "51/23",
+   "40"
+  ],
+  "why": "Distance = |15x + 8y + constant| ÷ √(15² + 8²) = 51 ÷ 17."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (−4, 3) and radius 5. What is the length of the chord it cuts on the line x = 0?",
+  "options": [
+   "6",
+   "3",
+   "10",
+   "1"
+  ],
+  "why": "The line is 4 from the centre. Half the chord is √(5² − 4²) = 3."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (−9, −1) in the line y = −x?",
+  "options": [
+   "(1, 9)",
+   "(−1, −9)",
+   "(−9, 1)",
+   "(9, 1)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (−2, 2) and radius 17. What is the length of the chord it cuts on the line x = 13?",
+  "options": [
+   "16",
+   "8",
+   "34",
+   "2"
+  ],
+  "why": "The line is 15 from the centre. Half the chord is √(17² − 15²) = 8."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (−9, 2) in the line y = −x + 4?",
+  "options": [
+   "(2, 13)",
+   "(2, −9)",
+   "(−9, 6)",
+   "(−2, 9)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (−6, −4) in the line y = x − 2?",
+  "options": [
+   "(−2, −8)",
+   "(−4, −6)",
+   "(−6, 0)",
+   "(4, 6)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (6, 9) in the line y = −x − 3?",
+  "options": [
+   "(−12, −9)",
+   "(9, 6)",
+   "(6, −15)",
+   "(−9, −6)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (0, 5) and radius 10. What is the length of the chord it cuts on the line x = 6?",
+  "options": [
+   "16",
+   "8",
+   "20",
+   "4"
+  ],
+  "why": "The line is 6 from the centre. Half the chord is √(10² − 6²) = 8."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the mirror image of the point (−1, 2) in the line y = −x − 4?",
+  "options": [
+   "(−6, −3)",
+   "(2, −1)",
+   "(−1, −10)",
+   "(−2, 1)"
+  ],
+  "why": "The foot of the perpendicular on the line is the midpoint of the point and its image."
+ },
+ {
+  "t": "coord",
+  "stem": "A circle has centre (−5, 5) and radius 26. What is the length of the chord it cuts on the line x = 19?",
+  "options": [
+   "20",
+   "10",
+   "52",
+   "2"
+  ],
+  "why": "The line is 24 from the centre. Half the chord is √(26² − 24²) = 10."
+ }
+]

@@ -1,0 +1,2051 @@
+[
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Bags of rice packed at five mills",
+   "unit": "bags",
+   "labels": [
+    "Asha",
+    "Bela",
+    "Chitra",
+    "Disha",
+    "Esha"
+   ],
+   "series": [
+    {
+     "name": "bags",
+     "values": [
+      40,
+      360,
+      240,
+      400,
+      110
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of Chitra to Esha?",
+    "options": [
+     "24 : 11",
+     "11 : 24",
+     "25 : 11",
+     "2 : 1"
+    ],
+    "why": "240 : 110 reduces to 24 : 11."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,150",
+     "1,110",
+     "750",
+     "1,160"
+    ],
+    "why": "Add the 5 values: 1150."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Members of a reading club",
+   "unit": "members",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "members",
+     "values": [
+      70,
+      250,
+      270,
+      260,
+      50,
+      342
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of 2020 to 2019?",
+    "options": [
+     "25 : 7",
+     "7 : 25",
+     "26 : 7",
+     "25 : 8"
+    ],
+    "why": "250 : 70 reduces to 25 : 7."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "2023 to 2024",
+     "2019 to 2020",
+     "2020 to 2021",
+     "2021 to 2022"
+    ],
+    "why": "The rise from 2023 to 2024 is 292."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      5,
+      40,
+      10,
+      25,
+      20
+     ]
+    }
+   ],
+   "total": "Total: 600 people"
+  },
+  "questions": [
+   {
+    "stem": "How many people fall under Dance?",
+    "options": [
+     "240",
+     "60",
+     "150",
+     "246"
+    ],
+    "why": "40% of 600 = 240."
+   },
+   {
+    "stem": "What per cent do Dance and Craft make together?",
+    "options": [
+     "50%",
+     "55%",
+     "45%",
+     "60%"
+    ],
+    "why": "40% + 10% = 50%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      110,
+      270,
+      230,
+      170,
+      300
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 5 values?",
+    "options": [
+     "216",
+     "230",
+     "270",
+     "221"
+    ],
+    "why": "1080 ÷ 5 = 216."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "190",
+     "410",
+     "200",
+     "180"
+    ],
+    "why": "300 − 110 = 190."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      330,
+      260,
+      130,
+      270,
+      240,
+      180
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "235",
+     "260",
+     "282",
+     "240"
+    ],
+    "why": "1410 ÷ 6 = 235."
+   },
+   {
+    "stem": "What is the ratio of Jan to Feb?",
+    "options": [
+     "33 : 26",
+     "26 : 33",
+     "17 : 13",
+     "11 : 9"
+    ],
+    "why": "330 : 260 reduces to 33 : 26."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      5,
+      15,
+      40,
+      30,
+      10
+     ]
+    }
+   ],
+   "total": "Total: 200 minutes"
+  },
+  "questions": [
+   {
+    "stem": "What per cent do Weeding and Watering make together?",
+    "options": [
+     "20%",
+     "80%",
+     "25%",
+     "15%"
+    ],
+    "why": "15% + 5% = 20%."
+   },
+   {
+    "stem": "How many more minutes fall under Weeding than under Watering?",
+    "options": [
+     "20",
+     "30",
+     "40",
+     "22"
+    ],
+    "why": "The gap is 10% of 200."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Bags of rice packed at five mills",
+   "unit": "bags",
+   "labels": [
+    "Asha",
+    "Bela",
+    "Chitra",
+    "Disha",
+    "Esha"
+   ],
+   "series": [
+    {
+     "name": "bags",
+     "values": [
+      90,
+      290,
+      340,
+      370,
+      260
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Bela more than Asha?",
+    "options": [
+     "200",
+     "380",
+     "210",
+     "190"
+    ],
+    "why": "290 − 90 = 200."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,350",
+     "1,260",
+     "980",
+     "1,360"
+    ],
+    "why": "Add the 5 values: 1350."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      110,
+      320,
+      310,
+      280,
+      240,
+      354
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is 2020 more than 2019?",
+    "options": [
+     "210",
+     "430",
+     "220",
+     "200"
+    ],
+    "why": "320 − 110 = 210."
+   },
+   {
+    "stem": "What is the ratio of 2020 to 2019?",
+    "options": [
+     "32 : 11",
+     "11 : 32",
+     "3 : 1",
+     "8 : 3"
+    ],
+    "why": "320 : 110 reduces to 32 : 11."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      45,
+      15,
+      25,
+      5,
+      10
+     ]
+    }
+   ],
+   "total": "Total: ₹4,000"
+  },
+  "questions": [
+   {
+    "stem": "How many more rupees fall under Travel than under Savings?",
+    "options": [
+     "800",
+     "1,000",
+     "1,200",
+     "840"
+    ],
+    "why": "The gap is 20% of 4,000."
+   },
+   {
+    "stem": "How many rupees fall under Travel?",
+    "options": [
+     "1,000",
+     "200",
+     "400",
+     "1,040"
+    ],
+    "why": "25% of 4,000 = 1,000."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Bags of rice packed at five mills",
+   "unit": "bags",
+   "labels": [
+    "Asha",
+    "Bela",
+    "Chitra",
+    "Disha",
+    "Esha"
+   ],
+   "series": [
+    {
+     "name": "bags",
+     "values": [
+      170,
+      250,
+      240,
+      280,
+      310
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 5 values?",
+    "options": [
+     "250",
+     "255",
+     "245",
+     "260"
+    ],
+    "why": "1250 ÷ 5 = 250."
+   },
+   {
+    "stem": "What is the total for all 5 shown?",
+    "options": [
+     "1,250",
+     "1,080",
+     "940",
+     "1,260"
+    ],
+    "why": "Add the 5 values: 1250."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      230,
+      290,
+      200,
+      180,
+      190,
+      350
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "170",
+     "530",
+     "180",
+     "160"
+    ],
+    "why": "350 − 180 = 170."
+   },
+   {
+    "stem": "What is the ratio of 2019 to 2021?",
+    "options": [
+     "23 : 20",
+     "20 : 23",
+     "6 : 5",
+     "23 : 21"
+    ],
+    "why": "230 : 200 reduces to 23 : 20."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      40,
+      20,
+      25,
+      5,
+      10
+     ]
+    }
+   ],
+   "total": "Total: 400 people"
+  },
+  "questions": [
+   {
+    "stem": "How many more people fall under Yoga than under Chess?",
+    "options": [
+     "20",
+     "40",
+     "60",
+     "24"
+    ],
+    "why": "The gap is 5% of 400."
+   },
+   {
+    "stem": "How many people fall under Yoga?",
+    "options": [
+     "40",
+     "20",
+     "100",
+     "44"
+    ],
+    "why": "10% of 400 = 40."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Visitors to a museum",
+   "unit": "visitors",
+   "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+   ],
+   "series": [
+    {
+     "name": "visitors",
+     "values": [
+      90,
+      320,
+      200,
+      50,
+      100,
+      392
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Sat more than Fri?",
+    "options": [
+     "292",
+     "492",
+     "302",
+     "282"
+    ],
+    "why": "392 − 100 = 292."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Fri to Sat",
+     "Mon to Tue",
+     "Tue to Wed",
+     "Wed to Thu"
+    ],
+    "why": "The rise from Fri to Sat is 292."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      380,
+      80,
+      170,
+      100,
+      370,
+      394
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of 2023 to 2022?",
+    "options": [
+     "37 : 10",
+     "10 : 37",
+     "19 : 5",
+     "37 : 11"
+    ],
+    "why": "370 : 100 reduces to 37 : 10."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "2022 to 2023",
+     "2019 to 2020",
+     "2020 to 2021",
+     "2021 to 2022"
+    ],
+    "why": "The rise from 2022 to 2023 is 270."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Subjects chosen at a hobby centre",
+   "unit": "%",
+   "labels": [
+    "Music",
+    "Dance",
+    "Craft",
+    "Chess",
+    "Yoga"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      5,
+      35,
+      25,
+      20,
+      15
+     ]
+    }
+   ],
+   "total": "Total: 1,000 people"
+  },
+  "questions": [
+   {
+    "stem": "How many more people fall under Chess than under Music?",
+    "options": [
+     "150",
+     "200",
+     "250",
+     "160"
+    ],
+    "why": "The gap is 15% of 1,000."
+   },
+   {
+    "stem": "What per cent do Chess and Music make together?",
+    "options": [
+     "25%",
+     "75%",
+     "30%",
+     "20%"
+    ],
+    "why": "20% + 5% = 25%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Bags of rice packed at five mills",
+   "unit": "bags",
+   "labels": [
+    "Asha",
+    "Bela",
+    "Chitra",
+    "Disha",
+    "Esha"
+   ],
+   "series": [
+    {
+     "name": "bags",
+     "values": [
+      210,
+      100,
+      370,
+      120,
+      70
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Chitra more than Esha?",
+    "options": [
+     "300",
+     "440",
+     "310",
+     "290"
+    ],
+    "why": "370 − 70 = 300."
+   },
+   {
+    "stem": "What is the ratio of Chitra to Esha?",
+    "options": [
+     "37 : 7",
+     "7 : 37",
+     "38 : 7",
+     "37 : 8"
+    ],
+    "why": "370 : 70 reduces to 37 : 7."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      390,
+      140,
+      100,
+      330,
+      310,
+      152
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "237",
+     "242",
+     "232",
+     "247"
+    ],
+    "why": "1422 ÷ 6 = 237."
+   },
+   {
+    "stem": "What is the ratio of 2019 to 2022?",
+    "options": [
+     "13 : 11",
+     "11 : 13",
+     "14 : 11",
+     "13 : 12"
+    ],
+    "why": "390 : 330 reduces to 13 : 11."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Favourite season of people surveyed",
+   "unit": "%",
+   "labels": [
+    "Spring",
+    "Summer",
+    "Monsoon",
+    "Autumn",
+    "Winter"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      5,
+      15,
+      30,
+      10,
+      40
+     ]
+    }
+   ],
+   "total": "Total: 600 people"
+  },
+  "questions": [
+   {
+    "stem": "How many more people fall under Winter than under Spring?",
+    "options": [
+     "210",
+     "240",
+     "270",
+     "216"
+    ],
+    "why": "The gap is 35% of 600."
+   },
+   {
+    "stem": "How many people fall under Winter?",
+    "options": [
+     "240",
+     "30",
+     "90",
+     "246"
+    ],
+    "why": "40% of 600 = 240."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cups sold at a tea stall in one day",
+   "unit": "cups",
+   "labels": [
+    "Masala",
+    "Ginger",
+    "Green",
+    "Lemon",
+    "Tulsi"
+   ],
+   "series": [
+    {
+     "name": "cups",
+     "values": [
+      170,
+      270,
+      390,
+      130,
+      230
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 5 values?",
+    "options": [
+     "238",
+     "243",
+     "233",
+     "248"
+    ],
+    "why": "1190 ÷ 5 = 238."
+   },
+   {
+    "stem": "By how much is Green more than Ginger?",
+    "options": [
+     "120",
+     "660",
+     "130",
+     "110"
+    ],
+    "why": "390 − 270 = 120."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Students in a weekend pottery class",
+   "unit": "students",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "students",
+     "values": [
+      320,
+      350,
+      270,
+      240,
+      100,
+      52
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "298",
+     "402",
+     "308",
+     "288"
+    ],
+    "why": "350 − 52 = 298."
+   },
+   {
+    "stem": "What is the ratio of 2020 to 2022?",
+    "options": [
+     "35 : 24",
+     "24 : 35",
+     "3 : 2",
+     "7 : 5"
+    ],
+    "why": "350 : 240 reduces to 35 : 24."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Fruit in an orchard",
+   "unit": "%",
+   "labels": [
+    "Mango",
+    "Guava",
+    "Lemon",
+    "Papaya",
+    "Chikoo"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      35,
+      15,
+      20,
+      5,
+      25
+     ]
+    }
+   ],
+   "total": "Total: 500 trees"
+  },
+  "questions": [
+   {
+    "stem": "What per cent do Mango and Guava make together?",
+    "options": [
+     "50%",
+     "55%",
+     "45%",
+     "60%"
+    ],
+    "why": "35% + 15% = 50%."
+   },
+   {
+    "stem": "How many more trees fall under Mango than under Guava?",
+    "options": [
+     "100",
+     "175",
+     "250",
+     "105"
+    ],
+    "why": "The gap is 20% of 500."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      180,
+      190,
+      130,
+      70,
+      300
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of Amla to Peepal?",
+    "options": [
+     "30 : 19",
+     "19 : 30",
+     "31 : 19",
+     "3 : 2"
+    ],
+    "why": "300 : 190 reduces to 30 : 19."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "230",
+     "370",
+     "240",
+     "220"
+    ],
+    "why": "300 − 70 = 230."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      390,
+      260,
+      240,
+      150,
+      350,
+      44
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Feb more than Jun?",
+    "options": [
+     "216",
+     "304",
+     "226",
+     "206"
+    ],
+    "why": "260 − 44 = 216."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Apr to May",
+     "Jan to Feb",
+     "Feb to Mar",
+     "Mar to Apr"
+    ],
+    "why": "The rise from Apr to May is 200."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      35,
+      10,
+      30,
+      5,
+      20
+     ]
+    }
+   ],
+   "total": "Total: ₹12,000"
+  },
+  "questions": [
+   {
+    "stem": "How many more rupees fall under Food than under Travel?",
+    "options": [
+     "600",
+     "4,200",
+     "7,800",
+     "720"
+    ],
+    "why": "The gap is 5% of 12,000."
+   },
+   {
+    "stem": "What per cent do Food and Travel make together?",
+    "options": [
+     "65%",
+     "35%",
+     "70%",
+     "60%"
+    ],
+    "why": "35% + 30% = 65%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Visitors to a museum",
+   "unit": "visitors",
+   "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+   ],
+   "series": [
+    {
+     "name": "visitors",
+     "values": [
+      120,
+      390,
+      320,
+      290,
+      210,
+      302
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the total for all 6 shown?",
+    "options": [
+     "1,632",
+     "1,512",
+     "1,242",
+     "1,642"
+    ],
+    "why": "Add the 6 values: 1632."
+   },
+   {
+    "stem": "What is the ratio of Thu to Fri?",
+    "options": [
+     "29 : 21",
+     "21 : 29",
+     "10 : 7",
+     "29 : 22"
+    ],
+    "why": "290 : 210 reduces to 29 : 21."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      320,
+      140,
+      200,
+      250,
+      350,
+      402
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is 2022 more than 2020?",
+    "options": [
+     "110",
+     "390",
+     "120",
+     "100"
+    ],
+    "why": "250 − 140 = 110."
+   },
+   {
+    "stem": "What is the total for all 6 shown?",
+    "options": [
+     "1,662",
+     "1,522",
+     "1,260",
+     "1,672"
+    ],
+    "why": "Add the 6 values: 1662."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      15,
+      30,
+      25,
+      10,
+      20
+     ]
+    }
+   ],
+   "total": "Total: ₹40,000"
+  },
+  "questions": [
+   {
+    "stem": "How many rupees fall under Travel?",
+    "options": [
+     "10,000",
+     "8,000",
+     "4,000",
+     "10,400"
+    ],
+    "why": "25% of 40,000 = 10,000."
+   },
+   {
+    "stem": "What per cent do Travel and Other make together?",
+    "options": [
+     "45%",
+     "55%",
+     "50%",
+     "40%"
+    ],
+    "why": "25% + 20% = 45%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Bags of rice packed at five mills",
+   "unit": "bags",
+   "labels": [
+    "Asha",
+    "Bela",
+    "Chitra",
+    "Disha",
+    "Esha"
+   ],
+   "series": [
+    {
+     "name": "bags",
+     "values": [
+      50,
+      380,
+      290,
+      230,
+      330
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 5 values?",
+    "options": [
+     "256",
+     "290",
+     "320",
+     "261"
+    ],
+    "why": "1280 ÷ 5 = 256."
+   },
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "330",
+     "430",
+     "340",
+     "320"
+    ],
+    "why": "380 − 50 = 330."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Kilograms of honey from a farm",
+   "unit": "kg",
+   "labels": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "kg",
+     "values": [
+      330,
+      390,
+      100,
+      310,
+      140,
+      284
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "2021 to 2022",
+     "2019 to 2020",
+     "2020 to 2021",
+     "2022 to 2023"
+    ],
+    "why": "The rise from 2021 to 2022 is 210."
+   },
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "259",
+     "264",
+     "254",
+     "269"
+    ],
+    "why": "1554 ÷ 6 = 259."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "How a family spends its monthly budget",
+   "unit": "%",
+   "labels": [
+    "Food",
+    "Rent",
+    "Travel",
+    "Savings",
+    "Other"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      25,
+      10,
+      30,
+      15,
+      20
+     ]
+    }
+   ],
+   "total": "Total: ₹4,000"
+  },
+  "questions": [
+   {
+    "stem": "How many more rupees fall under Other than under Rent?",
+    "options": [
+     "400",
+     "800",
+     "1,200",
+     "440"
+    ],
+    "why": "The gap is 10% of 4,000."
+   },
+   {
+    "stem": "How many rupees fall under Other?",
+    "options": [
+     "800",
+     "400",
+     "1,000",
+     "840"
+    ],
+    "why": "20% of 4,000 = 800."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Saplings planted by five clubs",
+   "unit": "saplings",
+   "labels": [
+    "Neem",
+    "Peepal",
+    "Mango",
+    "Banyan",
+    "Amla"
+   ],
+   "series": [
+    {
+     "name": "saplings",
+     "values": [
+      340,
+      280,
+      380,
+      190,
+      220
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 5 values?",
+    "options": [
+     "282",
+     "287",
+     "277",
+     "292"
+    ],
+    "why": "1410 ÷ 5 = 282."
+   },
+   {
+    "stem": "What is the ratio of Amla to Banyan?",
+    "options": [
+     "22 : 19",
+     "19 : 22",
+     "23 : 19",
+     "11 : 10"
+    ],
+    "why": "220 : 190 reduces to 22 : 19."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Units of solar power made on a rooftop",
+   "unit": "units",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "units",
+     "values": [
+      320,
+      140,
+      160,
+      230,
+      270,
+      332
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Jun more than Apr?",
+    "options": [
+     "102",
+     "562",
+     "112",
+     "92"
+    ],
+    "why": "332 − 230 = 102."
+   },
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "242",
+     "247",
+     "237",
+     "252"
+    ],
+    "why": "1452 ÷ 6 = 242."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Fruit in an orchard",
+   "unit": "%",
+   "labels": [
+    "Mango",
+    "Guava",
+    "Lemon",
+    "Papaya",
+    "Chikoo"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      15,
+      10,
+      30,
+      5,
+      40
+     ]
+    }
+   ],
+   "total": "Total: 600 trees"
+  },
+  "questions": [
+   {
+    "stem": "How many more trees fall under Chikoo than under Guava?",
+    "options": [
+     "180",
+     "240",
+     "300",
+     "186"
+    ],
+    "why": "The gap is 30% of 600."
+   },
+   {
+    "stem": "What per cent do Chikoo and Guava make together?",
+    "options": [
+     "50%",
+     "55%",
+     "45%",
+     "60%"
+    ],
+    "why": "40% + 10% = 50%."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Books issued by a library",
+   "unit": "books",
+   "labels": [
+    "Fiction",
+    "Science",
+    "History",
+    "Art",
+    "Travel",
+    "Poetry"
+   ],
+   "series": [
+    {
+     "name": "books",
+     "values": [
+      340,
+      60,
+      280,
+      170,
+      300,
+      44
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is the highest value above the lowest?",
+    "options": [
+     "296",
+     "384",
+     "306",
+     "286"
+    ],
+    "why": "340 − 44 = 296."
+   },
+   {
+    "stem": "What is the ratio of Travel to History?",
+    "options": [
+     "15 : 14",
+     "14 : 15",
+     "8 : 7",
+     "1 : 1"
+    ],
+    "why": "300 : 280 reduces to 15 : 14."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Units of solar power made on a rooftop",
+   "unit": "units",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "units",
+     "values": [
+      100,
+      90,
+      280,
+      260,
+      170,
+      312
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Feb to Mar",
+     "Jan to Feb",
+     "Mar to Apr",
+     "Apr to May"
+    ],
+    "why": "The rise from Feb to Mar is 190."
+   },
+   {
+    "stem": "By how much is May more than Feb?",
+    "options": [
+     "80",
+     "260",
+     "90",
+     "70"
+    ],
+    "why": "170 − 90 = 80."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Fruit in an orchard",
+   "unit": "%",
+   "labels": [
+    "Mango",
+    "Guava",
+    "Lemon",
+    "Papaya",
+    "Chikoo"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      15,
+      35,
+      5,
+      25,
+      20
+     ]
+    }
+   ],
+   "total": "Total: 3,000 trees"
+  },
+  "questions": [
+   {
+    "stem": "What per cent do Mango and Lemon make together?",
+    "options": [
+     "20%",
+     "80%",
+     "25%",
+     "15%"
+    ],
+    "why": "15% + 5% = 20%."
+   },
+   {
+    "stem": "How many more trees fall under Mango than under Lemon?",
+    "options": [
+     "300",
+     "450",
+     "600",
+     "330"
+    ],
+    "why": "The gap is 10% of 3,000."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Visitors to a museum",
+   "unit": "visitors",
+   "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+   ],
+   "series": [
+    {
+     "name": "visitors",
+     "values": [
+      390,
+      300,
+      90,
+      320,
+      260,
+      74
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "By how much is Mon more than Fri?",
+    "options": [
+     "130",
+     "650",
+     "140",
+     "120"
+    ],
+    "why": "390 − 260 = 130."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Wed to Thu",
+     "Mon to Tue",
+     "Tue to Wed",
+     "Thu to Fri"
+    ],
+    "why": "The rise from Wed to Thu is 230."
+   }
+  ]
+ },
+ {
+  "t": "line",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "line",
+   "title": "Orders received by a home bakery",
+   "unit": "orders",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "orders",
+     "values": [
+      340,
+      380,
+      280,
+      310,
+      210,
+      160
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the average of the 6 values?",
+    "options": [
+     "280",
+     "310",
+     "336",
+     "285"
+    ],
+    "why": "1680 ÷ 6 = 280."
+   },
+   {
+    "stem": "Between which two neighbours is the rise largest?",
+    "options": [
+     "Jan to Feb",
+     "Feb to Mar",
+     "Mar to Apr",
+     "Apr to May"
+    ],
+    "why": "The rise from Jan to Feb is 40."
+   }
+  ]
+ },
+ {
+  "t": "donut",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "donut",
+   "title": "Time spent in a gardening session",
+   "unit": "%",
+   "labels": [
+    "Watering",
+    "Weeding",
+    "Pruning",
+    "Planting",
+    "Resting"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      40,
+      20,
+      25,
+      5,
+      10
+     ]
+    }
+   ],
+   "total": "Total: 100 minutes"
+  },
+  "questions": [
+   {
+    "stem": "What per cent do Pruning and Weeding make together?",
+    "options": [
+     "45%",
+     "55%",
+     "50%",
+     "40%"
+    ],
+    "why": "25% + 20% = 45%."
+   },
+   {
+    "stem": "How many minutes fall under Pruning?",
+    "options": [
+     "25",
+     "20",
+     "40",
+     "26"
+    ],
+    "why": "25% of 100 = 25."
+   }
+  ]
+ },
+ {
+  "t": "bar",
+  "context": "Study the chart and answer.",
+  "chart": {
+   "type": "bar",
+   "title": "Cycles sold by a shop",
+   "unit": "cycles",
+   "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "series": [
+    {
+     "name": "cycles",
+     "values": [
+      240,
+      190,
+      250,
+      320,
+      400,
+      274
+     ]
+    }
+   ]
+  },
+  "questions": [
+   {
+    "stem": "What is the ratio of May to Jan?",
+    "options": [
+     "5 : 3",
+     "3 : 5",
+     "2 : 1",
+     "5 : 4"
+    ],
+    "why": "400 : 240 reduces to 5 : 3."
+   },
+   {
+    "stem": "What is the total for all 6 shown?",
+    "options": [
+     "1,674",
+     "1,484",
+     "1,274",
+     "1,684"
+    ],
+    "why": "Add the 6 values: 1674."
+   }
+  ]
+ }
+]

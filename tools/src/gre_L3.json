@@ -1,0 +1,849 @@
+[
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nShe received both the praise and the blame with ___, changing neither her tone nor her pace.",
+  "options": [
+   "equanimity",
+   "agitation",
+   "ambition",
+   "suspicion"
+  ],
+  "why": "“equanimity” means calmness under strain, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “equanimity” mean?",
+  "options": [
+   "calmness under strain",
+   "extremely unwilling to spend",
+   "a strong liking",
+   "ability to judge well and quickly"
+  ],
+  "why": "“equanimity” means calmness under strain. A close partner word is “composure”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nSo ___ was the manager that staff were asked to use both sides of every envelope twice.",
+  "options": [
+   "parsimonious / stingy",
+   "parsimonious / extravagant",
+   "stingy / punctual",
+   "eloquent / extravagant"
+  ],
+  "why": "“parsimonious” and “stingy” both mean extremely unwilling to spend; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “parsimonious” mean?",
+  "options": [
+   "extremely unwilling to spend",
+   "hopeful about what will happen",
+   "saying very little",
+   "done with little care or interest"
+  ],
+  "why": "“parsimonious” means extremely unwilling to spend. A close partner word is “stingy”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nOnce a luxury, the plastic chair is now ___, turning up at weddings, clinics and roadside stalls alike.",
+  "options": [
+   "ubiquitous",
+   "exotic",
+   "fragile",
+   "antique"
+  ],
+  "why": "“ubiquitous” means found everywhere, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “ubiquitous” mean?",
+  "options": [
+   "found everywhere",
+   "done with little care or interest",
+   "respected because of age or wisdom",
+   "just beginning to develop"
+  ],
+  "why": "“ubiquitous” means found everywhere. A close partner word is “pervasive”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe inspector's ___ glance missed a crack that a proper look would have found at once.",
+  "options": [
+   "perfunctory / cursory",
+   "perfunctory / exhaustive",
+   "cursory / hostile",
+   "delighted / exhaustive"
+  ],
+  "why": "“perfunctory” and “cursory” both mean done with little care or interest; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “perfunctory” mean?",
+  "options": [
+   "done with little care or interest",
+   "found everywhere",
+   "showing constant, careful effort",
+   "hopeful about what will happen"
+  ],
+  "why": "“perfunctory” means done with little care or interest. A close partner word is “cursory”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe lecture was so ___ that only the two specialists in the room could follow it.",
+  "options": [
+   "esoteric",
+   "accessible",
+   "repetitive",
+   "humorous"
+  ],
+  "why": "“esoteric” means understood by only a few, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “esoteric” mean?",
+  "options": [
+   "understood by only a few",
+   "showing constant, careful effort",
+   "changing suddenly without reason",
+   "extremely unwilling to spend"
+  ],
+  "why": "“esoteric” means understood by only a few. A close partner word is “arcane”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nIt was ___ of the winner to credit her opponent with teaching her the opening.",
+  "options": [
+   "magnanimous / generous",
+   "magnanimous / petty",
+   "generous / cautious",
+   "clumsy / petty"
+  ],
+  "why": "“magnanimous” and “generous” both mean forgiving and big-hearted, especially to a rival; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “magnanimous” mean?",
+  "options": [
+   "forgiving and big-hearted, especially to a rival",
+   "understood by only a few",
+   "changing suddenly without reason",
+   "found everywhere"
+  ],
+  "why": "“magnanimous” means forgiving and big-hearted, especially to a rival. A close partner word is “generous”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nPlanning was impossible under so ___ a chairman, who reversed on Friday what he had ordered on Monday.",
+  "options": [
+   "capricious",
+   "consistent",
+   "lenient",
+   "elderly"
+  ],
+  "why": "“capricious” means changing suddenly without reason, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “capricious” mean?",
+  "options": [
+   "changing suddenly without reason",
+   "found everywhere",
+   "extremely unwilling to spend",
+   "respected because of age or wisdom"
+  ],
+  "why": "“capricious” means changing suddenly without reason. A close partner word is “whimsical”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe reading was so ___ beside the other forty that the team suspected a faulty sensor.",
+  "options": [
+   "anomalous / aberrant",
+   "anomalous / typical",
+   "aberrant / precise",
+   "welcome / typical"
+  ],
+  "why": "“anomalous” and “aberrant” both mean different from what is normal; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “anomalous” mean?",
+  "options": [
+   "different from what is normal",
+   "designed to attract notice",
+   "extremely unwilling to spend",
+   "most noticeable or important"
+  ],
+  "why": "“anomalous” means different from what is normal. A close partner word is “aberrant”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nReaders expecting poetry found the memoir ___, little more than a list of dates and meals.",
+  "options": [
+   "prosaic",
+   "lyrical",
+   "scandalous",
+   "brief"
+  ],
+  "why": "“prosaic” means lacking imagination or interest, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “prosaic” mean?",
+  "options": [
+   "lacking imagination or interest",
+   "found everywhere",
+   "understood by only a few",
+   "different from what is normal"
+  ],
+  "why": "“prosaic” means lacking imagination or interest. A close partner word is “commonplace”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nDespite two poor harvests, the farmer remained ___ that the third would repay everything.",
+  "options": [
+   "sanguine / optimistic",
+   "sanguine / despondent",
+   "optimistic / secretive",
+   "indifferent / despondent"
+  ],
+  "why": "“sanguine” and “optimistic” both mean hopeful about what will happen; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “sanguine” mean?",
+  "options": [
+   "hopeful about what will happen",
+   "based on a false idea",
+   "just beginning to develop",
+   "having great knowledge from study"
+  ],
+  "why": "“sanguine” means hopeful about what will happen. A close partner word is “optimistic”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nNormally ___, he surprised the table by talking for an hour about bees.",
+  "options": [
+   "taciturn",
+   "garrulous",
+   "cheerful",
+   "punctual"
+  ],
+  "why": "“taciturn” means saying very little, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “taciturn” mean?",
+  "options": [
+   "saying very little",
+   "forgiving and big-hearted, especially to a rival",
+   "showing constant, careful effort",
+   "different from what is normal"
+  ],
+  "why": "“taciturn” means saying very little. A close partner word is “reticent”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe ___ librarian could trace almost any proverb to its earliest printed source.",
+  "options": [
+   "erudite / learned",
+   "erudite / ignorant",
+   "learned / athletic",
+   "thrifty / ignorant"
+  ],
+  "why": "“erudite” and “learned” both mean having great knowledge from study; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “erudite” mean?",
+  "options": [
+   "having great knowledge from study",
+   "designed to attract notice",
+   "lacking imagination or interest",
+   "extremely unwilling to spend"
+  ],
+  "why": "“erudite” means having great knowledge from study. A close partner word is “learned”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nFree dessert did little to ___ the diners, who had waited two hours for the first course.",
+  "options": [
+   "placate",
+   "enrage",
+   "seat",
+   "invoice"
+  ],
+  "why": "“placate” means to make someone less angry, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “placate” mean?",
+  "options": [
+   "to make someone less angry",
+   "to shock or excite into action",
+   "to speak of as having little worth",
+   "to remove the need for something"
+  ],
+  "why": "“placate” means to make someone less angry. A close partner word is “appease”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nScratching will only ___ the rash and delay its healing.",
+  "options": [
+   "exacerbate / aggravate",
+   "exacerbate / relieve",
+   "aggravate / diagnose",
+   "conceal / relieve"
+  ],
+  "why": "“exacerbate” and “aggravate” both mean to make worse; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “exacerbate” mean?",
+  "options": [
+   "to make worse",
+   "to make two things agree",
+   "to make someone less angry",
+   "to support with evidence"
+  ],
+  "why": "“exacerbate” means to make worse. A close partner word is “aggravate”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nBus tickets and a dated receipt helped to ___ his account of that afternoon.",
+  "options": [
+   "corroborate",
+   "contradict",
+   "embellish",
+   "postpone"
+  ],
+  "why": "“corroborate” means to support with evidence, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “corroborate” mean?",
+  "options": [
+   "to support with evidence",
+   "to make worse",
+   "to make someone less angry",
+   "to set side by side so that differences show"
+  ],
+  "why": "“corroborate” means to support with evidence. A close partner word is “substantiate”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nFitting a ramp at the outset would ___ any need to rebuild the entrance later.",
+  "options": [
+   "obviate / preclude",
+   "obviate / necessitate",
+   "preclude / announce",
+   "exaggerate / necessitate"
+  ],
+  "why": "“obviate” and “preclude” both mean to remove the need for something; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “obviate” mean?",
+  "options": [
+   "to remove the need for something",
+   "to set side by side so that differences show",
+   "to shock or excite into action",
+   "to make worse"
+  ],
+  "why": "“obviate” means to remove the need for something. A close partner word is “preclude”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nLet us not ___ any longer between the two sites; the lease on both expires tonight.",
+  "options": [
+   "vacillate",
+   "decide",
+   "profit",
+   "apologise"
+  ],
+  "why": "“vacillate” means to keep changing between choices, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “vacillate” mean?",
+  "options": [
+   "to keep changing between choices",
+   "to support with evidence",
+   "to stress the importance of",
+   "to shock or excite into action"
+  ],
+  "why": "“vacillate” means to keep changing between choices. A close partner word is “waver”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nIt is easy to ___ a first attempt, and much harder to suggest how to mend it.",
+  "options": [
+   "disparage / belittle",
+   "disparage / extol",
+   "belittle / repeat",
+   "purchase / extol"
+  ],
+  "why": "“disparage” and “belittle” both mean to speak of as having little worth; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “disparage” mean?",
+  "options": [
+   "to speak of as having little worth",
+   "to make someone less angry",
+   "to shock or excite into action",
+   "to stress the importance of"
+  ],
+  "why": "“disparage” means to speak of as having little worth. A close partner word is “belittle”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe sight of the littered beach did more to ___ the town than a year of posters had.",
+  "options": [
+   "galvanise",
+   "lull",
+   "divide",
+   "insure"
+  ],
+  "why": "“galvanise” means to shock or excite into action, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “galvanise” mean?",
+  "options": [
+   "to shock or excite into action",
+   "to speak of as having little worth",
+   "to set side by side so that differences show",
+   "to make someone less angry"
+  ],
+  "why": "“galvanise” means to shock or excite into action. A close partner word is “spur”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nNew drains will ___ the flooding, even if they cannot end it entirely.",
+  "options": [
+   "ameliorate / alleviate",
+   "ameliorate / worsen",
+   "alleviate / survey",
+   "ignore / worsen"
+  ],
+  "why": "“ameliorate” and “alleviate” both mean to make a bad situation better; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “ameliorate” mean?",
+  "options": [
+   "to make a bad situation better",
+   "to set side by side so that differences show",
+   "to stress the importance of",
+   "to support with evidence"
+  ],
+  "why": "“ameliorate” means to make a bad situation better. A close partner word is “alleviate”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe ___ printer ignored every command and every plea.",
+  "options": [
+   "recalcitrant",
+   "compliant",
+   "portable",
+   "silent"
+  ],
+  "why": "“recalcitrant” means stubbornly refusing to obey, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “recalcitrant” mean?",
+  "options": [
+   "stubbornly refusing to obey",
+   "just beginning to develop",
+   "done with little care or interest",
+   "most noticeable or important"
+  ],
+  "why": "“recalcitrant” means stubbornly refusing to obey. A close partner word is “defiant”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nEven the boldest students lowered their voices before the ___ teacher who had taught their parents.",
+  "options": [
+   "venerable / revered",
+   "venerable / disreputable",
+   "revered / anonymous",
+   "hasty / disreputable"
+  ],
+  "why": "“venerable” and “revered” both mean respected because of age or wisdom; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “venerable” mean?",
+  "options": [
+   "respected because of age or wisdom",
+   "just beginning to develop",
+   "based on a false idea",
+   "done with little care or interest"
+  ],
+  "why": "“venerable” means respected because of age or wisdom. A close partner word is “revered”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe report buries its most ___ finding, that costs doubled, on page thirty.",
+  "options": [
+   "salient",
+   "negligible",
+   "amusing",
+   "outdated"
+  ],
+  "why": "“salient” means most noticeable or important, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “salient” mean?",
+  "options": [
+   "most noticeable or important",
+   "forgiving and big-hearted, especially to a rival",
+   "found everywhere",
+   "showing constant, careful effort"
+  ],
+  "why": "“salient” means most noticeable or important. A close partner word is “prominent”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nWinning the national medal marked the ___ of her career; nothing afterwards matched it.",
+  "options": [
+   "zenith / pinnacle",
+   "zenith / nadir",
+   "pinnacle / outset",
+   "expense / nadir"
+  ],
+  "why": "“zenith” and “pinnacle” both mean the highest point; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “zenith” mean?",
+  "options": [
+   "the highest point",
+   "confident calm in a difficult moment",
+   "too small an amount",
+   "a strong liking"
+  ],
+  "why": "“zenith” means the highest point. A close partner word is “pinnacle”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nWe know little about who built the well because of the ___ of surviving records.",
+  "options": [
+   "paucity",
+   "surfeit",
+   "study",
+   "forgery"
+  ],
+  "why": "“paucity” means too small an amount, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “paucity” mean?",
+  "options": [
+   "too small an amount",
+   "a strong liking",
+   "calmness under strain",
+   "ability to judge well and quickly"
+  ],
+  "why": "“paucity” means too small an amount. A close partner word is “dearth”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHer business ___ turned a failing snack cart into three busy shops.",
+  "options": [
+   "acumen / insight",
+   "acumen / ineptitude",
+   "insight / debt",
+   "rivalry / ineptitude"
+  ],
+  "why": "“acumen” and “insight” both mean ability to judge well and quickly; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “acumen” mean?",
+  "options": [
+   "ability to judge well and quickly",
+   "confident calm in a difficult moment",
+   "a strong liking",
+   "the highest point"
+  ],
+  "why": "“acumen” means ability to judge well and quickly. A close partner word is “insight”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nHis ___ for old maps is such that he cannot walk past one without stopping.",
+  "options": [
+   "penchant",
+   "distaste",
+   "price",
+   "excuse"
+  ],
+  "why": "“penchant” means a strong liking, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “penchant” mean?",
+  "options": [
+   "a strong liking",
+   "calmness under strain",
+   "too small an amount",
+   "ability to judge well and quickly"
+  ],
+  "why": "“penchant” means a strong liking. A close partner word is “fondness”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nWhen the power failed, the singer carried on with such ___ that many thought it was planned.",
+  "options": [
+   "aplomb / poise",
+   "aplomb / panic",
+   "poise / volume",
+   "delay / panic"
+  ],
+  "why": "“aplomb” and “poise” both mean confident calm in a difficult moment; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “aplomb” mean?",
+  "options": [
+   "confident calm in a difficult moment",
+   "a strong liking",
+   "the highest point",
+   "too small an amount"
+  ],
+  "why": "“aplomb” means confident calm in a difficult moment. A close partner word is “poise”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe humid afternoon was so ___ that even the dogs refused to move.",
+  "options": [
+   "enervating",
+   "invigorating",
+   "profitable",
+   "brief"
+  ],
+  "why": "“enervating” means draining energy, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “enervating” mean?",
+  "options": [
+   "draining energy",
+   "showing constant, careful effort",
+   "having great knowledge from study",
+   "different from what is normal"
+  ],
+  "why": "“enervating” means draining energy. A close partner word is “exhausting”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHis ___ watch, set with stones, was clearly meant to be seen from across the room.",
+  "options": [
+   "ostentatious / showy",
+   "ostentatious / understated",
+   "showy / broken",
+   "antique / understated"
+  ],
+  "why": "“ostentatious” and “showy” both mean designed to attract notice; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “ostentatious” mean?",
+  "options": [
+   "designed to attract notice",
+   "hopeful about what will happen",
+   "lacking imagination or interest",
+   "understood by only a few"
+  ],
+  "why": "“ostentatious” means designed to attract notice. A close partner word is “showy”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nTo say that the rooster causes the sunrise because it crows first is ___: one event can precede another without causing it.",
+  "options": [
+   "fallacious",
+   "sound",
+   "lengthy",
+   "popular"
+  ],
+  "why": "“fallacious” means based on a false idea, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “fallacious” mean?",
+  "options": [
+   "based on a false idea",
+   "different from what is normal",
+   "designed to attract notice",
+   "lacking imagination or interest"
+  ],
+  "why": "“fallacious” means based on a false idea. A close partner word is “mistaken”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe ___ club has only four members and no fixed meeting place yet.",
+  "options": [
+   "nascent / budding",
+   "nascent / established",
+   "budding / lucrative",
+   "secretive / established"
+  ],
+  "why": "“nascent” and “budding” both mean just beginning to develop; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “nascent” mean?",
+  "options": [
+   "just beginning to develop",
+   "stubbornly refusing to obey",
+   "done with little care or interest",
+   "draining energy"
+  ],
+  "why": "“nascent” means just beginning to develop. A close partner word is “budding”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nYears of ___ practice lay behind what looked like effortless playing.",
+  "options": [
+   "assiduous",
+   "sporadic",
+   "expensive",
+   "reluctant"
+  ],
+  "why": "“assiduous” means showing constant, careful effort, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “assiduous” mean?",
+  "options": [
+   "showing constant, careful effort",
+   "based on a false idea",
+   "understood by only a few",
+   "respected because of age or wisdom"
+  ],
+  "why": "“assiduous” means showing constant, careful effort. A close partner word is “sedulous”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe exhibit chooses to ___ old and new photographs so that visitors see the change at once.",
+  "options": [
+   "juxtapose / contrast",
+   "juxtapose / conceal",
+   "contrast / duplicate",
+   "auction / conceal"
+  ],
+  "why": "“juxtapose” and “contrast” both mean to set side by side so that differences show; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “juxtapose” mean?",
+  "options": [
+   "to set side by side so that differences show",
+   "to make a bad situation better",
+   "to support with evidence",
+   "to stress the importance of"
+  ],
+  "why": "“juxtapose” means to set side by side so that differences show. A close partner word is “contrast”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe accountant could not ___ the two ledgers, which differed by thousands.",
+  "options": [
+   "reconcile",
+   "separate",
+   "burn",
+   "publish"
+  ],
+  "why": "“reconcile” means to make two things agree, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “reconcile” mean?",
+  "options": [
+   "to make two things agree",
+   "to support with evidence",
+   "to make worse",
+   "to make a bad situation better"
+  ],
+  "why": "“reconcile” means to make two things agree. A close partner word is “harmonise”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe near miss served to ___ the need for a railing.",
+  "options": [
+   "underscore / emphasise",
+   "underscore / downplay",
+   "emphasise / question",
+   "finance / downplay"
+  ],
+  "why": "“underscore” and “emphasise” both mean to stress the importance of; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “underscore” mean?",
+  "options": [
+   "to stress the importance of",
+   "to make someone less angry",
+   "to keep changing between choices",
+   "to make a bad situation better"
+  ],
+  "why": "“underscore” means to stress the importance of. A close partner word is “emphasise”."
+ },
+ {
+  "t": "inference",
+  "stem": "Historians once assumed that the village's large granary showed it was wealthy. Yet a community that expects frequent crop failure has every reason to store what it can.\n\nThe second sentence serves to",
+  "options": [
+   "offer another explanation that weakens the assumption",
+   "give further proof that the village was wealthy",
+   "show that historians never visit villages",
+   "deny that the granary existed"
+  ],
+  "why": "A big store may signal fear of shortage, not wealth."
+ },
+ {
+  "t": "inference",
+  "stem": "Praise for the new bus route has come chiefly from residents near its stops. Those whose old route was cancelled to fund it have been notably silent, perhaps because no one has asked them.\n\nThe author implies that",
+  "options": [
+   "the praise may not reflect the views of all residents",
+   "the new route is a failure",
+   "the silent residents approve of the route",
+   "no one uses the new route"
+  ],
+  "why": "Only one group has been heard."
+ },
+ {
+  "t": "inference",
+  "stem": "A medicine that helps most people in a trial may still do nothing for a particular person. An average describes a group, not each of its members.\n\nWhich is best supported?",
+  "options": [
+   "A positive trial result does not guarantee a benefit to every patient.",
+   "Trials are of no use.",
+   "Averages are always false.",
+   "Each patient must run a trial."
+  ],
+  "why": "The passage separates group averages from individual effects."
+ },
+ {
+  "t": "inference",
+  "stem": "The critic does not claim that the novel is badly written. Her complaint is that it is written so smoothly that nothing in it ever catches the reader.\n\nThe critic's objection is that the novel",
+  "options": [
+   "is polished but unmemorable",
+   "is full of errors",
+   "is too difficult to follow",
+   "is far too short"
+  ],
+  "why": "Smoothness with nothing that catches means it leaves no mark."
+ },
+ {
+  "t": "inference",
+  "stem": "Because the museum's visitors doubled after entry became free, the director argues that price had been keeping people away. The museum also opened a much advertised new gallery that week.\n\nWhat would most help to test the argument?",
+  "options": [
+   "Whether visitors came mainly to see the new gallery",
+   "The height of the museum",
+   "The director's age",
+   "The colour of the tickets"
+  ],
+  "why": "It would separate the effect of the price from that of the gallery."
+ }
+]

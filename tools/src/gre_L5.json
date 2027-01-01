@@ -1,0 +1,849 @@
+[
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe textbook's ___ account praises one side on every page and barely lets the other speak.",
+  "options": [
+   "tendentious",
+   "disinterested",
+   "terse",
+   "illegible"
+  ],
+  "why": "“tendentious” means promoting a particular point of view, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “tendentious” mean?",
+  "options": [
+   "promoting a particular point of view",
+   "not easily upset",
+   "widely told but probably untrue",
+   "childishly simple or dull"
+  ],
+  "why": "“tendentious” means promoting a particular point of view. A close partner word is “partisan”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe tale of the king counting every grain is surely ___, appearing in no record until centuries later.",
+  "options": [
+   "apocryphal / fictitious",
+   "apocryphal / verifiable",
+   "fictitious / tragic",
+   "recent / verifiable"
+  ],
+  "why": "“apocryphal” and “fictitious” both mean widely told but probably untrue; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “apocryphal” mean?",
+  "options": [
+   "widely told but probably untrue",
+   "praising too much to seem sincere",
+   "stubbornly difficult to manage",
+   "fond of delivering pompous moral sayings"
+  ],
+  "why": "“apocryphal” means widely told but probably untrue. A close partner word is “fictitious”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nHe announced the shortage of biscuits in tones so ___ that one might have thought the roof had fallen.",
+  "options": [
+   "lugubrious",
+   "jubilant",
+   "brisk",
+   "inaudible"
+  ],
+  "why": "“lugubrious” means sad and gloomy in an exaggerated way, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “lugubrious” mean?",
+  "options": [
+   "sad and gloomy in an exaggerated way",
+   "widely told but probably untrue",
+   "fond of delivering pompous moral sayings",
+   "not easily upset"
+  ],
+  "why": "“lugubrious” means sad and gloomy in an exaggerated way. A close partner word is “mournful”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nOnly someone truly ___ would have spent nine years tracing a single misprint to its source.",
+  "options": [
+   "pertinacious / dogged",
+   "pertinacious / irresolute",
+   "dogged / affluent",
+   "flippant / irresolute"
+  ],
+  "why": "“pertinacious” and “dogged” both mean holding stubbornly to a course; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “pertinacious” mean?",
+  "options": [
+   "holding stubbornly to a course",
+   "promoting a particular point of view",
+   "not easily upset",
+   "favourable for success"
+  ],
+  "why": "“pertinacious” means holding stubbornly to a course. A close partner word is “dogged”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nAsked for directions, the ___ old man offered instead a lecture on the virtue of finding one's own way.",
+  "options": [
+   "sententious",
+   "unassuming",
+   "athletic",
+   "terse"
+  ],
+  "why": "“sententious” means fond of delivering pompous moral sayings, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “sententious” mean?",
+  "options": [
+   "fond of delivering pompous moral sayings",
+   "praising too much to seem sincere",
+   "childishly simple or dull",
+   "promoting a particular point of view"
+  ],
+  "why": "“sententious” means fond of delivering pompous moral sayings. A close partner word is “moralising”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHer shrug was ___: she set aside a deadline that had everyone else pale with worry.",
+  "options": [
+   "insouciant / nonchalant",
+   "insouciant / anxious",
+   "nonchalant / ornate",
+   "devout / anxious"
+  ],
+  "why": "“insouciant” and “nonchalant” both mean casually unconcerned; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “insouciant” mean?",
+  "options": [
+   "casually unconcerned",
+   "promoting a particular point of view",
+   "stubbornly difficult to manage",
+   "holding stubbornly to a course"
+  ],
+  "why": "“insouciant” means casually unconcerned. A close partner word is “nonchalant”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nSuch ___ compliments on a very ordinary dish made the cook suspect that a favour was coming.",
+  "options": [
+   "fulsome",
+   "grudging",
+   "factual",
+   "silent"
+  ],
+  "why": "“fulsome” means praising too much to seem sincere, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “fulsome” mean?",
+  "options": [
+   "praising too much to seem sincere",
+   "changing mood quickly",
+   "favourable for success",
+   "too great to be put into words"
+  ],
+  "why": "“fulsome” means praising too much to seem sincere. A close partner word is “overdone”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe committee dismissed the proposal as ___, the sort of scheme a bright child might outgrow.",
+  "options": [
+   "jejune / puerile",
+   "jejune / sophisticated",
+   "puerile / lucrative",
+   "lengthy / sophisticated"
+  ],
+  "why": "“jejune” and “puerile” both mean childishly simple or dull; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “jejune” mean?",
+  "options": [
+   "childishly simple or dull",
+   "favourable for success",
+   "impossible to understand or read",
+   "promoting a particular point of view"
+  ],
+  "why": "“jejune” means childishly simple or dull. A close partner word is “puerile”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe problem proved ___, resisting every method that had solved its cousins.",
+  "options": [
+   "refractory",
+   "tractable",
+   "celebrated",
+   "recent"
+  ],
+  "why": "“refractory” means stubbornly difficult to manage, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “refractory” mean?",
+  "options": [
+   "stubbornly difficult to manage",
+   "not easily upset",
+   "praising too much to seem sincere",
+   "childishly simple or dull"
+  ],
+  "why": "“refractory” means stubbornly difficult to manage. A close partner word is “intractable”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nCalm seas and a following wind made the moment ___ for setting sail.",
+  "options": [
+   "propitious / auspicious",
+   "propitious / ominous",
+   "auspicious / crowded",
+   "costly / ominous"
+  ],
+  "why": "“propitious” and “auspicious” both mean favourable for success; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “propitious” mean?",
+  "options": [
+   "favourable for success",
+   "impossible to understand or read",
+   "childishly simple or dull",
+   "holding stubbornly to a course"
+  ],
+  "why": "“propitious” means favourable for success. A close partner word is “auspicious”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nHis ___ address promised to \"illuminate the firmament of municipal sanitation\", that is, to fix the bins.",
+  "options": [
+   "bombastic",
+   "plain",
+   "truthful",
+   "hesitant"
+  ],
+  "why": "“bombastic” means using inflated language with little meaning, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “bombastic” mean?",
+  "options": [
+   "using inflated language with little meaning",
+   "changing mood quickly",
+   "too great to be put into words",
+   "praising too much to seem sincere"
+  ],
+  "why": "“bombastic” means using inflated language with little meaning. A close partner word is “grandiloquent”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe poet confessed that the feeling was ___ and left the page half empty.",
+  "options": [
+   "ineffable / indescribable",
+   "ineffable / mundane",
+   "indescribable / articulate",
+   "profitable / mundane"
+  ],
+  "why": "“ineffable” and “indescribable” both mean too great to be put into words; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “ineffable” mean?",
+  "options": [
+   "too great to be put into words",
+   "sad and gloomy in an exaggerated way",
+   "casually unconcerned",
+   "fond of delivering pompous moral sayings"
+  ],
+  "why": "“ineffable” means too great to be put into words. A close partner word is “indescribable”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nWeeks of broken sleep can ___ even the most energetic person.",
+  "options": [
+   "enervate",
+   "fortify",
+   "amuse",
+   "relocate"
+  ],
+  "why": "“enervate” means to drain of strength, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “enervate” mean?",
+  "options": [
+   "to drain of strength",
+   "to count strongly against",
+   "to ease without curing",
+   "to hide one's true feelings"
+  ],
+  "why": "“enervate” means to drain of strength. A close partner word is “debilitate”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nPulling the leaves is useless; to ___ the weed one must get out every root.",
+  "options": [
+   "extirpate / eradicate",
+   "extirpate / cultivate",
+   "eradicate / classify",
+   "sketch / cultivate"
+  ],
+  "why": "“extirpate” and “eradicate” both mean to remove completely; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “extirpate” mean?",
+  "options": [
+   "to remove completely",
+   "to protest strongly against something",
+   "to count strongly against",
+   "to claim without right"
+  ],
+  "why": "“extirpate” means to remove completely. A close partner word is “eradicate”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nColumnists who ___ against screens often do so, with some irony, online.",
+  "options": [
+   "inveigh",
+   "rejoice",
+   "invest",
+   "vote"
+  ],
+  "why": "“inveigh” means to protest strongly against something, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “inveigh” mean?",
+  "options": [
+   "to protest strongly against something",
+   "to ease without curing",
+   "to deny or dispute",
+   "to take the place of"
+  ],
+  "why": "“inveigh” means to protest strongly against something. A close partner word is “rail”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nToo honest to ___, she let her disappointment show at once.",
+  "options": [
+   "dissemble / dissimulate",
+   "dissemble / confess",
+   "dissimulate / negotiate",
+   "travel / confess"
+  ],
+  "why": "“dissemble” and “dissimulate” both mean to hide one's true feelings; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “dissemble” mean?",
+  "options": [
+   "to hide one's true feelings",
+   "to reduce in force or value",
+   "to deny or dispute",
+   "to order or strongly urge"
+  ],
+  "why": "“dissemble” means to hide one's true feelings. A close partner word is “dissimulate”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nOn taking office he had to ___ his party membership, promising never to rejoin.",
+  "options": [
+   "abjure",
+   "acquire",
+   "inherit",
+   "conceal"
+  ],
+  "why": "“abjure” means to formally give up, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “abjure” mean?",
+  "options": [
+   "to formally give up",
+   "to remove completely",
+   "to draw out a response",
+   "to ease without curing"
+  ],
+  "why": "“abjure” means to formally give up. A close partner word is “renounce”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHigh rents and poor transport ___ against any revival of the old market.",
+  "options": [
+   "militate / weigh",
+   "militate / rejoice",
+   "weigh / invest",
+   "borrow / rejoice"
+  ],
+  "why": "“militate” and “weigh” both mean to count strongly against; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “militate” mean?",
+  "options": [
+   "to count strongly against",
+   "to formally give up",
+   "to order or strongly urge",
+   "to ease without curing"
+  ],
+  "why": "“militate” means to count strongly against. A close partner word is “weigh”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe secretary began to ___ powers that belonged to the whole committee.",
+  "options": [
+   "arrogate",
+   "delegate",
+   "renounce",
+   "audit"
+  ],
+  "why": "“arrogate” means to claim without right, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “arrogate” mean?",
+  "options": [
+   "to claim without right",
+   "to ease without curing",
+   "to formally give up",
+   "to remove completely"
+  ],
+  "why": "“arrogate” means to claim without right. A close partner word is “usurp”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nPurists ___ the new spelling, though most readers scarcely notice it.",
+  "options": [
+   "deprecate / decry",
+   "deprecate / endorse",
+   "decry / invent",
+   "translate / endorse"
+  ],
+  "why": "“deprecate” and “decry” both mean to express disapproval of; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “deprecate” mean?",
+  "options": [
+   "to express disapproval of",
+   "to draw out a response",
+   "to deny or dispute",
+   "to remove completely"
+  ],
+  "why": "“deprecate” means to express disapproval of. A close partner word is “decry”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe translator endured years of ___, with critics openly attacking her name, before they recognised the merit of her version.",
+  "options": [
+   "obloquy",
+   "adulation",
+   "leisure",
+   "anonymity"
+  ],
+  "why": "“obloquy” means strong public abuse, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “obloquy” mean?",
+  "options": [
+   "strong public abuse",
+   "a speech of high praise",
+   "betrayal of trust",
+   "persistent careful effort"
+  ],
+  "why": "“obloquy” means strong public abuse. A close partner word is “vilification”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nChosen for his ___, the treasurer had once returned a single rupee credited in error.",
+  "options": [
+   "probity / integrity",
+   "probity / venality",
+   "integrity / wit",
+   "lineage / venality"
+  ],
+  "why": "“probity” and “integrity” both mean strong honesty; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “probity” mean?",
+  "options": [
+   "strong honesty",
+   "betrayal of trust",
+   "sluggish inactivity",
+   "a speech of high praise"
+  ],
+  "why": "“probity” means strong honesty. A close partner word is “integrity”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nTo sell a friend's secret for so small a sum was ___ of the meanest kind.",
+  "options": [
+   "perfidy",
+   "loyalty",
+   "thrift",
+   "caution"
+  ],
+  "why": "“perfidy” means betrayal of trust, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “perfidy” mean?",
+  "options": [
+   "betrayal of trust",
+   "roughness of tone or manner",
+   "strong public abuse",
+   "persistent careful effort"
+  ],
+  "why": "“perfidy” means betrayal of trust. A close partner word is “treachery”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe heat reduced the whole office to such ___ that the ringing telephone went unanswered.",
+  "options": [
+   "torpor / lethargy",
+   "torpor / vigour",
+   "lethargy / discord",
+   "surplus / vigour"
+  ],
+  "why": "“torpor” and “lethargy” both mean sluggish inactivity; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “torpor” mean?",
+  "options": [
+   "sluggish inactivity",
+   "persistent careful effort",
+   "strong honesty",
+   "betrayal of trust"
+  ],
+  "why": "“torpor” means sluggish inactivity. A close partner word is “lethargy”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nHe corrected the error with such ___ that the trainee dared not ask again.",
+  "options": [
+   "asperity",
+   "gentleness",
+   "accuracy",
+   "delay"
+  ],
+  "why": "“asperity” means roughness of tone or manner, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “asperity” mean?",
+  "options": [
+   "roughness of tone or manner",
+   "strong public abuse",
+   "strong honesty",
+   "betrayal of trust"
+  ],
+  "why": "“asperity” means roughness of tone or manner. A close partner word is “harshness”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nWhat was billed as a balanced assessment turned into a ___ without one word of doubt.",
+  "options": [
+   "panegyric / eulogy",
+   "panegyric / diatribe",
+   "eulogy / riddle",
+   "ledger / diatribe"
+  ],
+  "why": "“panegyric” and “eulogy” both mean a speech of high praise; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “panegyric” mean?",
+  "options": [
+   "a speech of high praise",
+   "betrayal of trust",
+   "strong honesty",
+   "persistent careful effort"
+  ],
+  "why": "“panegyric” means a speech of high praise. A close partner word is “eulogy”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe index was compiled with such ___ that it contains not a single error.",
+  "options": [
+   "sedulity",
+   "negligence",
+   "indifference",
+   "haste"
+  ],
+  "why": "“sedulity” means persistent careful effort, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “sedulity” mean?",
+  "options": [
+   "persistent careful effort",
+   "strong honesty",
+   "roughness of tone or manner",
+   "sluggish inactivity"
+  ],
+  "why": "“sedulity” means persistent careful effort. A close partner word is “diligence”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nEven as the tent collapsed, our ___ host continued to pour the tea.",
+  "options": [
+   "imperturbable / unflappable",
+   "imperturbable / excitable",
+   "unflappable / generous",
+   "nimble / excitable"
+  ],
+  "why": "“imperturbable” and “unflappable” both mean not easily upset; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “imperturbable” mean?",
+  "options": [
+   "not easily upset",
+   "widely told but probably untrue",
+   "impossible to understand or read",
+   "praising too much to seem sincere"
+  ],
+  "why": "“imperturbable” means not easily upset. A close partner word is “unflappable”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nColleagues learned to read his ___ temper, sunny at ten and thunderous by noon.",
+  "options": [
+   "mercurial",
+   "equable",
+   "humble",
+   "frugal"
+  ],
+  "why": "“mercurial” means changing mood quickly, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “mercurial” mean?",
+  "options": [
+   "changing mood quickly",
+   "childishly simple or dull",
+   "favourable for success",
+   "too great to be put into words"
+  ],
+  "why": "“mercurial” means changing mood quickly. A close partner word is “volatile”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nHer face remained ___, giving the players no hint of the cards she held.",
+  "options": [
+   "inscrutable / unfathomable",
+   "inscrutable / transparent",
+   "unfathomable / wrinkled",
+   "youthful / transparent"
+  ],
+  "why": "“inscrutable” and “unfathomable” both mean impossible to understand or read; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “inscrutable” mean?",
+  "options": [
+   "impossible to understand or read",
+   "childishly simple or dull",
+   "favourable for success",
+   "too great to be put into words"
+  ],
+  "why": "“inscrutable” means impossible to understand or read. A close partner word is “unfathomable”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe figures are so clear that not even her fiercest rival can ___ them.",
+  "options": [
+   "gainsay",
+   "affirm",
+   "print",
+   "memorise"
+  ],
+  "why": "“gainsay” means to deny or dispute, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “gainsay” mean?",
+  "options": [
+   "to deny or dispute",
+   "to drain of strength",
+   "to express disapproval of",
+   "to claim without right"
+  ],
+  "why": "“gainsay” means to deny or dispute. A close partner word is “contradict”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThick curtains ___ the noise of the road without shutting it out entirely.",
+  "options": [
+   "attenuate / weaken",
+   "attenuate / amplify",
+   "weaken / produce",
+   "describe / amplify"
+  ],
+  "why": "“attenuate” and “weaken” both mean to reduce in force or value; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “attenuate” mean?",
+  "options": [
+   "to reduce in force or value",
+   "to order or strongly urge",
+   "to express disapproval of",
+   "to count strongly against"
+  ],
+  "why": "“attenuate” means to reduce in force or value. A close partner word is “weaken”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nThe question was framed to ___ honest answers rather than polite ones.",
+  "options": [
+   "elicit",
+   "suppress",
+   "grade",
+   "postpone"
+  ],
+  "why": "“elicit” means to draw out a response, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “elicit” mean?",
+  "options": [
+   "to draw out a response",
+   "to hide one's true feelings",
+   "to formally give up",
+   "to remove completely"
+  ],
+  "why": "“elicit” means to draw out a response. A close partner word is “evoke”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nShade cloth can ___ the effects of the heatwave but does nothing about its cause.",
+  "options": [
+   "palliate / alleviate",
+   "palliate / exacerbate",
+   "alleviate / forecast",
+   "prolong / exacerbate"
+  ],
+  "why": "“palliate” and “alleviate” both mean to ease without curing; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “palliate” mean?",
+  "options": [
+   "to ease without curing",
+   "to order or strongly urge",
+   "to hide one's true feelings",
+   "to remove completely"
+  ],
+  "why": "“palliate” means to ease without curing. A close partner word is “alleviate”."
+ },
+ {
+  "t": "completion",
+  "stem": "Fill in the blank.\nIt was expected that the digital register would ___ the paper one within a year.",
+  "options": [
+   "supersede",
+   "duplicate",
+   "preserve",
+   "inspect"
+  ],
+  "why": "“supersede” means to take the place of, which the clues in the sentence call for."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “supersede” mean?",
+  "options": [
+   "to take the place of",
+   "to protest strongly against something",
+   "to claim without right",
+   "to formally give up"
+  ],
+  "why": "“supersede” means to take the place of. A close partner word is “supplant”."
+ },
+ {
+  "t": "equivalence",
+  "stem": "Which pair of words can BOTH complete the sentence with the same meaning?\nThe old rules ___ members to settle disputes among themselves first.",
+  "options": [
+   "enjoin / instruct",
+   "enjoin / forbid",
+   "instruct / permit",
+   "doubt / forbid"
+  ],
+  "why": "“enjoin” and “instruct” both mean to order or strongly urge; the other pairs include a word that does not fit."
+ },
+ {
+  "t": "vocabulary",
+  "stem": "What does “enjoin” mean?",
+  "options": [
+   "to order or strongly urge",
+   "to remove completely",
+   "to hide one's true feelings",
+   "to express disapproval of"
+  ],
+  "why": "“enjoin” means to order or strongly urge. A close partner word is “instruct”."
+ },
+ {
+  "t": "inference",
+  "stem": "That a theory has survived every test devised for it is a reason for confidence only in proportion to the severity of those tests. A claim that no conceivable observation could embarrass has not passed; it has merely abstained.\n\nBy 'abstained', the author means that such a claim",
+  "options": [
+   "never exposed itself to the possibility of failure",
+   "was rejected by all who tested it",
+   "was tested many times and passed",
+   "is too new to be judged"
+  ],
+  "why": "A claim that cannot fail has taken no real test."
+ },
+ {
+  "t": "inference",
+  "stem": "The reformers' opponents did not deny that the old system was unfair. They held, rather, that its unfairness was at least familiar, and that the new one would merely be unfair in ways no one had yet learned to work around.\n\nThe opponents' position is best described as",
+  "options": [
+   "a preference for known faults over unknown ones",
+   "a defence of the old system as just",
+   "a demand for faster reform",
+   "a denial that any system can be unfair"
+  ],
+  "why": "They accept the unfairness but fear unfamiliar forms of it."
+ },
+ {
+  "t": "inference",
+  "stem": "Biographers who find in a childhood sketch the seed of the mature painter rarely pause over the thousands of children whose equally promising sketches led nowhere.\n\nThe passage criticises biographers for",
+  "options": [
+   "reading significance backwards from a known outcome",
+   "ignoring childhood altogether",
+   "preferring sketches to paintings",
+   "writing about too many children"
+  ],
+  "why": "Without the failures, the sign cannot be shown to predict anything."
+ },
+ {
+  "t": "inference",
+  "stem": "The committee's report is a model of caution: each finding is so hedged that it is difficult to see what observation could count against it, or what action could follow from it.\n\nThe author's tone towards the report is",
+  "options": [
+   "critical of its excessive qualification",
+   "admiring of its rigour",
+   "neutral about its quality",
+   "amused by its boldness"
+  ],
+  "why": "'Model of caution' is ironic: the hedging makes it useless."
+ },
+ {
+  "t": "inference",
+  "stem": "Markets are sometimes said to know what no participant knows. The remark is defensible so long as participants err independently; when they copy one another, a thousand opinions may contain the information of one.\n\nThe passage implies that collective judgement deteriorates when",
+  "options": [
+   "individuals stop forming their views independently",
+   "more people take part",
+   "participants disagree",
+   "prices are published"
+  ],
+  "why": "Copying removes the independent errors that cancel out."
+ }
+]

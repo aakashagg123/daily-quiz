@@ -1,0 +1,992 @@
+[
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 3, the side next to θ is 4, and the longest side is 5. What is sin θ?",
+  "options": [
+   "3/5",
+   "4/5",
+   "3/4",
+   "4/3"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 3/5."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 84, the side next to θ is 135, and the longest side is 159. What is cos θ?",
+  "options": [
+   "45/53",
+   "28/45",
+   "28/53",
+   "45/28"
+  ],
+  "why": "cos θ is the next side over the longest side: 45/53."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 27, the side next to θ is 120, and the longest side is 123. What is sin θ?",
+  "options": [
+   "9/41",
+   "40/41",
+   "9/40",
+   "40/9"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 9/41."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 56, the side next to θ is 33, and the longest side is 65. What is tan θ?",
+  "options": [
+   "56/33",
+   "33/65",
+   "56/65",
+   "33/56"
+  ],
+  "why": "tan θ is the opposite side over the next side: 56/33."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 11, the side next to θ is 60, and the longest side is 61. What is tan θ?",
+  "options": [
+   "11/60",
+   "60/61",
+   "11/61",
+   "60/11"
+  ],
+  "why": "tan θ is the opposite side over the next side: 11/60."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 56, the side next to θ is 33, and the longest side is 65. What is sin θ?",
+  "options": [
+   "56/65",
+   "33/65",
+   "56/33",
+   "33/56"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 56/65."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 35, the side next to θ is 12, and the longest side is 37. What is cos θ?",
+  "options": [
+   "12/37",
+   "35/12",
+   "35/37",
+   "12/35"
+  ],
+  "why": "cos θ is the next side over the longest side: 12/37."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 12, the side next to θ is 35, and the longest side is 37. What is cos θ?",
+  "options": [
+   "35/37",
+   "12/35",
+   "12/37",
+   "35/12"
+  ],
+  "why": "cos θ is the next side over the longest side: 35/37."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 24, the side next to θ is 10, and the longest side is 26. What is cos θ?",
+  "options": [
+   "5/13",
+   "12/5",
+   "12/13",
+   "5/12"
+  ],
+  "why": "cos θ is the next side over the longest side: 5/13."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 3, the side next to θ is 4, and the longest side is 5. What is tan θ?",
+  "options": [
+   "3/4",
+   "4/5",
+   "3/5",
+   "4/3"
+  ],
+  "why": "tan θ is the opposite side over the next side: 3/4."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 24, the side next to θ is 7, and the longest side is 25. What is cos θ?",
+  "options": [
+   "7/25",
+   "24/7",
+   "24/25",
+   "7/24"
+  ],
+  "why": "cos θ is the next side over the longest side: 7/25."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 7, the side next to θ is 24, and the longest side is 25. What is sin θ?",
+  "options": [
+   "7/25",
+   "24/25",
+   "7/24",
+   "24/7"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 7/25."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 56, the side next to θ is 33, and the longest side is 65. What is cos θ?",
+  "options": [
+   "33/65",
+   "56/33",
+   "56/65",
+   "33/56"
+  ],
+  "why": "cos θ is the next side over the longest side: 33/65."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 8, the side next to θ is 15, and the longest side is 17. What is tan θ?",
+  "options": [
+   "8/15",
+   "15/17",
+   "8/17",
+   "15/8"
+  ],
+  "why": "tan θ is the opposite side over the next side: 8/15."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 90, the side next to θ is 56, and the longest side is 106. What is tan θ?",
+  "options": [
+   "45/28",
+   "28/53",
+   "45/53",
+   "28/45"
+  ],
+  "why": "tan θ is the opposite side over the next side: 45/28."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 11, the side next to θ is 60, and the longest side is 61. What is sin θ?",
+  "options": [
+   "11/61",
+   "60/61",
+   "11/60",
+   "60/11"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 11/61."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 15, the side next to θ is 36, and the longest side is 39. What is cos θ?",
+  "options": [
+   "12/13",
+   "5/12",
+   "5/13",
+   "12/5"
+  ],
+  "why": "cos θ is the next side over the longest side: 12/13."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 20, the side next to θ is 21, and the longest side is 29. What is sin θ?",
+  "options": [
+   "20/29",
+   "21/29",
+   "20/21",
+   "21/20"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 20/29."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 24, the side next to θ is 7, and the longest side is 25. What is tan θ?",
+  "options": [
+   "24/7",
+   "7/25",
+   "24/25",
+   "7/24"
+  ],
+  "why": "tan θ is the opposite side over the next side: 24/7."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 80, the side next to θ is 18, and the longest side is 82. What is cos θ?",
+  "options": [
+   "9/41",
+   "40/9",
+   "40/41",
+   "9/40"
+  ],
+  "why": "cos θ is the next side over the longest side: 9/41."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 42, the side next to θ is 40, and the longest side is 58. What is cos θ?",
+  "options": [
+   "20/29",
+   "21/20",
+   "21/29",
+   "20/21"
+  ],
+  "why": "cos θ is the next side over the longest side: 20/29."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 56, the side next to θ is 90, and the longest side is 106. What is sin θ?",
+  "options": [
+   "28/53",
+   "45/53",
+   "28/45",
+   "45/28"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 28/53."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 14, the side next to θ is 48, and the longest side is 50. What is cos θ?",
+  "options": [
+   "24/25",
+   "7/24",
+   "7/25",
+   "24/7"
+  ],
+  "why": "cos θ is the next side over the longest side: 24/25."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 12, the side next to θ is 5, and the longest side is 13. What is sin θ?",
+  "options": [
+   "12/13",
+   "5/13",
+   "12/5",
+   "5/12"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 12/13."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 5, the side next to θ is 12, and the longest side is 13. What is sin θ?",
+  "options": [
+   "5/13",
+   "12/13",
+   "5/12",
+   "12/5"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 5/13."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 72, the side next to θ is 21, and the longest side is 75. What is tan θ?",
+  "options": [
+   "24/7",
+   "7/25",
+   "24/25",
+   "7/24"
+  ],
+  "why": "tan θ is the opposite side over the next side: 24/7."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 36, the side next to θ is 15, and the longest side is 39. What is cos θ?",
+  "options": [
+   "5/13",
+   "12/5",
+   "12/13",
+   "5/12"
+  ],
+  "why": "cos θ is the next side over the longest side: 5/13."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 28, the side next to θ is 45, and the longest side is 53. What is sin θ?",
+  "options": [
+   "28/53",
+   "45/53",
+   "28/45",
+   "45/28"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 28/53."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 36, the side next to θ is 15, and the longest side is 39. What is tan θ?",
+  "options": [
+   "12/5",
+   "5/13",
+   "12/13",
+   "5/12"
+  ],
+  "why": "tan θ is the opposite side over the next side: 12/5."
+ },
+ {
+  "t": "trig",
+  "stem": "In a right triangle, the side opposite angle θ is 60, the side next to θ is 11, and the longest side is 61. What is sin θ?",
+  "options": [
+   "60/61",
+   "11/61",
+   "60/11",
+   "11/60"
+  ],
+  "why": "sin θ is the opposite side over the longest side: 60/61."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 5¹⁰ ÷ 5⁶ as a single power of 5.",
+  "options": [
+   "5⁴",
+   "5¹⁶",
+   "5⁶⁰",
+   "5⁵"
+  ],
+  "why": "For this, subtract the exponents: 5 to the power 4."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 2⁹?",
+  "options": [
+   "512",
+   "18",
+   "256",
+   "1024"
+  ],
+  "why": "2⁹ means 2 multiplied by itself 9 times."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 2¹⁰ ÷ 2⁵ as a single power of 2.",
+  "options": [
+   "2⁵",
+   "2¹⁵",
+   "2⁵⁰",
+   "2⁶"
+  ],
+  "why": "For this, subtract the exponents: 2 to the power 5."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 2⁶ × 2³ as a single power of 2.",
+  "options": [
+   "2⁹",
+   "2¹⁸",
+   "2³",
+   "2¹⁰"
+  ],
+  "why": "For this, add the exponents: 2 to the power 9."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 2⁵ ÷ 2³ as a single power of 2.",
+  "options": [
+   "2²",
+   "2⁸",
+   "2¹⁵",
+   "2³"
+  ],
+  "why": "For this, subtract the exponents: 2 to the power 2."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 7¹² ÷ 7⁶ as a single power of 7.",
+  "options": [
+   "7⁶",
+   "7¹⁸",
+   "7⁷²",
+   "7⁷"
+  ],
+  "why": "For this, subtract the exponents: 7 to the power 6."
+ },
+ {
+  "t": "expo",
+  "stem": "Write (2⁴)⁶ as a single power of 2.",
+  "options": [
+   "2²⁴",
+   "2¹⁰",
+   "2²⁸",
+   "2²⁵"
+  ],
+  "why": "For this, multiply the exponents: 2 to the power 24."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 3⁷ × 3³ as a single power of 3.",
+  "options": [
+   "3¹⁰",
+   "3²¹",
+   "3⁴",
+   "3¹¹"
+  ],
+  "why": "For this, add the exponents: 3 to the power 10."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 5³?",
+  "options": [
+   "125",
+   "15",
+   "25",
+   "625"
+  ],
+  "why": "5³ means 5 multiplied by itself 3 times."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 2³?",
+  "options": [
+   "8",
+   "6",
+   "4",
+   "16"
+  ],
+  "why": "2³ means 2 multiplied by itself 3 times."
+ },
+ {
+  "t": "expo",
+  "stem": "Write (3⁵)⁶ as a single power of 3.",
+  "options": [
+   "3³⁰",
+   "3¹¹",
+   "3³⁵",
+   "3³¹"
+  ],
+  "why": "For this, multiply the exponents: 3 to the power 30."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 5⁸ ÷ 5⁶ as a single power of 5.",
+  "options": [
+   "5²",
+   "5¹⁴",
+   "5⁴⁸",
+   "5³"
+  ],
+  "why": "For this, subtract the exponents: 5 to the power 2."
+ },
+ {
+  "t": "expo",
+  "stem": "Write (5⁴)⁵ as a single power of 5.",
+  "options": [
+   "5²⁰",
+   "5⁹",
+   "5²⁴",
+   "5²¹"
+  ],
+  "why": "For this, multiply the exponents: 5 to the power 20."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 5⁴ × 5² as a single power of 5.",
+  "options": [
+   "5⁶",
+   "5⁸",
+   "5²",
+   "5⁷"
+  ],
+  "why": "For this, add the exponents: 5 to the power 6."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 3⁹ ÷ 3⁵ as a single power of 3.",
+  "options": [
+   "3⁴",
+   "3¹⁴",
+   "3⁴⁵",
+   "3⁵"
+  ],
+  "why": "For this, subtract the exponents: 3 to the power 4."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 2²?",
+  "options": [
+   "4",
+   "2",
+   "8",
+   "5"
+  ],
+  "why": "2² means 2 multiplied by itself 2 times."
+ },
+ {
+  "t": "expo",
+  "stem": "Write (3⁴)⁵ as a single power of 3.",
+  "options": [
+   "3²⁰",
+   "3⁹",
+   "3²⁴",
+   "3²¹"
+  ],
+  "why": "For this, multiply the exponents: 3 to the power 20."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 10⁵ × 10⁵ as a single power of 10.",
+  "options": [
+   "10¹⁰",
+   "10²⁵",
+   "10⁰",
+   "10¹¹"
+  ],
+  "why": "For this, add the exponents: 10 to the power 10."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 2⁶ × 2⁶ as a single power of 2.",
+  "options": [
+   "2¹²",
+   "2³⁶",
+   "2⁰",
+   "2¹³"
+  ],
+  "why": "For this, add the exponents: 2 to the power 12."
+ },
+ {
+  "t": "expo",
+  "stem": "Write (7⁹)² as a single power of 7.",
+  "options": [
+   "7¹⁸",
+   "7¹¹",
+   "7²⁷",
+   "7¹⁹"
+  ],
+  "why": "For this, multiply the exponents: 7 to the power 18."
+ },
+ {
+  "t": "expo",
+  "stem": "Write (2⁸)² as a single power of 2.",
+  "options": [
+   "2¹⁶",
+   "2¹⁰",
+   "2²⁴",
+   "2¹⁷"
+  ],
+  "why": "For this, multiply the exponents: 2 to the power 16."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 2⁴?",
+  "options": [
+   "16",
+   "8",
+   "32",
+   "17"
+  ],
+  "why": "2⁴ means 2 multiplied by itself 4 times."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 2⁷?",
+  "options": [
+   "128",
+   "14",
+   "64",
+   "256"
+  ],
+  "why": "2⁷ means 2 multiplied by itself 7 times."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 2⁵ × 2³ as a single power of 2.",
+  "options": [
+   "2⁸",
+   "2¹⁵",
+   "2²",
+   "2⁹"
+  ],
+  "why": "For this, add the exponents: 2 to the power 8."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 3⁶?",
+  "options": [
+   "729",
+   "18",
+   "243",
+   "2187"
+  ],
+  "why": "3⁶ means 3 multiplied by itself 6 times."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 5²?",
+  "options": [
+   "25",
+   "10",
+   "5",
+   "125"
+  ],
+  "why": "5² means 5 multiplied by itself 2 times."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 7⁴ × 7² as a single power of 7.",
+  "options": [
+   "7⁶",
+   "7⁸",
+   "7²",
+   "7⁷"
+  ],
+  "why": "For this, add the exponents: 7 to the power 6."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 2⁸ ÷ 2⁴ as a single power of 2.",
+  "options": [
+   "2⁴",
+   "2¹²",
+   "2³²",
+   "2⁵"
+  ],
+  "why": "For this, subtract the exponents: 2 to the power 4."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 3⁵?",
+  "options": [
+   "243",
+   "15",
+   "81",
+   "729"
+  ],
+  "why": "3⁵ means 3 multiplied by itself 5 times."
+ },
+ {
+  "t": "expo",
+  "stem": "Write 7¹⁰ ÷ 7⁵ as a single power of 7.",
+  "options": [
+   "7⁵",
+   "7¹⁵",
+   "7⁵⁰",
+   "7⁶"
+  ],
+  "why": "For this, subtract the exponents: 7 to the power 5."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (−3, 3) lie?",
+  "options": [
+   "Second quadrant",
+   "First quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is negative and y is positive."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the midpoint of the line joining (7, −6) and (21, 8)?",
+  "options": [
+   "(14, 1)",
+   "(7, 7)",
+   "(28, 2)",
+   "(1, 14)"
+  ],
+  "why": "Average the x values, then average the y values."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (9, −4) lie?",
+  "options": [
+   "Fourth quadrant",
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant"
+  ],
+  "why": "x is positive and y is negative."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the midpoint of the line joining (−7, 8) and (−1, 22)?",
+  "options": [
+   "(−4, 15)",
+   "(3, 7)",
+   "(−8, 30)",
+   "(15, −4)"
+  ],
+  "why": "Average the x values, then average the y values."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (1, 6) lie?",
+  "options": [
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is positive and y is positive."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the midpoint of the line joining (4, −9) and (14, −7)?",
+  "options": [
+   "(9, −8)",
+   "(5, 1)",
+   "(18, −16)",
+   "(−8, 9)"
+  ],
+  "why": "Average the x values, then average the y values."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (2, 8) lie?",
+  "options": [
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is positive and y is positive."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−4, 7) and (0, 7)?",
+  "options": [
+   "4",
+   "14",
+   "5",
+   "3"
+  ],
+  "why": "Only one coordinate changes, by 4."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (8, 9) and (20, 9)?",
+  "options": [
+   "12",
+   "28",
+   "18",
+   "13"
+  ],
+  "why": "Only one coordinate changes, by 12."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (−3, 8) lie?",
+  "options": [
+   "Second quadrant",
+   "First quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is negative and y is positive."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the midpoint of the line joining (8, −9) and (20, −11)?",
+  "options": [
+   "(14, −10)",
+   "(6, −1)",
+   "(28, −20)",
+   "(−10, 14)"
+  ],
+  "why": "Average the x values, then average the y values."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (8, −2) lie?",
+  "options": [
+   "Fourth quadrant",
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant"
+  ],
+  "why": "x is positive and y is negative."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (7, 9) lie?",
+  "options": [
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is positive and y is positive."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−2, 6) and (11, 6)?",
+  "options": [
+   "13",
+   "9",
+   "12",
+   "14"
+  ],
+  "why": "Only one coordinate changes, by 13."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (9, 4) and (18, 4)?",
+  "options": [
+   "9",
+   "27",
+   "8",
+   "10"
+  ],
+  "why": "Only one coordinate changes, by 9."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the midpoint of the line joining (6, 0) and (14, 12)?",
+  "options": [
+   "(10, 6)",
+   "(4, 6)",
+   "(20, 12)",
+   "(6, 10)"
+  ],
+  "why": "Average the x values, then average the y values."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (8, 5) lie?",
+  "options": [
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is positive and y is positive."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (−4, −3) lie?",
+  "options": [
+   "Third quadrant",
+   "First quadrant",
+   "Second quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is negative and y is negative."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−2, 7) and (0, 7)?",
+  "options": [
+   "2",
+   "14",
+   "3",
+   "1"
+  ],
+  "why": "Only one coordinate changes, by 2."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (2, −7) lie?",
+  "options": [
+   "Fourth quadrant",
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant"
+  ],
+  "why": "x is positive and y is negative."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (−2, −3) lie?",
+  "options": [
+   "Third quadrant",
+   "First quadrant",
+   "Second quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is negative and y is negative."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the midpoint of the line joining (−6, 0) and (−2, −14)?",
+  "options": [
+   "(−4, −7)",
+   "(2, −7)",
+   "(−8, −14)",
+   "(−7, −4)"
+  ],
+  "why": "Average the x values, then average the y values."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (1, 9) and (15, 9)?",
+  "options": [
+   "14",
+   "16",
+   "18",
+   "15"
+  ],
+  "why": "Only one coordinate changes, by 14."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−5, −7) and (2, −7)?",
+  "options": [
+   "7",
+   "3",
+   "14",
+   "8"
+  ],
+  "why": "Only one coordinate changes, by 7."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (−8, 3) lie?",
+  "options": [
+   "Second quadrant",
+   "First quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "why": "x is negative and y is positive."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (3, −2) lie?",
+  "options": [
+   "Fourth quadrant",
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant"
+  ],
+  "why": "x is positive and y is negative."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−2, −1) and (6, −1)?",
+  "options": [
+   "8",
+   "4",
+   "2",
+   "9"
+  ],
+  "why": "Only one coordinate changes, by 8."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the distance between (−3, −5) and (−3, 10)?",
+  "options": [
+   "15",
+   "6",
+   "5",
+   "16"
+  ],
+  "why": "Only one coordinate changes, by 15."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the midpoint of the line joining (−3, 4) and (7, 8)?",
+  "options": [
+   "(2, 6)",
+   "(5, 2)",
+   "(4, 12)",
+   "(6, 2)"
+  ],
+  "why": "Average the x values, then average the y values."
+ },
+ {
+  "t": "coord",
+  "stem": "In which quadrant does the point (3, −7) lie?",
+  "options": [
+   "Fourth quadrant",
+   "First quadrant",
+   "Second quadrant",
+   "Third quadrant"
+  ],
+  "why": "x is positive and y is negative."
+ }
+]

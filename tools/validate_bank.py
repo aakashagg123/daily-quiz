@@ -27,8 +27,14 @@ for level in range(1, 6):
                 bad("empty text")
             if section == "DILR":
                 groups.setdefault(q["g"], []).append(q)
-        if any(len(v) != 2 or v[0]["context"] != v[1]["context"] for v in groups.values()):
-            errors.append(f"level {level}: every DILR group needs 2 questions with one context")
+        if any(len(v) != 2 or v[0]["context"] != v[1]["context"] or v[0].get("chart") != v[1].get("chart") for v in groups.values()):
+            errors.append(f"level {level}: every DILR group needs 2 questions with one context and chart")
+        for q in bank[section]:
+            c = q.get("chart")
+            if c and not (c["type"] in ("bar", "line", "donut") and c["title"] and 1 <= len(c["series"]) <= 2
+                          and all(len(s["values"]) == len(c["labels"]) and all(v > 0 for v in s["values"]) for s in c["series"])
+                          and (c["type"] != "donut" or (len(c["labels"]) <= 5 and sum(c["series"][0]["values"]) == 100 and c.get("total")))):
+                errors.append(f"{q['id']}: bad chart")
         if len(bank[section]) < 200:
             errors.append(f"level {level} {section}: only {len(bank[section])} questions")
 

@@ -1,0 +1,992 @@
+[
+ {
+  "t": "trig",
+  "stem": "A ladder 72 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "36 m",
+   "72 m",
+   "36√3 m",
+   "18 m"
+  ],
+  "why": "Distance = 72 × cos 60° = 36 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 48 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "24 m",
+   "48 m",
+   "24√3 m",
+   "16 m"
+  ],
+  "why": "Height = 48 × sin 30° = 24 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 40 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "20 m",
+   "40 m",
+   "20√3 m",
+   "10 m"
+  ],
+  "why": "Distance = 40 × cos 60° = 20 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 100 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "50 m",
+   "100 m",
+   "50√3 m",
+   "25 m"
+  ],
+  "why": "Distance = 100 × cos 60° = 50 m."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 120 m from the foot of a tower on level ground, the angle of elevation of its top is 60°. What is the height of the tower?",
+  "options": [
+   "120√3 m",
+   "40√3 m",
+   "120 m",
+   "60 m"
+  ],
+  "why": "Height = 120 × tan 60°, and tan 60° = √3."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 80 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "40 m",
+   "80 m",
+   "40√3 m",
+   "20 m"
+  ],
+  "why": "Distance = 80 × cos 60° = 40 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 30 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "15 m",
+   "30 m",
+   "15√3 m",
+   "10 m"
+  ],
+  "why": "Height = 30 × sin 30° = 15 m."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 60 m from the foot of a tower on level ground, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "options": [
+   "60 m",
+   "20√3 m",
+   "60√3 m",
+   "30 m"
+  ],
+  "why": "Height = 60 × tan 45°, and tan 45° = 1."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 45 m from the foot of a tower on level ground, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "options": [
+   "45 m",
+   "15√3 m",
+   "45√3 m",
+   "22 m"
+  ],
+  "why": "Height = 45 × tan 45°, and tan 45° = 1."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 48 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "24 m",
+   "48 m",
+   "24√3 m",
+   "12 m"
+  ],
+  "why": "Distance = 48 × cos 60° = 24 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 180 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "90 m",
+   "180 m",
+   "90√3 m",
+   "60 m"
+  ],
+  "why": "Height = 180 × sin 30° = 90 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 60 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "30 m",
+   "60 m",
+   "30√3 m",
+   "15 m"
+  ],
+  "why": "Distance = 60 × cos 60° = 30 m."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 15 m from the foot of a tower on level ground, the angle of elevation of its top is 60°. What is the height of the tower?",
+  "options": [
+   "15√3 m",
+   "5√3 m",
+   "15 m",
+   "7 m"
+  ],
+  "why": "Height = 15 × tan 60°, and tan 60° = √3."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 24 m from the foot of a tower on level ground, the angle of elevation of its top is 60°. What is the height of the tower?",
+  "options": [
+   "24√3 m",
+   "8√3 m",
+   "24 m",
+   "12 m"
+  ],
+  "why": "Height = 24 × tan 60°, and tan 60° = √3."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 150 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "75 m",
+   "150 m",
+   "75√3 m",
+   "50 m"
+  ],
+  "why": "Height = 150 × sin 30° = 75 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 60 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "30 m",
+   "60 m",
+   "30√3 m",
+   "20 m"
+  ],
+  "why": "Height = 60 × sin 30° = 30 m."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 24 m from the foot of a tower on level ground, the angle of elevation of its top is 30°. What is the height of the tower?",
+  "options": [
+   "8√3 m",
+   "24 m",
+   "24√3 m",
+   "12 m"
+  ],
+  "why": "Height = 24 × tan 30°, and tan 30° = √3/3."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 20 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "10 m",
+   "20 m",
+   "10√3 m",
+   "5 m"
+  ],
+  "why": "Distance = 20 × cos 60° = 10 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 24 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "12 m",
+   "24 m",
+   "12√3 m",
+   "6 m"
+  ],
+  "why": "Distance = 24 × cos 60° = 12 m."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 75 m from the foot of a tower on level ground, the angle of elevation of its top is 60°. What is the height of the tower?",
+  "options": [
+   "75√3 m",
+   "25√3 m",
+   "75 m",
+   "37 m"
+  ],
+  "why": "Height = 75 × tan 60°, and tan 60° = √3."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 90 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "45 m",
+   "90 m",
+   "45√3 m",
+   "30 m"
+  ],
+  "why": "Height = 90 × sin 30° = 45 m."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 90 m from the foot of a tower on level ground, the angle of elevation of its top is 30°. What is the height of the tower?",
+  "options": [
+   "30√3 m",
+   "90 m",
+   "90√3 m",
+   "45 m"
+  ],
+  "why": "Height = 90 × tan 30°, and tan 30° = √3/3."
+ },
+ {
+  "t": "trig",
+  "stem": "A ladder 30 m long leans on a wall and makes 60° with the ground. How far is its foot from the wall?",
+  "options": [
+   "15 m",
+   "30 m",
+   "15√3 m",
+   "7 m"
+  ],
+  "why": "Distance = 30 × cos 60° = 15 m."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 75 m from the foot of a tower on level ground, the angle of elevation of its top is 30°. What is the height of the tower?",
+  "options": [
+   "25√3 m",
+   "75 m",
+   "75√3 m",
+   "37 m"
+  ],
+  "why": "Height = 75 × tan 30°, and tan 30° = √3/3."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 75 m from the foot of a tower on level ground, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "options": [
+   "75 m",
+   "25√3 m",
+   "75√3 m",
+   "37 m"
+  ],
+  "why": "Height = 75 × tan 45°, and tan 45° = 1."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 30 m from the foot of a tower on level ground, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "options": [
+   "30 m",
+   "10√3 m",
+   "30√3 m",
+   "15 m"
+  ],
+  "why": "Height = 30 × tan 45°, and tan 45° = 1."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 18 m from the foot of a tower on level ground, the angle of elevation of its top is 60°. What is the height of the tower?",
+  "options": [
+   "18√3 m",
+   "6√3 m",
+   "18 m",
+   "9 m"
+  ],
+  "why": "Height = 18 × tan 60°, and tan 60° = √3."
+ },
+ {
+  "t": "trig",
+  "stem": "From a point 150 m from the foot of a tower on level ground, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "options": [
+   "150 m",
+   "50√3 m",
+   "150√3 m",
+   "75 m"
+  ],
+  "why": "Height = 150 × tan 45°, and tan 45° = 1."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 100 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "50 m",
+   "100 m",
+   "50√3 m",
+   "33 m"
+  ],
+  "why": "Height = 100 × sin 30° = 50 m."
+ },
+ {
+  "t": "trig",
+  "stem": "A kite string is 80 m long and straight. It makes an angle of 30° with level ground. How high is the kite above the level of the hand that holds it?",
+  "options": [
+   "40 m",
+   "80 m",
+   "40√3 m",
+   "26 m"
+  ],
+  "why": "Height = 80 × sin 30° = 40 m."
+ },
+ {
+  "t": "expo",
+  "stem": "If 27^x = 81^(x + 2), what is x?",
+  "options": [
+   "−8",
+   "−2",
+   "8",
+   "−6"
+  ],
+  "why": "Write both sides with base 3: 3x = 4(x + 2). So x = −8."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^x = 4^(x + 6), what is x?",
+  "options": [
+   "−12",
+   "−6",
+   "12",
+   "−11"
+  ],
+  "why": "Write both sides with base 2: x = 2(x + 6). So x = −12."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 64^(−5/6)?",
+  "options": [
+   "1/32",
+   "32",
+   "160/3",
+   "1/16"
+  ],
+  "why": "The 6th root of 64 is 2. Raise it to the power 5 and take the reciprocal."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 81^(−3/4)?",
+  "options": [
+   "1/27",
+   "27",
+   "243/4",
+   "1/9"
+  ],
+  "why": "The 4th root of 81 is 3. Raise it to the power 3 and take the reciprocal."
+ },
+ {
+  "t": "expo",
+  "stem": "If 625^x = 5^(x + 7), what is x?",
+  "options": [
+   "7/3",
+   "−7/3",
+   "28/3",
+   "10/3"
+  ],
+  "why": "Write both sides with base 5: 4x = 1(x + 7). So x = 7/3."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 81^(−1/4)?",
+  "options": [
+   "1/3",
+   "3",
+   "81/4",
+   "1"
+  ],
+  "why": "The 4th root of 81 is 3. Take the reciprocal."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^x = 9^(x + 7), what is x?",
+  "options": [
+   "−14",
+   "−7",
+   "14",
+   "−13"
+  ],
+  "why": "Write both sides with base 3: x = 2(x + 7). So x = −14."
+ },
+ {
+  "t": "expo",
+  "stem": "If 625^x = 5^(x + 5), what is x?",
+  "options": [
+   "5/3",
+   "−5/3",
+   "20/3",
+   "8/3"
+  ],
+  "why": "Write both sides with base 5: 4x = 1(x + 5). So x = 5/3."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 625^(−1/4)?",
+  "options": [
+   "1/5",
+   "5",
+   "625/4",
+   "1"
+  ],
+  "why": "The 4th root of 625 is 5. Take the reciprocal."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 64^(−3/6)?",
+  "options": [
+   "1/8",
+   "8",
+   "32",
+   "1/4"
+  ],
+  "why": "The 6th root of 64 is 2. Raise it to the power 3 and take the reciprocal."
+ },
+ {
+  "t": "expo",
+  "stem": "If 8^x = 4^(x + 7), what is x?",
+  "options": [
+   "14",
+   "7",
+   "−14",
+   "21"
+  ],
+  "why": "Write both sides with base 2: 3x = 2(x + 7). So x = 14."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^x = 27^(x + 6), what is x?",
+  "options": [
+   "−9",
+   "−3",
+   "9",
+   "−8"
+  ],
+  "why": "Write both sides with base 3: x = 3(x + 6). So x = −9."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 8^(−1/3)?",
+  "options": [
+   "1/2",
+   "2",
+   "8/3",
+   "1"
+  ],
+  "why": "The cube root of 8 is 2. Take the reciprocal."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 32^(3/5)?",
+  "options": [
+   "8",
+   "1/8",
+   "96/5",
+   "16"
+  ],
+  "why": "The 5th root of 32 is 2. Raise it to the power 3."
+ },
+ {
+  "t": "expo",
+  "stem": "If 9^x = 3^(x + 7), what is x?",
+  "options": [
+   "7",
+   "−7",
+   "14",
+   "8"
+  ],
+  "why": "Write both sides with base 3: 2x = 1(x + 7). So x = 7."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 243^(1/5)?",
+  "options": [
+   "3",
+   "1/3",
+   "243/5",
+   "9"
+  ],
+  "why": "The 5th root of 243 is 3."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 216^(−2/3)?",
+  "options": [
+   "1/36",
+   "36",
+   "144",
+   "1/6"
+  ],
+  "why": "The cube root of 216 is 6. Raise it to the power 2 and take the reciprocal."
+ },
+ {
+  "t": "expo",
+  "stem": "What is the value of 8^(1/3)?",
+  "options": [
+   "2",
+   "1/2",
+   "8/3",
+   "4"
+  ],
+  "why": "The cube root of 8 is 2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^x = 4^(x + 3), what is x?",
+  "options": [
+   "−6",
+   "−3",
+   "6",
+   "−5"
+  ],
+  "why": "Write both sides with base 2: x = 2(x + 3). So x = −6."
+ },
+ {
+  "t": "expo",
+  "stem": "If 8^x = 2^(x + 8), what is x?",
+  "options": [
+   "4",
+   "−4",
+   "12",
+   "5"
+  ],
+  "why": "Write both sides with base 2: 3x = 1(x + 8). So x = 4."
+ },
+ {
+  "t": "expo",
+  "stem": "If 5^x = 25^(x + 7), what is x?",
+  "options": [
+   "−14",
+   "−7",
+   "14",
+   "−13"
+  ],
+  "why": "Write both sides with base 5: x = 2(x + 7). So x = −14."
+ },
+ {
+  "t": "expo",
+  "stem": "If 625^x = 125^(x + 1), what is x?",
+  "options": [
+   "3",
+   "1",
+   "−3",
+   "4"
+  ],
+  "why": "Write both sides with base 5: 4x = 3(x + 1). So x = 3."
+ },
+ {
+  "t": "expo",
+  "stem": "If 16^x = 8^(x + 3), what is x?",
+  "options": [
+   "9",
+   "3",
+   "−9",
+   "12"
+  ],
+  "why": "Write both sides with base 2: 4x = 3(x + 3). So x = 9."
+ },
+ {
+  "t": "expo",
+  "stem": "If 81^x = 27^(x + 1), what is x?",
+  "options": [
+   "3",
+   "1",
+   "−3",
+   "4"
+  ],
+  "why": "Write both sides with base 3: 4x = 3(x + 1). So x = 3."
+ },
+ {
+  "t": "expo",
+  "stem": "If 25^x = 625^(x + 2), what is x?",
+  "options": [
+   "−4",
+   "−1",
+   "4",
+   "−2"
+  ],
+  "why": "Write both sides with base 5: 2x = 4(x + 2). So x = −4."
+ },
+ {
+  "t": "expo",
+  "stem": "If 3^x = 9^(x + 2), what is x?",
+  "options": [
+   "−4",
+   "−2",
+   "4",
+   "−3"
+  ],
+  "why": "Write both sides with base 3: x = 2(x + 2). So x = −4."
+ },
+ {
+  "t": "expo",
+  "stem": "If 27^x = 3^(x + 7), what is x?",
+  "options": [
+   "7/2",
+   "−7/2",
+   "21/2",
+   "9/2"
+  ],
+  "why": "Write both sides with base 3: 3x = 1(x + 7). So x = 7/2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 2^x = 8^(x + 5), what is x?",
+  "options": [
+   "−15/2",
+   "−5/2",
+   "15/2",
+   "−13/2"
+  ],
+  "why": "Write both sides with base 2: x = 3(x + 5). So x = −15/2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 27^x = 3^(x + 5), what is x?",
+  "options": [
+   "5/2",
+   "−5/2",
+   "15/2",
+   "7/2"
+  ],
+  "why": "Write both sides with base 3: 3x = 1(x + 5). So x = 5/2."
+ },
+ {
+  "t": "expo",
+  "stem": "If 125^x = 5^(x + 6), what is x?",
+  "options": [
+   "3",
+   "−3",
+   "9",
+   "4"
+  ],
+  "why": "Write both sides with base 5: 3x = 1(x + 6). So x = 3."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (1, 6) and (5, 26)?",
+  "options": [
+   "y = 5x + 1",
+   "y = −5x + 1",
+   "y = 5x − 1",
+   "y = 5x + 6"
+  ],
+  "why": "The slope is 5; putting in the first point gives the constant 1."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (1, −5) and (5, 3)?",
+  "options": [
+   "y = 2x − 7",
+   "y = −2x − 7",
+   "y = 2x + 7",
+   "y = 2x − 5"
+  ],
+  "why": "The slope is 2; putting in the first point gives the constant −7."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 56x + 56y = 784 and the two axes?",
+  "options": [
+   "98",
+   "196",
+   "28",
+   "49"
+  ],
+  "why": "The line meets the axes at 14 and 14. Area = ½ × 14 × 14."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (3, 23) and (5, 33)?",
+  "options": [
+   "y = 5x + 8",
+   "y = −5x + 8",
+   "y = 5x − 8",
+   "y = 5x + 13"
+  ],
+  "why": "The slope is 5; putting in the first point gives the constant 8."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 35x + 20y = 140 and the two axes?",
+  "options": [
+   "14",
+   "28",
+   "11",
+   "7"
+  ],
+  "why": "The line meets the axes at 4 and 7. Area = ½ × 4 × 7."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (5, −33) and (7, −43)?",
+  "options": [
+   "y = −5x − 8",
+   "y = 5x − 8",
+   "y = −5x + 8",
+   "y = −5x − 13"
+  ],
+  "why": "The slope is −5; putting in the first point gives the constant −8."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 8x + 48y = 96 and the two axes?",
+  "options": [
+   "12",
+   "24",
+   "14",
+   "6"
+  ],
+  "why": "The line meets the axes at 12 and 2. Area = ½ × 12 × 2."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (5, 7) and (6, 9)?",
+  "options": [
+   "y = 2x − 3",
+   "y = −2x − 3",
+   "y = 2x + 3",
+   "y = 2x − 1"
+  ],
+  "why": "The slope is 2; putting in the first point gives the constant −3."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (2, 3) and (3, 8)?",
+  "options": [
+   "y = 5x − 7",
+   "y = −5x − 7",
+   "y = 5x + 7",
+   "y = 5x − 2"
+  ],
+  "why": "The slope is 5; putting in the first point gives the constant −7."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (4, 13) and (7, 16)?",
+  "options": [
+   "y = x + 9",
+   "y = −x + 9",
+   "y = x − 9",
+   "y = x + 10"
+  ],
+  "why": "The slope is 1; putting in the first point gives the constant 9."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (6, 25) and (9, 37)?",
+  "options": [
+   "y = 4x + 1",
+   "y = −4x + 1",
+   "y = 4x − 1",
+   "y = 4x + 5"
+  ],
+  "why": "The slope is 4; putting in the first point gives the constant 1."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (3, 9) and (6, 21)?",
+  "options": [
+   "y = 4x − 3",
+   "y = −4x − 3",
+   "y = 4x + 3",
+   "y = 4x + 1"
+  ],
+  "why": "The slope is 4; putting in the first point gives the constant −3."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 2x + 7y = 14 and the two axes?",
+  "options": [
+   "7",
+   "14",
+   "9",
+   "7/2"
+  ],
+  "why": "The line meets the axes at 7 and 2. Area = ½ × 7 × 2."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (5, 25) and (9, 45)?",
+  "options": [
+   "y = 5x",
+   "y = −5x",
+   "y = 5x + 3",
+   "y = 5x + 5"
+  ],
+  "why": "The slope is 5; putting in the first point gives the constant 0."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 30x + 20y = 120 and the two axes?",
+  "options": [
+   "12",
+   "24",
+   "10",
+   "6"
+  ],
+  "why": "The line meets the axes at 4 and 6. Area = ½ × 4 × 6."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (3, −12) and (5, −18)?",
+  "options": [
+   "y = −3x − 3",
+   "y = 3x − 3",
+   "y = −3x + 3",
+   "y = −3x − 6"
+  ],
+  "why": "The slope is −3; putting in the first point gives the constant −3."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (4, −11) and (7, −26)?",
+  "options": [
+   "y = −5x + 9",
+   "y = 5x + 9",
+   "y = −5x − 9",
+   "y = −5x + 4"
+  ],
+  "why": "The slope is −5; putting in the first point gives the constant 9."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (2, 3) and (4, 7)?",
+  "options": [
+   "y = 2x − 1",
+   "y = −2x − 1",
+   "y = 2x + 1",
+   "y = 3x − 1"
+  ],
+  "why": "The slope is 2; putting in the first point gives the constant −1."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (6, −10) and (8, −16)?",
+  "options": [
+   "y = −3x + 8",
+   "y = 3x + 8",
+   "y = −3x − 8",
+   "y = −3x + 5"
+  ],
+  "why": "The slope is −3; putting in the first point gives the constant 8."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 10x + 8y = 40 and the two axes?",
+  "options": [
+   "10",
+   "20",
+   "9",
+   "5"
+  ],
+  "why": "The line meets the axes at 4 and 5. Area = ½ × 4 × 5."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 24x + 16y = 192 and the two axes?",
+  "options": [
+   "48",
+   "96",
+   "20",
+   "24"
+  ],
+  "why": "The line meets the axes at 8 and 12. Area = ½ × 8 × 12."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 36x + 18y = 216 and the two axes?",
+  "options": [
+   "36",
+   "72",
+   "18",
+   "37"
+  ],
+  "why": "The line meets the axes at 6 and 12. Area = ½ × 6 × 12."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (1, −9) and (3, −17)?",
+  "options": [
+   "y = −4x − 5",
+   "y = 4x − 5",
+   "y = −4x + 5",
+   "y = −4x − 9"
+  ],
+  "why": "The slope is −4; putting in the first point gives the constant −5."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (2, −14) and (6, −30)?",
+  "options": [
+   "y = −4x − 6",
+   "y = 4x − 6",
+   "y = −4x + 6",
+   "y = −4x − 10"
+  ],
+  "why": "The slope is −4; putting in the first point gives the constant −6."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (4, −12) and (5, −14)?",
+  "options": [
+   "y = −2x − 4",
+   "y = 2x − 4",
+   "y = −2x + 4",
+   "y = −2x − 6"
+  ],
+  "why": "The slope is −2; putting in the first point gives the constant −4."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (6, 21) and (7, 23)?",
+  "options": [
+   "y = 2x + 9",
+   "y = −2x + 9",
+   "y = 2x − 9",
+   "y = 2x + 11"
+  ],
+  "why": "The slope is 2; putting in the first point gives the constant 9."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (6, 10) and (10, 18)?",
+  "options": [
+   "y = 2x − 2",
+   "y = −2x − 2",
+   "y = 2x + 2",
+   "y = 2x"
+  ],
+  "why": "The slope is 2; putting in the first point gives the constant −2."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (6, −19) and (10, −27)?",
+  "options": [
+   "y = −2x − 7",
+   "y = 2x − 7",
+   "y = −2x + 7",
+   "y = −2x − 9"
+  ],
+  "why": "The slope is −2; putting in the first point gives the constant −7."
+ },
+ {
+  "t": "coord",
+  "stem": "Which line passes through (4, 11) and (7, 20)?",
+  "options": [
+   "y = 3x − 1",
+   "y = −3x − 1",
+   "y = 3x + 1",
+   "y = 3x + 2"
+  ],
+  "why": "The slope is 3; putting in the first point gives the constant −1."
+ },
+ {
+  "t": "coord",
+  "stem": "What is the area of the triangle formed by the line 27x + 27y = 243 and the two axes?",
+  "options": [
+   "81/2",
+   "81",
+   "18",
+   "81/4"
+  ],
+  "why": "The line meets the axes at 9 and 9. Area = ½ × 9 × 9."
+ }
+]

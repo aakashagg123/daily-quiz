@@ -21,28 +21,46 @@ def read(name):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
-def question(level, code, raw, context):
-    h = digest(context, raw["stem"], *sorted(raw["options"]))
+def question(level, code, raw, context, chart=None):
+    extra = [json.dumps(chart, sort_keys=True)] if chart else []
+    h = digest(context, raw["stem"], *sorted(raw["options"]), *extra)
     options = list(raw["options"])
     random.Random(h).shuffle(options)
     q = {"id": f"L{level}-{code}{h[:8]}", "stem": raw["stem"], "options": options,
          "answer": options.index(raw["options"][0]), "why": raw["why"]}
     if context:
         q["context"] = context
+    if chart:
+        q["chart"] = chart
     return q
+
+
+def identity(q):
+    return (q.get("context", ""), json.dumps(q.get("chart"), sort_keys=True), q["stem"], tuple(sorted(q["options"])))
+
+
+def blend(first, second):
+    """Alternate two lists, so that new topics reach the reader early. The longer tail follows."""
+    out = []
+    for i in range(max(len(first), len(second))):
+        out += first[i:i + 1] + second[i:i + 1]
+    return out
 
 
 def build(level):
     bank = {s: [] for s in SECTIONS.values()}
     seen = set()
 
-    def add(section, q, group=None):
-        key = (q.get("context", ""), q["stem"], tuple(sorted(q["options"])))
-        if key in seen:
+    newer = set()   # ids of the GRE, topic and chart questions: served early
+
+    def add(section, q, group=None, new=False):
+        if identity(q) in seen:
             return False
-        seen.add(key)
+        seen.add(identity(q))
         if group:
             q["g"] = group
+        if new:
+            newer.add(q["id"])
         bank[section].append(q)
         return True
 
@@ -51,20 +69,29 @@ def build(level):
         q = dict(q)
         section = q.pop("section")
         add(section, q, q["id"].rsplit("-", 1)[0] if section == "DILR" else None)
-    for raw in read(f"english_L{level}.json"):
-        add("English", question(level, "E", raw, ""))
-    for raw in read(f"maths_L{level}.json"):
-        add("Maths", question(level, "M", raw, ""))
-    for item in read(f"dilr_L{level}.json"):
-        pair = [question(level, "D", raw, item["context"]) for raw in item["questions"]]
-        group = "P" + pair[0]["id"]
-        if len(pair) == 2 and not any((q["context"], q["stem"], tuple(sorted(q["options"]))) in seen for q in pair):
-            for q in pair:
-                add("DILR", q, group)
+    for name, section, code in (("english", "English", "E"), ("gre", "English", "E"), ("maths", "Maths", "M"), ("topics", "Maths", "M")):
+        for raw in read(f"{name}_L{level}.json"):
+            add(section, question(level, code, raw, ""), new=name in ("gre", "topics"))
+    for name in ("dilr", "charts"):
+        for item in read(f"{name}_L{level}.json"):
+            pair = [question(level, "D", raw, item["context"], item.get("chart")) for raw in item["questions"]]
+            group = "P" + pair[0]["id"]
+            if len(pair) == 2 and not any(identity(q) in seen for q in pair):
+                for q in pair:
+                    add("DILR", q, group, new=name == "charts")
 
-    # Fixed shuffled order, with each DILR pair kept together.
+    # A fixed shuffled order, with each DILR pair kept together. The app serves from the top.
     for section, items in bank.items():
         items.sort(key=lambda q: (digest(q.get("g", q["id"])), q["id"]))
+        new = [q for q in items if q["id"] in newer]
+        old = [q for q in items if q["id"] not in newer]
+        if section == "English":
+            bank[section] = new + old
+        elif section == "Maths":
+            bank[section] = blend(new, old)
+        else:
+            pairs = lambda qs: [qs[k:k + 2] for k in range(0, len(qs), 2)]
+            bank[section] = [q for pair in blend(pairs(new), pairs(old)) for q in pair]
     (DATA / f"bank-L{level}.json").write_text(json.dumps(bank, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     counts = {s: len(v) for s, v in bank.items()}
     print(f"level {level}: {counts} = {sum(counts.values())}")

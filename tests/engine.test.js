@@ -70,6 +70,20 @@ test("with every question used, the oldest come back", () => {
   for (let i = 0; i < 10; i++) assert.equal(new Set(E.pickQuestions(state, small, "Mixed")).size, 6), E.startRound(state, small, date(1));
 });
 
+test("any level can be picked by hand; it wins no trophy and keeps points", () => {
+  const state = E.initialState();
+  playDay(state, 1, 5);
+  E.setLevel(state, 5);
+  assert.equal(state.level, 5);
+  assert.equal(state.highest, 1);
+  assert.ok(E.isValidState(JSON.parse(JSON.stringify(state))));
+  assert.ok(!award(state, date(1)).some((t) => t.id.startsWith("l")));
+  E.setLevel(state, 9);
+  assert.equal(state.level, 5);
+  E.setLevel(state, 1);
+  assert.deepEqual(state.window, [5]);
+});
+
 test("one rest day keeps a streak, two end it", () => {
   const state = E.initialState();
   [1, 2, 4, 6].forEach((n) => playDay(state, n, 3));

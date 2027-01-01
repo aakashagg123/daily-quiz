@@ -13,6 +13,7 @@ Static site. No server, no libraries, no tracking.
 ## Rules
 - A daily quiz counts from 4 answered questions.
 - 24 of 30 over the last 5 counted days moves up one level. There is no automatic move down.
+- Any level can be picked in Settings. A picked level wins no trophy.
 - A streak survives one rest day at a time.
 
 ## Run on your computer

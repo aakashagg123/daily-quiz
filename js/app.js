@@ -389,14 +389,15 @@ function toggle(key, label) {
 
 function settings() {
   const time = h("input", { type: "time", value: "10:30", "aria-label": "Reminder time" });
-  const level = h("select", { "aria-label": "Level", onchange: () => { E.setLevel(state, Number(level.value)); persist(); settings(); } },
-    Array.from({ length: state.highest }, (_, i) => h("option", { value: i + 1, selected: i + 1 === state.level }, levelName(i + 1))));
+  const levels = h("div", { class: "levels", role: "group", "aria-label": "Level" }, E.LEVELS.map((name, i) =>
+    h("button", { type: "button", "aria-pressed": String(i + 1 === state.level), onclick: () => { E.setLevel(state, i + 1); persist(); settings(); } },
+      h("strong", {}, String(i + 1)), h("span", {}, name))));
   const file = h("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: () => file.files[0] && restore(file.files[0]) });
   show("settings", h("h1", {}, "Settings"),
     h("section", { class: "card stack" },
       toggle("babyLines", "Baby lines"), toggle("largeText", "Larger text"),
-      h("div", { class: "field" }, "Level", level),
-      h("p", { class: "small soft" }, "A new level applies from the next quiz you start.")),
+      h("h3", {}, "Level"), levels,
+      h("p", { class: "small soft" }, "Pick any level. It applies from the next quiz you start. Level trophies are won by playing, not by picking.")),
     h("section", { class: "card stack" },
       h("h3", {}, "Daily reminder"),
       h("p", { class: "small soft" }, "Make a calendar file, then open it to add the reminder."),

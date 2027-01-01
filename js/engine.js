@@ -76,6 +76,7 @@ export function finishRound(state, round, questions) {
   state.window = [...state.window, round.score].slice(-WINDOW);
   const total = state.window.reduce((a, b) => a + b, 0);
   if (state.window.length < WINDOW || total < PASS || state.level >= MAX_LEVEL) return null;
+  delete state.parked?.[state.level];
   state.level += 1;
   state.highest = Math.max(state.highest, state.level);
   state.window = [];
@@ -93,10 +94,13 @@ export function settle(state, today, questionsFor) {
   return levelUp;
 }
 
+// A level chosen by hand. It does not change "highest", so it wins no level trophy.
+// Points are kept per level, so switching away and back loses nothing.
 export function setLevel(state, level) {
-  if (!Number.isInteger(level) || level < 1 || level > state.highest || level === state.level) return;
+  if (!Number.isInteger(level) || level < 1 || level > MAX_LEVEL || level === state.level) return;
+  state.parked = { ...state.parked, [state.level]: state.window };
+  state.window = state.parked[level] ?? [];
   state.level = level;
-  state.window = [];
 }
 
 export const playedDates = (state) => [...new Set(state.rounds.filter((r) => answeredCount(r) > 0).map((r) => r.date))].sort();
@@ -128,8 +132,8 @@ export function isValidState(s) {
   const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
   const strings = (a) => Array.isArray(a) && a.every((x) => typeof x === "string");
   return Boolean(
-    s && s.v === 2 && int(s.level, 1, MAX_LEVEL) && int(s.highest, s.level, MAX_LEVEL)
-    && Array.isArray(s.window) && s.window.length <= WINDOW && s.window.every((n) => int(n, 0, PER_ROUND))
+    s && s.v === 2 && int(s.level, 1, MAX_LEVEL) && int(s.highest, 1, MAX_LEVEL)
+    && [s.window, ...Object.values(s.parked ?? {})].every((w) => Array.isArray(w) && w.length <= WINDOW && w.every((n) => int(n, 0, PER_ROUND)))
     && s.settings && typeof s.settings.babyLines === "boolean" && typeof s.settings.largeText === "boolean"
     && s.trophies && typeof s.trophies === "object" && Object.values(s.trophies).every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
     && s.facts && strings(s.facts.seen) && strings(s.facts.saved)
